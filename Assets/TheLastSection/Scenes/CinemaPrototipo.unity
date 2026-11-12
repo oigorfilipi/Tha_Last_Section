@@ -3471,7 +3471,7 @@ RectTransform:
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 0, y: 0}
   m_AnchoredPosition: {x: 25, y: 18}
-  m_SizeDelta: {x: 710, y: 34}
+  m_SizeDelta: {x: 1090, y: 34}
   m_Pivot: {x: 0, y: 0}
 --- !u!1 &1415
 GameObject:
@@ -7188,7 +7188,7 @@ MonoBehaviour:
     m_HorizontalOverflow: 1
     m_VerticalOverflow: 1
     m_LineSpacing: 1
-  m_Text: "WASD  Mover     Mouse  Olhar     Esc  Soltar mouse"
+  m_Text: "WASD  Mover     Mouse  Olhar     Shift  Correr     Espaço  Pular     C  Agachar     Esc  Soltar mouse"
 --- !u!222 &1417
 CanvasRenderer:
   m_ObjectHideFlags: 0
@@ -8540,12 +8540,20 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 1002, guid: ebdffa9c5cd500dc4c1a2f0c47dbeeaa, type: 3}
       propertyPath: m_LocalPosition.z
-      value: -0.12
+      value: -0.35
       objectReference: {fileID: 0}
     - target: {fileID: 1017, guid: ebdffa9c5cd500dc4c1a2f0c47dbeeaa, type: 3}
       propertyPath: run
       value:
       objectReference: {fileID: 1199}
+    - target: {fileID: 1015, guid: ebdffa9c5cd500dc4c1a2f0c47dbeeaa, type: 3}
+      propertyPath: m_Center.z
+      value: -0.23
+      objectReference: {fileID: 0}
+    - target: {fileID: 1015, guid: ebdffa9c5cd500dc4c1a2f0c47dbeeaa, type: 3}
+      propertyPath: m_Size.z
+      value: 1.12
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []

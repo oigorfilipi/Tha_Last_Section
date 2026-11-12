@@ -412,6 +412,11 @@ MonoBehaviour:
   m_EditorClassIdentifier:
   viewPivot: {fileID: 1004}
   walkSpeed: 4
+  sprintSpeed: 6.8
+  crouchSpeed: 2
+  crouchHeight: 1.06
+  stanceViewSpeed: 7
+  jumpHeight: 0.85
   mouseSensitivity: 0.12
   pitchLimit: 80
   gravity: 20

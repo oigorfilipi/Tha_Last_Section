@@ -6,7 +6,7 @@
 |---|---|
 | Editor | Unity 6000.6.6f1 |
 | Plataforma-alvo | Windows x64 |
-| Configuração da versão | The Last Section 1.2.0, janela inicial 1280 × 720 |
+| Configuração da versão | The Last Section 1.2.1, janela inicial 1280 × 720 |
 | Renderização | URP 17.6.0 |
 | Entrada | Input System 1.20.0 |
 | Interface | Unity UI 2.6.0, Canvas, EventSystem e Input System UI Input Module |
@@ -33,7 +33,7 @@ Na Hierarchy, **Cenário compartilhado** contém geometria e colisões fixas. **
 
 | Componente | Entrada ou condição | Efeito |
 |---|---|---|
-| `FirstPersonController` | Move e Look do mapa Player | Aplica movimento, gravidade e rotação da câmera |
+| `FirstPersonController` | Move, Look, Sprint, Jump e Crouch do mapa Player | Aplica movimento, salto, corrida, gravidade e agachamento com redução de cápsula e câmera |
 | `PlayerInteraction` | Projetor, programa ou porta técnica na mira e E pressionado | Exibe a ação e chama o `CinemaInteractable` encontrado |
 | `CinemaProjector` | Interação válida | Alterna os grupos de época e reproduz o efeito sonoro |
 | `KeyPickup` | Jogador entra no trigger da chave | Registra a chave na tentativa e esconde o objeto |
@@ -52,10 +52,10 @@ Na Hierarchy, **Cenário compartilhado** contém geometria e colisões fixas. **
 
 ## Edição e manutenção
 
-- Ajuste velocidade, sensibilidade e alcance de interação no prefab **Jogador**.
+- Ajuste velocidades de caminhada, corrida e agachamento, altura do salto e sensibilidade no prefab **Jogador**. O agachamento mantém os pés na mesma altura e testa espaço acima da cápsula ao levantar.
 - Na instância **Projetor**, confira **Present Set**, **Past Set** e **Initial Era**. O AudioSource da troca pertence ao prefab.
 - Em **Estado da partida**, edite **Duration Seconds** e use **Required Fragments** de acordo com o número de fragmentos na fase.
-- Nas instâncias de **Fragmento de filme**, vincule **Estado da partida**. O trigger usa Rigidbody cinemático para detectar o personagem.
+- Nas instâncias de **Fragmento de filme**, vincule **Estado da partida**. O trigger com Rigidbody cinemático detecta entrada ou permanência, com coleta única. Na instância **Fragmento final**, os overrides do BoxCollider estendem o alcance para a frente do compartimento.
 - No prefab **Carrinho de rolos**, ajuste massa e amortecimento. A força por contato fica no prefab **Jogador**.
 - Em **Placa de pressão**, confira o carrinho aceito, o Animator, o BoxCollider da grade e a superfície da placa. O clip **Abrir Grade** move o filho **Folha**.
 - Na instância **Chave da cabine**, vincule **Estado da partida**. Em **Porta técnica**, confira o Animator, o BoxCollider e o estado da partida.

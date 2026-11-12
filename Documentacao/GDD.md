@@ -71,7 +71,7 @@ Na `v0.3`, a cabine do passado contém a chave e o primeiro fragmento. A chave p
 
 ## Controles e interface
 
-WASD ou setas movimentam o jogador. O mouse controla a câmera. **E** troca o rolo quando a mira está sobre o projetor ou usa a chave na porta técnica. **Esc** libera o cursor e um clique no jogo volta a capturá-lo.
+WASD ou setas movimentam o jogador. **Shift esquerdo** corre enquanto pressionado, **Espaço** pula e **C** agacha enquanto pressionado. O mouse controla a câmera. **E** troca o rolo quando a mira está sobre o projetor ou usa a chave na porta técnica. **Esc** libera o cursor e um clique no jogo volta a capturá-lo.
 
 O HUD da fase exibe época atual, missão, próximo objetivo, pista, mira, ação disponível, pontuação e cronômetro. **J** consulta o programa depois da descoberta. **Enter** ou **Continuar** fecha a leitura. O menu inicia a partida e as telas de resultado permitem tentar novamente ou voltar ao menu. A interface usa Liberation Sans nos títulos, rótulos e botões.
 
@@ -99,5 +99,6 @@ A trilha Sala Vazia acompanha a fase em loop. A troca de rolo reproduz um efeito
 - 12/11/2026 · `v1.0`. Escopo fechado após o retorno positivo sobre a beta. Os dois desafios, a direção low poly e as animações de porta e grade integram a versão oficial.
 - 12/11/2026 · `v1.1`. Introdução de Lia e Helena, arco narrativo das dez fases e primeira pista consultável no protótipo.
 - 12/11/2026 · `v1.2`. A ordem do programa passa a abrir o compartimento de Helena no presente. A primeira exploração fica livre do cronômetro até a placa energizar o painel.
+- 12/11/2026 · `v1.2.1`. Corrida, salto e agachamento integrados. O fragmento de Helena pode ser alcançado pela frente da caixa após a abertura.
 - [Guia de Desenvolvimento 3D com Unity — UNITRI](https://ead.unitri.edu.br/pluginfile.php/308379/mod_assign/intro/guia_projeto_jogos_3d_unity_v2.html)
 - [Créditos e instruções de execução](../README.md)

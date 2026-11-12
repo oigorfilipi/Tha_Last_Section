@@ -9,7 +9,11 @@ namespace TheLastSection
 
         public bool IsCollected { get; private set; }
 
-        private void OnTriggerEnter(Collider other)
+        private void OnTriggerEnter(Collider other) => TryCollect(other);
+
+        private void OnTriggerStay(Collider other) => TryCollect(other);
+
+        private void TryCollect(Collider other)
         {
             if (IsCollected || !other.TryGetComponent<FirstPersonController>(out _) || !run.TryCollectFragment())
                 return;

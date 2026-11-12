@@ -100,6 +100,12 @@ A entrega 1B transforma a pista do passado em um puzzle no presente. O painel e 
 | Acionar Estrela, Círculo e Lua | O compartimento abre e o fragmento aparece. A saída conclui a tentativa após a coleta. |
 | Tentar novamente após vitória ou derrota | A nova tentativa restaura o painel, a tampa, os fragmentos e o cronômetro. |
 
+## Correção v1.2.1 · 12/11/2026
+
+O teste da v1.2 apontou dificuldade para alcançar o fragmento final. A instância foi aproximada da boca do compartimento e o trigger foi estendido para a frente da caixa. O personagem agora usa Shift esquerdo para correr, Espaço para pular e C para agachar.
+
+Após resolver o painel, caminhe até a frente da caixa e confirme que o HUD chega a `2/2`. Confira corrida, salto e agachamento na sala. O fragmento deve permanecer protegido enquanto o compartimento estiver fechado.
+
 A entrega **1C** integra a memória, a ficha opcional e o progresso salvo. A produção das outras fases começa depois da validação do Core Loop.
 
 ## Checklist da V2
