@@ -7,14 +7,14 @@ namespace TheLastSection
     {
         [SerializeField] private CinemaRun run;
 
-        private bool collected;
+        public bool IsCollected { get; private set; }
 
         private void OnTriggerEnter(Collider other)
         {
-            if (collected || !other.TryGetComponent<FirstPersonController>(out _) || !run.TryCollectFragment())
+            if (IsCollected || !other.TryGetComponent<FirstPersonController>(out _) || !run.TryCollectFragment())
                 return;
 
-            collected = true;
+            IsCollected = true;
             gameObject.SetActive(false);
         }
     }

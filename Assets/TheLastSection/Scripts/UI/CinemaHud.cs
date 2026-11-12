@@ -7,6 +7,8 @@ namespace TheLastSection
     {
         [SerializeField] private CinemaProjector projector;
         [SerializeField] private CinemaRun run;
+        [SerializeField] private TechnicalDoor technicalDoor;
+        [SerializeField] private FilmFragment boothFragment;
         [SerializeField] private CartPressurePlate pressurePlate;
         [SerializeField] private PlayerInteraction playerInteraction;
         [SerializeField] private Text eraLabel;
@@ -14,6 +16,7 @@ namespace TheLastSection
         [SerializeField] private Text interactionLabel;
         [SerializeField] private Text scoreLabel;
         [SerializeField] private Text timerLabel;
+        [SerializeField] private Text keyLabel;
         [SerializeField] private GameObject resultPanel;
         [SerializeField] private Text resultLabel;
 
@@ -27,7 +30,9 @@ namespace TheLastSection
             objectiveLabel.text = Objective(inPast);
             scoreLabel.text = $"Filme  {run.Fragments}/{run.RequiredFragments}";
             timerLabel.text = $"{seconds / 60:00}:{seconds % 60:00}";
-            interactionLabel.enabled = playing && playerInteraction.CanInteract;
+            keyLabel.text = run.HasKey ? "Chave obtida" : "Chave pendente";
+            interactionLabel.text = playerInteraction.Prompt;
+            interactionLabel.enabled = playing && !string.IsNullOrEmpty(playerInteraction.Prompt);
 
             if (!playing && !resultPanel.activeSelf)
             {
@@ -38,18 +43,24 @@ namespace TheLastSection
 
         private string Objective(bool inPast)
         {
-            if (!inPast)
-                return "Troque o rolo para liberar a cabine";
+            var readyForPresent = run.HasKey && boothFragment.IsCollected;
+            if (inPast)
+                return readyForPresent
+                    ? "Volte ao projetor e troque para o presente"
+                    : "Passe à direita da tela e recolha a chave e o filme";
 
-            if (run.Fragments == run.RequiredFragments)
-                return "Siga até a marca verde para sair";
+            if (!readyForPresent)
+                return "Troque o rolo para acessar a cabine no passado";
+
+            if (!technicalDoor.IsOpen)
+                return "Use a chave na porta dourada à direita da tela";
 
             if (!pressurePlate.IsOpen)
-                return run.Fragments == 0
-                    ? "Entre na cabine e recolha um fragmento dourado"
-                    : "Empurre o carrinho ciano até a placa dourada";
+                return "Empurre o carrinho ciano até a placa dourada";
 
-            return "Recolha o fragmento de filme restante";
+            return run.Fragments == run.RequiredFragments
+                ? "Siga até a marca verde para sair"
+                : "Atravesse a grade e recolha o filme restante";
         }
     }
 }

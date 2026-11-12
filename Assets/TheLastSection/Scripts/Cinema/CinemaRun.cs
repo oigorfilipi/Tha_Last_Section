@@ -11,12 +11,13 @@ namespace TheLastSection
 
     public sealed class CinemaRun : MonoBehaviour
     {
-        [SerializeField, Min(1f)] private float durationSeconds = 120f;
+        [SerializeField, Min(1f)] private float durationSeconds = 180f;
         [SerializeField, Min(1)] private int requiredFragments = 2;
         [SerializeField] private FirstPersonController playerController;
         [SerializeField] private PlayerInteraction playerInteraction;
 
         public int Fragments { get; private set; }
+        public bool HasKey { get; private set; }
         public int RequiredFragments => requiredFragments;
         public float RemainingSeconds { get; private set; }
         public RunResult Result { get; private set; } = RunResult.Playing;
@@ -42,6 +43,15 @@ namespace TheLastSection
                 return false;
 
             Fragments++;
+            return true;
+        }
+
+        public bool TryCollectKey()
+        {
+            if (Result != RunResult.Playing || HasKey)
+                return false;
+
+            HasKey = true;
             return true;
         }
 

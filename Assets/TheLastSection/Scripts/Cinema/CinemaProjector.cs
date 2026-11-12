@@ -8,7 +8,7 @@ namespace TheLastSection
         Past
     }
 
-    public sealed class CinemaProjector : MonoBehaviour
+    public sealed class CinemaProjector : CinemaInteractable
     {
         [SerializeField] private GameObject presentSet;
         [SerializeField] private GameObject pastSet;
@@ -16,6 +16,12 @@ namespace TheLastSection
         [SerializeField] private AudioSource switchSound;
 
         public CinemaEra CurrentEra { get; private set; }
+        public override string Prompt => "[E] Trocar rolo";
+
+        public override void Interact()
+        {
+            SwitchEra();
+        }
 
         private void Awake()
         {

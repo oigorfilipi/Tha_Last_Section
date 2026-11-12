@@ -19,27 +19,29 @@ As dependências ficam em `Packages/manifest.json` e no arquivo de lock. O mapa 
 | Local em `Assets/TheLastSection` | Uso |
 |---|---|
 | `Scenes` | Menu e fase editáveis |
-| `Prefabs` | Jogador, projetor, carrinho, poltrona e fragmento |
+| `Prefabs` | Jogador, projetor, carrinho, poltrona, fragmento e chave |
 | `Materials` | Materiais URP de cores sólidas |
 | `Fonts` | Liberation Sans e licença SIL OFL 1.1 |
-| `Animations` | Controller Grade e clip Abrir Grade |
+| `Animations` | Controllers Grade e PortaTecnica, com os clips AbrirGrade e AbrirPortaTecnica |
 | `Audio` | Trilha Sala Vazia e efeito Troca de Rolo em WAV |
 | `Scripts` | Componentes de jogador, cinema e UI |
 
-Na Hierarchy, **Cenário compartilhado** contém geometria e colisões fixas. **Versões do cinema** contém os grupos **Presente** e **Passado**. **Objetos interativos** reúne projetor, carrinho, fragmentos, grade, placa, saída e estado da partida. A interface e a trilha têm grupos próprios.
+Na Hierarchy, **Cenário compartilhado** contém geometria e colisões fixas. **Versões do cinema → Passado** contém a chave e o primeiro fragmento. **Presente** contém a porta técnica, o carrinho, a placa, o segundo fragmento e a saída. **Objetos interativos** reúne projetor, grade e estado da partida.
 
 ## Componentes e fluxo
 
 | Componente | Entrada ou condição | Efeito |
 |---|---|---|
 | `FirstPersonController` | Move e Look do mapa Player | Aplica movimento, gravidade e rotação da câmera |
-| `PlayerInteraction` | Projetor no alcance da mira e E pressionado | Solicita troca de época |
+| `PlayerInteraction` | Projetor ou porta técnica na mira e E pressionado | Exibe a ação e chama o `CinemaInteractable` encontrado |
 | `CinemaProjector` | Interação válida | Alterna os grupos de época e reproduz o efeito sonoro |
+| `KeyPickup` | Jogador entra no trigger da chave | Registra a chave na tentativa e esconde o objeto |
+| `TechnicalDoor` | Interação com a chave obtida | Libera a colisão e aciona o Animator da porta |
 | `PushRigidbody` | Contato do jogador contra um Rigidbody dinâmico | Aplica força horizontal |
 | `CartPressurePlate` | Collider do carrinho configurado entra no trigger | Muda a cor da placa, libera a colisão e aciona o Animator da grade |
 | `FilmFragment` | Jogador toca o trigger durante a partida | Registra a coleta e desativa a instância |
 | `ExitZone` | Jogador entra no trigger | Solicita vitória ao estado da partida |
-| `CinemaRun` | Coleta, saída ou fim do cronômetro | Controla pontuação, tempo e resultado |
+| `CinemaRun` | Coleta, saída ou fim do cronômetro | Controla a chave, a pontuação, o tempo e o resultado |
 | `CinemaHud` | Estado da partida | Exibe época, objetivo, pontuação, tempo e resultado |
 | `SceneFlow` | Clique em Jogar, Tentar novamente ou Voltar ao menu | Carrega a cena correspondente e recria o estado ao reiniciar |
 
@@ -51,8 +53,20 @@ Na Hierarchy, **Cenário compartilhado** contém geometria e colisões fixas. **
 - Nas instâncias de **Fragmento de filme**, vincule **Estado da partida**. O trigger usa Rigidbody cinemático para detectar o personagem.
 - No prefab **Carrinho de rolos**, ajuste massa e amortecimento. A força por contato fica no prefab **Jogador**.
 - Em **Placa de pressão**, confira o carrinho aceito, o Animator, o BoxCollider da grade e a superfície da placa. O clip **Abrir Grade** move o filho **Folha**.
+- Na instância **Chave da cabine**, vincule **Estado da partida**. Em **Porta técnica**, confira o Animator, o BoxCollider e o estado da partida.
 - Atribua **LiberationSans** no campo **Font** ao criar um texto Unity UI nas cenas. A referência à fonte local é serializada no componente Text.
 - Mantenha os `.meta` junto dos assets.
+
+## Keyframes na Unity
+
+Selecione **Porta técnica** ou **Grade do corredor técnico** na Hierarchy. Abra **Window → Animation → Animation** e selecione **AbrirPortaTecnica** ou **AbrirGrade**. A trilha **Folha → Position** tem três keyframes. Os clips usam 60 FPS.
+
+| Clip | Quadros | Altura local da folha |
+|---|---|---|
+| `AbrirPortaTecnica` | 0, 9 e 39 | 1,15 → 1,35 → 3,57 |
+| `AbrirGrade` | 0, 15 e 51 | 1,24 → 1,57 → 3,82 |
+
+O Animator aciona o estado **Abrir** após o evento de jogabilidade. A posição inicial do objeto **Folha** corresponde ao primeiro keyframe.
 
 ## Execução e build
 

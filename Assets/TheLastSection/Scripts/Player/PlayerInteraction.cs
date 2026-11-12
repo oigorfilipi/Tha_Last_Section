@@ -11,7 +11,7 @@ namespace TheLastSection
 
         private InputAction interact;
 
-        public bool CanInteract { get; private set; }
+        public string Prompt { get; private set; }
 
         private void Start()
         {
@@ -20,14 +20,22 @@ namespace TheLastSection
 
         private void Update()
         {
-            var view = viewCamera.transform;
-            var hitSomething = Physics.Raycast(view.position, view.forward, out var hit,
-                interactionDistance, Physics.DefaultRaycastLayers, QueryTriggerInteraction.Ignore);
-            var projector = hitSomething ? hit.collider.GetComponentInParent<CinemaProjector>() : null;
+            Prompt = null;
+            if (Cursor.lockState != CursorLockMode.Locked)
+                return;
 
-            CanInteract = Cursor.lockState == CursorLockMode.Locked && projector != null;
-            if (CanInteract && interact.WasPressedThisFrame())
-                projector.SwitchEra();
+            var view = viewCamera.transform;
+            if (!Physics.Raycast(view.position, view.forward, out var hit,
+                interactionDistance, Physics.DefaultRaycastLayers, QueryTriggerInteraction.Ignore))
+                return;
+
+            var target = hit.collider.GetComponentInParent<CinemaInteractable>();
+            if (target == null)
+                return;
+
+            Prompt = target.Prompt;
+            if (interact.WasPressedThisFrame())
+                target.Interact();
         }
     }
 }

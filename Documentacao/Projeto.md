@@ -32,7 +32,27 @@ The Last Section é o jogo 3D da equipe para a V2 de Projeto de Jogos Digitais I
 
 - Após o relato de textos ausentes, os 13 componentes Text das duas cenas foram vinculados a uma fonte local. O arquivo da fonte e sua licença passaram a integrar o projeto.
 
-A próxima etapa inclui o desafio da chave com retorno ao presente, o fechamento do corredor técnico, o playtest com outra pessoa e o registro de correções prioritárias.
+### 12/11/2026 · v0.3
+
+- Fechado o percurso dos dois desafios. O jogador obtém a chave no passado e volta ao presente para abrir a porta técnica e resolver o desafio do carrinho.
+- Incluídos dois Animation Clips com keyframes de posição editáveis na Unity. O tempo inicial passou para três minutos.
+- O playtest presencial com outra pessoa e a revisão em Play Mode ficam pendentes de execução no Editor.
+
+## Roteiro de playtest da beta
+
+Peça a uma pessoa que abra o menu e jogue usando as instruções na tela. Anote etapa, ação, resultado esperado e resultado observado. Priorize bloqueios de progressão e falhas de reinício.
+
+| Verificação | Resultado esperado |
+|---|---|
+| Tentar abrir a porta técnica no presente antes de obter a chave | O caminho continua bloqueado e a mira informa que falta a chave |
+| Trocar para o passado e buscar a chave e o fragmento | A cabine fica acessível, a chave é registrada e o HUD mostra 1/2 |
+| Voltar ao presente e abrir a porta com E | A porta usa o clip de abertura e permite chegar ao carrinho |
+| Empurrar o carrinho até a placa | A placa fica verde e a grade sobe |
+| Recolher o segundo fragmento e chegar à saída | O HUD mostra 2/2 e aparece o resultado de vitória |
+| Deixar o tempo acabar | Aparece o resultado de derrota |
+| Usar Tentar novamente após cada resultado | A tentativa volta ao presente com chave pendente, 0/2, 03:00 e os objetos e obstáculos nas posições iniciais |
+
+A `v1.0` ficará voltada a correções do playtest, validação no Editor e preparação da apresentação.
 
 ## Checklist da V2
 

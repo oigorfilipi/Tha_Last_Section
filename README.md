@@ -4,11 +4,11 @@ The Last Section é um quebra-cabeça 3D em primeira pessoa. Num cinema abandona
 
 O projeto é desenvolvido para a V2 de Projeto de Jogos Digitais II da UNITRI. O alvo é Windows e a direção visual é low poly.
 
-## Trecho integrado v0.2.1
+## Beta v0.3
 
 - Menu principal e fase em duas cenas.
-- Dois fragmentos do mesmo prefab. Cada coleta soma um ponto.
-- Carrinho empurrável que aciona a placa de pressão e abre a grade animada.
+- Dois fragmentos do mesmo prefab. Cada coleta soma um ponto. A chave da cabine atravessa a troca de época e libera a porta técnica no presente.
+- Porta técnica e grade com clips do Animator e três keyframes de posição em cada um. O carrinho aciona a placa de pressão que abre a grade.
 - Música em loop e efeito sonoro a cada troca de rolo.
 - HUD com pontuação e tempo. A saída exige os dois fragmentos. O esgotamento do tempo causa derrota.
 - Resultado com opção de tentar novamente ou voltar ao menu.
@@ -17,16 +17,16 @@ O projeto é desenvolvido para a V2 de Projeto de Jogos Digitais II da UNITRI. O
 
 1. Abra a pasta raiz no Unity Hub com **6000.6.6f1**.
 2. Abra `Assets/TheLastSection/Scenes/MenuPrincipal.unity` e use **Play → Jogar**.
-3. Mire no projetor e pressione **E**. Siga pela passagem à direita da tela e recolha o primeiro fragmento dourado.
-4. Dê a volta pelo lado direito do carrinho ciano e empurre-o até a placa dourada à esquerda dele.
-5. Atravesse a grade, recolha o segundo fragmento e pise na marca verde da saída.
-6. Para testar a derrota, deixe o cronômetro chegar a zero. Depois de cada resultado, use **Tentar novamente** e confira se a posição, o carrinho, a época, os fragmentos e o cronômetro voltam ao início.
+3. Mire no projetor e pressione **E** para ir ao passado. Passe à direita da tela e recolha a chave e o primeiro fragmento na cabine.
+4. Volte ao projetor e pressione **E** para retornar ao presente. Mire na porta dourada à direita da tela e use a chave com **E**.
+5. Dê a volta pelo lado direito do carrinho ciano e empurre-o até a placa dourada à esquerda. Atravesse a grade, recolha o segundo fragmento e pise na saída verde.
+6. Para testar a derrota, deixe o cronômetro chegar a zero. Use **Tentar novamente** após cada resultado e confira a posição inicial, o presente, `0/2`, a chave pendente, as portas fechadas e `03:00`.
 
 | Controle | Ação |
 |---|---|
 | WASD ou setas | Mover e empurrar o carrinho por contato |
 | Mouse | Olhar |
-| E | Trocar o rolo, com o projetor na mira |
+| E | Trocar o rolo ou usar a chave no objeto na mira |
 | Esc | Liberar o cursor |
 | Clique na aba Game | Capturar o cursor durante a partida |
 
@@ -42,6 +42,7 @@ Unity 6000.6.6f1, C#, URP 17.6.0, Input System 1.20.0 e Unity UI 2.6.0.
 
 | Versão | Entrega |
 |---|---|
+| `v0.3` | Sequência completa da chave e do carrinho, animações com keyframes e roteiro de playtest. |
 | `v0.2.1` | Textos do menu e da fase vinculados à fonte incluída no projeto. |
 | `v0.2` | Menu, física ligada ao puzzle, pontuação, cronômetro, grade animada, áudio e resultados. |
 | `v0.1` | Protótipo da troca de rolos, física inicial e documentação. |
