@@ -13,6 +13,7 @@ namespace TheLastSection
         [SerializeField] private PlayerInteraction playerInteraction;
         [SerializeField] private Text eraLabel;
         [SerializeField] private Text objectiveLabel;
+        [SerializeField] private Text clueLabel;
         [SerializeField] private Text interactionLabel;
         [SerializeField] private Text scoreLabel;
         [SerializeField] private Text timerLabel;
@@ -28,11 +29,12 @@ namespace TheLastSection
 
             eraLabel.text = inPast ? "PASSADO" : "PRESENTE";
             objectiveLabel.text = Objective(inPast);
+            clueLabel.text = run.DiscoveredClue != null ? "[J] Consultar programa" : "Pista pendente";
             scoreLabel.text = $"Filme  {run.Fragments}/{run.RequiredFragments}";
             timerLabel.text = $"{seconds / 60:00}:{seconds % 60:00}";
             keyLabel.text = run.HasKey ? "Chave obtida" : "Chave pendente";
             interactionLabel.text = playerInteraction.Prompt;
-            interactionLabel.enabled = playing && !string.IsNullOrEmpty(playerInteraction.Prompt);
+            interactionLabel.enabled = playing && !run.IsReading && !string.IsNullOrEmpty(playerInteraction.Prompt);
 
             if (!playing && !resultPanel.activeSelf)
             {
@@ -43,13 +45,19 @@ namespace TheLastSection
 
         private string Objective(bool inPast)
         {
-            var readyForPresent = run.HasKey && boothFragment.IsCollected;
+            var hasClue = run.DiscoveredClue != null;
+            var hasBoothItems = run.HasKey && boothFragment.IsCollected;
             if (inPast)
-                return readyForPresent
-                    ? "Volte ao projetor e troque para o presente"
-                    : "Passe à direita da tela e recolha a chave e o filme";
+            {
+                if (!hasClue)
+                    return "Examine o programa no suporte da cabine";
 
-            if (!readyForPresent)
+                return hasBoothItems
+                    ? "Volte ao projetor e troque para o presente"
+                    : "Recolha a chave e o fragmento na cabine";
+            }
+
+            if (!hasClue || !hasBoothItems)
                 return "Troque o rolo para acessar a cabine no passado";
 
             if (!technicalDoor.IsOpen)

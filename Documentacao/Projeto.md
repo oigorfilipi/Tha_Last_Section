@@ -76,6 +76,20 @@ Peça a uma pessoa que abra o menu e jogue usando as instruções na tela. Anote
 - `PushRigidbody.OnControllerColliderHit` aplica força no carrinho. `CartPressurePlate.OnTriggerEnter` identifica esse Rigidbody e libera a grade.
 - `FilmFragment.OnTriggerEnter` registra a coleta uma vez. `CinemaRun` controla pontuação, tempo e resultado. `SceneFlow.PlayCinema` recarrega a fase ao iniciar outra tentativa.
 
+## Expansão v1.1 · 12/11/2026
+
+A entrega 1A adiciona a abertura narrativa e a investigação do programa na fase existente. O [GDD](GDD.md#história-do-jogo) contém a história de Lia, o percurso narrativo das dez fases e o texto do ingresso e da primeira pista.
+
+| Verificação da entrega 1A | Resultado esperado |
+|---|---|
+| Iniciar pelo menu | Aparece o ingresso de Helena. O jogador recebe a missão de recuperar o trecho da última sessão. |
+| Continuar e visitar a cabine no passado | A mira oferece a ação de examinar o programa. A leitura mostra Estrela, Círculo e Lua na ordem da sessão. |
+| Fechar e voltar ao presente | O HUD indica J. A tecla reabre a mesma pista. |
+| Abrir e fechar uma leitura | O cronômetro para durante a leitura e continua depois que o jogador volta à fase. |
+| Testar a conclusão e o reinício | A saída exige o programa e os dois fragmentos. Uma nova tentativa restaura o ingresso, a pista pendente e o tempo inicial. |
+
+A próxima entrega é a **1B**, com o painel que usa a sequência da pista. A **1C** integra a memória e o progresso salvo. A produção das outras fases começa depois da validação do Core Loop.
+
 ## Checklist da V2
 
 Cada item corresponde a uma verificação da rubrica. Marque após demonstrar o comportamento no jogo ou no Inspector.

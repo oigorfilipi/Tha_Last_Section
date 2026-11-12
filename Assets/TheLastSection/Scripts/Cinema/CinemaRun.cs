@@ -18,6 +18,8 @@ namespace TheLastSection
 
         public int Fragments { get; private set; }
         public bool HasKey { get; private set; }
+        public CinemaClue DiscoveredClue { get; private set; }
+        public bool IsReading { get; private set; }
         public int RequiredFragments => requiredFragments;
         public float RemainingSeconds { get; private set; }
         public RunResult Result { get; private set; } = RunResult.Playing;
@@ -29,7 +31,7 @@ namespace TheLastSection
 
         private void Update()
         {
-            if (Result != RunResult.Playing)
+            if (Result != RunResult.Playing || IsReading)
                 return;
 
             RemainingSeconds = Mathf.Max(0f, RemainingSeconds - Time.deltaTime);
@@ -55,17 +57,46 @@ namespace TheLastSection
             return true;
         }
 
+        public bool TryBeginReading(CinemaClue clue = null)
+        {
+            if (Result != RunResult.Playing || IsReading)
+                return false;
+
+            if (clue != null)
+                DiscoveredClue = clue;
+
+            IsReading = true;
+            SetPlayerControl(false);
+            return true;
+        }
+
+        public bool TryEndReading()
+        {
+            if (Result != RunResult.Playing || !IsReading)
+                return false;
+
+            IsReading = false;
+            SetPlayerControl(true);
+            return true;
+        }
+
         public void TryExit()
         {
-            if (Result == RunResult.Playing && Fragments == requiredFragments)
+            if (Result == RunResult.Playing && Fragments == requiredFragments && DiscoveredClue != null)
                 Finish(RunResult.Won);
         }
 
         private void Finish(RunResult result)
         {
             Result = result;
-            playerInteraction.enabled = false;
-            playerController.enabled = false;
+            IsReading = false;
+            SetPlayerControl(false);
+        }
+
+        private void SetPlayerControl(bool enabled)
+        {
+            playerInteraction.enabled = enabled;
+            playerController.enabled = enabled;
         }
     }
 }

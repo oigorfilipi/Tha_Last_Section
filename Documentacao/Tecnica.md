@@ -6,7 +6,7 @@
 |---|---|
 | Editor | Unity 6000.6.6f1 |
 | Plataforma-alvo | Windows x64 |
-| Configuração da versão | The Last Section 1.0.0, janela inicial 1280 × 720 |
+| Configuração da versão | The Last Section 1.1.0, janela inicial 1280 × 720 |
 | Renderização | URP 17.6.0 |
 | Entrada | Input System 1.20.0 |
 | Interface | Unity UI 2.6.0, Canvas, EventSystem e Input System UI Input Module |
@@ -20,21 +20,21 @@ As dependências ficam em `Packages/manifest.json` e no arquivo de lock. O mapa 
 | Local em `Assets/TheLastSection` | Uso |
 |---|---|
 | `Scenes` | Menu e fase editáveis |
-| `Prefabs` | Jogador, projetor, carrinho, poltrona, fragmento e chave |
+| `Prefabs` | Jogador, projetor, carrinho, poltrona, fragmento, chave e programa de sessão |
 | `Materials` | Materiais URP de cores sólidas |
 | `Fonts` | Liberation Sans e licença SIL OFL 1.1 |
 | `Animations` | Controllers Grade e PortaTecnica, com os clips AbrirGrade e AbrirPortaTecnica |
 | `Audio` | Trilha Sala Vazia e efeito Troca de Rolo em WAV |
 | `Scripts` | Componentes de jogador, cinema e UI |
 
-Na Hierarchy, **Cenário compartilhado** contém geometria e colisões fixas. **Versões do cinema → Passado** contém a chave e o primeiro fragmento. **Presente** contém a porta técnica, o carrinho, a placa, o segundo fragmento e a saída. **Objetos interativos** reúne projetor, grade e estado da partida.
+Na Hierarchy, **Cenário compartilhado** contém geometria e colisões fixas. **Versões do cinema → Passado** contém a chave, o primeiro fragmento e o programa de sessão. **Presente** contém a porta técnica, o carrinho, a placa, o segundo fragmento e a saída. **Objetos interativos** reúne projetor, grade e estado da partida.
 
 ## Componentes e fluxo
 
 | Componente | Entrada ou condição | Efeito |
 |---|---|---|
 | `FirstPersonController` | Move e Look do mapa Player | Aplica movimento, gravidade e rotação da câmera |
-| `PlayerInteraction` | Projetor ou porta técnica na mira e E pressionado | Exibe a ação e chama o `CinemaInteractable` encontrado |
+| `PlayerInteraction` | Projetor, programa ou porta técnica na mira e E pressionado | Exibe a ação e chama o `CinemaInteractable` encontrado |
 | `CinemaProjector` | Interação válida | Alterna os grupos de época e reproduz o efeito sonoro |
 | `KeyPickup` | Jogador entra no trigger da chave | Registra a chave na tentativa e esconde o objeto |
 | `TechnicalDoor` | Interação com a chave obtida | Libera a colisão e aciona o Animator da porta |
@@ -42,7 +42,9 @@ Na Hierarchy, **Cenário compartilhado** contém geometria e colisões fixas. **
 | `CartPressurePlate` | Collider do carrinho configurado entra no trigger | Muda a cor da placa, libera a colisão e aciona o Animator da grade |
 | `FilmFragment` | Jogador toca o trigger durante a partida | Registra a coleta e desativa a instância |
 | `ExitZone` | Jogador entra no trigger | Solicita vitória ao estado da partida |
-| `CinemaRun` | Coleta, saída ou fim do cronômetro | Controla a chave, a pontuação, o tempo e o resultado |
+| `CinemaClue` | Interação com o programa no passado | Entrega título e conteúdo ao painel de leitura |
+| `CinemaReadingPanel` | Abertura da fase, interação com a pista ou tecla J | Exibe o ingresso ou o programa e coordena a leitura com o estado da tentativa |
+| `CinemaRun` | Coleta, leitura, saída ou fim do cronômetro | Controla chave, pista descoberta, pontuação, suspensão durante a leitura e resultado |
 | `CinemaHud` | Estado da partida | Exibe época, objetivo, pontuação, tempo e resultado |
 | `SceneFlow` | Clique em Jogar, Tentar novamente ou Voltar ao menu | Carrega a cena correspondente e recria o estado ao reiniciar |
 
@@ -55,6 +57,8 @@ Na Hierarchy, **Cenário compartilhado** contém geometria e colisões fixas. **
 - No prefab **Carrinho de rolos**, ajuste massa e amortecimento. A força por contato fica no prefab **Jogador**.
 - Em **Placa de pressão**, confira o carrinho aceito, o Animator, o BoxCollider da grade e a superfície da placa. O clip **Abrir Grade** move o filho **Folha**.
 - Na instância **Chave da cabine**, vincule **Estado da partida**. Em **Porta técnica**, confira o Animator, o BoxCollider e o estado da partida.
+- No prefab **Programa de sessão**, edite **Title** e **Content**. Na instância do passado, vincule **Reader** ao componente **CinemaReadingPanel** da interface.
+- Na **Interface da partida**, edite **Opening Title** e **Opening Text** para alterar a abertura. Mantenha os textos jogáveis sincronizados com o [GDD](GDD.md#história-do-jogo).
 - Atribua **LiberationSans** no campo **Font** ao criar um texto Unity UI nas cenas. A referência à fonte local é serializada no componente Text.
 - Mantenha os `.meta` junto dos assets.
 

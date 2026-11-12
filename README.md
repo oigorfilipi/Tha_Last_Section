@@ -4,20 +4,21 @@ The Last Section é um quebra-cabeça 3D em primeira pessoa. Num cinema abandona
 
 O projeto é desenvolvido para a V2 de Projeto de Jogos Digitais II da UNITRI. O alvo é Windows e a direção visual é low poly.
 
-## Versão 1.0
+## Versão 1.1
 
-- Menu principal e fase em duas cenas.
+- Menu principal e fase em duas cenas. A abertura apresenta Lia, o ingresso de Helena e a missão de recuperar o trecho da última sessão.
+- Objetivo atual no HUD e programa investigável na cabine do passado. A pista permanece consultável com **J** durante a tentativa.
 - Dois fragmentos do mesmo prefab. Cada coleta soma um ponto. A chave da cabine atravessa a troca de época e libera a porta técnica no presente.
 - Porta técnica e grade com clips do Animator e três keyframes de posição em cada um. O carrinho aciona a placa de pressão que abre a grade.
 - Música em loop e efeito sonoro a cada troca de rolo.
-- HUD com pontuação e tempo. A saída exige os dois fragmentos. O esgotamento do tempo causa derrota.
+- HUD com pontuação e tempo. A saída exige os dois fragmentos e a leitura do programa. O esgotamento do tempo causa derrota.
 - Resultado com opção de tentar novamente ou voltar ao menu.
 
 ## Instalação e execução
 
 1. Abra a pasta raiz no Unity Hub com **6000.6.6f1**.
-2. Abra `Assets/TheLastSection/Scenes/MenuPrincipal.unity` e use **Play → Jogar**.
-3. Mire no projetor e pressione **E** para ir ao passado. Passe à direita da tela e recolha a chave e o primeiro fragmento na cabine.
+2. Abra `Assets/TheLastSection/Scenes/MenuPrincipal.unity` e use **Play → Jogar**. Leia o ingresso e clique em **Continuar** ou pressione **Enter**.
+3. Mire no projetor e pressione **E** para ir ao passado. Passe à direita da tela, examine o programa no suporte da cabine e recolha a chave e o primeiro fragmento. Pressione **J** no presente para conferir a pista.
 4. Volte ao projetor e pressione **E** para retornar ao presente. Mire na porta dourada à direita da tela e use a chave com **E**.
 5. Dê a volta pelo lado direito do carrinho ciano e empurre-o até a placa dourada à esquerda. Atravesse a grade, recolha o segundo fragmento e pise na saída verde.
 6. Para testar a derrota, deixe o cronômetro chegar a zero. Use **Tentar novamente** após cada resultado e confira a posição inicial, o presente, `0/2`, a chave pendente, as portas fechadas e `03:00`.
@@ -26,7 +27,9 @@ O projeto é desenvolvido para a V2 de Projeto de Jogos Digitais II da UNITRI. O
 |---|---|
 | WASD ou setas | Mover e empurrar o carrinho por contato |
 | Mouse | Olhar |
-| E | Trocar o rolo ou usar a chave no objeto na mira |
+| E | Trocar o rolo, examinar o programa ou usar a chave no objeto na mira |
+| J | Abrir ou fechar a consulta ao programa descoberto |
+| Enter | Fechar a leitura e retomar a tentativa |
 | Esc | Liberar o cursor |
 | Clique na aba Game | Capturar o cursor durante a partida |
 
@@ -34,13 +37,13 @@ O projeto é desenvolvido para a V2 de Projeto de Jogos Digitais II da UNITRI. O
 
 Na Unity, abra **File → Build Profiles**, selecione **Windows** com arquitetura **Intel 64-bit** e confira se `MenuPrincipal` aparece antes de `CinemaPrototipo`. Use **Build And Run** e escolha `Builds/Windows/TheLastSection.exe` como destino. Ao mover o jogo, leve a pasta de saída inteira.
 
-A configuração usa o nome **The Last Section**, versão `1.0.0` e janela inicial de **1280 × 720**. A demonstração também pode ser feita no Play Mode do Editor.
+A configuração usa o nome **The Last Section**, versão `1.1.0` e janela inicial de **1280 × 720**. A demonstração também pode ser feita no Play Mode do Editor.
 
 ## Tecnologias e documentos
 
 Unity 6000.6.6f1, C#, URP 17.6.0, Input System 1.20.0 e Unity UI 2.6.0.
 
-- [Game Design Document](Documentacao/GDD.md)
+- [Game Design Document, história do jogo e das dez fases](Documentacao/GDD.md)
 - [Documentação técnica](Documentacao/Tecnica.md)
 - [Documento completo, roteiro de apresentação e checklist acadêmico](Documentacao/Projeto.md)
 
@@ -48,6 +51,7 @@ Unity 6000.6.6f1, C#, URP 17.6.0, Input System 1.20.0 e Unity UI 2.6.0.
 
 | Versão | Entrega |
 |---|---|
+| `v1.1` | Abertura narrativa, objetivo atual e primeira pista consultável na fase de teste. |
 | `v1.0` | Primeira versão oficial, com configuração para Windows e roteiro da apresentação final. |
 | `v0.3` | Sequência completa da chave e do carrinho, animações com keyframes e roteiro de playtest. |
 | `v0.2.1` | Textos do menu e da fase vinculados à fonte incluída no projeto. |

@@ -4,11 +4,57 @@
 
 **The Last Section** é um quebra-cabeça de exploração 3D em primeira pessoa para Windows. Destina-se a jogadores que gostam de mistério ambiental e de puzzles resolvidos observando mudanças no espaço. A sessão planejada tem uma fase curta.
 
-## Premissa e cenário
+## História do jogo
 
-Um visitante entra num cinema fechado e encontra um projetor capaz de trazer de volta a sala de uma sessão antiga. Ao trocar os rolos, ele percorre o mesmo cinema em duas épocas e recupera os fragmentos necessários para sair. A história é contada pelo cenário, pela iluminação e pelos objetos da sala.
+Lia volta ao Cine Aurora, fechado desde a última sessão, com o ingresso que a mãe, Helena, guardou. Helena trabalhava na projeção e deixou uma anotação sobre uma troca de filme naquela noite. Lia quer recuperar o trecho original e entender por que a mãe nunca contou o que aconteceu na cabine.
 
-O jogador é o visitante. O projetor, a chave da cabine, o carrinho de rolos e os fragmentos de filme orientam a exploração.
+Na última noite do Aurora, a sessão incluía um filme curto com depoimentos de trabalhadores e frequentadores. Uma ordem da administração mandava substituir esse trecho e recolher o original. Helena manteve a sessão rodando com um rolo de reserva enquanto Inês, da bilheteria, retirava o original pela passagem de serviço. As duas deixaram registros separados entre a cabine, a bilheteria e o arquivo. A versão oficial atribuiu a interrupção a uma falha elétrica.
+
+O projetor permite que Lia percorra o cinema como era naquela noite e como está depois do fechamento. No passado, ela vê a programação, os objetos em uso e os vestígios das decisões tomadas. No presente, encontra os caminhos que essas decisões deixaram. Cada fase recupera uma parte do registro até que Lia possa projetar a sessão original e ouvir o que o público deveria ter ouvido.
+
+### Personagens
+
+| Personagem | Papel na história |
+|---|---|
+| Lia | Protagonista e filha de Helena. Investiga o destino do filme e reconstrói a última sessão. |
+| Helena | Projecionista do Aurora. Usa o rolo de reserva para manter a sessão e ganhar tempo para salvar o original. |
+| Inês | Funcionária da bilheteria. Transporta o original e deixa um registro que permite seguir a rota de retirada. |
+
+### História de cada fase
+
+A tabela registra o arco planejado da campanha. A abertura e o programa da Fase 1 integram a versão `v1.1`.
+
+| Fase | O que acontece | O que Lia descobre |
+|---|---|---|
+| 1 · Cabine da última sessão | Lia chega com o ingresso de Helena. O programa do passado registra a ordem da sessão. Ela reúne os fragmentos do filme e segue a pista para a bilheteria. | O rolo original foi trocado de propósito. A bilheteria guardou o canhoto que permite rastrear o material. |
+| 2 · Bilheteria | Lia cruza o canhoto com o mapa de assentos e localiza a gaveta usada para guardar os registros da noite. | Inês assinou o recebimento de uma lata durante a sessão. O horário da entrega leva ao registro da manutenção. |
+| 3 · Manutenção | Um circuito incompleto impede a leitura do quadro de registros. Lia recupera um componente no passado e restaura o circuito no presente. | O quadro não registra a falha elétrica apontada na versão oficial. O acesso de serviço foi liberado da cabine. |
+| 4 · Depósito | Lia muda a disposição de caixas no passado para alcançar, no presente, o trecho fechado da rota de transporte. | O caminho ligava a bilheteria ao depósito. Uma marca nas caixas indica a passagem usada por Inês. |
+| 5 · Corredor de serviço | Com uma lanterna, Lia segue marcas baixas de manutenção até uma antiga saída lateral. | Inês desviou da saída principal e levou a lata em direção à segunda sala. |
+| 6 · Segunda sala de exibição | Lia ajusta a projeção para recuperar uma imagem que ficou registrada em um trecho do filme. | A imagem mostra Helena entregando a lata a Inês. O horário situa a entrega antes da interrupção oficial. |
+| 7 · Saguão | Lia confronta o registro do presente com o depoimento de alguém que acompanhou a sessão. | O público viu a projeção voltar com outro filme. O trecho omitido reunia depoimentos sobre o cinema e seu fechamento. |
+| 8 · Administração | Lia ordena os documentos das duas épocas e compara a instrução de recolhimento com o relatório final. | A administração já havia ordenado a troca antes da sessão. A alegação de falha elétrica encobriu a retirada do original. |
+| 9 · Arquivo fechado | Lia combina a posição de objetos no passado com um mecanismo de acesso no presente e recupera a parte que faltava. | Inês e Helena dividiram o material entre dois locais para que a sessão pudesse ser reconstruída. |
+| 10 · A última sessão | Lia recupera a ordem original, recompõe a projeção e exibe o trecho completo no Aurora. | Helena usou a troca para preservar as vozes que seriam retiradas da sessão. Lia termina a investigação com o registro recuperado. |
+
+### Fase 1 · Textos jogáveis da v1.1
+
+**O ingresso de Helena**
+
+> Voltei com o ingresso que minha mãe guardou da última sessão. Helena trabalhava na cabine. No verso, a letra dela dizia que trocaram o filme antes do fim.
+>
+> Quero recuperar o trecho original. O projetor é minha primeira pista.
+
+**Programa da última sessão**
+
+> 1. Abertura · Estrela
+> 2. Filme principal · Círculo
+> 3. Encerramento · Lua
+>
+> Há uma anotação de Helena no rodapé.
+> «O painel segue esta ordem.»
+
+A investigação começa no projetor. O programa fica em um suporte na cabine do passado e permanece consultável com **J** durante a tentativa. A ficha de ocorrência, a solução do painel e a memória da bilheteria são os próximos marcos narrativos da Fase 1.
 
 ## Jogabilidade
 
@@ -19,7 +65,7 @@ O jogador explora a sala, identifica um caminho bloqueado, volta ao projetor, mu
 | Cabine | Trocar para o passado, buscar a chave e o primeiro fragmento e usar a chave no presente para abrir o corredor técnico. |
 | Corredor técnico | Empurrar o carrinho até uma placa de pressão, passar pela grade, recolher o segundo fragmento e alcançar a saída. |
 
-A pontuação planejada sobe uma vez por fragmento. Com os dois, a saída libera a vitória. O esgotamento do tempo causa derrota. Uma nova tentativa começa no presente, com posição, objetos, pontuação e tempo restaurados.
+A pontuação sobe uma vez por fragmento. Na fase de teste, examinar o programa e reunir os dois fragmentos permite concluir a tentativa. O tempo começa depois da abertura e para durante a leitura. Seu esgotamento causa derrota. A nova tentativa restaura posição, época, objetos, pista, pontuação e tempo.
 
 Na `v0.3`, a cabine do passado contém a chave e o primeiro fragmento. A chave permanece com o jogador ao voltar ao presente e abre o acesso alternativo ao corredor. O carrinho e a saída estão no presente. O cronômetro começa em três minutos para acomodar a ida e a volta ao projetor.
 
@@ -27,7 +73,7 @@ Na `v0.3`, a cabine do passado contém a chave e o primeiro fragmento. A chave p
 
 WASD ou setas movimentam o jogador. O mouse controla a câmera. **E** troca o rolo quando a mira está sobre o projetor ou usa a chave na porta técnica. **Esc** libera o cursor e um clique no jogo volta a capturá-lo.
 
-O HUD da fase exibe época atual, objetivo, mira, ação disponível, pontuação e cronômetro. O menu inicia a partida e as telas de resultado permitem tentar novamente ou voltar ao menu. A interface usa Liberation Sans nos títulos, rótulos e botões.
+O HUD da fase exibe época atual, missão, próximo objetivo, pista, mira, ação disponível, pontuação e cronômetro. **J** consulta o programa depois da descoberta. **Enter** ou **Continuar** fecha a leitura. O menu inicia a partida e as telas de resultado permitem tentar novamente ou voltar ao menu. A interface usa Liberation Sans nos títulos, rótulos e botões.
 
 ## Direção de arte e som
 
@@ -51,5 +97,6 @@ A trilha Sala Vazia acompanha a fase em loop. A troca de rolo reproduz um efeito
 - 12/11/2026 · `v0.2`. Dois fragmentos, dois minutos e um carrinho que libera a grade animada.
 - 12/11/2026 · `v0.3`. Percurso da chave e do carrinho integrado, três minutos por tentativa e clips editáveis para a porta e a grade.
 - 12/11/2026 · `v1.0`. Escopo fechado após o retorno positivo sobre a beta. Os dois desafios, a direção low poly e as animações de porta e grade integram a versão oficial.
+- 12/11/2026 · `v1.1`. Introdução de Lia e Helena, arco narrativo das dez fases e primeira pista consultável no protótipo.
 - [Guia de Desenvolvimento 3D com Unity — UNITRI](https://ead.unitri.edu.br/pluginfile.php/308379/mod_assign/intro/guia_projeto_jogos_3d_unity_v2.html)
 - [Créditos e instruções de execução](../README.md)
