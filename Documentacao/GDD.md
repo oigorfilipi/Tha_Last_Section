@@ -27,7 +27,7 @@ Na `v0.2`, o primeiro fragmento está na cabine acessível no passado. O carrinh
 
 WASD ou setas movimentam o jogador. O mouse controla a câmera. **E** troca o rolo quando a mira está sobre o projetor. **Esc** libera o cursor e um clique no jogo volta a capturá-lo.
 
-O HUD da fase exibe época atual, objetivo, mira, ação disponível, pontuação e cronômetro. O menu inicia a partida e as telas de resultado permitem tentar novamente ou voltar ao menu.
+O HUD da fase exibe época atual, objetivo, mira, ação disponível, pontuação e cronômetro. O menu inicia a partida e as telas de resultado permitem tentar novamente ou voltar ao menu. A interface usa Liberation Sans nos títulos, rótulos e botões.
 
 ## Direção de arte e som
 

@@ -21,6 +21,7 @@ As dependências ficam em `Packages/manifest.json` e no arquivo de lock. O mapa 
 | `Scenes` | Menu e fase editáveis |
 | `Prefabs` | Jogador, projetor, carrinho, poltrona e fragmento |
 | `Materials` | Materiais URP de cores sólidas |
+| `Fonts` | Liberation Sans e licença SIL OFL 1.1 |
 | `Animations` | Controller Grade e clip Abrir Grade |
 | `Audio` | Trilha Sala Vazia e efeito Troca de Rolo em WAV |
 | `Scripts` | Componentes de jogador, cinema e UI |
@@ -50,6 +51,7 @@ Na Hierarchy, **Cenário compartilhado** contém geometria e colisões fixas. **
 - Nas instâncias de **Fragmento de filme**, vincule **Estado da partida**. O trigger usa Rigidbody cinemático para detectar o personagem.
 - No prefab **Carrinho de rolos**, ajuste massa e amortecimento. A força por contato fica no prefab **Jogador**.
 - Em **Placa de pressão**, confira o carrinho aceito, o Animator, o BoxCollider da grade e a superfície da placa. O clip **Abrir Grade** move o filho **Folha**.
+- Atribua **LiberationSans** no campo **Font** ao criar um texto Unity UI nas cenas. A referência à fonte local é serializada no componente Text.
 - Mantenha os `.meta` junto dos assets.
 
 ## Execução e build

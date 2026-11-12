@@ -4,7 +4,7 @@ The Last Section é um quebra-cabeça 3D em primeira pessoa. Num cinema abandona
 
 O projeto é desenvolvido para a V2 de Projeto de Jogos Digitais II da UNITRI. O alvo é Windows e a direção visual é low poly.
 
-## Trecho integrado v0.2
+## Trecho integrado v0.2.1
 
 - Menu principal e fase em duas cenas.
 - Dois fragmentos do mesmo prefab. Cada coleta soma um ponto.
@@ -42,6 +42,7 @@ Unity 6000.6.6f1, C#, URP 17.6.0, Input System 1.20.0 e Unity UI 2.6.0.
 
 | Versão | Entrega |
 |---|---|
+| `v0.2.1` | Textos do menu e da fase vinculados à fonte incluída no projeto. |
 | `v0.2` | Menu, física ligada ao puzzle, pontuação, cronômetro, grade animada, áudio e resultados. |
 | `v0.1` | Protótipo da troca de rolos, física inicial e documentação. |
 
@@ -54,3 +55,5 @@ Equipe acadêmica formada por Igor Filipi Teixeira de Oliveira, Heloisa, Isaac e
 - [@Gorgommel](https://github.com/Gorgommel)
 
 A cena usa primitivas e componentes do template Universal 3D da Unity. A trilha **Sala Vazia** e o efeito **Troca de Rolo** foram sintetizados para o projeto com ondas senoidais.
+
+A interface usa **Liberation Sans**, distribuída sob a SIL Open Font License 1.1. O texto da licença acompanha a fonte em `Assets/TheLastSection/Fonts`.

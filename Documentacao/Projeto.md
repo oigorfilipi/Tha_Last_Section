@@ -28,6 +28,10 @@ The Last Section é o jogo 3D da equipe para a V2 de Projeto de Jogos Digitais I
 - O Rigidbody do carrinho passou a participar da progressão, acionando a grade animada. Foram incluídos trilha e efeito sonoro do projetor.
 - O ciclo completo de Play Mode deve ser conferido pelo roteiro do README no Editor com a licença disponível.
 
+### 12/11/2026 · v0.2.1
+
+- Após o relato de textos ausentes, os 13 componentes Text das duas cenas foram vinculados a uma fonte local. O arquivo da fonte e sua licença passaram a integrar o projeto.
+
 A próxima etapa inclui o desafio da chave com retorno ao presente, o fechamento do corredor técnico, o playtest com outra pessoa e o registro de correções prioritárias.
 
 ## Checklist da V2
