@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f7f69df1ae4d8f00e7c51aec5ea09513, type: 3}
+  m_Name: CasoManutencao
+  m_EditorClassIdentifier:
+  openingTitle: "Quadro da manutenção"
+  openingBody: "O registro de Inês marca 22h17. Vou recuperar um módulo no passado, alimentar o quadro do presente e conferir o que a cabine comandou naquele horário."
+  diagramTitle: "Diagrama do circuito de serviço"
+  diagramBody: "Use o módulo reserva da bancada para alimentar o quadro.\n\nOrigem · Cabine\nDestino · Corredor\n\nAjuste os dois seletores e execute o teste de continuidade."
+  recordTitle: "Registro de continuidade · 22h17"
+  recordBody: "Alimentação estável às 22h17. Um comando da cabine liberou o acesso de serviço ao depósito. Lia agora pode seguir o caminho que Inês usou para retirar a lata."
+  requiredSource: 1
+  requiredDestination: 2

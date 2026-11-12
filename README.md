@@ -4,16 +4,16 @@ The Last Section é um quebra-cabeça 3D em primeira pessoa. Num cinema abandona
 
 O projeto é desenvolvido para a V2 de Projeto de Jogos Digitais II da UNITRI. O alvo é Windows e a direção visual é low poly.
 
-## Versão 1.4
+## Versão 1.5
 
-- Menu principal com as fases **Cabine** e **Bilheteria**. A abertura apresenta Lia, o ingresso de Helena e a missão de recuperar o trecho da última sessão.
+- Menu principal com as fases **Cabine**, **Bilheteria** e **Manutenção**. A abertura apresenta Lia, o ingresso de Helena e a missão de recuperar o trecho da última sessão.
 - Objetivo atual no HUD e programa investigável na cabine do passado. A pista permanece consultável com **J** durante a tentativa.
 - Dois fragmentos do mesmo prefab. Cada coleta soma um ponto. A chave da cabine atravessa a troca de época e libera a porta técnica no presente.
 - O carrinho aciona a placa de pressão, abre a grade e inicia o cronômetro. O painel do presente usa a sequência do programa para liberar o fragmento final.
 - Porta técnica, grade e compartimento com clips do Animator e três keyframes de posição em cada um.
 - Música em loop e efeito sonoro a cada troca de rolo.
 - HUD com pontuação e tempo. A saída exige os dois fragmentos e o ajuste do painel. O esgotamento do tempo causa derrota.
-- A vitória na cabine libera a **Bilheteria**. O menu **Memórias** guarda a memória, a ficha opcional e o registro de retirada entre sessões. O resultado permite tentar novamente ou voltar ao menu.
+- A vitória na cabine libera a **Bilheteria**. A leitura do registro da bilheteria libera a **Manutenção**. O menu **Memórias** organiza as descobertas salvas em páginas. O resultado permite tentar novamente ou voltar ao menu.
 
 ## Instalação e execução
 
@@ -46,11 +46,18 @@ O projeto é desenvolvido para a V2 de Projeto de Jogos Digitais II da UNITRI. O
 3. Volte ao presente. Compare o assento do canhoto com as faixas do mapa e abra a gaveta correspondente com **E**. Uma gaveta errada indica que a pista deve ser conferida.
 4. Leia o registro revelado para concluir. Volte ao menu e confira a nova entrada em **Memórias**.
 
+## Fase 3 · Manutenção
+
+1. Com o registro da Bilheteria salvo, abra **Manutenção** no menu.
+2. No passado, leia o diagrama à direita e pegue o módulo na bancada à esquerda com **E**. A peça aparece em mãos e acompanha a troca de época.
+3. No presente, instale o módulo no encaixe do quadro e use **E** nos dois seletores. Consulte o diagrama com **J** e execute o teste de continuidade.
+4. Leia o registro revelado à direita do quadro para concluir. Volte ao menu e use **Próxima** em **Memórias** para localizar a nova página.
+
 ## Build para Windows
 
-Na Unity, abra **File → Build Profiles**, selecione **Windows** com arquitetura **Intel 64-bit** e confira a ordem `MenuPrincipal`, `CinemaPrototipo` e `Bilheteria`. Use **Build And Run** e escolha `Builds/Windows/TheLastSection.exe` como destino. Ao mover o jogo, leve a pasta de saída inteira.
+Na Unity, abra **File → Build Profiles**, selecione **Windows** com arquitetura **Intel 64-bit** e confira a ordem `MenuPrincipal`, `CinemaPrototipo`, `Bilheteria` e `Manutencao`. Use **Build And Run** e escolha `Builds/Windows/TheLastSection.exe` como destino. Ao mover o jogo, leve a pasta de saída inteira.
 
-A configuração usa o nome **The Last Section**, versão `1.4.0` e janela inicial de **1280 × 720**. A demonstração também pode ser feita no Play Mode do Editor.
+A configuração usa o nome **The Last Section**, versão `1.5.0` e janela inicial de **1280 × 720**. A demonstração também pode ser feita no Play Mode do Editor.
 
 ## Tecnologias e documentos
 
@@ -64,6 +71,7 @@ Unity 6000.6.6f1, C#, URP 17.6.0, Input System 1.20.0 e Unity UI 2.6.0.
 
 | Versão | Entrega |
 |---|---|
+| `v1.5` | Fase da manutenção, transporte temporal do módulo, circuito e arquivo paginado. |
 | `v1.4` | Bilheteria jogável, dedução por duas pistas, gaveta animada e registro salvo. |
 | `v1.3` | Memória da última sessão, ficha opcional e arquivo salvo no menu. |
 | `v1.2.1` | Corrida, salto, agachamento e coleta do fragmento final ao alcance da frente da caixa. |

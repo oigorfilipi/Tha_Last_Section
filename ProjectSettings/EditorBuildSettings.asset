@@ -14,5 +14,8 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/TheLastSection/Scenes/Bilheteria.unity
     guid: 4680904f9805d13a92aa9dbf16db81e6
+  - enabled: 1
+    path: Assets/TheLastSection/Scenes/Manutencao.unity
+    guid: 60d56d560d09b59b67c73eaaa6b229c9
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 052faaac586de48259a63d0c4782560b, type: 3}

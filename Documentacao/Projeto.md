@@ -133,6 +133,21 @@ Após a validação da cabine, a Fase 2 entrou como cena própria. A memória sa
 
 O GDD registra o texto integral da abertura, das pistas e do registro. O próximo ambiente é a manutenção.
 
+## Expansão v1.5 · 12/11/2026
+
+A confirmação da Bilheteria permitiu avançar para a Manutenção. O registro salvo da fase anterior habilita o botão no menu. A nova fase introduz transporte visível de uma peça entre épocas, instalação, dois seletores e um teste de continuidade. O GDD registra a abertura, o diagrama e o relatório de 22h17.
+
+| Verificação da Manutenção | Resultado esperado |
+|---|---|
+| Abrir o menu com o registro da Bilheteria | Manutenção disponível. |
+| Ler o diagrama e pegar o módulo no passado | J consulta a pista, e o módulo aparece em mãos. |
+| Voltar ao presente e instalar a peça | O módulo passa ao quadro e os seletores ficam disponíveis. |
+| Testar uma combinação incorreta | O HUD pede para conferir o diagrama. O compartimento continua fechado. |
+| Testar Cabine e Corredor | A luz verde acende e a tampa revela o registro. |
+| Ler o registro e voltar ao menu | O relatório aparece em uma nova página de Memórias e permanece após reiniciar. |
+
+O próximo ambiente é o depósito.
+
 ## Checklist da V2
 
 Cada item corresponde a uma verificação da rubrica. Marque após demonstrar o comportamento no jogo ou no Inspector.

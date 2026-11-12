@@ -22,7 +22,7 @@ O projetor permite que Lia percorra o cinema como era naquela noite e como está
 
 ### História de cada fase
 
-A tabela registra o arco planejado da campanha. A cabine está jogável desde a `v1.3`. A bilheteria está jogável na `v1.4`.
+A tabela registra o arco planejado da campanha. A cabine está jogável desde a `v1.3`, a bilheteria desde a `v1.4` e a manutenção desde a `v1.5`.
 
 | Fase | O que acontece | O que Lia descobre |
 |---|---|---|
@@ -99,6 +99,29 @@ A solução é a **gaveta central**, correspondente ao assento 04. Depois de abr
 
 A descoberta direciona Lia para a manutenção. A investigação da bilheteria avança pela leitura das pistas e pela escolha da gaveta. O jogador pode consultar as duas pistas com **J** e tentar outra gaveta depois de um erro.
 
+### Fase 3 · Manutenção e registro de continuidade na v1.5
+
+Lia vai à manutenção para verificar o horário indicado no registro de Inês. A bancada do passado guarda um módulo reserva e o diagrama do circuito de serviço. O módulo viaja com Lia ao presente. Ela o instala no quadro, liga a origem **Cabine** ao destino **Corredor** e testa a continuidade. O resultado abre o compartimento do registro.
+
+**Quadro da manutenção**
+
+> O registro de Inês marca 22h17. Vou recuperar um módulo no passado, alimentar o quadro do presente e conferir o que a cabine comandou naquele horário.
+
+**Diagrama do circuito de serviço**
+
+> Use o módulo reserva da bancada para alimentar o quadro.
+>
+> Origem · Cabine
+> Destino · Corredor
+>
+> Ajuste os dois seletores e execute o teste de continuidade.
+
+**Registro de continuidade · 22h17**
+
+> Alimentação estável às 22h17. Um comando da cabine liberou o acesso de serviço ao depósito. Lia agora pode seguir o caminho que Inês usou para retirar a lata.
+
+A leitura confirma a descoberta e salva o registro no arquivo de memórias. O texto aponta para o depósito como próximo ambiente da investigação.
+
 ## Jogabilidade
 
 O jogador explora a sala, identifica um caminho bloqueado, volta ao projetor, muda de época e usa o caminho disponível. O projetor é compartilhado entre os cenários. Cada estado do cinema pode mudar o que o jogador vê e por onde passa.
@@ -145,5 +168,6 @@ A trilha Sala Vazia acompanha a fase em loop. A troca de rolo reproduz um efeito
 - 12/11/2026 · `v1.2.1`. Corrida, salto e agachamento integrados. O fragmento de Helena pode ser alcançado pela frente da caixa após a abertura.
 - 12/11/2026 · `v1.3`. Vitória libera a memória da sessão e o menu permite consultar o arquivo. A ficha de ocorrência acrescenta o horário da troca e o relato oficial de falha elétrica.
 - 12/11/2026 · `v1.4`. A memória da cabine libera a bilheteria. O canhoto e o mapa levam à gaveta central e ao registro de Inês.
+- 12/11/2026 · `v1.5`. O registro de Inês libera a manutenção. O circuito recomposto esclarece o comando da cabine às 22h17 e indica o depósito.
 - [Guia de Desenvolvimento 3D com Unity — UNITRI](https://ead.unitri.edu.br/pluginfile.php/308379/mod_assign/intro/guia_projeto_jogos_3d_unity_v2.html)
 - [Créditos e instruções de execução](../README.md)
