@@ -148,6 +148,21 @@ A confirmação da Bilheteria permitiu avançar para a Manutenção. O registro 
 
 O próximo ambiente é o depósito.
 
+## Expansão v1.6 · 12/11/2026
+
+O Depósito é liberado pelo registro da Manutenção. A fase aproveita a física de empurrar e a alternância de épocas. As duas caixas ocupam a passagem no presente. No passado, cada caixa pode ser deslocada até sua vaga, onde fica fixa e atualiza a posição da caixa correspondente no presente. A recompensa é a etiqueta de transferência de Inês. O GDD contém a abertura, o mapa e a etiqueta.
+
+| Verificação do Depósito | Resultado esperado |
+|---|---|
+| Abrir o menu antes e depois de salvar o registro da Manutenção | Depósito bloqueado no primeiro caso e disponível no segundo. |
+| Ler o mapa no passado e pressionar J depois de fechar a leitura | A consulta exibe as duas vagas. |
+| Empurrar a caixa azul à esquerda da própria fileira | A vaga fica verde, o HUD mostra `1/2` e a passagem continua bloqueada no presente. |
+| Empurrar a âmbar à direita da própria fileira | O HUD mostra `2/2`. A passagem está livre ao voltar ao presente. |
+| Usar o comando de reposição antes de concluir | As duas caixas retornam às posições iniciais em ambas as épocas. |
+| Ler a etiqueta, voltar ao menu e abrir Memórias | A quarta página fica disponível e continua lá ao reabrir o jogo. |
+
+O corredor de serviço é a próxima fase prevista após a validação do Depósito.
+
 ## Checklist da V2
 
 Cada item corresponde a uma verificação da rubrica. Marque após demonstrar o comportamento no jogo ou no Inspector.

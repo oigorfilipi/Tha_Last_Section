@@ -17,5 +17,8 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/TheLastSection/Scenes/Manutencao.unity
     guid: 60d56d560d09b59b67c73eaaa6b229c9
+  - enabled: 1
+    path: Assets/TheLastSection/Scenes/Deposito.unity
+    guid: 530f7e9186a64bc25b8fe0d27f09fb41
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 052faaac586de48259a63d0c4782560b, type: 3}

@@ -22,7 +22,7 @@ O projetor permite que Lia percorra o cinema como era naquela noite e como está
 
 ### História de cada fase
 
-A tabela registra o arco planejado da campanha. A cabine está jogável desde a `v1.3`, a bilheteria desde a `v1.4` e a manutenção desde a `v1.5`.
+A tabela registra o arco planejado da campanha. A cabine está jogável desde a `v1.3`, a bilheteria desde a `v1.4`, a manutenção desde a `v1.5` e o depósito desde a `v1.6`.
 
 | Fase | O que acontece | O que Lia descobre |
 |---|---|---|
@@ -122,6 +122,29 @@ Lia vai à manutenção para verificar o horário indicado no registro de Inês.
 
 A leitura confirma a descoberta e salva o registro no arquivo de memórias. O texto aponta para o depósito como próximo ambiente da investigação.
 
+### Fase 4 · Depósito e etiqueta de transferência na v1.6
+
+O registro da manutenção leva Lia ao depósito. No presente, duas caixas bloqueiam a passagem de serviço. No passado, a sala ainda tem espaço para manobrar e o mapa indica onde guardar cada caixa. Lia empurra a azul para a vaga à esquerda da própria fileira e a âmbar para a direita. O HUD conta as duas vagas, que ficam verdes ao receber a caixa correta.
+
+**Depósito do Cine Aurora**
+
+> O quadro da manutenção indica que a cabine liberou o acesso ao depósito às 22h17. Vou seguir a rota de Inês e procurar a marca que ela deixou junto das caixas.
+
+**Mapa de armazenamento**
+
+> Cada caixa tem uma vaga na mesma fileira.
+>
+> Caixa azul · vaga à esquerda
+> Caixa âmbar · vaga à direita
+>
+> Posicione as duas no passado e confira o corredor no presente.
+
+**Etiqueta de transferência · 22h17**
+
+> Lata lacrada encaminhada pela passagem de serviço. Inês marcou a rota com duas faixas no rodapé. A próxima pista está no corredor de serviço.
+
+As caixas estacionadas no passado assumem as mesmas posições no presente. Quando as duas saem da passagem, Lia encontra as faixas no rodapé e lê a etiqueta ao fundo. A leitura salva a memória do depósito e dá a Lia um ponto de partida para investigar o corredor de serviço.
+
 ## Jogabilidade
 
 O jogador explora a sala, identifica um caminho bloqueado, volta ao projetor, muda de época e usa o caminho disponível. O projetor é compartilhado entre os cenários. Cada estado do cinema pode mudar o que o jogador vê e por onde passa.
@@ -169,5 +192,6 @@ A trilha Sala Vazia acompanha a fase em loop. A troca de rolo reproduz um efeito
 - 12/11/2026 · `v1.3`. Vitória libera a memória da sessão e o menu permite consultar o arquivo. A ficha de ocorrência acrescenta o horário da troca e o relato oficial de falha elétrica.
 - 12/11/2026 · `v1.4`. A memória da cabine libera a bilheteria. O canhoto e o mapa levam à gaveta central e ao registro de Inês.
 - 12/11/2026 · `v1.5`. O registro de Inês libera a manutenção. O circuito recomposto esclarece o comando da cabine às 22h17 e indica o depósito.
+- 12/11/2026 · `v1.6`. O depósito mostra como deslocar objetos em uma época altera o percurso na outra. A etiqueta de Inês aponta para o corredor de serviço.
 - [Guia de Desenvolvimento 3D com Unity — UNITRI](https://ead.unitri.edu.br/pluginfile.php/308379/mod_assign/intro/guia_projeto_jogos_3d_unity_v2.html)
 - [Créditos e instruções de execução](../README.md)

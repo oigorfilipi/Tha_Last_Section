@@ -10,6 +10,7 @@ namespace TheLastSection
         [SerializeField] private CinemaMemory memory;
         [SerializeField] private TicketOfficeCase ticketOfficeCase;
         [SerializeField] private MaintenanceCase maintenanceCase;
+        [SerializeField] private DepotCase depotCase;
         [SerializeField] private GameObject overlay;
         [SerializeField] private Text content;
         [SerializeField] private Text pageLabel;
@@ -78,6 +79,9 @@ namespace TheLastSection
 
             if (MaintenanceProgress.HasRecord)
                 pages.Add(maintenanceCase.RecordTitle + "\n\n" + maintenanceCase.RecordBody);
+
+            if (DepotProgress.HasRecord)
+                pages.Add(depotCase.RecordTitle + "\n\n" + depotCase.RecordBody);
         }
 
         private void ShowPage()

@@ -6,26 +6,26 @@
 |---|---|
 | Editor | Unity 6000.6.6f1 |
 | Plataforma-alvo | Windows x64 |
-| Configuração da versão | The Last Section 1.5.0, janela inicial 1280 × 720 |
+| Configuração da versão | The Last Section 1.6.0, janela inicial 1280 × 720 |
 | Renderização | URP 17.6.0 |
 | Entrada | Input System 1.20.0 |
 | Interface | Unity UI 2.6.0, Canvas, EventSystem e Input System UI Input Module |
 | Código | C# |
 | Física | CharacterController, BoxCollider e Rigidbody 3D |
 
-As dependências ficam em `Packages/manifest.json` e no arquivo de lock. O mapa `Player` do template fornece os controles. `ProjectSettings/EditorBuildSettings.asset` registra `MenuPrincipal` como cena inicial, seguida de `CinemaPrototipo`, `Bilheteria` e `Manutencao`.
+As dependências ficam em `Packages/manifest.json` e no arquivo de lock. O mapa `Player` do template fornece os controles. `ProjectSettings/EditorBuildSettings.asset` registra `MenuPrincipal` como cena inicial, seguida de `CinemaPrototipo`, `Bilheteria`, `Manutencao` e `Deposito`.
 
 ## Organização
 
 | Local em `Assets/TheLastSection` | Uso |
 |---|---|
-| `Scenes` | Menu, Cabine, Bilheteria e Manutenção editáveis |
-| `Prefabs` | Jogador, projetor, carrinho, poltrona, fragmento, chave, programa de sessão, painel de projeção, gaveta de bilheteria e módulo de manutenção |
+| `Scenes` | Menu, Cabine, Bilheteria, Manutenção e Depósito editáveis |
+| `Prefabs` | Jogador, projetor, carrinho, poltrona, fragmento, chave, programa de sessão, painel de projeção, gaveta de bilheteria, módulo de manutenção e caixa de arquivo |
 | `Materials` | Materiais URP de cores sólidas |
 | `Fonts` | Liberation Sans e licença SIL OFL 1.1 |
 | `Animations` | Controllers Grade, PortaTecnica, Compartimento, GavetaBilheteria e PainelManutencao, com os respectivos clips de abertura |
 | `Audio` | Trilha Sala Vazia e efeito Troca de Rolo em WAV |
-| `Content` | Assets MemoriaCabine, CasoBilheteria e CasoManutencao, com textos das pistas, recompensas e soluções |
+| `Content` | Assets MemoriaCabine, CasoBilheteria, CasoManutencao e CasoDeposito, com textos das pistas, recompensas e soluções |
 | `Scripts` | Componentes de jogador, cinema e UI |
 
 Na Hierarchy, **Cenário compartilhado** contém geometria e colisões fixas. **Versões do cinema → Passado** contém a chave, o primeiro fragmento e o programa de sessão. **Presente** contém a porta técnica, o carrinho, a placa, o painel, o compartimento com o segundo fragmento e a saída. **Objetos interativos** reúne projetor, grade e estado da partida.
@@ -82,6 +82,21 @@ A cena **Manutencao** usa o jogador e o projetor existentes. O prefab **Módulo 
 
 `SceneFlow` habilita Manutenção a partir do registro salvo da Bilheteria. Para ajustar a solução, edite **Required Source** e **Required Destination** em CasoManutencao e atualize o diagrama e o GDD.
 
+## Depósito
+
+**Deposito** reutiliza os prefabs **Jogador**, **Projetor** e os materiais URP. Na Hierarchy, **Estrutura do depósito** agrupa piso, teto e paredes compartilhadas. **Versões do depósito → Passado** contém o mapa, a reposição, duas caixas móveis e suas vagas. **Presente** contém a passagem, as caixas com colisão estática e a etiqueta.
+
+| Componente | Responsabilidade |
+|---|---|
+| `DepotCase` | Guarda a abertura, o mapa e a etiqueta no asset CasoDeposito. |
+| `DepotCrateBay` | Aceita o Rigidbody vinculado quando o centro da caixa entra no BoxCollider da vaga. Encaixa a caixa, move a correspondente do presente e acende a marca verde. |
+| `DepotRun` | Conta vagas, controla as leituras e libera a conclusão no presente quando as duas caixas estão estacionadas. |
+| `DepotStation` | Associa mapa, reposição e etiqueta aos colliders de interação. |
+| `DepotHud` | Exibe objetivo, época, progresso, ações e consulta do mapa com J. |
+| `DepotProgress` | Salva a descoberta em `TheLastSection.Deposito.Record`. |
+
+O prefab **Caixa de arquivo** contém o modelo low poly. As instâncias são filhas dos objetos com BoxCollider. No passado, esses objetos têm Rigidbody e respondem ao `PushRigidbody` do jogador. Para alterar uma vaga, selecione-a no passado e confira o BoxCollider, **Crate**, **Present Crate** e **Parked Indicator**. O comando de reposição restaura as posições iniciais das duas épocas. `SceneFlow` usa o registro salvo da Manutenção para habilitar o Depósito, e `MemoryArchive` apresenta a etiqueta quando salva.
+
 ## Edição e manutenção
 
 - Ajuste velocidades de caminhada, corrida e agachamento, altura do salto e sensibilidade no prefab **Jogador**. O agachamento mantém os pés na mesma altura e testa espaço acima da cápsula ao levantar.
@@ -122,6 +137,6 @@ O Animator aciona o estado **Abrir** após o evento de jogabilidade. A posição
 
 Abra `MenuPrincipal` e use **Play**. O [README](../README.md#instalação-e-execução) tem o percurso de teste.
 
-Para compilar, abra **File → Build Profiles**, selecione **Windows** e a arquitetura **Intel 64-bit**. Confira a ordem das cenas `MenuPrincipal`, `CinemaPrototipo`, `Bilheteria` e `Manutencao`. Use **Build And Run** e salve em `Builds/Windows/TheLastSection.exe`. Mantenha a pasta de saída completa da Unity e confira o percurso, os áudios e os reinícios no executável.
+Para compilar, abra **File → Build Profiles**, selecione **Windows** e a arquitetura **Intel 64-bit**. Confira a ordem das cenas `MenuPrincipal`, `CinemaPrototipo`, `Bilheteria`, `Manutencao` e `Deposito`. Use **Build And Run** e salve em `Builds/Windows/TheLastSection.exe`. Mantenha a pasta de saída completa da Unity e confira o percurso, os áudios e os reinícios no executável.
 
 O projeto-fonte da apresentação inclui `Assets`, `Packages`, `ProjectSettings`, os `.meta`, o README e os três documentos. A pasta de saída da build fica separada do código-fonte.
