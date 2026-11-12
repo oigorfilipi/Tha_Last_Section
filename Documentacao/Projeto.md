@@ -88,7 +88,19 @@ A entrega 1A adiciona a abertura narrativa e a investigação do programa na fas
 | Abrir e fechar uma leitura | O cronômetro para durante a leitura e continua depois que o jogador volta à fase. |
 | Testar a conclusão e o reinício | A saída exige o programa e os dois fragmentos. Uma nova tentativa restaura o ingresso, a pista pendente e o tempo inicial. |
 
-A próxima entrega é a **1B**, com o painel que usa a sequência da pista. A **1C** integra a memória e o progresso salvo. A produção das outras fases começa depois da validação do Core Loop.
+## Expansão v1.2 · 12/11/2026
+
+A entrega 1B transforma a pista do passado em um puzzle no presente. O painel e os botões são editáveis no Inspector. O compartimento de Helena revela o fragmento final com o clip `AbrirCompartimento`.
+
+| Verificação da entrega 1B | Resultado esperado |
+|---|---|
+| Explorar e consultar o programa antes da placa | A pista registra Estrela, Círculo e Lua. O tempo permanece em `03:00`. |
+| Empurrar o carrinho até a placa | A grade abre e o relógio começa a contar. A consulta com J pausa a contagem. |
+| Acionar Estrela e Lua | O HUD informa a ordem incorreta e a sequência volta a `0/3`. |
+| Acionar Estrela, Círculo e Lua | O compartimento abre e o fragmento aparece. A saída conclui a tentativa após a coleta. |
+| Tentar novamente após vitória ou derrota | A nova tentativa restaura o painel, a tampa, os fragmentos e o cronômetro. |
+
+A entrega **1C** integra a memória, a ficha opcional e o progresso salvo. A produção das outras fases começa depois da validação do Core Loop.
 
 ## Checklist da V2
 

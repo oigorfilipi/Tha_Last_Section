@@ -20,6 +20,10 @@ namespace TheLastSection
         public bool HasKey { get; private set; }
         public CinemaClue DiscoveredClue { get; private set; }
         public bool IsReading { get; private set; }
+        public bool HasStartedCountdown { get; private set; }
+        public bool HasRestoredProjection { get; private set; }
+        public bool CanUseProjectionPanel => Result == RunResult.Playing && HasStartedCountdown &&
+            !IsReading && DiscoveredClue != null && !HasRestoredProjection;
         public int RequiredFragments => requiredFragments;
         public float RemainingSeconds { get; private set; }
         public RunResult Result { get; private set; } = RunResult.Playing;
@@ -31,7 +35,7 @@ namespace TheLastSection
 
         private void Update()
         {
-            if (Result != RunResult.Playing || IsReading)
+            if (Result != RunResult.Playing || IsReading || !HasStartedCountdown)
                 return;
 
             RemainingSeconds = Mathf.Max(0f, RemainingSeconds - Time.deltaTime);
@@ -80,9 +84,24 @@ namespace TheLastSection
             return true;
         }
 
+        public void StartCountdown()
+        {
+            if (Result == RunResult.Playing)
+                HasStartedCountdown = true;
+        }
+
+        public bool TryRestoreProjection()
+        {
+            if (!CanUseProjectionPanel)
+                return false;
+
+            HasRestoredProjection = true;
+            return true;
+        }
+
         public void TryExit()
         {
-            if (Result == RunResult.Playing && Fragments == requiredFragments && DiscoveredClue != null)
+            if (Result == RunResult.Playing && Fragments == requiredFragments && HasRestoredProjection)
                 Finish(RunResult.Won);
         }
 

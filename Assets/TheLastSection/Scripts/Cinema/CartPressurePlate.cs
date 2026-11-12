@@ -7,6 +7,7 @@ namespace TheLastSection
     {
         private static readonly int OpenState = Animator.StringToHash("Base Layer.Abrir");
 
+        [SerializeField] private CinemaRun run;
         [SerializeField] private Transform cart;
         [SerializeField] private Animator gateAnimator;
         [SerializeField] private BoxCollider gateBlocker;
@@ -17,10 +18,12 @@ namespace TheLastSection
 
         private void OnTriggerEnter(Collider other)
         {
-            if (IsOpen || other.attachedRigidbody == null || other.attachedRigidbody.transform != cart)
+            if (IsOpen || run.Result != RunResult.Playing || other.attachedRigidbody == null ||
+                other.attachedRigidbody.transform != cart)
                 return;
 
             IsOpen = true;
+            run.StartCountdown();
             plateSurface.sharedMaterial = activeMaterial;
             gateBlocker.enabled = false;
             gateAnimator.Play(OpenState, 0, 0f);

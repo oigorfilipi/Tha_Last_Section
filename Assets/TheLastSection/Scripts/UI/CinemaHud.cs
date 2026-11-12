@@ -10,10 +10,12 @@ namespace TheLastSection
         [SerializeField] private TechnicalDoor technicalDoor;
         [SerializeField] private FilmFragment boothFragment;
         [SerializeField] private CartPressurePlate pressurePlate;
+        [SerializeField] private ProjectionPanel projectionPanel;
         [SerializeField] private PlayerInteraction playerInteraction;
         [SerializeField] private Text eraLabel;
         [SerializeField] private Text objectiveLabel;
         [SerializeField] private Text clueLabel;
+        [SerializeField] private Text projectionLabel;
         [SerializeField] private Text interactionLabel;
         [SerializeField] private Text scoreLabel;
         [SerializeField] private Text timerLabel;
@@ -30,6 +32,7 @@ namespace TheLastSection
             eraLabel.text = inPast ? "PASSADO" : "PRESENTE";
             objectiveLabel.text = Objective(inPast);
             clueLabel.text = run.DiscoveredClue != null ? "[J] Consultar programa" : "Pista pendente";
+            projectionLabel.text = ProjectionStatus();
             scoreLabel.text = $"Filme  {run.Fragments}/{run.RequiredFragments}";
             timerLabel.text = $"{seconds / 60:00}:{seconds % 60:00}";
             keyLabel.text = run.HasKey ? "Chave obtida" : "Chave pendente";
@@ -38,9 +41,23 @@ namespace TheLastSection
 
             if (!playing && !resultPanel.activeSelf)
             {
-                resultLabel.text = run.Result == RunResult.Won ? "Você saiu do cinema" : "O tempo acabou";
+                resultLabel.text = run.Result == RunResult.Won ? "Trecho recuperado" : "O tempo acabou";
                 resultPanel.SetActive(true);
             }
+        }
+
+        private string ProjectionStatus()
+        {
+            if (!run.HasStartedCountdown)
+                return "Tempo começa quando o carrinho chega à placa";
+
+            if (run.HasRestoredProjection)
+                return "Projeção ajustada. Compartimento aberto.";
+
+            if (projectionPanel.LastInputWasWrong)
+                return "Ordem incorreta. Sequência reiniciada em 0/3.";
+
+            return $"Sequência  {projectionPanel.AcceptedSymbols}/{ProjectionPanel.SequenceLength}";
         }
 
         private string Objective(bool inPast)
@@ -66,9 +83,12 @@ namespace TheLastSection
             if (!pressurePlate.IsOpen)
                 return "Empurre o carrinho ciano até a placa dourada";
 
+            if (!run.HasRestoredProjection)
+                return "Use o programa no painel de símbolos após a grade";
+
             return run.Fragments == run.RequiredFragments
                 ? "Siga até a marca verde para sair"
-                : "Atravesse a grade e recolha o filme restante";
+                : "Recolha o fragmento no compartimento aberto";
         }
     }
 }

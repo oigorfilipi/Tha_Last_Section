@@ -22,7 +22,7 @@ O projetor permite que Lia percorra o cinema como era naquela noite e como está
 
 ### História de cada fase
 
-A tabela registra o arco planejado da campanha. A abertura e o programa da Fase 1 integram a versão `v1.1`.
+A tabela registra o arco planejado da campanha. A abertura, o programa e o painel da Fase 1 integram a versão `v1.2`.
 
 | Fase | O que acontece | O que Lia descobre |
 |---|---|---|
@@ -54,7 +54,7 @@ A tabela registra o arco planejado da campanha. A abertura e o programa da Fase 
 > Há uma anotação de Helena no rodapé.
 > «O painel segue esta ordem.»
 
-A investigação começa no projetor. O programa fica em um suporte na cabine do passado e permanece consultável com **J** durante a tentativa. A ficha de ocorrência, a solução do painel e a memória da bilheteria são os próximos marcos narrativos da Fase 1.
+A investigação começa no projetor. O programa fica em um suporte na cabine do passado e permanece consultável com **J** durante a tentativa. O programa registra a ordem que Helena usava no painel da cabine. No presente, Lia energiza esse painel com a placa e reproduz a ordem para abrir o compartimento onde foi deixado o segundo fragmento. O HUD mostra o avanço da sequência e confirma a abertura. A ficha de ocorrência e a memória que leva à bilheteria entram na entrega 1C.
 
 ## Jogabilidade
 
@@ -63,9 +63,9 @@ O jogador explora a sala, identifica um caminho bloqueado, volta ao projetor, mu
 | Desafio | Ações planejadas |
 |---|---|
 | Cabine | Trocar para o passado, buscar a chave e o primeiro fragmento e usar a chave no presente para abrir o corredor técnico. |
-| Corredor técnico | Empurrar o carrinho até uma placa de pressão, passar pela grade, recolher o segundo fragmento e alcançar a saída. |
+| Corredor técnico | Empurrar o carrinho até a placa, atravessar a grade e reproduzir Estrela, Círculo e Lua no painel. Recolher o segundo fragmento do compartimento e alcançar a saída. |
 
-A pontuação sobe uma vez por fragmento. Na fase de teste, examinar o programa e reunir os dois fragmentos permite concluir a tentativa. O tempo começa depois da abertura e para durante a leitura. Seu esgotamento causa derrota. A nova tentativa restaura posição, época, objetos, pista, pontuação e tempo.
+A pontuação sobe uma vez por fragmento. Na fase de teste, ajustar o painel e reunir os dois fragmentos permite concluir a tentativa. A contagem regressiva começa quando o carrinho aciona a placa e pausa durante a leitura. Seu esgotamento causa derrota. A nova tentativa restaura posição, época, objetos, pista, pontuação e tempo.
 
 Na `v0.3`, a cabine do passado contém a chave e o primeiro fragmento. A chave permanece com o jogador ao voltar ao presente e abre o acesso alternativo ao corredor. O carrinho e a saída estão no presente. O cronômetro começa em três minutos para acomodar a ida e a volta ao projetor.
 
@@ -98,5 +98,6 @@ A trilha Sala Vazia acompanha a fase em loop. A troca de rolo reproduz um efeito
 - 12/11/2026 · `v0.3`. Percurso da chave e do carrinho integrado, três minutos por tentativa e clips editáveis para a porta e a grade.
 - 12/11/2026 · `v1.0`. Escopo fechado após o retorno positivo sobre a beta. Os dois desafios, a direção low poly e as animações de porta e grade integram a versão oficial.
 - 12/11/2026 · `v1.1`. Introdução de Lia e Helena, arco narrativo das dez fases e primeira pista consultável no protótipo.
+- 12/11/2026 · `v1.2`. A ordem do programa passa a abrir o compartimento de Helena no presente. A primeira exploração fica livre do cronômetro até a placa energizar o painel.
 - [Guia de Desenvolvimento 3D com Unity — UNITRI](https://ead.unitri.edu.br/pluginfile.php/308379/mod_assign/intro/guia_projeto_jogos_3d_unity_v2.html)
 - [Créditos e instruções de execução](../README.md)
