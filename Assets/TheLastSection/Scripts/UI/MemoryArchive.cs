@@ -11,6 +11,7 @@ namespace TheLastSection
         [SerializeField] private TicketOfficeCase ticketOfficeCase;
         [SerializeField] private MaintenanceCase maintenanceCase;
         [SerializeField] private DepotCase depotCase;
+        [SerializeField] private CorridorCase corridorCase;
         [SerializeField] private GameObject overlay;
         [SerializeField] private Text content;
         [SerializeField] private Text pageLabel;
@@ -82,6 +83,9 @@ namespace TheLastSection
 
             if (DepotProgress.HasRecord)
                 pages.Add(depotCase.RecordTitle + "\n\n" + depotCase.RecordBody);
+
+            if (CorridorProgress.HasRecord)
+                pages.Add(corridorCase.RecordTitle + "\n\n" + corridorCase.RecordBody);
         }
 
         private void ShowPage()

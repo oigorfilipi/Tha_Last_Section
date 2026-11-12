@@ -163,6 +163,21 @@ O Depósito é liberado pelo registro da Manutenção. A fase aproveita a físic
 
 O corredor de serviço é a próxima fase prevista após a validação do Depósito.
 
+## Expansão v1.7 · 12/11/2026
+
+A aprovação do Depósito permitiu avançar para o Corredor de Serviço. A fase introduz uma lanterna que Lia recolhe no passado e usa para revelar a rota de Inês no presente. O registro final direciona a investigação para a segunda sala de exibição. A abertura e o texto do registro estão no GDD.
+
+| Verificação do Corredor de Serviço | Resultado esperado |
+|---|---|
+| Abrir o menu antes e depois de salvar a etiqueta do Depósito | A etiqueta habilita o Corredor de Serviço. |
+| Pegar a lanterna no posto no passado e voltar ao presente | O modelo acompanha Lia e a luz pode ser alternada com F. |
+| Apontar para uma marca no escuro ou através de uma parede | A marca permanece oculta e o progresso fica igual. |
+| Iluminar e registrar as três marcas na ordem | O HUD atualiza o contador e a grade sobe com o clip de abertura. |
+| Atravessar a grade e ler o registro final | A leitura conclui a fase e acrescenta uma página em Memórias. |
+| Rejogar a fase após ler o registro | A lanterna volta à bancada e a grade começa fechada. A página salva permanece disponível. |
+
+A segunda sala de exibição fica prevista para a próxima entrega, após a validação do Corredor de Serviço.
+
 ## Checklist da V2
 
 Cada item corresponde a uma verificação da rubrica. Marque após demonstrar o comportamento no jogo ou no Inspector.

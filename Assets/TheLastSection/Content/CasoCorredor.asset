@@ -1,0 +1,18 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e736d811cb2efab535794fe8cf1ab88d, type: 3}
+  m_Name: CasoCorredor
+  m_EditorClassIdentifier:
+  openingTitle: "Corredor de Serviço"
+  openingBody: "A etiqueta de Inês menciona duas faixas no rodapé. No presente, a luz do corredor quase não alcança o chão. Vou procurar a lanterna no antigo posto de vigia e seguir as marcas até a saída lateral."
+  recordTitle: "Registro da saída lateral · 22h19"
+  recordBody: "Saída principal interditada. Inês saiu pela grade lateral com a lata lacrada e entrou pela porta de serviço da Sala 2. O último rolo daquela sala ainda pode guardar uma imagem da entrega."

@@ -4,16 +4,16 @@ The Last Section é um quebra-cabeça 3D em primeira pessoa. Num cinema abandona
 
 O projeto é desenvolvido para a V2 de Projeto de Jogos Digitais II da UNITRI. O alvo é Windows e a direção visual é low poly.
 
-## Versão 1.6
+## Versão 1.7
 
-- Menu principal com as fases **Cabine**, **Bilheteria**, **Manutenção** e **Depósito**. A abertura apresenta Lia, o ingresso de Helena e a missão de recuperar o trecho da última sessão.
+- Menu principal com as fases **Cabine**, **Bilheteria**, **Manutenção**, **Depósito** e **Corredor de Serviço**. A abertura apresenta Lia, o ingresso de Helena e a missão de recuperar o trecho da última sessão.
 - Objetivo atual no HUD e programa investigável na cabine do passado. A pista permanece consultável com **J** durante a tentativa.
 - Dois fragmentos do mesmo prefab. Cada coleta soma um ponto. A chave da cabine atravessa a troca de época e libera a porta técnica no presente.
 - O carrinho aciona a placa de pressão, abre a grade e inicia o cronômetro. O painel do presente usa a sequência do programa para liberar o fragmento final.
 - Porta técnica, grade e compartimento com clips do Animator e três keyframes de posição em cada um.
 - Música em loop e efeito sonoro a cada troca de rolo.
 - HUD com pontuação e tempo. A saída exige os dois fragmentos e o ajuste do painel. O esgotamento do tempo causa derrota.
-- A vitória na cabine libera a **Bilheteria**. A leitura do registro da bilheteria libera a **Manutenção**. O registro da Manutenção libera o **Depósito**, onde caixas movidas no passado liberam a passagem no presente. O menu **Memórias** organiza as descobertas salvas em páginas. O resultado permite tentar novamente ou voltar ao menu.
+- A vitória na cabine libera a **Bilheteria**. A leitura do registro da bilheteria libera a **Manutenção**. O registro da Manutenção libera o **Depósito**, onde caixas movidas no passado liberam a passagem no presente. A etiqueta do Depósito libera o **Corredor de Serviço**, onde Lia usa uma lanterna para seguir as marcas de Inês. O menu **Memórias** organiza as descobertas salvas em páginas. O resultado permite tentar novamente ou voltar ao menu.
 
 ## Instalação e execução
 
@@ -34,6 +34,7 @@ O projeto é desenvolvido para a V2 de Projeto de Jogos Digitais II da UNITRI. O
 | C | Segurar para agachar |
 | Mouse | Olhar |
 | E | Interagir com o projetor, programa, porta ou botão na mira |
+| F | Ligar ou desligar a lanterna na Fase 5 |
 | J | Consultar o programa, as pistas ou o mapa descoberto |
 | Enter | Fechar a leitura e retomar a tentativa |
 | Esc | Liberar o cursor |
@@ -60,11 +61,18 @@ O projeto é desenvolvido para a V2 de Projeto de Jogos Digitais II da UNITRI. O
 3. Empurre a caixa azul para a vaga à esquerda da sua fileira e a âmbar para a vaga à direita. Cada vaga fica verde ao receber a caixa correspondente. O comando de reposição, à esquerda da entrada no passado, devolve as duas caixas ao início.
 4. Com `2/2` no HUD, volte ao projetor e troque para o presente. Atravesse a passagem, leia a etiqueta de Inês com **E** e encontre a nova página em **Memórias**.
 
+## Fase 5 · Corredor de Serviço
+
+1. Com a etiqueta do Depósito salva, abra **Corredor de Serviço** no menu e leia a abertura.
+2. Troque para o passado com **E** no projetor. Pegue a lanterna com **E** na bancada do posto de vigia, à esquerda. Use **F** para ligar ou desligar a luz.
+3. Volte ao presente. Ilumine o rodapé e use **E** em cada par de faixas na ordem do objetivo. Procure primeiro à esquerda, depois à direita antes da curva e, por fim, à esquerda no corredor lateral.
+4. Com três marcas registradas, veja a grade subir. Atravesse e leia o registro com **E**. A descoberta aparece em **Memórias**.
+
 ## Build para Windows
 
-Na Unity, abra **File → Build Profiles**, selecione **Windows** com arquitetura **Intel 64-bit** e confira a ordem `MenuPrincipal`, `CinemaPrototipo`, `Bilheteria`, `Manutencao` e `Deposito`. Use **Build And Run** e escolha `Builds/Windows/TheLastSection.exe` como destino. Ao mover o jogo, leve a pasta de saída inteira.
+Na Unity, abra **File → Build Profiles**, selecione **Windows** com arquitetura **Intel 64-bit** e confira a ordem `MenuPrincipal`, `CinemaPrototipo`, `Bilheteria`, `Manutencao`, `Deposito` e `CorredorServico`. Use **Build And Run** e escolha `Builds/Windows/TheLastSection.exe` como destino. Ao mover o jogo, leve a pasta de saída inteira.
 
-A configuração usa o nome **The Last Section**, versão `1.6.0` e janela inicial de **1280 × 720**. A demonstração também pode ser feita no Play Mode do Editor.
+A configuração usa o nome **The Last Section**, versão `1.7.0` e janela inicial de **1280 × 720**. A demonstração também pode ser feita no Play Mode do Editor.
 
 ## Tecnologias e documentos
 
@@ -78,6 +86,7 @@ Unity 6000.6.6f1, C#, URP 17.6.0, Input System 1.20.0 e Unity UI 2.6.0.
 
 | Versão | Entrega |
 |---|---|
+| `v1.7` | Corredor de Serviço, lanterna, investigação por iluminação e grade animada. |
 | `v1.6` | Fase do depósito, caixas ligadas entre épocas e etiqueta de transferência. |
 | `v1.5` | Fase da manutenção, transporte temporal do módulo, circuito e arquivo paginado. |
 | `v1.4` | Bilheteria jogável, dedução por duas pistas, gaveta animada e registro salvo. |

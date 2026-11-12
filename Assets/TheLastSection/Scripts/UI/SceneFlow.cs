@@ -17,12 +17,16 @@ namespace TheLastSection
         [SerializeField] private string depotScene = "Deposito";
         [SerializeField] private Button depotButton;
         [SerializeField] private Text depotHint;
+        [SerializeField] private string corridorScene = "CorredorServico";
+        [SerializeField] private Button corridorButton;
+        [SerializeField] private Text corridorHint;
 
         private void Start()
         {
             ConfigureAccess(ticketOfficeButton, ticketOfficeHint, PhaseOneProgress.HasMemory);
             ConfigureAccess(maintenanceButton, maintenanceHint, TicketOfficeProgress.HasRecord);
             ConfigureAccess(depotButton, depotHint, MaintenanceProgress.HasRecord);
+            ConfigureAccess(corridorButton, corridorHint, DepotProgress.HasRecord);
         }
 
         public void PlayCinema()
@@ -46,6 +50,12 @@ namespace TheLastSection
         {
             if (MaintenanceProgress.HasRecord)
                 SceneManager.LoadScene(depotScene);
+        }
+
+        public void OpenCorridor()
+        {
+            if (DepotProgress.HasRecord)
+                SceneManager.LoadScene(corridorScene);
         }
 
         private static void ConfigureAccess(Button button, Text hint, bool unlocked)

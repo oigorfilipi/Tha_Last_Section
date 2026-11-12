@@ -6,26 +6,26 @@
 |---|---|
 | Editor | Unity 6000.6.6f1 |
 | Plataforma-alvo | Windows x64 |
-| Configuração da versão | The Last Section 1.6.0, janela inicial 1280 × 720 |
+| Configuração da versão | The Last Section 1.7.0, janela inicial 1280 × 720 |
 | Renderização | URP 17.6.0 |
 | Entrada | Input System 1.20.0 |
 | Interface | Unity UI 2.6.0, Canvas, EventSystem e Input System UI Input Module |
 | Código | C# |
 | Física | CharacterController, BoxCollider e Rigidbody 3D |
 
-As dependências ficam em `Packages/manifest.json` e no arquivo de lock. O mapa `Player` do template fornece os controles. `ProjectSettings/EditorBuildSettings.asset` registra `MenuPrincipal` como cena inicial, seguida de `CinemaPrototipo`, `Bilheteria`, `Manutencao` e `Deposito`.
+As dependências ficam em `Packages/manifest.json` e no arquivo de lock. O mapa `Player` do template fornece os controles. `ProjectSettings/EditorBuildSettings.asset` registra `MenuPrincipal` como cena inicial, seguida de `CinemaPrototipo`, `Bilheteria`, `Manutencao`, `Deposito` e `CorredorServico`.
 
 ## Organização
 
 | Local em `Assets/TheLastSection` | Uso |
 |---|---|
-| `Scenes` | Menu, Cabine, Bilheteria, Manutenção e Depósito editáveis |
-| `Prefabs` | Jogador, projetor, carrinho, poltrona, fragmento, chave, programa de sessão, painel de projeção, gaveta de bilheteria, módulo de manutenção e caixa de arquivo |
+| `Scenes` | Menu, Cabine, Bilheteria, Manutenção, Depósito e Corredor de Serviço editáveis |
+| `Prefabs` | Jogador, projetor, carrinho, poltrona, fragmento, chave, programa de sessão, painel de projeção, gaveta de bilheteria, módulo de manutenção, caixa de arquivo e lanterna |
 | `Materials` | Materiais URP de cores sólidas |
 | `Fonts` | Liberation Sans e licença SIL OFL 1.1 |
 | `Animations` | Controllers Grade, PortaTecnica, Compartimento, GavetaBilheteria e PainelManutencao, com os respectivos clips de abertura |
 | `Audio` | Trilha Sala Vazia e efeito Troca de Rolo em WAV |
-| `Content` | Assets MemoriaCabine, CasoBilheteria, CasoManutencao e CasoDeposito, com textos das pistas, recompensas e soluções |
+| `Content` | Assets MemoriaCabine, CasoBilheteria, CasoManutencao, CasoDeposito e CasoCorredor, com textos das pistas, recompensas e soluções |
 | `Scripts` | Componentes de jogador, cinema e UI |
 
 Na Hierarchy, **Cenário compartilhado** contém geometria e colisões fixas. **Versões do cinema → Passado** contém a chave, o primeiro fragmento e o programa de sessão. **Presente** contém a porta técnica, o carrinho, a placa, o painel, o compartimento com o segundo fragmento e a saída. **Objetos interativos** reúne projetor, grade e estado da partida.
@@ -97,6 +97,22 @@ A cena **Manutencao** usa o jogador e o projetor existentes. O prefab **Módulo 
 
 O prefab **Caixa de arquivo** contém o modelo low poly. As instâncias são filhas dos objetos com BoxCollider. No passado, esses objetos têm Rigidbody e respondem ao `PushRigidbody` do jogador. Para alterar uma vaga, selecione-a no passado e confira o BoxCollider, **Crate**, **Present Crate** e **Parked Indicator**. O comando de reposição restaura as posições iniciais das duas épocas. `SceneFlow` usa o registro salvo da Manutenção para habilitar o Depósito, e `MemoryArchive` apresenta a etiqueta quando salva.
 
+## Corredor de Serviço
+
+A cena **CorredorServico** tem um posto de vigia, um corredor principal e a saída lateral. **Versões do corredor → Passado** contém a lanterna da bancada e a porta fechada. **Presente** contém as três marcas, a luz de emergência e o registro. A grade integra a estrutura compartilhada.
+
+| Componente | Responsabilidade |
+|---|---|
+| `PlayerFlashlight` | Vincula o equipamento à câmera, ativa o modelo em mãos e controla o Spot Light. Verifica alcance, ângulo e o primeiro collider atingido pelo feixe. |
+| `CorridorMark` | Revela as faixas sob o feixe e troca para o indicador verde quando a marca é registrada. |
+| `CorridorRun` | Verifica a época, a coleta, a ordem das marcas e a conclusão. Aciona o Animator ao registrar a última marca. |
+| `CorridorStation` | Associa os colliders da bancada e do registro final às ações de interação. |
+| `CorridorCase`, `CorridorHud` e `CorridorProgress` | Fornecem os textos de CasoCorredor, mostram o objetivo e salvam o registro em `TheLastSection.Corredor.Record`. |
+
+O prefab **Lanterna** contém o modelo low poly usado na bancada e em mãos. Em **Equipamento da lanterna → Feixe da lanterna**, ajuste alcance, intensidade e abertura do componente **Light**. Em **Investigação do corredor**, ajuste a ordem na lista **Route**. Cada marca tem o próprio collider, a instrução **Search Hint** e dois grupos de faixas editáveis.
+
+A **Grade da saída lateral** reutiliza o Animator **Grade** e o clip **AbrirGrade**. O BoxCollider está na **Folha**, que se move entre os quadros 0, 15 e 51. O bloco acima da passagem esconde a folha aberta. A etiqueta do Depósito habilita a fase no menu, e o registro da saída é lido pelo arquivo **Memórias**.
+
 ## Edição e manutenção
 
 - Ajuste velocidades de caminhada, corrida e agachamento, altura do salto e sensibilidade no prefab **Jogador**. O agachamento mantém os pés na mesma altura e testa espaço acima da cápsula ao levantar.
@@ -137,6 +153,6 @@ O Animator aciona o estado **Abrir** após o evento de jogabilidade. A posição
 
 Abra `MenuPrincipal` e use **Play**. O [README](../README.md#instalação-e-execução) tem o percurso de teste.
 
-Para compilar, abra **File → Build Profiles**, selecione **Windows** e a arquitetura **Intel 64-bit**. Confira a ordem das cenas `MenuPrincipal`, `CinemaPrototipo`, `Bilheteria`, `Manutencao` e `Deposito`. Use **Build And Run** e salve em `Builds/Windows/TheLastSection.exe`. Mantenha a pasta de saída completa da Unity e confira o percurso, os áudios e os reinícios no executável.
+Para compilar, abra **File → Build Profiles**, selecione **Windows** e a arquitetura **Intel 64-bit**. Confira a ordem das cenas `MenuPrincipal`, `CinemaPrototipo`, `Bilheteria`, `Manutencao`, `Deposito` e `CorredorServico`. Use **Build And Run** e salve em `Builds/Windows/TheLastSection.exe`. Mantenha a pasta de saída completa da Unity e confira o percurso, os áudios e os reinícios no executável.
 
 O projeto-fonte da apresentação inclui `Assets`, `Packages`, `ProjectSettings`, os `.meta`, o README e os três documentos. A pasta de saída da build fica separada do código-fonte.
