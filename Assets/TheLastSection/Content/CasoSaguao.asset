@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1e3e9ba93a02c840c5df44e86e298353, type: 3}
+  m_Name: CasoSaguao
+  m_EditorClassIdentifier:
+  openingTitle: "Saguão · Duas versões"
+  openingBody: "No fotograma da Sala 2, uma mulher de casaco claro olha pela janela. Vou procurar o relatório exposto no saguão e conversar com ela para descobrir o que voltou à tela."
+  reportTitle: "Relatório ao público"
+  reportBody: "A sessão foi interrompida por falha elétrica. Depois do reparo, o mesmo filme voltou ao ponto em que havia parado."
+  witnessTitle: "Marta · Espectadora da Sala 2"
+  witnessBody: "Reconheci a música quando a luz voltou, mas o filme era outro. Antes do corte, funcionários e frequentadores falavam do Aurora e do fechamento do cinema. Depois, a tela mostrou um curta sem aquelas entrevistas."
+  photoTitle: "Fotograma da Sala 2"
+  photoCaption: "A testemunha de casaco claro aparece na janela à direita."
+  comparisonTitle: "O que voltou à tela?"
+  recordTitle: "Depoimento de Marta · A troca de filme"
+  recordBody: "O relatório afirma que o mesmo filme voltou. Marta viu as entrevistas sobre o fechamento sumirem da tela. O fotograma mostra a lata passando para Inês antes da interrupção. Na Administração, vou procurar a ordem de recolhimento."
+  screeningCase: {fileID: 11400000, guid: 4f2487e864d54b43d9046d3a7efa14fd, type: 2}

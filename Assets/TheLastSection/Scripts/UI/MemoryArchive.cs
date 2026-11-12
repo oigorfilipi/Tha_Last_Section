@@ -13,6 +13,7 @@ namespace TheLastSection
         [SerializeField] private DepotCase depotCase;
         [SerializeField] private CorridorCase corridorCase;
         [SerializeField] private ScreeningCase screeningCase;
+        [SerializeField] private LobbyCase lobbyCase;
         [SerializeField] private RawImage picture;
         [SerializeField] private Text pictureCaption;
         [SerializeField] private GameObject overlay;
@@ -92,6 +93,9 @@ namespace TheLastSection
 
             if (ScreeningProgress.HasRecord)
                 pages.Add((screeningCase.RecordTitle + "\n" + screeningCase.RecordBody, screeningCase.DeliveryImage));
+
+            if (LobbyProgress.HasRecord)
+                pages.Add((lobbyCase.RecordTitle + "\n\n" + lobbyCase.RecordBody, null));
         }
 
         private void ShowPage()

@@ -194,6 +194,22 @@ O registro da saída lateral libera a Sala 2. A etapa introduz um puzzle de proj
 
 O Saguão fica previsto para a próxima entrega, após a validação da Sala 2.
 
+## Expansão v1.9 · 12/11/2026
+
+O registro da Sala 2 libera o Saguão. Lia identifica Marta no passado com ajuda do fotograma, lê o relatório exposto no presente e compara as duas fontes. O depoimento acrescenta ao arquivo a versão de quem viu as entrevistas desaparecerem da tela.
+
+| Verificação do Saguão | Resultado esperado |
+|---|---|
+| Abrir o menu antes e depois de salvar a memória da Sala 2 | O Saguão fica disponível após o registro da Sala 2. |
+| Pressionar J em cada época | O fotograma da Sala 2 pode ser consultado. |
+| Examinar a mesa sem as duas fontes | A interação indica que ainda faltam o relatório ou o depoimento. |
+| Ler o relatório no presente e falar com Marta no passado | O HUD marca 2/2 fontes consultadas. |
+| Selecionar uma conclusão incorreta | A comparação permanece aberta e permite nova escolha. |
+| Concluir que outro filme entrou no lugar dos depoimentos | O registro final é salvo. A página aparece depois da memória ilustrada da Sala 2. |
+| Rejogar a fase | A leitura das fontes recomeça em 0/2 e o depoimento salvo permanece no arquivo. |
+
+A próxima etapa prevista é a Administração, após a validação do Saguão.
+
 ## Checklist da V2
 
 Cada item corresponde a uma verificação da rubrica. Marque após demonstrar o comportamento no jogo ou no Inspector.

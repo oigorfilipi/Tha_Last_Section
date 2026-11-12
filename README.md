@@ -4,16 +4,16 @@ The Last Section é um quebra-cabeça 3D em primeira pessoa. Num cinema abandona
 
 O projeto é desenvolvido para a V2 de Projeto de Jogos Digitais II da UNITRI. O alvo é Windows e a direção visual é low poly.
 
-## Versão 1.8
+## Versão 1.9
 
-- Menu principal com as fases **Cabine**, **Bilheteria**, **Manutenção**, **Depósito**, **Corredor de Serviço** e **Sala 2**. A abertura apresenta Lia, o ingresso de Helena e a missão de recuperar o trecho da última sessão.
+- Menu principal com as fases **Cabine**, **Bilheteria**, **Manutenção**, **Depósito**, **Corredor de Serviço**, **Sala 2** e **Saguão**. A abertura apresenta Lia, o ingresso de Helena e a missão de recuperar o trecho da última sessão.
 - Objetivo atual no HUD e programa investigável na cabine do passado. A pista permanece consultável com **J** durante a tentativa.
 - Dois fragmentos do mesmo prefab. Cada coleta soma um ponto. A chave da cabine atravessa a troca de época e libera a porta técnica no presente.
 - O carrinho aciona a placa de pressão, abre a grade e inicia o cronômetro. O painel do presente usa a sequência do programa para liberar o fragmento final.
 - Porta técnica, grade e compartimento com clips do Animator e três keyframes de posição em cada um.
 - Música em loop e efeito sonoro a cada troca de rolo.
 - HUD com pontuação e tempo. A saída exige os dois fragmentos e o ajuste do painel. O esgotamento do tempo causa derrota.
-- A vitória na cabine libera a **Bilheteria**. A leitura do registro da bilheteria libera a **Manutenção**. O registro da Manutenção libera o **Depósito**, onde caixas movidas no passado liberam a passagem no presente. A etiqueta do Depósito libera o **Corredor de Serviço**, onde Lia usa uma lanterna para seguir as marcas de Inês. O registro da saída lateral libera a **Sala 2**, com um puzzle de projeção que recupera o fotograma da entrega. O menu **Memórias** organiza as descobertas salvas em páginas. O resultado permite tentar novamente ou voltar ao menu.
+- A vitória na cabine libera a **Bilheteria**. A leitura do registro da bilheteria libera a **Manutenção**. O registro da Manutenção libera o **Depósito**, onde caixas movidas no passado liberam a passagem no presente. A etiqueta do Depósito libera o **Corredor de Serviço**, onde Lia usa uma lanterna para seguir as marcas de Inês. O registro da saída lateral libera a **Sala 2**, com um puzzle de projeção que recupera o fotograma da entrega. A memória da Sala 2 libera o **Saguão**, onde o jogador compara o depoimento de Marta com o relatório ao público. O menu **Memórias** organiza as descobertas salvas em páginas. O resultado permite tentar novamente ou voltar ao menu.
 
 ## Instalação e execução
 
@@ -35,7 +35,7 @@ O projeto é desenvolvido para a V2 de Projeto de Jogos Digitais II da UNITRI. O
 | Mouse | Olhar |
 | E | Interagir com o projetor, programa, porta ou botão na mira |
 | F | Ligar ou desligar a lanterna na Fase 5 |
-| J | Consultar o programa, as pistas, o mapa ou a ficha descoberta |
+| J | Consultar o programa, as pistas, o mapa, a ficha descoberta ou o fotograma |
 | Enter | Fechar a leitura e retomar a tentativa |
 | Esc | Liberar o cursor |
 | Clique na aba Game | Capturar o cursor durante a partida |
@@ -75,11 +75,18 @@ O projeto é desenvolvido para a V2 de Projeto de Jogos Digitais II da UNITRI. O
 3. No presente, use **E** nos seletores do console para ajustar a lente e o fotograma. O botão central projeta a combinação na tela e o HUD indica o que precisa ser ajustado.
 4. Ao recuperar a imagem da entrega, leia o registro à direita da tela. O fotograma e o registro ficam disponíveis em **Memórias**.
 
+## Fase 7 · Saguão
+
+1. Com a memória da Sala 2 salva, abra **Saguão** no menu. Use **J** para consultar o fotograma.
+2. No presente, use **E** no relatório exposto no mural à direita. Troque de época no projetor da entrada.
+3. No passado, encontre Marta, a espectadora de casaco claro, e use **E** para conversar.
+4. Volte ao presente e use **E** na mesa ao fundo. Compare o relatório com o depoimento e clique na conclusão que corresponde ao que Marta viu. A conclusão correta salva o depoimento em **Memórias**.
+
 ## Build para Windows
 
-Na Unity, abra **File → Build Profiles**, selecione **Windows** com arquitetura **Intel 64-bit** e confira a ordem `MenuPrincipal`, `CinemaPrototipo`, `Bilheteria`, `Manutencao`, `Deposito`, `CorredorServico` e `Sala2`. Use **Build And Run** e escolha `Builds/Windows/TheLastSection.exe` como destino. Ao mover o jogo, leve a pasta de saída inteira.
+Na Unity, abra **File → Build Profiles**, selecione **Windows** com arquitetura **Intel 64-bit** e confira a ordem `MenuPrincipal`, `CinemaPrototipo`, `Bilheteria`, `Manutencao`, `Deposito`, `CorredorServico`, `Sala2` e `Saguao`. Use **Build And Run** e escolha `Builds/Windows/TheLastSection.exe` como destino. Ao mover o jogo, leve a pasta de saída inteira.
 
-A configuração usa o nome **The Last Section**, versão `1.8.0` e janela inicial de **1280 × 720**. A demonstração também pode ser feita no Play Mode do Editor.
+A configuração usa o nome **The Last Section**, versão `1.9.0` e janela inicial de **1280 × 720**. A demonstração também pode ser feita no Play Mode do Editor.
 
 ## Tecnologias e documentos
 
@@ -93,6 +100,7 @@ Unity 6000.6.6f1, C#, URP 17.6.0, Input System 1.20.0 e Unity UI 2.6.0.
 
 | Versão | Entrega |
 |---|---|
+| `v1.9` | Saguão, testemunha animada, comparação de fontes e depoimento salvo. |
 | `v1.8` | Sala 2, puzzle de projeção, obturador animado e memória ilustrada. |
 | `v1.7` | Corredor de Serviço, lanterna, investigação por iluminação e grade animada. |
 | `v1.6` | Fase do depósito, caixas ligadas entre épocas e etiqueta de transferência. |

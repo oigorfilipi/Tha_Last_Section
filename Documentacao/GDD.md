@@ -22,7 +22,7 @@ O projetor permite que Lia percorra o cinema como era naquela noite e como está
 
 ### História de cada fase
 
-A tabela registra o arco planejado da campanha. A cabine está jogável desde a `v1.3`, a bilheteria desde a `v1.4`, a manutenção desde a `v1.5`, o depósito desde a `v1.6`, o corredor de serviço desde a `v1.7` e a Sala 2 desde a `v1.8`.
+A tabela registra o arco planejado da campanha. A cabine está jogável desde a `v1.3`, a bilheteria desde a `v1.4`, a manutenção desde a `v1.5`, o depósito desde a `v1.6`, o corredor de serviço desde a `v1.7`, a Sala 2 desde a `v1.8` e o saguão desde a `v1.9`.
 
 | Fase | O que acontece | O que Lia descobre |
 |---|---|---|
@@ -186,6 +186,40 @@ No presente, Lia usa o console para escolher a lente e o fotograma. Um fotograma
 
 A imagem e a leitura são guardadas juntas em **Memórias**. A espectadora vista no fotograma orienta a próxima busca de Lia, no saguão.
 
+### Fase 7 · Saguão e depoimento de Marta na v1.9
+
+Lia segue a pista da Sala 2 até o saguão. O relatório exposto no presente registra a versão comunicada ao público. No passado, Marta, a espectadora de casaco claro, está perto dos bancos. O fotograma pode ser consultado com **J**.
+
+**Saguão · Duas versões**
+
+> No fotograma da Sala 2, uma mulher de casaco claro olha pela janela. Vou procurar o relatório exposto no saguão e conversar com ela para descobrir o que voltou à tela.
+
+**Fotograma da Sala 2**
+
+> A testemunha de casaco claro aparece na janela à direita.
+
+**Relatório ao público**
+
+> A sessão foi interrompida por falha elétrica. Depois do reparo, o mesmo filme voltou ao ponto em que havia parado.
+
+**Marta · Espectadora da Sala 2**
+
+> Reconheci a música quando a luz voltou, mas o filme era outro. Antes do corte, funcionários e frequentadores falavam do Aurora e do fechamento do cinema. Depois, a tela mostrou um curta sem aquelas entrevistas.
+
+Na mesa do presente, Lia compara as duas fontes consultadas. O relatório diz que o mesmo filme voltou. A testemunha reconhece a música e lembra da troca das imagens. O quadro **O que voltou à tela?** apresenta três conclusões.
+
+- O mesmo filme continuou do ponto em que parou
+- A sessão terminou quando a projeção parou
+- Outro filme entrou no lugar dos depoimentos
+
+A terceira opção conclui a investigação. Uma escolha incorreta permite reler as fontes e tentar de novo.
+
+**Depoimento de Marta · A troca de filme**
+
+> O relatório afirma que o mesmo filme voltou. Marta viu as entrevistas sobre o fechamento sumirem da tela. O fotograma mostra a lata passando para Inês antes da interrupção. Na Administração, vou procurar a ordem de recolhimento.
+
+O depoimento é guardado em **Memórias**. O próximo destino é a Administração, onde Lia poderá procurar a instrução de recolhimento do rolo.
+
 ## Jogabilidade
 
 O jogador explora a sala, identifica um caminho bloqueado, volta ao projetor, muda de época e usa o caminho disponível. O projetor é compartilhado entre os cenários. Cada estado do cinema pode mudar o que o jogador vê e por onde passa.
@@ -236,5 +270,6 @@ A trilha Sala Vazia acompanha a fase em loop. A troca de rolo reproduz um efeito
 - 12/11/2026 · `v1.6`. O depósito mostra como deslocar objetos em uma época altera o percurso na outra. A etiqueta de Inês aponta para o corredor de serviço.
 - 12/11/2026 · `v1.7`. Lia segue as marcas de Inês com a lanterna e encontra o registro que aponta para a Sala 2.
 - 12/11/2026 · `v1.8`. A projeção da Sala 2 recupera a entrega às 22h17 e indica uma testemunha para a investigação no saguão.
+- 12/11/2026 · `v1.9`. O depoimento de Marta confirma a troca da projeção e indica a Administração como próxima etapa.
 - [Guia de Desenvolvimento 3D com Unity — UNITRI](https://ead.unitri.edu.br/pluginfile.php/308379/mod_assign/intro/guia_projeto_jogos_3d_unity_v2.html)
 - [Créditos e instruções de execução](../README.md)
