@@ -7,6 +7,7 @@ namespace TheLastSection
     public sealed class MemoryArchive : MonoBehaviour
     {
         [SerializeField] private CinemaMemory memory;
+        [SerializeField] private TicketOfficeCase ticketOfficeCase;
         [SerializeField] private GameObject overlay;
         [SerializeField] private Text content;
         [SerializeField] private GameObject closeButton;
@@ -41,6 +42,9 @@ namespace TheLastSection
             var entry = memory.Title + "\n\n" + memory.Body;
             if (PhaseOneProgress.HasIncident)
                 entry += "\n\n" + memory.IncidentTitle + "\n" + memory.IncidentBody;
+
+            if (TicketOfficeProgress.HasRecord)
+                entry += "\n\n" + ticketOfficeCase.RecordTitle + "\n" + ticketOfficeCase.RecordBody;
 
             return entry;
         }

@@ -22,7 +22,7 @@ O projetor permite que Lia percorra o cinema como era naquela noite e como está
 
 ### História de cada fase
 
-A tabela registra o arco planejado da campanha. A abertura, o programa, o painel e a recompensa da Fase 1 integram a versão `v1.3`.
+A tabela registra o arco planejado da campanha. A cabine está jogável desde a `v1.3`. A bilheteria está jogável na `v1.4`.
 
 | Fase | O que acontece | O que Lia descobre |
 |---|---|---|
@@ -67,6 +67,37 @@ A investigação começa no projetor. O programa fica em um suporte na cabine do
 > A imagem salta para outro filme. A voz de Helena confirma que a troca foi deliberada. Antes do corte, ela deixa uma indicação. «Procure o canhoto na bilheteria.»
 
 A memória revela o próximo passo da investigação e indica a bilheteria. A vitória repetida conserva a mesma entrada. Lia pode voltar à cabine e completar a ficha em outra tentativa.
+
+### Fase 2 · Bilheteria e registro de Inês na v1.4
+
+Lia leva a indicação de Helena à bilheteria. O canhoto ficou no balcão esquerdo do presente, enquanto o mapa estava exposto no guichê direito no passado. O canhoto localiza a sessão, a fila e o assento. O mapa mostra qual gaveta recebia os registros daquele trecho da fila B.
+
+**Bilheteria do Cine Aurora**
+
+> A memória de Helena aponta para um canhoto guardado na bilheteria. Preciso descobrir em qual gaveta Inês arquivou o registro daquela noite.
+
+**Canhoto da última sessão**
+
+> Cine Aurora · Sessão das 22h
+> Fila B · Assento 04
+>
+> No verso, Inês anotou «Arquivar no corredor correspondente à fila B.»
+
+**Mapa de assentos**
+
+> Arquivo da fila B · Sessão das 22h
+>
+> Assentos 01 e 02 · Gaveta esquerda
+> Assentos 03 e 04 · Gaveta central
+> Assentos 05 e 06 · Gaveta direita
+
+A solução é a **gaveta central**, correspondente ao assento 04. Depois de abri-la, Lia ainda precisa ler o registro. A leitura conclui a fase e libera a entrada no arquivo de memórias.
+
+**Registro de retirada**
+
+> Inês recebeu uma lata lacrada da cabine às 22h17, durante a projeção. Uma anotação de Helena pede que o quadro da manutenção seja conferido nesse mesmo horário.
+
+A descoberta direciona Lia para a manutenção. A investigação da bilheteria avança pela leitura das pistas e pela escolha da gaveta. O jogador pode consultar as duas pistas com **J** e tentar outra gaveta depois de um erro.
 
 ## Jogabilidade
 
@@ -113,5 +144,6 @@ A trilha Sala Vazia acompanha a fase em loop. A troca de rolo reproduz um efeito
 - 12/11/2026 · `v1.2`. A ordem do programa passa a abrir o compartimento de Helena no presente. A primeira exploração fica livre do cronômetro até a placa energizar o painel.
 - 12/11/2026 · `v1.2.1`. Corrida, salto e agachamento integrados. O fragmento de Helena pode ser alcançado pela frente da caixa após a abertura.
 - 12/11/2026 · `v1.3`. Vitória libera a memória da sessão e o menu permite consultar o arquivo. A ficha de ocorrência acrescenta o horário da troca e o relato oficial de falha elétrica.
+- 12/11/2026 · `v1.4`. A memória da cabine libera a bilheteria. O canhoto e o mapa levam à gaveta central e ao registro de Inês.
 - [Guia de Desenvolvimento 3D com Unity — UNITRI](https://ead.unitri.edu.br/pluginfile.php/308379/mod_assign/intro/guia_projeto_jogos_3d_unity_v2.html)
 - [Créditos e instruções de execução](../README.md)

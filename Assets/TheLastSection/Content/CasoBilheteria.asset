@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b62653c6753852a1597dc162c5df0305, type: 3}
+  m_Name: CasoBilheteria
+  m_EditorClassIdentifier:
+  openingTitle: "Bilheteria do Cine Aurora"
+  openingBody: "A memória de Helena aponta para um canhoto guardado na bilheteria. Preciso descobrir em qual gaveta Inês arquivou o registro daquela noite."
+  ticketTitle: "Canhoto da última sessão"
+  ticketBody: "Cine Aurora · Sessão das 22h\nFila B · Assento 04\n\nNo verso, Inês anotou «Arquivar no corredor correspondente à fila B.»"
+  mapTitle: "Mapa de assentos"
+  mapBody: "Arquivo da fila B · Sessão das 22h\n\nAssentos 01 e 02 · Gaveta esquerda\nAssentos 03 e 04 · Gaveta central\nAssentos 05 e 06 · Gaveta direita"
+  recordTitle: "Registro de retirada"
+  recordBody: "Inês recebeu uma lata lacrada da cabine às 22h17, durante a projeção. Uma anotação de Helena pede que o quadro da manutenção seja conferido nesse mesmo horário."
+  solution: 1

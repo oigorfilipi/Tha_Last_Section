@@ -4,21 +4,21 @@ The Last Section é um quebra-cabeça 3D em primeira pessoa. Num cinema abandona
 
 O projeto é desenvolvido para a V2 de Projeto de Jogos Digitais II da UNITRI. O alvo é Windows e a direção visual é low poly.
 
-## Versão 1.3
+## Versão 1.4
 
-- Menu principal e fase em duas cenas. A abertura apresenta Lia, o ingresso de Helena e a missão de recuperar o trecho da última sessão.
+- Menu principal com as fases **Cabine** e **Bilheteria**. A abertura apresenta Lia, o ingresso de Helena e a missão de recuperar o trecho da última sessão.
 - Objetivo atual no HUD e programa investigável na cabine do passado. A pista permanece consultável com **J** durante a tentativa.
 - Dois fragmentos do mesmo prefab. Cada coleta soma um ponto. A chave da cabine atravessa a troca de época e libera a porta técnica no presente.
 - O carrinho aciona a placa de pressão, abre a grade e inicia o cronômetro. O painel do presente usa a sequência do programa para liberar o fragmento final.
 - Porta técnica, grade e compartimento com clips do Animator e três keyframes de posição em cada um.
 - Música em loop e efeito sonoro a cada troca de rolo.
 - HUD com pontuação e tempo. A saída exige os dois fragmentos e o ajuste do painel. O esgotamento do tempo causa derrota.
-- A vitória revela a primeira memória. O menu **Memórias** guarda a recompensa e a ficha opcional entre sessões. O resultado permite tentar novamente ou voltar ao menu.
+- A vitória na cabine libera a **Bilheteria**. O menu **Memórias** guarda a memória, a ficha opcional e o registro de retirada entre sessões. O resultado permite tentar novamente ou voltar ao menu.
 
 ## Instalação e execução
 
 1. Abra a pasta raiz no Unity Hub com **6000.6.6f1**.
-2. Abra `Assets/TheLastSection/Scenes/MenuPrincipal.unity` e use **Play → Jogar**. Leia o ingresso e clique em **Continuar** ou pressione **Enter**.
+2. Abra `Assets/TheLastSection/Scenes/MenuPrincipal.unity` e use **Play → Cabine**. Leia o ingresso e clique em **Continuar** ou pressione **Enter**.
 3. Mire no projetor e pressione **E** para ir ao passado. Passe à direita da tela, examine o programa no suporte da cabine e recolha a chave e o primeiro fragmento. Pressione **J** no presente para conferir a pista.
 4. Volte ao projetor e pressione **E** para retornar ao presente. Se quiser o registro adicional, examine a ficha em um suporte à esquerda da tela. Use a chave na porta dourada à direita.
 5. Empurre o carrinho ciano até a placa dourada. O cronômetro inicia e a grade abre. Após a grade, aponte para os botões do painel e use **E**. Uma ordem errada zera a sequência.
@@ -39,11 +39,18 @@ O projeto é desenvolvido para a V2 de Projeto de Jogos Digitais II da UNITRI. O
 | Esc | Liberar o cursor |
 | Clique na aba Game | Capturar o cursor durante a partida |
 
+## Fase 2 · Bilheteria
+
+1. Conclua a cabine uma vez. Se a memória já estiver salva, abra **Bilheteria** diretamente no menu.
+2. No presente, use **E** no canhoto do balcão esquerdo. Troque para o passado e leia o mapa à direita. Consulte as pistas com **J**.
+3. Volte ao presente. Compare o assento do canhoto com as faixas do mapa e abra a gaveta correspondente com **E**. Uma gaveta errada indica que a pista deve ser conferida.
+4. Leia o registro revelado para concluir. Volte ao menu e confira a nova entrada em **Memórias**.
+
 ## Build para Windows
 
-Na Unity, abra **File → Build Profiles**, selecione **Windows** com arquitetura **Intel 64-bit** e confira se `MenuPrincipal` aparece antes de `CinemaPrototipo`. Use **Build And Run** e escolha `Builds/Windows/TheLastSection.exe` como destino. Ao mover o jogo, leve a pasta de saída inteira.
+Na Unity, abra **File → Build Profiles**, selecione **Windows** com arquitetura **Intel 64-bit** e confira a ordem `MenuPrincipal`, `CinemaPrototipo` e `Bilheteria`. Use **Build And Run** e escolha `Builds/Windows/TheLastSection.exe` como destino. Ao mover o jogo, leve a pasta de saída inteira.
 
-A configuração usa o nome **The Last Section**, versão `1.3.0` e janela inicial de **1280 × 720**. A demonstração também pode ser feita no Play Mode do Editor.
+A configuração usa o nome **The Last Section**, versão `1.4.0` e janela inicial de **1280 × 720**. A demonstração também pode ser feita no Play Mode do Editor.
 
 ## Tecnologias e documentos
 
@@ -57,6 +64,7 @@ Unity 6000.6.6f1, C#, URP 17.6.0, Input System 1.20.0 e Unity UI 2.6.0.
 
 | Versão | Entrega |
 |---|---|
+| `v1.4` | Bilheteria jogável, dedução por duas pistas, gaveta animada e registro salvo. |
 | `v1.3` | Memória da última sessão, ficha opcional e arquivo salvo no menu. |
 | `v1.2.1` | Corrida, salto, agachamento e coleta do fragmento final ao alcance da frente da caixa. |
 | `v1.2` | Painel de símbolos no presente, cronômetro após a placa e compartimento animado. |

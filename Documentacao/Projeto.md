@@ -118,6 +118,21 @@ A entrega 1C fecha o percurso da cabine com uma memória que revela a próxima p
 | Ler a ficha e vencer | A ficha aparece abaixo da memória. Uma derrota nessa tentativa preserva o arquivo anterior. |
 | Repetir uma vitória | A memória e a ficha aparecem uma vez, preservando o progresso anterior. |
 
+## Expansão v1.4 · 12/11/2026
+
+Após a validação da cabine, a Fase 2 entrou como cena própria. A memória salva da Fase 1 libera o botão **Bilheteria**. A nova investigação cruza o canhoto do presente com o mapa de assentos do passado. A gaveta correta abre com um Animation Clip de três keyframes. A leitura do registro fecha a fase e o disponibiliza no arquivo de memórias.
+
+| Verificação da Bilheteria | Resultado esperado |
+|---|---|
+| Abrir o menu em perfil sem memória da cabine | Bilheteria bloqueada e indicação de como liberá-la. |
+| Abrir com a memória da cabine já salva | Bilheteria habilitada, com abertura narrativa e objetivo inicial. |
+| Ler o canhoto e o mapa | O HUD chega a `2/2`. A tecla J permite consultar os dois documentos. |
+| Tentar uma gaveta lateral | O HUD orienta a comparar o assento com o mapa e a investigação continua. |
+| Abrir a gaveta central | A animação revela o registro de retirada. |
+| Ler o registro e voltar ao menu | A descoberta aparece em Memórias e permanece após reiniciar o jogo. |
+
+O GDD registra o texto integral da abertura, das pistas e do registro. O próximo ambiente é a manutenção.
+
 ## Checklist da V2
 
 Cada item corresponde a uma verificação da rubrica. Marque após demonstrar o comportamento no jogo ou no Inspector.

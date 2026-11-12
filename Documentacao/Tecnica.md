@@ -6,26 +6,26 @@
 |---|---|
 | Editor | Unity 6000.6.6f1 |
 | Plataforma-alvo | Windows x64 |
-| Configuração da versão | The Last Section 1.3.0, janela inicial 1280 × 720 |
+| Configuração da versão | The Last Section 1.4.0, janela inicial 1280 × 720 |
 | Renderização | URP 17.6.0 |
 | Entrada | Input System 1.20.0 |
 | Interface | Unity UI 2.6.0, Canvas, EventSystem e Input System UI Input Module |
 | Código | C# |
 | Física | CharacterController, BoxCollider e Rigidbody 3D |
 
-As dependências ficam em `Packages/manifest.json` e no arquivo de lock. O mapa `Player` do template fornece os controles. `ProjectSettings/EditorBuildSettings.asset` registra `MenuPrincipal` como cena inicial e `CinemaPrototipo` como fase.
+As dependências ficam em `Packages/manifest.json` e no arquivo de lock. O mapa `Player` do template fornece os controles. `ProjectSettings/EditorBuildSettings.asset` registra `MenuPrincipal` como cena inicial, seguida de `CinemaPrototipo` e `Bilheteria`.
 
 ## Organização
 
 | Local em `Assets/TheLastSection` | Uso |
 |---|---|
-| `Scenes` | Menu e fase editáveis |
-| `Prefabs` | Jogador, projetor, carrinho, poltrona, fragmento, chave, programa de sessão e painel de projeção |
+| `Scenes` | Menu, Cabine e Bilheteria editáveis |
+| `Prefabs` | Jogador, projetor, carrinho, poltrona, fragmento, chave, programa de sessão, painel de projeção e gaveta de bilheteria |
 | `Materials` | Materiais URP de cores sólidas |
 | `Fonts` | Liberation Sans e licença SIL OFL 1.1 |
-| `Animations` | Controllers Grade, PortaTecnica e Compartimento, com os respectivos clips de abertura |
+| `Animations` | Controllers Grade, PortaTecnica, Compartimento e GavetaBilheteria, com os respectivos clips de abertura |
 | `Audio` | Trilha Sala Vazia e efeito Troca de Rolo em WAV |
-| `Content` | Asset MemoriaCabine, com o texto da memória e da ficha opcional |
+| `Content` | Assets MemoriaCabine e CasoBilheteria, com os textos das pistas e recompensas e a solução da bilheteria |
 | `Scripts` | Componentes de jogador, cinema e UI |
 
 Na Hierarchy, **Cenário compartilhado** contém geometria e colisões fixas. **Versões do cinema → Passado** contém a chave, o primeiro fragmento e o programa de sessão. **Presente** contém a porta técnica, o carrinho, a placa, o painel, o compartimento com o segundo fragmento e a saída. **Objetos interativos** reúne projetor, grade e estado da partida.
@@ -50,8 +50,23 @@ Na Hierarchy, **Cenário compartilhado** contém geometria e colisões fixas. **
 | `CinemaRun` | Coleta, leitura, saída ou fim do cronômetro | Controla chave, pista descoberta, pontuação, suspensão durante a leitura e resultado |
 | `CinemaHud` | Estado da partida | Exibe época, objetivo, pontuação, tempo e resultado |
 | `PhaseOneProgress` | Vitória na cabine | Salva a memória e a ficha opcional de modo cumulativo com PlayerPrefs |
-| `MemoryArchive` | Botão Memórias no menu | Consulta os desbloqueios e exibe as entradas do asset MemoriaCabine |
+| `MemoryArchive` | Botão Memórias no menu | Exibe as entradas conquistadas da cabine e da bilheteria |
 | `SceneFlow` | Clique em Jogar, Tentar novamente ou Voltar ao menu | Carrega a cena correspondente e recria o estado ao reiniciar |
+
+## Bilheteria
+
+A cena **Bilheteria** usa os prefabs **Jogador**, **Projetor** e três instâncias de **Gaveta de bilheteria**. O projetor alterna os grupos **Presente** e **Passado**. O canhoto e as gavetas pertencem ao presente. O mapa pertence ao passado.
+
+| Componente | Responsabilidade |
+|---|---|
+| `TicketOfficeCase` | Define abertura, textos das pistas, registro e gaveta correta no asset CasoBilheteria. |
+| `TicketOfficeRun` | Controla a descoberta das duas pistas, a leitura, a tentativa nas gavetas e a conclusão. |
+| `TicketOfficeEvidence` | Abre a leitura do documento associado ao collider. |
+| `TicketOfficeDrawer` | Envia a posição da gaveta à investigação e aciona o Animator se a escolha for aceita. |
+| `TicketOfficeHud` | Apresenta objetivo atual, progresso, consulta das pistas e resultado. |
+| `TicketOfficeProgress` | Salva a descoberta uma vez em `TheLastSection.Bilheteria.Record`. |
+
+No menu, `SceneFlow` usa a memória já salva da cabine para habilitar a bilheteria. A leitura do registro salva a descoberta da Fase 2, e o menu **Memórias** passa a exibi-la. Para alterar a solução, edite **CasoBilheteria** e sincronize o texto do mapa com o GDD.
 
 ## Edição e manutenção
 
@@ -83,12 +98,14 @@ Selecione **Porta técnica**, **Grade do corredor técnico** ou **Compartimento 
 | `AbrirGrade` | 0, 15 e 51 | 1,24 → 1,57 → 3,82 |
 | `AbrirCompartimento` | 0, 9 e 36 | 0,67 → 0,88 → 1,83 |
 
+Na Bilheteria, selecione uma gaveta e abra o clip **AbrirGaveta** na janela Animation. A trilha **Folha → Position.z** tem os quadros 0, 12 e 33, com deslocamento de 0 até −0,46.
+
 O Animator aciona o estado **Abrir** após o evento de jogabilidade. A posição inicial do objeto **Folha** corresponde ao primeiro keyframe.
 
 ## Execução e build
 
 Abra `MenuPrincipal` e use **Play**. O [README](../README.md#instalação-e-execução) tem o percurso de teste.
 
-Para compilar, abra **File → Build Profiles**, selecione **Windows** e a arquitetura **Intel 64-bit**. Confira a ordem das cenas com `MenuPrincipal` em primeiro lugar e `CinemaPrototipo` em seguida. Use **Build And Run** e salve em `Builds/Windows/TheLastSection.exe`. Mantenha a pasta de saída completa da Unity e confira o percurso, os áudios e os reinícios no executável.
+Para compilar, abra **File → Build Profiles**, selecione **Windows** e a arquitetura **Intel 64-bit**. Confira a ordem das cenas `MenuPrincipal`, `CinemaPrototipo` e `Bilheteria`. Use **Build And Run** e salve em `Builds/Windows/TheLastSection.exe`. Mantenha a pasta de saída completa da Unity e confira o percurso, os áudios e os reinícios no executável.
 
 O projeto-fonte da apresentação inclui `Assets`, `Packages`, `ProjectSettings`, os `.meta`, o README e os três documentos. A pasta de saída da build fica separada do código-fonte.
