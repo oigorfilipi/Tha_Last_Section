@@ -18,6 +18,7 @@ namespace TheLastSection
 
         public int Fragments { get; private set; }
         public bool HasKey { get; private set; }
+        public bool HasReadIncident { get; private set; }
         public CinemaClue DiscoveredClue { get; private set; }
         public bool IsReading { get; private set; }
         public bool HasStartedCountdown { get; private set; }
@@ -67,7 +68,12 @@ namespace TheLastSection
                 return false;
 
             if (clue != null)
-                DiscoveredClue = clue;
+            {
+                if (clue.Kind == CinemaClueKind.Incident)
+                    HasReadIncident = true;
+                else
+                    DiscoveredClue = clue;
+            }
 
             IsReading = true;
             SetPlayerControl(false);
@@ -110,6 +116,8 @@ namespace TheLastSection
             Result = result;
             IsReading = false;
             SetPlayerControl(false);
+            if (result == RunResult.Won)
+                PhaseOneProgress.RecordVictory(HasReadIncident);
         }
 
         private void SetPlayerControl(bool enabled)

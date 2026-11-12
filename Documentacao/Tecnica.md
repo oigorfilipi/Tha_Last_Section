@@ -6,7 +6,7 @@
 |---|---|
 | Editor | Unity 6000.6.6f1 |
 | Plataforma-alvo | Windows x64 |
-| Configuração da versão | The Last Section 1.2.1, janela inicial 1280 × 720 |
+| Configuração da versão | The Last Section 1.3.0, janela inicial 1280 × 720 |
 | Renderização | URP 17.6.0 |
 | Entrada | Input System 1.20.0 |
 | Interface | Unity UI 2.6.0, Canvas, EventSystem e Input System UI Input Module |
@@ -25,6 +25,7 @@ As dependências ficam em `Packages/manifest.json` e no arquivo de lock. O mapa 
 | `Fonts` | Liberation Sans e licença SIL OFL 1.1 |
 | `Animations` | Controllers Grade, PortaTecnica e Compartimento, com os respectivos clips de abertura |
 | `Audio` | Trilha Sala Vazia e efeito Troca de Rolo em WAV |
+| `Content` | Asset MemoriaCabine, com o texto da memória e da ficha opcional |
 | `Scripts` | Componentes de jogador, cinema e UI |
 
 Na Hierarchy, **Cenário compartilhado** contém geometria e colisões fixas. **Versões do cinema → Passado** contém a chave, o primeiro fragmento e o programa de sessão. **Presente** contém a porta técnica, o carrinho, a placa, o painel, o compartimento com o segundo fragmento e a saída. **Objetos interativos** reúne projetor, grade e estado da partida.
@@ -44,10 +45,12 @@ Na Hierarchy, **Cenário compartilhado** contém geometria e colisões fixas. **
 | `ProjectionPanel` | Sequência fornecida pelos botões com energia e pista descoberta | Valida o símbolo, atualiza o progresso e revela o compartimento ao completar a sequência |
 | `FilmFragment` | Jogador toca o trigger durante a partida | Registra a coleta e desativa a instância |
 | `ExitZone` | Jogador entra no trigger | Solicita vitória ao estado da partida |
-| `CinemaClue` | Interação com o programa no passado | Entrega título e conteúdo ao painel de leitura |
+| `CinemaClue` | Interação com o programa no passado ou a ficha no presente | Entrega conteúdo ao painel de leitura e identifica o tipo da pista |
 | `CinemaReadingPanel` | Abertura da fase, interação com a pista ou tecla J | Exibe o ingresso ou o programa e coordena a leitura com o estado da tentativa |
 | `CinemaRun` | Coleta, leitura, saída ou fim do cronômetro | Controla chave, pista descoberta, pontuação, suspensão durante a leitura e resultado |
 | `CinemaHud` | Estado da partida | Exibe época, objetivo, pontuação, tempo e resultado |
+| `PhaseOneProgress` | Vitória na cabine | Salva a memória e a ficha opcional de modo cumulativo com PlayerPrefs |
+| `MemoryArchive` | Botão Memórias no menu | Consulta os desbloqueios e exibe as entradas do asset MemoriaCabine |
 | `SceneFlow` | Clique em Jogar, Tentar novamente ou Voltar ao menu | Carrega a cena correspondente e recria o estado ao reiniciar |
 
 ## Edição e manutenção
@@ -61,9 +64,14 @@ Na Hierarchy, **Cenário compartilhado** contém geometria e colisões fixas. **
 - Na instância **Chave da cabine**, vincule **Estado da partida**. Em **Porta técnica**, confira o Animator, o BoxCollider e o estado da partida.
 - Na instância **Painel de projeção**, configure **First**, **Second** e **Third**. Mantenha os símbolos em ordem correspondente ao programa e confira as referências do estado da partida, Animator, BoxCollider da tampa e grupo de conteúdo.
 - No prefab **Programa de sessão**, edite **Title** e **Content**. Na instância do passado, vincule **Reader** ao componente **CinemaReadingPanel** da interface.
+- Em **Content → MemoriaCabine**, edite o título e o texto da memória e da ficha. A vitória, a leitura da ficha e o arquivo do menu usam esse asset. O programa continua sendo a pista consultada com J.
 - Na **Interface da partida**, edite **Opening Title** e **Opening Text** para alterar a abertura. Mantenha os textos jogáveis sincronizados com o [GDD](GDD.md#história-do-jogo).
 - Atribua **LiberationSans** no campo **Font** ao criar um texto Unity UI nas cenas. A referência à fonte local é serializada no componente Text.
 - Mantenha os `.meta` junto dos assets.
+
+## Progresso da cabine
+
+A tentativa guarda em memória o programa descoberto, a ficha lida, o cronômetro e os demais estados da cena. `PhaseOneProgress` usa a chave `TheLastSection.Cabine.Progress` para salvar a memória e a ficha em um único valor. Cada vitória acumula os desbloqueios existentes. A derrota e o reinício preservam o arquivo já conquistado.
 
 ## Keyframes na Unity
 

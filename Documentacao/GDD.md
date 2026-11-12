@@ -22,7 +22,7 @@ O projetor permite que Lia percorra o cinema como era naquela noite e como está
 
 ### História de cada fase
 
-A tabela registra o arco planejado da campanha. A abertura, o programa e o painel da Fase 1 integram a versão `v1.2`.
+A tabela registra o arco planejado da campanha. A abertura, o programa, o painel e a recompensa da Fase 1 integram a versão `v1.3`.
 
 | Fase | O que acontece | O que Lia descobre |
 |---|---|---|
@@ -54,7 +54,19 @@ A tabela registra o arco planejado da campanha. A abertura, o programa e o paine
 > Há uma anotação de Helena no rodapé.
 > «O painel segue esta ordem.»
 
-A investigação começa no projetor. O programa fica em um suporte na cabine do passado e permanece consultável com **J** durante a tentativa. O programa registra a ordem que Helena usava no painel da cabine. No presente, Lia energiza esse painel com a placa e reproduz a ordem para abrir o compartimento onde foi deixado o segundo fragmento. O HUD mostra o avanço da sequência e confirma a abertura. A ficha de ocorrência e a memória que leva à bilheteria entram na entrega 1C.
+A investigação começa no projetor. O programa fica em um suporte na cabine do passado e permanece consultável com **J** durante a tentativa. O programa registra a ordem que Helena usava no painel da cabine. No presente, Lia energiza esse painel com a placa e reproduz a ordem para abrir o compartimento onde foi deixado o segundo fragmento. O HUD mostra o avanço da sequência e confirma a abertura. No presente, uma ficha opcional fica no suporte à esquerda da tela. A vitória arquiva a ficha se Lia a leu durante a tentativa. A primeira memória fica disponível no resultado e no menu **Memórias**.
+
+### Fase 1 · Ficha e memória recuperadas na v1.3
+
+**Ficha de ocorrência**
+
+> Às 22h17, a cabine informou a troca de rolo. A bilheteria separou um canhoto dos demais ingressos. O relatório entregue à administração registrou falha elétrica.
+
+**Memória 01 · A sessão interrompida**
+
+> A imagem salta para outro filme. A voz de Helena confirma que a troca foi deliberada. Antes do corte, ela deixa uma indicação. «Procure o canhoto na bilheteria.»
+
+A memória revela o próximo passo da investigação e indica a bilheteria. A vitória repetida conserva a mesma entrada. Lia pode voltar à cabine e completar a ficha em outra tentativa.
 
 ## Jogabilidade
 
@@ -100,5 +112,6 @@ A trilha Sala Vazia acompanha a fase em loop. A troca de rolo reproduz um efeito
 - 12/11/2026 · `v1.1`. Introdução de Lia e Helena, arco narrativo das dez fases e primeira pista consultável no protótipo.
 - 12/11/2026 · `v1.2`. A ordem do programa passa a abrir o compartimento de Helena no presente. A primeira exploração fica livre do cronômetro até a placa energizar o painel.
 - 12/11/2026 · `v1.2.1`. Corrida, salto e agachamento integrados. O fragmento de Helena pode ser alcançado pela frente da caixa após a abertura.
+- 12/11/2026 · `v1.3`. Vitória libera a memória da sessão e o menu permite consultar o arquivo. A ficha de ocorrência acrescenta o horário da troca e o relato oficial de falha elétrica.
 - [Guia de Desenvolvimento 3D com Unity — UNITRI](https://ead.unitri.edu.br/pluginfile.php/308379/mod_assign/intro/guia_projeto_jogos_3d_unity_v2.html)
 - [Créditos e instruções de execução](../README.md)

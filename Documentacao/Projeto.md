@@ -106,7 +106,17 @@ O teste da v1.2 apontou dificuldade para alcançar o fragmento final. A instânc
 
 Após resolver o painel, caminhe até a frente da caixa e confirme que o HUD chega a `2/2`. Confira corrida, salto e agachamento na sala. O fragmento deve permanecer protegido enquanto o compartimento estiver fechado.
 
-A entrega **1C** integra a memória, a ficha opcional e o progresso salvo. A produção das outras fases começa depois da validação do Core Loop.
+## Expansão v1.3 · 12/11/2026
+
+A entrega 1C fecha o percurso da cabine com uma memória que revela a próxima pista da investigação. A ficha à esquerda da tela é opcional e entra no arquivo se for lida em uma tentativa concluída. O GDD registra os dois textos. A produção das outras fases começa depois da validação do Core Loop.
+
+| Verificação da entrega 1C | Resultado esperado |
+|---|---|
+| Abrir Memórias em um perfil sem progresso | O menu informa como recuperar a primeira memória. |
+| Vencer após recolher o fragmento da caixa | O resultado mostra a memória e indica a bilheteria. |
+| Voltar ao menu e fechar e reabrir o jogo | A memória permanece disponível no arquivo. |
+| Ler a ficha e vencer | A ficha aparece abaixo da memória. Uma derrota nessa tentativa preserva o arquivo anterior. |
+| Repetir uma vitória | A memória e a ficha aparecem uma vez, preservando o progresso anterior. |
 
 ## Checklist da V2
 

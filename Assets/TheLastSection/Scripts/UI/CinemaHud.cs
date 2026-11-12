@@ -22,6 +22,8 @@ namespace TheLastSection
         [SerializeField] private Text keyLabel;
         [SerializeField] private GameObject resultPanel;
         [SerializeField] private Text resultLabel;
+        [SerializeField] private Text resultDetails;
+        [SerializeField] private CinemaMemory memory;
 
         private void LateUpdate()
         {
@@ -31,7 +33,8 @@ namespace TheLastSection
 
             eraLabel.text = inPast ? "PASSADO" : "PRESENTE";
             objectiveLabel.text = Objective(inPast);
-            clueLabel.text = run.DiscoveredClue != null ? "[J] Consultar programa" : "Pista pendente";
+            var clueStatus = run.DiscoveredClue != null ? "[J] Consultar programa" : "Pista pendente";
+            clueLabel.text = run.HasReadIncident ? clueStatus + " · Ficha lida" : clueStatus;
             projectionLabel.text = ProjectionStatus();
             scoreLabel.text = $"Filme  {run.Fragments}/{run.RequiredFragments}";
             timerLabel.text = $"{seconds / 60:00}:{seconds % 60:00}";
@@ -41,7 +44,12 @@ namespace TheLastSection
 
             if (!playing && !resultPanel.activeSelf)
             {
-                resultLabel.text = run.Result == RunResult.Won ? "Trecho recuperado" : "O tempo acabou";
+                var won = run.Result == RunResult.Won;
+                resultLabel.text = won ? "Trecho recuperado" : "O tempo acabou";
+                resultDetails.text = won
+                    ? memory.Title + "\n\n" + memory.Body +
+                        (PhaseOneProgress.HasIncident ? "\n\nFicha de ocorrência arquivada." : "")
+                    : $"Fragmentos recuperados  {run.Fragments}/{run.RequiredFragments}";
                 resultPanel.SetActive(true);
             }
         }

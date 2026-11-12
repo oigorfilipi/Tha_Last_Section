@@ -4,7 +4,7 @@ The Last Section é um quebra-cabeça 3D em primeira pessoa. Num cinema abandona
 
 O projeto é desenvolvido para a V2 de Projeto de Jogos Digitais II da UNITRI. O alvo é Windows e a direção visual é low poly.
 
-## Versão 1.2.1
+## Versão 1.3
 
 - Menu principal e fase em duas cenas. A abertura apresenta Lia, o ingresso de Helena e a missão de recuperar o trecho da última sessão.
 - Objetivo atual no HUD e programa investigável na cabine do passado. A pista permanece consultável com **J** durante a tentativa.
@@ -13,17 +13,18 @@ O projeto é desenvolvido para a V2 de Projeto de Jogos Digitais II da UNITRI. O
 - Porta técnica, grade e compartimento com clips do Animator e três keyframes de posição em cada um.
 - Música em loop e efeito sonoro a cada troca de rolo.
 - HUD com pontuação e tempo. A saída exige os dois fragmentos e o ajuste do painel. O esgotamento do tempo causa derrota.
-- Resultado com opção de tentar novamente ou voltar ao menu.
+- A vitória revela a primeira memória. O menu **Memórias** guarda a recompensa e a ficha opcional entre sessões. O resultado permite tentar novamente ou voltar ao menu.
 
 ## Instalação e execução
 
 1. Abra a pasta raiz no Unity Hub com **6000.6.6f1**.
 2. Abra `Assets/TheLastSection/Scenes/MenuPrincipal.unity` e use **Play → Jogar**. Leia o ingresso e clique em **Continuar** ou pressione **Enter**.
 3. Mire no projetor e pressione **E** para ir ao passado. Passe à direita da tela, examine o programa no suporte da cabine e recolha a chave e o primeiro fragmento. Pressione **J** no presente para conferir a pista.
-4. Volte ao projetor e pressione **E** para retornar ao presente. Mire na porta dourada à direita da tela e use a chave com **E**.
+4. Volte ao projetor e pressione **E** para retornar ao presente. Se quiser o registro adicional, examine a ficha em um suporte à esquerda da tela. Use a chave na porta dourada à direita.
 5. Empurre o carrinho ciano até a placa dourada. O cronômetro inicia e a grade abre. Após a grade, aponte para os botões do painel e use **E**. Uma ordem errada zera a sequência.
 6. Consulte o programa com **J** e acione **Estrela → Círculo → Lua**. Aproxime-se da frente do compartimento aberto para recolher o fragmento por contato. Depois pise na saída verde.
-7. Para testar a derrota, energize o painel e espere o tempo chegar a zero. Após cada resultado, **Tentar novamente** restaura a pista pendente, `0/2`, o painel desligado e `03:00`.
+7. Na vitória, leia a memória e abra **Memórias** no menu. Feche e reabra o jogo para conferir o progresso salvo.
+8. Para testar a derrota, energize o painel e espere o tempo chegar a zero. Após cada resultado, **Tentar novamente** restaura a pista pendente, `0/2`, o painel desligado e `03:00`.
 
 | Controle | Ação |
 |---|---|
@@ -42,7 +43,7 @@ O projeto é desenvolvido para a V2 de Projeto de Jogos Digitais II da UNITRI. O
 
 Na Unity, abra **File → Build Profiles**, selecione **Windows** com arquitetura **Intel 64-bit** e confira se `MenuPrincipal` aparece antes de `CinemaPrototipo`. Use **Build And Run** e escolha `Builds/Windows/TheLastSection.exe` como destino. Ao mover o jogo, leve a pasta de saída inteira.
 
-A configuração usa o nome **The Last Section**, versão `1.2.1` e janela inicial de **1280 × 720**. A demonstração também pode ser feita no Play Mode do Editor.
+A configuração usa o nome **The Last Section**, versão `1.3.0` e janela inicial de **1280 × 720**. A demonstração também pode ser feita no Play Mode do Editor.
 
 ## Tecnologias e documentos
 
@@ -56,6 +57,7 @@ Unity 6000.6.6f1, C#, URP 17.6.0, Input System 1.20.0 e Unity UI 2.6.0.
 
 | Versão | Entrega |
 |---|---|
+| `v1.3` | Memória da última sessão, ficha opcional e arquivo salvo no menu. |
 | `v1.2.1` | Corrida, salto, agachamento e coleta do fragmento final ao alcance da frente da caixa. |
 | `v1.2` | Painel de símbolos no presente, cronômetro após a placa e compartimento animado. |
 | `v1.1` | Abertura narrativa, objetivo atual e primeira pista consultável na fase de teste. |

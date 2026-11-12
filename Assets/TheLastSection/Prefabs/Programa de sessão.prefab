@@ -496,3 +496,6 @@ MonoBehaviour:
   title: "Programa da última sessão"
   content: "1. Abertura · Estrela\n2. Filme principal · Círculo\n3. Encerramento · Lua\n\nHá uma anotação de Helena no rodapé.\n«O painel segue esta ordem.»"
   reader: {fileID: 0}
+  kind: 0
+  interactionPrompt: "[E] Examinar programa"
+  incidentSource: {fileID: 0}
