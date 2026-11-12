@@ -10,6 +10,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1002}
   - component: {fileID: 1037}
+  - component: {fileID: 1038}
   m_Layer: 0
   m_Name: "Projetor"
   m_TagString: Untagged
@@ -591,7 +592,35 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 1, y: 1, z: 1}
   m_Center: {x: 0, y: 0, z: 0}
---- !u!114 &1037
+--- !u!82 &1037
+AudioSource:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1001}
+  m_Enabled: 1
+  serializedVersion: 4
+  OutputAudioMixerGroup: {fileID: 0}
+  m_Resource: {fileID: 8300000, guid: 5a15d15b452f651be48364b8981b57b9, type: 3}
+  m_audioClip: {fileID: 8300000, guid: 5a15d15b452f651be48364b8981b57b9, type: 3}
+  m_PlayOnAwake: 0
+  m_Volume: 0.9
+  m_Pitch: 1
+  Loop: 0
+  Mute: 0
+  Spatialize: 0
+  SpatializePostEffects: 0
+  Priority: 128
+  DopplerLevel: 0
+  MinDistance: 1
+  MaxDistance: 500
+  Pan2D: 0
+  rolloffMode: 0
+  BypassEffects: 0
+  BypassListenerEffects: 0
+  BypassReverbZones: 0
+--- !u!114 &1038
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -606,3 +635,4 @@ MonoBehaviour:
   presentSet: {fileID: 0}
   pastSet: {fileID: 0}
   initialEra: 0
+  switchSound: {fileID: 1037}

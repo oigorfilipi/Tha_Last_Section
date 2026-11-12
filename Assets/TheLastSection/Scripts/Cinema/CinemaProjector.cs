@@ -13,6 +13,7 @@ namespace TheLastSection
         [SerializeField] private GameObject presentSet;
         [SerializeField] private GameObject pastSet;
         [SerializeField] private CinemaEra initialEra = CinemaEra.Present;
+        [SerializeField] private AudioSource switchSound;
 
         public CinemaEra CurrentEra { get; private set; }
 
@@ -24,6 +25,7 @@ namespace TheLastSection
         public void SwitchEra()
         {
             SetEra(CurrentEra == CinemaEra.Present ? CinemaEra.Past : CinemaEra.Present);
+            switchSound.Play();
         }
 
         private void SetEra(CinemaEra era)

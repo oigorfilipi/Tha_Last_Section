@@ -8,43 +8,50 @@
 | Plataforma-alvo | Windows |
 | Renderização | URP 17.6.0 |
 | Entrada | Input System 1.20.0 |
-| Interface | Unity UI 2.6.0, Canvas e Text |
+| Interface | Unity UI 2.6.0, Canvas, EventSystem e Input System UI Input Module |
 | Código | C# |
 | Física | CharacterController, BoxCollider e Rigidbody 3D |
 
-As dependências ficam em `Packages/manifest.json` e no arquivo de lock. O mapa `Player` do asset de Input System que já vinha no template fornece os comandos do protótipo. A cena do cinema está selecionada em `ProjectSettings/EditorBuildSettings.asset`.
+As dependências ficam em `Packages/manifest.json` e no arquivo de lock. O mapa `Player` do template fornece os controles. `ProjectSettings/EditorBuildSettings.asset` registra `MenuPrincipal` como cena inicial e `CinemaPrototipo` como fase.
 
 ## Organização
 
-| Local | Uso |
+| Local em `Assets/TheLastSection` | Uso |
 |---|---|
-| `Assets/TheLastSection/Scenes` | Cena editável `CinemaPrototipo` |
-| `Assets/TheLastSection/Prefabs` | Jogador, projetor, carrinho de rolos e poltrona |
-| `Assets/TheLastSection/Materials` | Materiais low poly URP para cenário, iluminação visual e pontos de interesse |
-| `Assets/TheLastSection/Scripts` | Componentes de jogador, cinema e UI separados em pastas |
-| `Assets/Settings` | Assets de renderização do projeto existente |
+| `Scenes` | Menu e fase editáveis |
+| `Prefabs` | Jogador, projetor, carrinho, poltrona e fragmento |
+| `Materials` | Materiais URP de cores sólidas |
+| `Animations` | Controller Grade e clip Abrir Grade |
+| `Audio` | Trilha Sala Vazia e efeito Troca de Rolo em WAV |
+| `Scripts` | Componentes de jogador, cinema e UI |
 
-Na Hierarchy, o **Cenário compartilhado** contém geometria e colisões fixas. **Versões do cinema** contém os objetos exclusivos de **Presente** e **Passado**. O projetor fica em **Objetos interativos**, junto do carrinho e do marcador da cabine. A UI e a iluminação compartilhada têm grupos próprios.
+Na Hierarchy, **Cenário compartilhado** contém geometria e colisões fixas. **Versões do cinema** contém os grupos **Presente** e **Passado**. **Objetos interativos** reúne projetor, carrinho, fragmentos, grade, placa, saída e estado da partida. A interface e a trilha têm grupos próprios.
 
 ## Componentes e fluxo
 
 | Componente | Entrada ou condição | Efeito |
 |---|---|---|
-| `FirstPersonController` | Ações Move e Look do mapa Player | Aplica movimento, gravidade e rotação da câmera do prefab |
-| `PlayerInteraction` | Projetor dentro do alcance do raycast e tecla E pressionada | Chama `CinemaProjector.SwitchEra()` |
-| `CinemaProjector` | Interação válida | Alterna os dois GameObjects de época e informa a época atual ao HUD |
-| `PushRigidbody` | Jogador anda em direção a um Rigidbody dinâmico | Aplica força horizontal, com limite de velocidade na direção do empurrão |
-| `BoothCheckpoint` | Collider do jogador entra na área de chegada | Marca a chegada e mostra o indicador visual |
-| `PrototypeHud` | Época, estado da chegada e alcance do projetor | Atualiza os textos no Canvas |
+| `FirstPersonController` | Move e Look do mapa Player | Aplica movimento, gravidade e rotação da câmera |
+| `PlayerInteraction` | Projetor no alcance da mira e E pressionado | Solicita troca de época |
+| `CinemaProjector` | Interação válida | Alterna os grupos de época e reproduz o efeito sonoro |
+| `PushRigidbody` | Contato do jogador contra um Rigidbody dinâmico | Aplica força horizontal |
+| `CartPressurePlate` | Collider do carrinho configurado entra no trigger | Muda a cor da placa, libera a colisão e aciona o Animator da grade |
+| `FilmFragment` | Jogador toca o trigger durante a partida | Registra a coleta e desativa a instância |
+| `ExitZone` | Jogador entra no trigger | Solicita vitória ao estado da partida |
+| `CinemaRun` | Coleta, saída ou fim do cronômetro | Controla pontuação, tempo e resultado |
+| `CinemaHud` | Estado da partida | Exibe época, objetivo, pontuação, tempo e resultado |
+| `SceneFlow` | Clique em Jogar, Tentar novamente ou Voltar ao menu | Carrega a cena correspondente e recria o estado ao reiniciar |
 
 ## Edição e manutenção
 
-- Abra o prefab **Jogador** para ajustar velocidade, sensibilidade, pivô da câmera e distância de interação.
-- Selecione o **Projetor** na cena para editar a época inicial e conferir as referências de Presente e Passado. Essas referências pertencem à instância porque apontam para grupos da cena.
-- Edite os obstáculos específicos em **Versões do cinema**. Mantenha o projetor e o espaço onde o jogador interage disponíveis nas duas épocas para evitar sobreposição de colisores na troca.
-- Abra o prefab **Carrinho de rolos** para ajustar massa e amortecimento. A força de empurrão fica no prefab **Jogador**.
-- Mantenha os arquivos `.meta` junto dos assets ao mover ou versionar o projeto.
+- Ajuste velocidade, sensibilidade e alcance de interação no prefab **Jogador**.
+- Na instância **Projetor**, confira **Present Set**, **Past Set** e **Initial Era**. O AudioSource da troca pertence ao prefab.
+- Em **Estado da partida**, edite **Duration Seconds** e use **Required Fragments** de acordo com o número de fragmentos na fase.
+- Nas instâncias de **Fragmento de filme**, vincule **Estado da partida**. O trigger usa Rigidbody cinemático para detectar o personagem.
+- No prefab **Carrinho de rolos**, ajuste massa e amortecimento. A força por contato fica no prefab **Jogador**.
+- Em **Placa de pressão**, confira o carrinho aceito, o Animator, o BoxCollider da grade e a superfície da placa. O clip **Abrir Grade** move o filho **Folha**.
+- Mantenha os `.meta` junto dos assets.
 
 ## Execução e build
 
-Para executar no Editor, abra `CinemaPrototipo` e clique em **Play**. O [README](../README.md#instalação-e-execução) contém o roteiro de teste. Para gerar uma build, abra **File → Build Profiles**, selecione Windows, confira a cena incluída e use **Build and Run**. Mantenha a pasta completa gerada pela Unity.
+Abra `MenuPrincipal` e use **Play**. O [README](../README.md#instalação-e-execução) tem o percurso de teste. Para gerar uma build, abra **File → Build Profiles**, selecione Windows, confira as duas cenas e use **Build and Run**. Preserve a pasta de saída completa da Unity.

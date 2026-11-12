@@ -6,6 +6,9 @@ EditorBuildSettings:
   serializedVersion: 2
   m_Scenes:
   - enabled: 1
+    path: Assets/TheLastSection/Scenes/MenuPrincipal.unity
+    guid: 395342d1771671b551a3a5cc80cd451a
+  - enabled: 1
     path: Assets/TheLastSection/Scenes/CinemaPrototipo.unity
     guid: ed9b7f5260db358d8c182a1f65707de6
   m_configObjects:

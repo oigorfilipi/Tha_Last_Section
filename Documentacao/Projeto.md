@@ -22,7 +22,13 @@ The Last Section é o jogo 3D da equipe para a V2 de Projeto de Jogos Digitais I
 - Criados README, GDD, documentação técnica e checklist.
 - A verificação de execução depende do Play Mode no Editor com a licença disponível. O ambiente isolado de validação não se conectou ao cliente de licenciamento da Unity.
 
-A próxima etapa integra o menu, a pontuação, o tempo, a animação, o áudio e os resultados. Os controles, a estrutura e a troca de épocas do protótipo são a base dessa integração.
+### 12/11/2026 · v0.2
+
+- Integradas as cenas de menu e fase, as duas instâncias do fragmento e o fluxo de coleta, vitória, derrota e reinício.
+- O Rigidbody do carrinho passou a participar da progressão, acionando a grade animada. Foram incluídos trilha e efeito sonoro do projetor.
+- O ciclo completo de Play Mode deve ser conferido pelo roteiro do README no Editor com a licença disponível.
+
+A próxima etapa inclui o desafio da chave com retorno ao presente, o fechamento do corredor técnico, o playtest com outra pessoa e o registro de correções prioritárias.
 
 ## Checklist da V2
 
