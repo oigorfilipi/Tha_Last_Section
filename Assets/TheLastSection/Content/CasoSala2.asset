@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2c439029b4330d0b85769f621a94b347, type: 3}
+  m_Name: CasoSala2
+  m_EditorClassIdentifier:
+  openingTitle: "Sala 2 · O último rolo"
+  openingBody: "Inês entrou aqui com a lata lacrada. O último rolo ainda está no projetor, mas a lente e o fotograma foram trocados. Vou procurar no passado a ficha de ajuste que Helena usava."
+  cueTitle: "Ficha de projeção de Helena"
+  cueBody: "Cine Aurora · Sala 2\n\nLente: 50 mm\nFotograma de conferência: 17\n\nConfira o quadro antes de recolher a lata."
+  recordTitle: "Fotograma 17 · 22h17"
+  recordBody: "Helena entrega a lata lacrada a Inês antes da interrupção registrada. Ao fundo, uma espectadora de casaco claro olha para a cabine. Talvez alguém no saguão se lembre do que passou na tela depois da troca."
+  requiredLens: 50
+  requiredFrame: 17
+  alternateImage: {fileID: 2800000, guid: cfeb1cba3b45918d666b75f30669863a, type: 3}
+  blurredImage: {fileID: 2800000, guid: 616e6202857069877ba55f77351ade7d, type: 3}
+  deliveryImage: {fileID: 2800000, guid: a32297d62b0f55d11e698f15646850af, type: 3}

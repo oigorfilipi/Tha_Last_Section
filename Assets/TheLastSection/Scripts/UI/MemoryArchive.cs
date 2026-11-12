@@ -12,6 +12,9 @@ namespace TheLastSection
         [SerializeField] private MaintenanceCase maintenanceCase;
         [SerializeField] private DepotCase depotCase;
         [SerializeField] private CorridorCase corridorCase;
+        [SerializeField] private ScreeningCase screeningCase;
+        [SerializeField] private RawImage picture;
+        [SerializeField] private Text pictureCaption;
         [SerializeField] private GameObject overlay;
         [SerializeField] private Text content;
         [SerializeField] private Text pageLabel;
@@ -19,7 +22,7 @@ namespace TheLastSection
         [SerializeField] private Button nextButton;
         [SerializeField] private GameObject closeButton;
 
-        private readonly List<string> pages = new List<string>();
+        private readonly List<(string Text, Texture Picture)> pages = new List<(string Text, Texture Picture)>();
         private GameObject previousSelection;
         private int page;
 
@@ -72,27 +75,36 @@ namespace TheLastSection
                 if (PhaseOneProgress.HasIncident)
                     cabin += "\n\n" + memory.IncidentTitle + "\n" + memory.IncidentBody;
 
-                pages.Add(cabin);
+                pages.Add((cabin, null));
             }
 
             if (TicketOfficeProgress.HasRecord)
-                pages.Add(ticketOfficeCase.RecordTitle + "\n\n" + ticketOfficeCase.RecordBody);
+                pages.Add((ticketOfficeCase.RecordTitle + "\n\n" + ticketOfficeCase.RecordBody, null));
 
             if (MaintenanceProgress.HasRecord)
-                pages.Add(maintenanceCase.RecordTitle + "\n\n" + maintenanceCase.RecordBody);
+                pages.Add((maintenanceCase.RecordTitle + "\n\n" + maintenanceCase.RecordBody, null));
 
             if (DepotProgress.HasRecord)
-                pages.Add(depotCase.RecordTitle + "\n\n" + depotCase.RecordBody);
+                pages.Add((depotCase.RecordTitle + "\n\n" + depotCase.RecordBody, null));
 
             if (CorridorProgress.HasRecord)
-                pages.Add(corridorCase.RecordTitle + "\n\n" + corridorCase.RecordBody);
+                pages.Add((corridorCase.RecordTitle + "\n\n" + corridorCase.RecordBody, null));
+
+            if (ScreeningProgress.HasRecord)
+                pages.Add((screeningCase.RecordTitle + "\n" + screeningCase.RecordBody, screeningCase.DeliveryImage));
         }
 
         private void ShowPage()
         {
             content.text = pages.Count == 0
                 ? "Conclua a investigação da cabine para recuperar a primeira memória."
-                : pages[page];
+                : pages[page].Text;
+            var illustration = pages.Count == 0 ? null : pages[page].Picture;
+            content.enabled = illustration == null;
+            picture.enabled = illustration != null;
+            picture.texture = illustration;
+            pictureCaption.enabled = illustration != null;
+            pictureCaption.text = illustration != null ? pages[page].Text : string.Empty;
             pageLabel.text = pages.Count == 0 ? "0/0" : $"{page + 1}/{pages.Count}";
             previousButton.interactable = page > 0;
             nextButton.interactable = page + 1 < pages.Count;

@@ -178,6 +178,22 @@ A aprovação do Depósito permitiu avançar para o Corredor de Serviço. A fase
 
 A segunda sala de exibição fica prevista para a próxima entrega, após a validação do Corredor de Serviço.
 
+## Expansão v1.8 · 12/11/2026
+
+O registro da saída lateral libera a Sala 2. A etapa introduz um puzzle de projeção com duas regulagens. Lia consulta a ficha no passado, testa a combinação no presente e recupera a imagem de Helena entregando a lata a Inês. O obturador usa um clip de keyframes e a imagem final acompanha o registro no arquivo de memórias.
+
+| Verificação da Sala 2 | Resultado esperado |
+|---|---|
+| Abrir o menu antes e depois de salvar o registro da saída lateral | A Sala 2 fica disponível após salvar o registro do corredor. |
+| Tentar projetar antes de ler a ficha e depois consultá-la no passado | O console pede a ficha. Depois da leitura, a pista fica disponível com J. |
+| Projetar um fotograma incorreto | A tela mostra o corredor vazio. |
+| Projetar o fotograma 17 com a lente incorreta | A imagem aparece desfocada. |
+| Projetar o fotograma 17 com a lente de 50 mm | O obturador abre, a imagem fica nítida e o registro aparece à direita da tela. |
+| Ler o registro, voltar ao menu e abrir Memórias | Uma nova página mostra o fotograma e o texto. As páginas anteriores continuam disponíveis. |
+| Rejogar a fase | Os seletores voltam aos valores iniciais e a página já salva permanece no arquivo. |
+
+O Saguão fica previsto para a próxima entrega, após a validação da Sala 2.
+
 ## Checklist da V2
 
 Cada item corresponde a uma verificação da rubrica. Marque após demonstrar o comportamento no jogo ou no Inspector.

@@ -22,7 +22,7 @@ O projetor permite que Lia percorra o cinema como era naquela noite e como está
 
 ### História de cada fase
 
-A tabela registra o arco planejado da campanha. A cabine está jogável desde a `v1.3`, a bilheteria desde a `v1.4`, a manutenção desde a `v1.5`, o depósito desde a `v1.6` e o corredor de serviço desde a `v1.7`.
+A tabela registra o arco planejado da campanha. A cabine está jogável desde a `v1.3`, a bilheteria desde a `v1.4`, a manutenção desde a `v1.5`, o depósito desde a `v1.6`, o corredor de serviço desde a `v1.7` e a Sala 2 desde a `v1.8`.
 
 | Fase | O que acontece | O que Lia descobre |
 |---|---|---|
@@ -161,6 +161,31 @@ Lia ilumina as marcas duplas de Inês e registra o caminho na ordem em que foi p
 
 A leitura salva o registro no arquivo de memórias. Lia passa a procurar a imagem da entrega na segunda sala de exibição.
 
+### Fase 6 · Sala 2 e o fotograma da entrega na v1.8
+
+Lia chega à sala pela pista deixada na saída lateral. O projetor da entrada alterna as épocas. No passado, Helena deixou na bancada uma ficha com os ajustes usados para conferir o rolo.
+
+**Sala 2 · O último rolo**
+
+> Inês entrou aqui com a lata lacrada. O último rolo ainda está no projetor, mas a lente e o fotograma foram trocados. Vou procurar no passado a ficha de ajuste que Helena usava.
+
+**Ficha de projeção de Helena**
+
+> Cine Aurora · Sala 2
+>
+> Lente: 50 mm
+> Fotograma de conferência: 17
+>
+> Confira o quadro antes de recolher a lata.
+
+No presente, Lia usa o console para escolher a lente e o fotograma. Um fotograma incorreto mostra o corredor vazio. A lente incorreta deixa o fotograma da entrega desfocado. O obturador abre ao projetar. A combinação da ficha revela Helena passando a lata a Inês, com o relógio marcado às 22h17. Pela janela da porta, uma espectadora de casaco claro olha na direção da cabine.
+
+**Fotograma 17 · 22h17**
+
+> Helena entrega a lata lacrada a Inês antes da interrupção registrada. Ao fundo, uma espectadora de casaco claro olha para a cabine. Talvez alguém no saguão se lembre do que passou na tela depois da troca.
+
+A imagem e a leitura são guardadas juntas em **Memórias**. A espectadora vista no fotograma orienta a próxima busca de Lia, no saguão.
+
 ## Jogabilidade
 
 O jogador explora a sala, identifica um caminho bloqueado, volta ao projetor, muda de época e usa o caminho disponível. O projetor é compartilhado entre os cenários. Cada estado do cinema pode mudar o que o jogador vê e por onde passa.
@@ -210,5 +235,6 @@ A trilha Sala Vazia acompanha a fase em loop. A troca de rolo reproduz um efeito
 - 12/11/2026 · `v1.5`. O registro de Inês libera a manutenção. O circuito recomposto esclarece o comando da cabine às 22h17 e indica o depósito.
 - 12/11/2026 · `v1.6`. O depósito mostra como deslocar objetos em uma época altera o percurso na outra. A etiqueta de Inês aponta para o corredor de serviço.
 - 12/11/2026 · `v1.7`. Lia segue as marcas de Inês com a lanterna e encontra o registro que aponta para a Sala 2.
+- 12/11/2026 · `v1.8`. A projeção da Sala 2 recupera a entrega às 22h17 e indica uma testemunha para a investigação no saguão.
 - [Guia de Desenvolvimento 3D com Unity — UNITRI](https://ead.unitri.edu.br/pluginfile.php/308379/mod_assign/intro/guia_projeto_jogos_3d_unity_v2.html)
 - [Créditos e instruções de execução](../README.md)
