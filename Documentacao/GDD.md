@@ -50,5 +50,6 @@ A trilha Sala Vazia acompanha a fase em loop. A troca de rolo reproduz um efeito
 - 12/11/2026 · `v0.1`. Primeira pessoa, duas épocas e uma sala de cinema para validar a mecânica. Direção low poly definida.
 - 12/11/2026 · `v0.2`. Dois fragmentos, dois minutos e um carrinho que libera a grade animada.
 - 12/11/2026 · `v0.3`. Percurso da chave e do carrinho integrado, três minutos por tentativa e clips editáveis para a porta e a grade.
+- 12/11/2026 · `v1.0`. Escopo fechado após o retorno positivo sobre a beta. Os dois desafios, a direção low poly e as animações de porta e grade integram a versão oficial.
 - [Guia de Desenvolvimento 3D com Unity — UNITRI](https://ead.unitri.edu.br/pluginfile.php/308379/mod_assign/intro/guia_projeto_jogos_3d_unity_v2.html)
 - [Créditos e instruções de execução](../README.md)

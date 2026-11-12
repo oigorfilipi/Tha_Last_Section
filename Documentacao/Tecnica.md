@@ -5,7 +5,8 @@
 | Item | Configuração |
 |---|---|
 | Editor | Unity 6000.6.6f1 |
-| Plataforma-alvo | Windows |
+| Plataforma-alvo | Windows x64 |
+| Configuração da versão | The Last Section 1.0.0, janela inicial 1280 × 720 |
 | Renderização | URP 17.6.0 |
 | Entrada | Input System 1.20.0 |
 | Interface | Unity UI 2.6.0, Canvas, EventSystem e Input System UI Input Module |
@@ -70,4 +71,8 @@ O Animator aciona o estado **Abrir** após o evento de jogabilidade. A posição
 
 ## Execução e build
 
-Abra `MenuPrincipal` e use **Play**. O [README](../README.md#instalação-e-execução) tem o percurso de teste. Para gerar uma build, abra **File → Build Profiles**, selecione Windows, confira as duas cenas e use **Build and Run**. Preserve a pasta de saída completa da Unity.
+Abra `MenuPrincipal` e use **Play**. O [README](../README.md#instalação-e-execução) tem o percurso de teste.
+
+Para compilar, abra **File → Build Profiles**, selecione **Windows** e a arquitetura **Intel 64-bit**. Confira a ordem das cenas com `MenuPrincipal` em primeiro lugar e `CinemaPrototipo` em seguida. Use **Build And Run** e salve em `Builds/Windows/TheLastSection.exe`. Mantenha a pasta de saída completa da Unity e confira o percurso, os áudios e os reinícios no executável.
+
+O projeto-fonte da apresentação inclui `Assets`, `Packages`, `ProjectSettings`, os `.meta`, o README e os três documentos. A pasta de saída da build fica separada do código-fonte.

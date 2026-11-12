@@ -36,7 +36,7 @@ The Last Section é o jogo 3D da equipe para a V2 de Projeto de Jogos Digitais I
 
 - Fechado o percurso dos dois desafios. O jogador obtém a chave no passado e volta ao presente para abrir a porta técnica e resolver o desafio do carrinho.
 - Incluídos dois Animation Clips com keyframes de posição editáveis na Unity. O tempo inicial passou para três minutos.
-- O playtest presencial com outra pessoa e a revisão em Play Mode ficam pendentes de execução no Editor.
+- Igor confirmou que a beta funcionou em Play Mode. O registro detalhado de cada caso permanece no roteiro de playtest.
 
 ## Roteiro de playtest da beta
 
@@ -52,7 +52,29 @@ Peça a uma pessoa que abra o menu e jogue usando as instruções na tela. Anote
 | Deixar o tempo acabar | Aparece o resultado de derrota |
 | Usar Tentar novamente após cada resultado | A tentativa volta ao presente com chave pendente, 0/2, 03:00 e os objetos e obstáculos nas posições iniciais |
 
-A `v1.0` ficará voltada a correções do playtest, validação no Editor e preparação da apresentação.
+## Versão oficial v1.0 · 12/11/2026
+
+- Mantidos os dois desafios aprovados na beta. A configuração do aplicativo passou a usar o nome The Last Section, versão 1.0.0 e janela inicial de 1280 × 720.
+- Conferidos o código C#, a ordem das cenas, as referências dos clips e os materiais do projeto. O Editor registrou a importação dos clips da beta e a execução da fase em Play Mode.
+- A tentativa de gerar o executável em uma sessão isolada da Unity parou na inicialização do licenciamento. O roteiro abaixo permite a entrega pelo Editor e as instruções de build estão no README.
+
+## Roteiro da apresentação presencial
+
+| Momento | O que demonstrar |
+|---|---|
+| Início | Abra `MenuPrincipal`, pressione Play e clique em **Jogar**. Mostre o Canvas, os controles, o cronômetro e a pontuação. |
+| Primeiro desafio | Mostre a porta bloqueada, troque o rolo, confirme o efeito sonoro e recolha a chave e o primeiro fragmento no passado. Volte ao presente e use a chave na porta técnica. |
+| Segundo desafio | Mostre o Rigidbody do carrinho. Empurre-o até a placa, atravesse a grade, recolha o segundo fragmento e entre na saída verde. |
+| Resultados | Reinicie após a vitória. Em outra tentativa, deixe o tempo acabar. Reinicie novamente e confira `03:00`, `0/2`, chave pendente, posição inicial e passagens bloqueadas. |
+| Animação | Selecione a **Porta técnica** e a **Grade do corredor técnico**. Mostre o Animator e os três keyframes da trilha **Folha → Position** em cada clip na janela Animation. |
+| Organização | Abra os grupos **Presente** e **Passado**, o prefab **Fragmento de filme** e suas duas instâncias. Localize os componentes do jogador, do projetor, da placa e da interface. |
+
+### Pontos para a explicação técnica
+
+- `PlayerInteraction.Update` localiza o objeto interativo na mira. `CinemaProjector.SwitchEra` troca os grupos da fase e reproduz o efeito sonoro.
+- `KeyPickup.OnTriggerEnter` registra a chave na tentativa. `TechnicalDoor.Interact` verifica a posse da chave e aciona a animação de abertura.
+- `PushRigidbody.OnControllerColliderHit` aplica força no carrinho. `CartPressurePlate.OnTriggerEnter` identifica esse Rigidbody e libera a grade.
+- `FilmFragment.OnTriggerEnter` registra a coleta uma vez. `CinemaRun` controla pontuação, tempo e resultado. `SceneFlow.PlayCinema` recarrega a fase ao iniciar outra tentativa.
 
 ## Checklist da V2
 
@@ -83,7 +105,7 @@ Cada item corresponde a uma verificação da rubrica. Marque após demonstrar o 
 
 - [ ] Ouvir a música de fundo durante a fase.
 - [ ] Ouvir o efeito sonoro ao trocar o rolo e repetir a ação.
-- [ ] Acionar a animação da porta e inspecionar o clip no Animator.
+- [ ] Acionar as animações da porta e da grade, inspecionar o Animator e mostrar os três keyframes de cada clip na janela Animation.
 - [ ] Distinguir personagem, obstáculos e objetos interativos durante o percurso.
 
 ### Game design e jogabilidade

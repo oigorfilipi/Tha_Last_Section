@@ -4,7 +4,7 @@ The Last Section é um quebra-cabeça 3D em primeira pessoa. Num cinema abandona
 
 O projeto é desenvolvido para a V2 de Projeto de Jogos Digitais II da UNITRI. O alvo é Windows e a direção visual é low poly.
 
-## Beta v0.3
+## Versão 1.0
 
 - Menu principal e fase em duas cenas.
 - Dois fragmentos do mesmo prefab. Cada coleta soma um ponto. A chave da cabine atravessa a troca de época e libera a porta técnica no presente.
@@ -30,18 +30,25 @@ O projeto é desenvolvido para a V2 de Projeto de Jogos Digitais II da UNITRI. O
 | Esc | Liberar o cursor |
 | Clique na aba Game | Capturar o cursor durante a partida |
 
+## Build para Windows
+
+Na Unity, abra **File → Build Profiles**, selecione **Windows** com arquitetura **Intel 64-bit** e confira se `MenuPrincipal` aparece antes de `CinemaPrototipo`. Use **Build And Run** e escolha `Builds/Windows/TheLastSection.exe` como destino. Ao mover o jogo, leve a pasta de saída inteira.
+
+A configuração usa o nome **The Last Section**, versão `1.0.0` e janela inicial de **1280 × 720**. A demonstração também pode ser feita no Play Mode do Editor.
+
 ## Tecnologias e documentos
 
 Unity 6000.6.6f1, C#, URP 17.6.0, Input System 1.20.0 e Unity UI 2.6.0.
 
 - [Game Design Document](Documentacao/GDD.md)
 - [Documentação técnica](Documentacao/Tecnica.md)
-- [Documento completo e checklist acadêmico](Documentacao/Projeto.md)
+- [Documento completo, roteiro de apresentação e checklist acadêmico](Documentacao/Projeto.md)
 
 ## Histórico
 
 | Versão | Entrega |
 |---|---|
+| `v1.0` | Primeira versão oficial, com configuração para Windows e roteiro da apresentação final. |
 | `v0.3` | Sequência completa da chave e do carrinho, animações com keyframes e roteiro de playtest. |
 | `v0.2.1` | Textos do menu e da fase vinculados à fonte incluída no projeto. |
 | `v0.2` | Menu, física ligada ao puzzle, pontuação, cronômetro, grade animada, áudio e resultados. |
