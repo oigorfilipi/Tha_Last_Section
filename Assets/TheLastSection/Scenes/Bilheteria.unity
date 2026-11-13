@@ -14,12 +14,12 @@ OcclusionCullingSettings:
 RenderSettings:
   m_ObjectHideFlags: 0
   serializedVersion: 10
-  m_Fog: 0
-  m_FogColor: {r: 0.5, g: 0.5, b: 0.5, a: 1}
-  m_FogMode: 3
+  m_Fog: 1
+  m_FogColor: {r: 0.15, g: 0.2, b: 0.28, a: 1}
+  m_FogMode: 1
   m_FogDensity: 0.01
-  m_LinearFogStart: 0
-  m_LinearFogEnd: 300
+  m_LinearFogStart: 6
+  m_LinearFogEnd: 26
   m_AmbientSkyColor: {r: 0.33, g: 0.35, b: 0.42, a: 1}
   m_AmbientEquatorColor: {r: 0.114, g: 0.125, b: 0.133, a: 1}
   m_AmbientGroundColor: {r: 0.047, g: 0.043, b: 0.035, a: 1}
@@ -7926,6 +7926,7 @@ Transform:
   m_Children:
   - {fileID: 6404}
   - {fileID: 6407}
+  - {fileID: 6502}
   m_Father: {fileID: 1181}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &6403
@@ -8147,6 +8148,7 @@ Transform:
   m_Children:
   - {fileID: 6412}
   - {fileID: 6415}
+  - {fileID: 6504}
   m_Father: {fileID: 1179}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &6411
@@ -8337,6 +8339,54 @@ Light:
   m_ForceVisible: 0
   m_ShadowRadius: 0
   m_ShadowAngle: 0
+--- !u!1001 &6501
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 6402}
+    m_Modifications:
+    - target: {fileID: 1001, guid: ae40f976c8da421aabcf660484399133, type: 3}
+      propertyPath: m_Name
+      value: Atmosfera do Passado
+      objectReference: {fileID: 0}
+    - target: {fileID: 1003, guid: ae40f976c8da421aabcf660484399133, type: 3}
+      propertyPath: sharedProfile
+      value:
+      objectReference: {fileID: 11400000, guid: 7f4b93f18a854c6892ae70903c6ab79e, type: 2}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: ae40f976c8da421aabcf660484399133, type: 3}
+--- !u!4 &6502 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 1002, guid: ae40f976c8da421aabcf660484399133, type: 3}
+  m_PrefabInstance: {fileID: 6501}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &6503
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 6410}
+    m_Modifications:
+    - target: {fileID: 1001, guid: ae40f976c8da421aabcf660484399133, type: 3}
+      propertyPath: m_Name
+      value: Atmosfera do Presente
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: ae40f976c8da421aabcf660484399133, type: 3}
+--- !u!4 &6504 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 1002, guid: ae40f976c8da421aabcf660484399133, type: 3}
+  m_PrefabInstance: {fileID: 6503}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0

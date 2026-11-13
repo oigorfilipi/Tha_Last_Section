@@ -295,6 +295,17 @@ A iluminação passou a fazer parte da troca de época nas dez fases. Cada époc
 | Restaurar a projeção na Última Sessão | O feixe de alinhamento e a tela continuam respondendo à montagem dos rolos. |
 | Abrir a Hierarchy e selecionar a iluminação de uma época | O alcance, a cor e as sombras são editáveis pelo Inspector. |
 
+## Refinamento v1.15 — 13/11/2026
+
+As dez fases agora usam vinheta e bloom em perfis de Volume editáveis e névoa linear controlada pela troca de época. A entrega estende a atmosfera à câmera da exibição final. A intensidade da vinheta é maior no Presente e a névoa começa além da distância normal de interação.
+
+| Verificação em Play Mode | Resultado esperado |
+|---|---|
+| Abrir a Cabine e trocar o rolo duas vezes | A névoa e a vinheta esfriam e ficam mais perceptíveis no Presente. No Passado, o efeito nas bordas é mais leve. |
+| Usar a lanterna no Corredor de Serviço | A lanterna ainda revela as marcas na distância de leitura. |
+| Restaurar a projeção na Sala 2 e concluir A Última Sessão | O fotograma, a imagem final e os textos de conclusão permanecem legíveis. |
+| Voltar ao menu e abrir outra fase | A cena carrega com os efeitos da sua época inicial. |
+
 ## Checklist da V2
 
 Cada item corresponde a uma verificação da rubrica. Marque após demonstrar o comportamento no jogo ou no Inspector.

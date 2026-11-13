@@ -11,6 +11,7 @@ GameObject:
   - component: {fileID: 1002}
   - component: {fileID: 1037}
   - component: {fileID: 1038}
+  - component: {fileID: 1039}
   m_Layer: 0
   m_Name: "Projetor"
   m_TagString: Untagged
@@ -636,3 +637,23 @@ MonoBehaviour:
   pastSet: {fileID: 0}
   initialEra: 0
   switchSound: {fileID: 1037}
+--- !u!114 &1039
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1001}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b0b6696d8f50433fac9058d018d782f0, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  present:
+    color: {r: 0.15, g: 0.2, b: 0.28, a: 1}
+    startDistance: 6
+    endDistance: 26
+  past:
+    color: {r: 0.29, g: 0.22, b: 0.16, a: 1}
+    startDistance: 8
+    endDistance: 36

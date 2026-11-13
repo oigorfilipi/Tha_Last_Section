@@ -226,6 +226,17 @@ Para ajustar uma cena, abra o grupo da época no Inspector e edite **Color**, **
 - Atribua **LiberationSans** no campo **Font** ao criar um texto Unity UI nas cenas. A referência à fonte local é serializada no componente Text.
 - Mantenha os `.meta` junto dos assets.
 
+## Atmosfera das épocas
+
+Em cada fase, abra **Passado** ou **Presente → Iluminação da época → Atmosfera do Passado** ou **Atmosfera do Presente**. A instância de **Volume de atmosfera** tem um Volume global na camada **Default**. O projetor ativa o grupo de uma época por vez, e o Volume acompanha o estado desse grupo. Para alterar vinheta e bloom em todas as fases, edite o perfil correspondente em `Assets/TheLastSection/Atmosphere`. Os dois perfis usam bloom em um quarto da resolução com até quatro iterações. O override de Tonemapping em **None** mantém o tratamento de cor das cenas anterior ao pós-processamento.
+
+O componente `EraFog` do prefab **Projetor** lê a época inicial e responde a `CinemaProjector.EraChanged`. A cor e as distâncias estão no Inspector. A névoa é linear e começa a 6 m no Presente e 8 m no Passado. O Presente está salvo em **Lighting → Environment → Fog** nas cenas da campanha para a prévia do editor e para incluir a variante linear no build. Ao alterar o padrão do Presente no prefab, atualize também a prévia das cenas.
+
+O pós-processamento está habilitado na câmera do prefab **Jogador** e na **Câmera da exibição** em `UltimaSessao`. Na aba Game, use **Play** e troque o rolo para conferir os efeitos em cada época.
+
+- [Volumes na URP](https://docs.unity3d.com/6000.0/Documentation/Manual/urp/volumes-landing-page.html)
+- [Inspector da câmera na URP](https://docs.unity3d.com/6000.0/Documentation/Manual/urp/camera-component-reference.html)
+
 ## Progresso da cabine
 
 A tentativa guarda em memória o programa descoberto, a ficha lida, o cronômetro e os demais estados da cena. `PhaseOneProgress` usa a chave `TheLastSection.Cabine.Progress` para salvar a memória e a ficha em um único valor. Cada vitória acumula os desbloqueios existentes. A derrota e o reinício preservam o arquivo já conquistado.
