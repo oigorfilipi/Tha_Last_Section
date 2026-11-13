@@ -33,6 +33,11 @@ namespace TheLastSection
             resumeFrame = -1;
         }
 
+        private void OnEnable()
+        {
+            settings.BackRequested += CloseSettings;
+        }
+
         private void Update()
         {
             if (Keyboard.current?.escapeKey.wasPressedThisFrame == true)
@@ -83,7 +88,7 @@ namespace TheLastSection
             EventSystem.current?.SetSelectedGameObject(settings.FirstSelection);
         }
 
-        public void CloseSettings()
+        private void CloseSettings()
         {
             if (!ownsPause || !settings.gameObject.activeSelf)
                 return;
@@ -119,6 +124,7 @@ namespace TheLastSection
 
         private void OnDisable()
         {
+            settings.BackRequested -= CloseSettings;
             Resume();
         }
 

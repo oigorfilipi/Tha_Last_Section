@@ -1,3 +1,4 @@
+using System;
 using UnityEngine;
 using UnityEngine.UI;
 
@@ -24,6 +25,8 @@ namespace TheLastSection
         private bool reducedQuality;
         private bool postProcessing;
 
+        public event Action BackRequested;
+
         public GameObject FirstSelection => resolutionButton.gameObject;
 
         private void OnEnable()
@@ -42,6 +45,8 @@ namespace TheLastSection
             RefreshVolumeLabels();
             RefreshLabels();
         }
+
+        public void Back() => BackRequested?.Invoke();
 
         public void NextResolution()
         {

@@ -200,12 +200,16 @@ Na Hierarchy de **UltimaSessao**, selecione **Fotograma exibido** e abra **Windo
 
 ## Menu de pausa
 
-O prefab **Menu de pausa** fica como último filho do Canvas de interface em cada fase. O objeto **Painel de pausa** começa desativado. Os botões **Continuar**, **Configurações** e **Voltar ao menu principal** e suas ações são editáveis pelo Inspector. Cada instância referencia o **SceneFlow** da fase e usa o **EventSystem** da cena. A navegação explícita liga os botões pelas setas. A página **Configurações de vídeo** mantém a partida pausada e devolve o foco a **Configurações** ao voltar.
+O prefab **Menu de pausa** fica como último filho do Canvas de interface em cada fase. O objeto **Painel de pausa** começa desativado. Os botões **Continuar**, **Configurações** e **Voltar ao menu principal** e suas ações são editáveis pelo Inspector. Cada instância referencia o **SceneFlow** da fase e usa o **EventSystem** da cena. A navegação explícita liga os botões pelas setas. A página **Configurações** mantém a partida pausada e devolve o foco a **Configurações** ao voltar.
 
 `PauseMenu` guarda e restaura a escala de tempo e a pausa de áudio. Ao continuar, também restaura o cursor e a seleção anteriores, inclusive quando uma pista já estava aberta. Os componentes de exploração e leitura consultam o estado da pausa antes de processar teclas. O cronômetro e a exibição final suspendem seu avanço. O aviso de troca de época e o Animator da projeção final acompanham o tempo da partida. O retorno chama **SceneFlow.OpenMenu** após restaurar o tempo e o áudio.
 
 - [Escala de tempo na Unity](https://docs.unity3d.com/6000.0/Documentation/ScriptReference/Time-timeScale.html)
 - [Pausa de áudio na Unity](https://docs.unity3d.com/6000.0/Documentation/ScriptReference/AudioListener-pause.html)
+
+## Página compartilhada de configurações
+
+O prefab `Configuracoes` é usado na cena **MenuPrincipal** e dentro do prefab **Menu de pausa**. Edite os rótulos, controles e navegação nesse prefab para atualizar os dois acessos. Cada instância aponta para o componente **AudioVolumeSettings** de seu contexto. `MainMenuSettings` troca o painel de seleção de fases pela página e restaura o foco em **Configurações** ao voltar. O botão **Voltar** emite `BackRequested`, que cada menu recebe. **Esc** também fecha a página.
 
 ## Configurações de vídeo
 
@@ -228,7 +232,7 @@ As opções disponíveis são 1280 × 720, 1920 × 1080 e 3840 × 2160. Em janel
 
 O asset **Assets/TheLastSection/Audio/Mixagem.mixer** contém o grupo **Geral** e os filhos **Música** e **Efeitos**. Cada cena liga o AudioSource de **Sala Vazia** a **Música**. O prefab **Projetor** liga **Troca de Rolo** a **Efeitos**. Na janela **Audio Mixer** é possível conferir os três grupos e os parâmetros expostos `MasterVolume`, `MusicVolume` e `EffectsVolume`. Novos AudioSources devem apontar para o grupo correspondente em **Output**.
 
-No prefab **Menu de pausa**, `AudioVolumeSettings` restaura os ganhos em `Start` a partir das chaves `TheLastSection.Audio.Master`, `TheLastSection.Audio.Music` e `TheLastSection.Audio.Effects`. Os sliders enviam valores entre 0 e 1. O mixer usa ganho em decibéis, de −80 dB até 0 dB. O padrão de 100% aplica 0 dB ao grupo e conserva os níveis de cada AudioSource. **Aplicar** confirma as alterações e o som retorna ao continuar a partida.
+Na cena **MenuPrincipal** e no prefab **Menu de pausa**, `AudioVolumeSettings` restaura os ganhos em `Start` a partir das chaves `TheLastSection.Audio.Master`, `TheLastSection.Audio.Music` e `TheLastSection.Audio.Effects`. Os sliders enviam valores entre 0 e 1. O mixer usa ganho em decibéis, de −80 dB até 0 dB. O padrão de 100% aplica 0 dB ao grupo e conserva os níveis de cada AudioSource. **Aplicar** confirma as alterações e o som retorna ao continuar a partida.
 
 - [Parâmetros expostos no Audio Mixer da Unity](https://docs.unity3d.com/6000.0/Documentation/ScriptReference/Audio.AudioMixer.SetFloat.html)
 

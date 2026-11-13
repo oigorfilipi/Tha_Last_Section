@@ -383,6 +383,18 @@ A trilha e a troca de rolo foram ligadas a grupos separados no Audio Mixer. O me
 | Alterar um slider e voltar sem aplicar | Ao reabrir a página, o slider mostra o último nível aplicado. |
 | Aplicar novos níveis e reabrir o jogo | Os mesmos níveis voltam nos sliders e na reprodução. |
 
+## Refinamento v1.23 — 13/11/2026
+
+A página de configurações está disponível antes de entrar em uma fase. O menu principal e a pausa usam o mesmo prefab e leem as mesmas preferências de vídeo e áudio.
+
+| Verificação | Resultado esperado |
+|---|---|
+| Abrir **Configurações** pelo menu principal e pressionar **Esc** | Volta à seleção de fases com foco no botão **Configurações**. |
+| Aplicar um nível de volume ou uma qualidade gráfica antes de abrir a Cabine | A escolha é usada na fase e aparece nas configurações da pausa. |
+| Aplicar uma escolha pela pausa, voltar ao menu principal e abrir **Configurações** | A página carrega a escolha aplicada durante a partida. |
+| Alterar uma opção e usar **Voltar** antes de aplicar | A próxima abertura mostra a preferência salva. |
+| Abrir **Memórias** depois de sair de **Configurações** | O arquivo permanece disponível e pode ser fechado normalmente. |
+
 ## Checklist da V2
 
 Cada item corresponde a uma verificação da rubrica. Marque após demonstrar o comportamento no jogo ou no Inspector.
