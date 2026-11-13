@@ -36,7 +36,7 @@ namespace TheLastSection
 
         private void Update()
         {
-            if (Result != RunResult.Playing || IsReading || !HasStartedCountdown)
+            if (PauseMenu.IsPaused || Result != RunResult.Playing || IsReading || !HasStartedCountdown)
                 return;
 
             RemainingSeconds = Mathf.Max(0f, RemainingSeconds - Time.deltaTime);

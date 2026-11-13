@@ -315,7 +315,7 @@ Na `v0.3`, a cabine do passado contém a chave e o primeiro fragmento. A chave p
 
 ## Controles e interface
 
-WASD ou setas movimentam o jogador. **Shift esquerdo** corre enquanto pressionado, **Espaço** pula e **C** agacha enquanto pressionado. O mouse controla a câmera. **E** troca o rolo quando a mira está sobre o projetor ou usa a chave na porta técnica. **Esc** libera o cursor e um clique no jogo volta a capturá-lo.
+WASD ou setas movimentam o jogador. **Shift esquerdo** corre enquanto pressionado, **Espaço** pula e **C** agacha enquanto pressionado. O mouse controla a câmera. **E** troca o rolo quando a mira está sobre o projetor ou usa a chave na porta técnica. **Esc** abre o menu de pausa nas dez fases. Durante a pausa, a partida, o cronômetro e a projeção final ficam suspensos. **Continuar** retoma a atividade em curso. **Voltar ao menu principal** encerra a tentativa atual e mantém as descobertas já salvas em **Memórias**.
 
 O HUD da fase exibe época atual, missão, próximo objetivo, pista, mira, ação disponível, pontuação e cronômetro. **J** consulta o programa depois da descoberta. **Enter** ou **Continuar** fecha a leitura. O menu inicia a partida e as telas de resultado permitem tentar novamente ou voltar ao menu. A interface usa Liberation Sans nos títulos, rótulos e botões.
 
@@ -365,5 +365,6 @@ A trilha Sala Vazia acompanha a fase em loop. A troca de rolo reproduz um efeito
 - 13/11/2026 — `v1.16`. Os rolos do projetor temporal passam a girar a cada troca de época.
 - 13/11/2026 — `v1.17`. A entrada gradual da imagem marca a recuperação do fotograma na Sala 2.
 - 13/11/2026 — `v1.18`. A entrada gradual do primeiro fotograma marca o início da exibição final.
+- 13/11/2026 — `v1.19`. O menu de pausa passa a acompanhar as dez fases.
 - [Guia de Desenvolvimento 3D com Unity — UNITRI](https://ead.unitri.edu.br/pluginfile.php/308379/mod_assign/intro/guia_projeto_jogos_3d_unity_v2.html)
 - [Créditos e instruções de execução](../README.md)

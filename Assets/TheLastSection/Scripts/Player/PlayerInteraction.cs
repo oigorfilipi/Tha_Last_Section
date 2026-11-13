@@ -21,7 +21,7 @@ namespace TheLastSection
         private void Update()
         {
             Prompt = null;
-            if (Cursor.lockState != CursorLockMode.Locked)
+            if (PauseMenu.BlocksGameplayInput || Cursor.lockState != CursorLockMode.Locked)
                 return;
 
             var view = viewCamera.transform;

@@ -21,6 +21,9 @@ namespace TheLastSection
 
         private void Update()
         {
+            if (PauseMenu.BlocksGameplayInput)
+                return;
+
             if (run.Result != RunResult.Playing)
             {
                 if (overlay.activeSelf)

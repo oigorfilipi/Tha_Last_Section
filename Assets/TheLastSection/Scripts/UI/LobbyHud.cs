@@ -28,6 +28,9 @@ namespace TheLastSection
 
         private void Update()
         {
+            if (PauseMenu.BlocksGameplayInput)
+                return;
+
             var keyboard = Keyboard.current;
             if (keyboard == null)
                 return;

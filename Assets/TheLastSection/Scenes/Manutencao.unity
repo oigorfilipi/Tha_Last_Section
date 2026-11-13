@@ -2770,6 +2770,7 @@ RectTransform:
   - {fileID: 1351}
   - {fileID: 6002}
   - {fileID: 1355}
+  - {fileID: 6601}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
@@ -7848,6 +7849,28 @@ PrefabInstance:
 Transform:
   m_CorrespondingSourceObject: {fileID: 1002, guid: ae40f976c8da421aabcf660484399133, type: 3}
   m_PrefabInstance: {fileID: 6503}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &6600
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 1313}
+    m_Modifications:
+    - target: {fileID: 1003, guid: 9acf429d38f14b5a98125e0a0d158719, type: 3}
+      propertyPath: sceneFlow
+      value:
+      objectReference: {fileID: 1317}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 9acf429d38f14b5a98125e0a0d158719, type: 3}
+--- !u!224 &6601 stripped
+RectTransform:
+  m_CorrespondingSourceObject: {fileID: 1002, guid: 9acf429d38f14b5a98125e0a0d158719, type: 3}
+  m_PrefabInstance: {fileID: 6600}
   m_PrefabAsset: {fileID: 0}
 --- !u!1660057539 &9223372036854775807
 SceneRoots:

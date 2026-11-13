@@ -49,9 +49,10 @@ namespace TheLastSection
 
         private void Update()
         {
-            if (Keyboard.current?.escapeKey.wasPressedThisFrame == true)
-                SetCursorLocked(false);
-            else if (Mouse.current?.leftButton.wasPressedThisFrame == true)
+            if (PauseMenu.BlocksGameplayInput)
+                return;
+
+            if (Mouse.current?.leftButton.wasPressedThisFrame == true)
                 SetCursorLocked(true);
 
             var hasControl = Cursor.lockState == CursorLockMode.Locked;

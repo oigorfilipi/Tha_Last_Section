@@ -196,9 +196,16 @@ A cena **UltimaSessao** reutiliza os prefabs **Jogador**, **Projetor**, **Projet
 
 Em **CasoUltimaSessao**, a lista **Shots** determina a ordem, a textura, a identificação, a legenda e o tempo de cada depoimento. A última textura é usada no arquivo de memórias. Para editar a abertura do obturador, selecione o projetor de fotogramas e abra o clip **AbrirObturador** na janela **Animation**.
 
-Na Hierarchy de **UltimaSessao**, selecione **Fotograma exibido** e abra **Window → Animation → Animation → RevelarProjecaoFinal**. O estado **Revelar** do controller `ProjecaoFinal` anima **Canvas Group → Alpha** nos quadros 0, 9, 24, 48 e 72, a 60 FPS. A tela parte de 0 e chega à opacidade total em 1,2 s. O Animator usa tempo não escalado, assim como o temporizador dos depoimentos. A animação inicia com o primeiro fotograma e a tela mantém a opacidade nos três cortes seguintes. Os tempos de leitura continuam definidos no asset da fase.
+Na Hierarchy de **UltimaSessao**, selecione **Fotograma exibido** e abra **Window → Animation → Animation → RevelarProjecaoFinal**. O estado **Revelar** do controller `ProjecaoFinal` anima **Canvas Group → Alpha** nos quadros 0, 9, 24, 48 e 72, a 60 FPS. A tela parte de 0 e chega à opacidade total em 1,2 s. O Animator e o temporizador dos depoimentos usam tempo escalado para respeitar o menu de pausa. A animação inicia com o primeiro fotograma e a tela mantém a opacidade nos três cortes seguintes. Os tempos de leitura continuam definidos no asset da fase.
 
-- [Modo Unscaled Time do Animator](https://docs.unity3d.com/6000.0/Documentation/ScriptReference/AnimatorUpdateMode.UnscaledTime.html)
+## Menu de pausa
+
+O prefab **Menu de pausa** fica como último filho do Canvas de interface em cada fase. O objeto **Painel de pausa** começa desativado. As ações dos botões **Continuar** e **Voltar ao menu principal** são editáveis pelo Inspector. Cada instância referencia o **SceneFlow** da fase e usa o **EventSystem** da cena. A navegação explícita liga os dois botões pelas setas para cima e para baixo.
+
+`PauseMenu` guarda e restaura a escala de tempo e a pausa de áudio. Ao continuar, também restaura o cursor e a seleção anteriores, inclusive quando uma pista já estava aberta. Os componentes de exploração e leitura consultam o estado da pausa antes de processar teclas. O cronômetro e a exibição final suspendem seu avanço. O aviso de troca de época e o Animator da projeção final acompanham o tempo da partida. O retorno chama **SceneFlow.OpenMenu** após restaurar o tempo e o áudio.
+
+- [Escala de tempo na Unity](https://docs.unity3d.com/6000.0/Documentation/ScriptReference/Time-timeScale.html)
+- [Pausa de áudio na Unity](https://docs.unity3d.com/6000.0/Documentation/ScriptReference/AudioListener-pause.html)
 
 ## Navegação em Memórias
 

@@ -42,10 +42,10 @@ namespace TheLastSection
 
         private void Update()
         {
-            if (!playing)
+            if (!playing || PauseMenu.IsPaused)
                 return;
 
-            remaining -= Time.unscaledDeltaTime;
+            remaining -= Time.deltaTime;
             if (remaining > 0f)
                 return;
 

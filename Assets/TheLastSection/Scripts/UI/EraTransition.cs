@@ -64,10 +64,10 @@ namespace TheLastSection
 
         private void LateUpdate()
         {
-            if (!showing)
+            if (!showing || PauseMenu.IsPaused)
                 return;
 
-            elapsed += Time.unscaledDeltaTime;
+            elapsed += Time.deltaTime;
             if (elapsed >= revealClip.length || !playerInteraction.isActiveAndEnabled)
             {
                 Hide();

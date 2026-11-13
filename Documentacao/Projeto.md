@@ -337,6 +337,17 @@ A imagem do primeiro depoimento aparece gradualmente na tela de A Última Sessã
 | Assistir até o último depoimento | A tela permanece visível durante os cortes e cada legenda acompanha sua imagem. |
 | Voltar ao menu depois da conclusão e abrir Memórias | A página final exibe o registro e a imagem de Helena. |
 
+## Refinamento v1.19 — 13/11/2026
+
+As dez fases ganharam um menu de pausa compartilhado. A pausa preserva a tentativa durante a retomada e usa o fluxo de cenas existente para voltar ao menu principal.
+
+| Verificação em Play Mode | Resultado esperado |
+|---|---|
+| Abrir a pausa durante o cronômetro da Cabine | O tempo, os movimentos e o som param. **Esc** ou **Continuar** retoma a partida. |
+| Abrir a pausa durante uma leitura e pressionar **Enter** com **Continuar** selecionado | A pausa fecha e o documento continua aberto. |
+| Abrir a pausa durante a projeção de A Última Sessão | A imagem e a legenda permanecem no mesmo depoimento até continuar. |
+| Usar as setas e **Enter** para voltar ao menu principal | O menu responde ao mouse e ao teclado, e **Memórias** conserva as descobertas salvas. |
+
 ## Checklist da V2
 
 Cada item corresponde a uma verificação da rubrica. Marque após demonstrar o comportamento no jogo ou no Inspector.
