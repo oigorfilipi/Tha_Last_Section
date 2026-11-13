@@ -219,10 +219,18 @@ As opções disponíveis são 1280 × 720, 1920 × 1080 e 3840 × 2160. Em janel
 
 **Pós-processamento** altera `UniversalAdditionalCameraData.renderPostProcessing` pelo componente `CameraPostProcessingPreference` no prefab **Jogador** e na **Câmera da exibição** de **UltimaSessao**. Desligar a opção retira bloom e vinheta nas duas épocas. A névoa sob `RenderSettings` e o sistema da lanterna continuam ativos. Os dois ajustes podem ser testados em Play Mode.
 
-`GameGraphicsSettings` lê as chaves `TheLastSection.Graphics.ReducedQuality` e `TheLastSection.Graphics.PostProcessing`. **Aplicar** atualiza as quatro preferências de vídeo e chama `PlayerPrefs.Save()` uma vez, após a validação da resolução e do modo. **Esc** e **Voltar** descartam as edições pendentes ao fechar a página.
+`GameGraphicsSettings` lê as chaves `TheLastSection.Graphics.ReducedQuality` e `TheLastSection.Graphics.PostProcessing`. **Aplicar** atualiza as preferências de vídeo e áudio e chama `PlayerPrefs.Save()` uma vez, após a validação da resolução e do modo. **Esc** e **Voltar** descartam as edições pendentes ao fechar a página.
 
 - [Níveis de qualidade da Unity](https://docs.unity3d.com/6000.0/Documentation/ScriptReference/QualitySettings.SetQualityLevel.html)
 - [Pós-processamento da câmera na URP](https://docs.unity3d.com/Packages/com.unity.render-pipelines.universal@17.0/api/UnityEngine.Rendering.Universal.UniversalAdditionalCameraData.html)
+
+## Configurações de áudio
+
+O asset **Assets/TheLastSection/Audio/Mixagem.mixer** contém o grupo **Geral** e os filhos **Música** e **Efeitos**. Cada cena liga o AudioSource de **Sala Vazia** a **Música**. O prefab **Projetor** liga **Troca de Rolo** a **Efeitos**. Na janela **Audio Mixer** é possível conferir os três grupos e os parâmetros expostos `MasterVolume`, `MusicVolume` e `EffectsVolume`. Novos AudioSources devem apontar para o grupo correspondente em **Output**.
+
+No prefab **Menu de pausa**, `AudioVolumeSettings` restaura os ganhos em `Start` a partir das chaves `TheLastSection.Audio.Master`, `TheLastSection.Audio.Music` e `TheLastSection.Audio.Effects`. Os sliders enviam valores entre 0 e 1. O mixer usa ganho em decibéis, de −80 dB até 0 dB. O padrão de 100% aplica 0 dB ao grupo e conserva os níveis de cada AudioSource. **Aplicar** confirma as alterações e o som retorna ao continuar a partida.
+
+- [Parâmetros expostos no Audio Mixer da Unity](https://docs.unity3d.com/6000.0/Documentation/ScriptReference/Audio.AudioMixer.SetFloat.html)
 
 ## Navegação em Memórias
 

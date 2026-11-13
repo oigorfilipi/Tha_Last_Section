@@ -10,6 +10,13 @@ namespace TheLastSection
         [SerializeField] private Text modeValue;
         [SerializeField] private Text qualityValue;
         [SerializeField] private Text postProcessingValue;
+        [SerializeField] private AudioVolumeSettings audioSettings;
+        [SerializeField] private Slider masterVolume;
+        [SerializeField] private Slider musicVolume;
+        [SerializeField] private Slider effectsVolume;
+        [SerializeField] private Text masterValue;
+        [SerializeField] private Text musicValue;
+        [SerializeField] private Text effectsValue;
         [SerializeField] private Text status;
 
         private int resolution;
@@ -27,6 +34,12 @@ namespace TheLastSection
             mode = availableMode;
             reducedQuality = GameGraphicsSettings.UsesReducedQuality;
             postProcessing = GameGraphicsSettings.PostProcessingEnabled;
+
+            var (master, music, effects) = AudioVolumeSettings.Load();
+            masterVolume.SetValueWithoutNotify(master);
+            musicVolume.SetValueWithoutNotify(music);
+            effectsVolume.SetValueWithoutNotify(effects);
+            RefreshVolumeLabels();
             RefreshLabels();
         }
 
@@ -54,6 +67,12 @@ namespace TheLastSection
             ShowPending();
         }
 
+        public void OnVolumeChanged()
+        {
+            RefreshVolumeLabels();
+            status.text = "Alterações pendentes. Selecione Aplicar.";
+        }
+
         public void Apply()
         {
             if (!DisplaySettings.TryApplyAndStore(resolution, mode))
@@ -63,6 +82,7 @@ namespace TheLastSection
             }
 
             GameGraphicsSettings.ApplyAndStore(reducedQuality, postProcessing);
+            audioSettings.ApplyAndStore(masterVolume.value, musicVolume.value, effectsVolume.value);
             PlayerPrefs.Save();
 
 #if UNITY_EDITOR
@@ -77,6 +97,15 @@ namespace TheLastSection
             RefreshLabels();
             status.text = "Alterações pendentes. Selecione Aplicar.";
         }
+
+        private void RefreshVolumeLabels()
+        {
+            masterValue.text = FormatVolume(masterVolume.value);
+            musicValue.text = FormatVolume(musicVolume.value);
+            effectsValue.text = FormatVolume(effectsVolume.value);
+        }
+
+        private static string FormatVolume(float value) => $"{Mathf.RoundToInt(value * 100f)}%";
 
         private void RefreshLabels()
         {

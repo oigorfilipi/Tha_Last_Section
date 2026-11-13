@@ -371,6 +371,18 @@ As configurações de vídeo agora permitem reduzir a qualidade gráfica e alter
 | Pausar durante a exibição final e alternar pós-processamento | A câmera que enquadra a tela acompanha a escolha. A projeção retoma ao fechar a pausa. |
 | Voltar sem aplicar e depois reiniciar após aplicar outra escolha | Edições descartadas somem e escolhas aplicadas permanecem. |
 
+## Refinamento v1.22 — 13/11/2026
+
+A trilha e a troca de rolo foram ligadas a grupos separados no Audio Mixer. O menu de pausa aplica e salva três níveis de volume. O padrão de 100% preserva a mixagem inicial.
+
+| Verificação em Play Mode | Resultado esperado |
+|---|---|
+| Aplicar Música em 0% e Efeitos em 100%, continuar e trocar o rolo | A trilha fica inaudível e a troca de rolo permanece audível. |
+| Aplicar Música em 100% e Efeitos em 0%, continuar e trocar o rolo | A trilha é audível e o efeito de troca fica inaudível. |
+| Aplicar Volume geral em 0% e continuar | A trilha e a troca ficam inaudíveis. |
+| Alterar um slider e voltar sem aplicar | Ao reabrir a página, o slider mostra o último nível aplicado. |
+| Aplicar novos níveis e reabrir o jogo | Os mesmos níveis voltam nos sliders e na reprodução. |
+
 ## Checklist da V2
 
 Cada item corresponde a uma verificação da rubrica. Marque após demonstrar o comportamento no jogo ou no Inspector.
