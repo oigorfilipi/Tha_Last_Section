@@ -306,6 +306,17 @@ As dez fases agora usam vinheta e bloom em perfis de Volume editáveis e névoa 
 | Restaurar a projeção na Sala 2 e concluir A Última Sessão | O fotograma, a imagem final e os textos de conclusão permanecem legíveis. |
 | Voltar ao menu e abrir outra fase | A cena carrega com os efeitos da sua época inicial. |
 
+## Refinamento v1.16 — 13/11/2026
+
+A troca de época passa a movimentar os rolos no prefab compartilhado **Projetor**. As marcas nos rolos permitem acompanhar a aceleração e a parada mesmo com o modelo low poly. A animação usa um clip com keyframes e acompanha as dez fases pelo prefab.
+
+| Verificação em Play Mode | Resultado esperado |
+|---|---|
+| Abrir a Cabine e observar o projetor | Os rolos ficam parados antes da primeira troca. |
+| Mirar no projetor, pressionar **E** e esperar | A época muda no ato. Os rolos giram em sentidos opostos e param em cerca de 1,5 s. |
+| Pressionar **E** duas vezes antes de os rolos pararem | Cada troca funciona, e a segunda reinicia o movimento. |
+| Repetir em outra fase | O mesmo prefab responde à troca e a ação continua disponível. |
+
 ## Checklist da V2
 
 Cada item corresponde a uma verificação da rubrica. Marque após demonstrar o comportamento no jogo ou no Inspector.

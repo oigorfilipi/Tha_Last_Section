@@ -327,7 +327,7 @@ Low poly com silhuetas geométricas, materiais de cor sólida e pouca textura. O
 
 A imagem do Passado mantém bordas quentes e discretas, com névoa mais distante. No Presente, a vinheta azul-escura é mais marcada e a névoa fria aparece mais perto para separar os planos do cenário. O bloom reforça os pontos mais luminosos nas duas épocas. Os efeitos foram dosados para favorecer a leitura de pistas próximas e da projeção final.
 
-A trilha Sala Vazia acompanha a fase em loop. A troca de rolo reproduz um efeito curto a cada uso. A porta técnica sobe ao usar a chave. A grade sobe quando o carrinho aciona a placa. As duas animações têm início, movimento intermediário e posição aberta definidos por keyframes. Os dois áudios foram sintetizados para o projeto.
+A trilha Sala Vazia acompanha a fase em loop. A troca de rolo reproduz um efeito curto e faz os dois rolos do projetor girarem. As marcas escuras nas faces dos rolos tornam o movimento legível no modelo low poly. A porta técnica sobe ao usar a chave. A grade sobe quando o carrinho aciona a placa. As duas animações têm início, movimento intermediário e posição aberta definidos por keyframes. Os dois áudios foram sintetizados para o projeto.
 
 ## Equipe
 
@@ -362,5 +362,6 @@ A trilha Sala Vazia acompanha a fase em loop. A troca de rolo reproduz um efeito
 - 13/11/2026 · `v1.13`. A troca de rolo recebe um título animado e cores distintas nas dez fases.
 - 13/11/2026 · `v1.14`. As luzes quentes e frias do cenário passam a acompanhar a troca de rolo nas dez fases.
 - 13/11/2026 — `v1.15`. Vinheta, bloom e névoa reforçam a identidade de cada época nas dez fases.
+- 13/11/2026 — `v1.16`. Os rolos do projetor temporal passam a girar a cada troca de época.
 - [Guia de Desenvolvimento 3D com Unity — UNITRI](https://ead.unitri.edu.br/pluginfile.php/308379/mod_assign/intro/guia_projeto_jogos_3d_unity_v2.html)
 - [Créditos e instruções de execução](../README.md)

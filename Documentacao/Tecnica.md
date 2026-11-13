@@ -257,6 +257,14 @@ Na Manutenção, selecione **Compartimento do registro** e abra **AbrirPainelMan
 
 O Animator aciona o estado **Abrir** após o evento de jogabilidade. A posição inicial do objeto **Folha** corresponde ao primeiro keyframe.
 
+### Rolos do projetor temporal
+
+No prefab **Projetor**, o componente `ProjectorReelAnimation` escuta `CinemaProjector.EraChanged` e reinicia o estado **Girar** do controller `RolosProjetor`. O estado inicial é **Parado**. Ao fim do clip, a transição do Animator volta para **Parado**. O clip dura 1,5 s e roda uma vez por troca. A troca de época ocorre no instante da interação.
+
+Para editar, abra o prefab **Projetor**, selecione a raiz e escolha **Window → Animation → Animation → GirarRolosProjetor**. As trilhas **Rolo esquerdo/Eixo** e **Rolo direito/Eixo** animam a rotação local **Y** nos quadros 0, 12, 36, 66 e 90, a 60 FPS. Cada rolo completa uma volta, em sentidos opostos. Os colliders ficam nos objetos **Rolo esquerdo** e **Rolo direito**, enquanto as malhas e as marcas giram nos filhos **Eixo**.
+
+- [Rotação nos clips de animação da Unity](https://docs.unity3d.com/6000.0/Documentation/Manual/AnimationRotate.html)
+
 ## Execução e build
 
 Abra `MenuPrincipal` e use **Play**. O [README](../README.md#instalação-e-execução) tem o percurso de teste.
