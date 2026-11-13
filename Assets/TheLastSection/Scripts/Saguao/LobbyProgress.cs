@@ -4,7 +4,7 @@ namespace TheLastSection
 {
     public static class LobbyProgress
     {
-        private const string SaveKey = "TheLastSection.Saguao.Record";
+        internal const string SaveKey = "TheLastSection.Saguao.Record";
 
         public static bool HasRecord => PlayerPrefs.GetInt(SaveKey) != 0;
 

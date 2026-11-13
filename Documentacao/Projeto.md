@@ -406,6 +406,17 @@ O menu principal passou a indicar a próxima fase pendente e a abri-la pelo bot�
 | Sair de uma fase pela pausa antes de concluir e usar **Continuar** | A mesma fase começa uma nova tentativa. |
 | Voltar ao menu depois de concluir A Última Sessão | O rótulo mostra **Campanha concluída**, o botão fica desativado e as fases desbloqueadas podem ser repetidas. |
 
+## Refinamento v1.25 — 13/11/2026
+
+O menu principal recebeu **Novo Jogo**. A confirmação avisa que a campanha será reiniciada e deixa **Cancelar** em foco para evitar o reinício acidental.
+
+| Verificação em Play Mode | Resultado esperado |
+|---|---|
+| Abrir **Novo Jogo** com memórias salvas e confirmar o botão inicialmente destacado com **Enter** | O botão **Cancelar** fecha a caixa. O progresso e as memórias continuam disponíveis. |
+| Reabrir a confirmação e pressionar **Esc** | A seleção de fases volta e **Novo Jogo** recebe o foco. |
+| Em um perfil de teste, escolher **Reiniciar campanha** | A Cabine abre. Ao voltar ao menu, **Continuar** indica Cabine, as fases seguintes estão bloqueadas e **Memórias** está vazio. |
+| Ajustar vídeo ou áudio antes de reiniciar a campanha | As mesmas preferências aparecem em **Configurações** depois do reinício. |
+
 ## Checklist da V2
 
 Cada item corresponde a uma verificação da rubrica. Marque após demonstrar o comportamento no jogo ou no Inspector.

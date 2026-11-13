@@ -4,7 +4,7 @@ namespace TheLastSection
 {
     public static class FinaleProgress
     {
-        private const string SaveKey = "TheLastSection.UltimaSessao.Record";
+        internal const string SaveKey = "TheLastSection.UltimaSessao.Record";
 
         public static bool HasRecord => PlayerPrefs.GetInt(SaveKey) != 0;
 

@@ -4,7 +4,7 @@ namespace TheLastSection
 {
     public static class DepotProgress
     {
-        private const string SaveKey = "TheLastSection.Deposito.Record";
+        internal const string SaveKey = "TheLastSection.Deposito.Record";
 
         public static bool HasRecord => PlayerPrefs.GetInt(SaveKey) != 0;
 

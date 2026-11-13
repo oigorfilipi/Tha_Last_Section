@@ -4,7 +4,7 @@ namespace TheLastSection
 {
     public static class ArchiveProgress
     {
-        private const string SaveKey = "TheLastSection.Arquivo.Record";
+        internal const string SaveKey = "TheLastSection.Arquivo.Record";
 
         public static bool HasRecord => PlayerPrefs.GetInt(SaveKey) != 0;
 

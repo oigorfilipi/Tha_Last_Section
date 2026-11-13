@@ -4,7 +4,7 @@ namespace TheLastSection
 {
     public static class PhaseOneProgress
     {
-        private const string SaveKey = "TheLastSection.Cabine.Progress";
+        internal const string SaveKey = "TheLastSection.Cabine.Progress";
         private const int Memory = 1;
         private const int Incident = 2;
 

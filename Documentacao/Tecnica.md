@@ -242,6 +242,14 @@ O botão **Continuar** de **MenuPrincipal** chama `SceneFlow.ContinueCampaign`. 
 
 O atalho inicia uma tentativa da fase selecionada. A conclusão de todas as dez fases desativa **Continuar** e mostra **Campanha concluída**. Para acrescentar uma fase à campanha, atualize a sequência de `NextCampaignPhase`, as referências de **SceneFlow** e a lista de cenas do perfil de build.
 
+## Novo Jogo
+
+Na cena **MenuPrincipal**, o componente `NewGameMenu` abre a confirmação, oculta o painel de seleção e coloca o foco em **Cancelar**. **Esc** e **Cancelar** fecham a confirmação e restauram o foco em **Novo Jogo**. O texto de aviso e os eventos dos botões estão nos objetos da cena e podem ser editados pelo Inspector.
+
+**Reiniciar campanha** chama `CampaignProgress.Reset`. O método remove as dez chaves de campanha em `PlayerPrefs` usando as constantes dos responsáveis por cada fase, incluindo os registros opcionais armazenados no progresso da Cabine. O método salva as alterações uma vez e o menu chama `SceneFlow.PlayCinema`. As chaves de vídeo e áudio ficam preservadas. Se uma fase passar a usar outra chave de progresso, inclua-a nesse reset.
+
+- [Exclusão de chaves PlayerPrefs na Unity](https://docs.unity3d.com/6000.0/Documentation/ScriptReference/PlayerPrefs.DeleteKey.html)
+
 ## Navegação em Memórias
 
 `MemoryArchive` oculta o painel de seleção de fases ao abrir o arquivo e direciona o foco para **Voltar**. Os três botões do arquivo usam navegação horizontal no Inspector. Se **Anterior** ou **Próxima** perder disponibilidade enquanto está em foco, a seleção volta para **Voltar**. Ao fechar o arquivo, o painel de seleção volta e recupera o foco anterior.

@@ -4,7 +4,7 @@ The Last Section é um quebra-cabeça 3D em primeira pessoa. Num cinema abandona
 
 O projeto é desenvolvido para a V2 de Projeto de Jogos Digitais II da UNITRI. O alvo é Windows e a direção visual é low poly.
 
-## Versão 1.24
+## Versão 1.25
 
 - Menu principal com as fases **Cabine**, **Bilheteria**, **Manutenção**, **Depósito**, **Corredor de Serviço**, **Sala 2**, **Saguão**, **Administração**, **Arquivo Fechado** e **A Última Sessão**. A abertura apresenta Lia, o ingresso de Helena e a missão de recuperar o trecho da última sessão.
 - Objetivo atual no HUD e programa investigável na cabine do passado. A pista permanece consultável com **J** durante a tentativa.
@@ -17,6 +17,7 @@ O projeto é desenvolvido para a V2 de Projeto de Jogos Digitais II da UNITRI. O
 - Na **Sala 2**, o fotograma correto aparece gradualmente na tela enquanto o obturador abre.
 - Em **A Última Sessão**, a imagem do primeiro depoimento aparece aos poucos enquanto o obturador abre.
 - **Continuar** no menu principal inicia a primeira fase ainda não concluída e indica seu nome. Em um jogo novo, abre a **Cabine**. Ao terminar a campanha, o botão fica desativado e as fases desbloqueadas seguem disponíveis para repetir.
+- **Novo Jogo** abre uma confirmação para reiniciar a campanha pela **Cabine**. Confirmar apaga as memórias e os desbloqueios da campanha e preserva as preferências de vídeo e áudio.
 - Menu de pausa nas dez fases, com **Continuar**, **Configurações** e **Voltar ao menu principal**. As configurações de vídeo permitem escolher 1280 × 720, 1920 × 1080 (padrão) ou 3840 × 2160, em janela ou tela cheia sem bordas. **Aplicar** salva as escolhas. A mesma página oferece qualidade **Padrão** ou **Econômica** e permite ligar ou desligar o pós-processamento.
 - **Configurações** está disponível no menu principal e na pausa, com as mesmas preferências de vídeo e áudio.
 - Na página **Configurações**, ajuste **Volume geral**, **Música** e **Efeitos sonoros** de 0% a 100%. Use o mouse ou as setas esquerda e direita com o controle selecionado. **Aplicar** salva os níveis.
@@ -130,6 +131,7 @@ Unity 6000.6.6f1, C#, URP 17.6.0, Input System 1.20.0 e Unity UI 2.6.0.
 
 | Versão | Entrega |
 |---|---|
+| `v1.25` | Novo Jogo com confirmação e reinício do progresso da campanha. |
 | `v1.24` | Botão Continuar no menu principal, com destino calculado pelo progresso salvo. |
 | `v1.23` | Configurações de vídeo e áudio disponíveis também no menu principal. |
 | `v1.22` | Volumes geral, de música e de efeitos sonoros com mixagem e preferências salvas. |

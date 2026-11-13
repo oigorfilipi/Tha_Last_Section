@@ -4,7 +4,7 @@ namespace TheLastSection
 {
     public static class TicketOfficeProgress
     {
-        private const string SaveKey = "TheLastSection.Bilheteria.Record";
+        internal const string SaveKey = "TheLastSection.Bilheteria.Record";
 
         public static bool HasRecord => PlayerPrefs.GetInt(SaveKey) != 0;
 

@@ -4,7 +4,7 @@ namespace TheLastSection
 {
     public static class CorridorProgress
     {
-        private const string SaveKey = "TheLastSection.Corredor.Record";
+        internal const string SaveKey = "TheLastSection.Corredor.Record";
 
         public static bool HasRecord => PlayerPrefs.GetInt(SaveKey) != 0;
 
