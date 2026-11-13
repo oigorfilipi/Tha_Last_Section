@@ -200,12 +200,20 @@ Na Hierarchy de **UltimaSessao**, selecione **Fotograma exibido** e abra **Windo
 
 ## Menu de pausa
 
-O prefab **Menu de pausa** fica como último filho do Canvas de interface em cada fase. O objeto **Painel de pausa** começa desativado. As ações dos botões **Continuar** e **Voltar ao menu principal** são editáveis pelo Inspector. Cada instância referencia o **SceneFlow** da fase e usa o **EventSystem** da cena. A navegação explícita liga os dois botões pelas setas para cima e para baixo.
+O prefab **Menu de pausa** fica como último filho do Canvas de interface em cada fase. O objeto **Painel de pausa** começa desativado. Os botões **Continuar**, **Configurações** e **Voltar ao menu principal** e suas ações são editáveis pelo Inspector. Cada instância referencia o **SceneFlow** da fase e usa o **EventSystem** da cena. A navegação explícita liga os botões pelas setas. A página **Configurações de vídeo** mantém a partida pausada e devolve o foco a **Configurações** ao voltar.
 
 `PauseMenu` guarda e restaura a escala de tempo e a pausa de áudio. Ao continuar, também restaura o cursor e a seleção anteriores, inclusive quando uma pista já estava aberta. Os componentes de exploração e leitura consultam o estado da pausa antes de processar teclas. O cronômetro e a exibição final suspendem seu avanço. O aviso de troca de época e o Animator da projeção final acompanham o tempo da partida. O retorno chama **SceneFlow.OpenMenu** após restaurar o tempo e o áudio.
 
 - [Escala de tempo na Unity](https://docs.unity3d.com/6000.0/Documentation/ScriptReference/Time-timeScale.html)
 - [Pausa de áudio na Unity](https://docs.unity3d.com/6000.0/Documentation/ScriptReference/AudioListener-pause.html)
+
+## Configurações de vídeo
+
+O componente `DisplaySettingsMenu` controla a seleção e os rótulos da página. O serviço `DisplaySettings` aplica a resolução e o modo no executável Windows e grava as chaves `TheLastSection.Display.Resolution` e `TheLastSection.Display.Mode`. O executável carrega as preferências antes da primeira cena. O padrão nos Player Settings e no código é 1920 × 1080 em tela cheia sem bordas. O atalho de tela cheia do Player fica desativado para centralizar a mudança no menu.
+
+As opções disponíveis são 1280 × 720, 1920 × 1080 e 3840 × 2160. Em janela, o menu verifica a área útil do monitor antes de aceitar a combinação. Se uma janela salva exceder a área útil em outro monitor, o jogo usa tela cheia sem bordas até o usuário aplicar uma escolha compatível. Na Game View, o menu permite testar a seleção e o salvamento. Para verificar a mudança de janela, use **Build And Run** no Windows.
+
+- [Resolução da tela na Unity](https://docs.unity3d.com/6000.0/Documentation/ScriptReference/Screen.SetResolution.html)
 
 ## Navegação em Memórias
 

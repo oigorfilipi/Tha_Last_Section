@@ -9,7 +9,10 @@ namespace TheLastSection
     public sealed class PauseMenu : MonoBehaviour
     {
         [SerializeField] private GameObject panel;
+        [SerializeField] private GameObject pausePage;
         [SerializeField] private Button continueButton;
+        [SerializeField] private Button settingsButton;
+        [SerializeField] private DisplaySettingsMenu settings;
         [SerializeField] private SceneFlow sceneFlow;
 
         private static int resumeFrame = -1;
@@ -34,7 +37,9 @@ namespace TheLastSection
         {
             if (Keyboard.current?.escapeKey.wasPressedThisFrame == true)
             {
-                if (ownsPause)
+                if (ownsPause && settings.gameObject.activeSelf)
+                    CloseSettings();
+                else if (ownsPause)
                     Resume();
                 else if (!IsPaused)
                     Pause();
@@ -44,7 +49,7 @@ namespace TheLastSection
 
             var events = EventSystem.current;
             if (ownsPause && events != null && events.currentSelectedGameObject == null)
-                events.SetSelectedGameObject(continueButton.gameObject);
+                events.SetSelectedGameObject(settings.gameObject.activeSelf ? settings.FirstSelection : continueButton.gameObject);
         }
 
         private void Pause()
@@ -66,6 +71,26 @@ namespace TheLastSection
             panel.SetActive(true);
             if (events != null)
                 events.SetSelectedGameObject(continueButton.gameObject);
+        }
+
+        public void OpenSettings()
+        {
+            if (!ownsPause || settings.gameObject.activeSelf)
+                return;
+
+            pausePage.SetActive(false);
+            settings.gameObject.SetActive(true);
+            EventSystem.current?.SetSelectedGameObject(settings.FirstSelection);
+        }
+
+        public void CloseSettings()
+        {
+            if (!ownsPause || !settings.gameObject.activeSelf)
+                return;
+
+            settings.gameObject.SetActive(false);
+            pausePage.SetActive(true);
+            EventSystem.current?.SetSelectedGameObject(settingsButton.gameObject);
         }
 
         public void Resume()
@@ -105,6 +130,8 @@ namespace TheLastSection
             Time.timeScale = previousTimeScale;
             AudioListener.pause = previousAudioPause;
             panel.SetActive(false);
+            settings.gameObject.SetActive(false);
+            pausePage.SetActive(true);
         }
     }
 }

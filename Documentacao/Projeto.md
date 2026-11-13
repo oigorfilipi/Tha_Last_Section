@@ -348,6 +348,17 @@ As dez fases ganharam um menu de pausa compartilhado. A pausa preserva a tentati
 | Abrir a pausa durante a projeção de A Última Sessão | A imagem e a legenda permanecem no mesmo depoimento até continuar. |
 | Usar as setas e **Enter** para voltar ao menu principal | O menu responde ao mouse e ao teclado, e **Memórias** conserva as descobertas salvas. |
 
+## Refinamento v1.20 — 13/11/2026
+
+O menu de pausa recebeu configurações de vídeo compartilhadas pelas dez fases. Os ajustes aplicados são carregados na abertura do jogo. O padrão é Full HD em tela cheia sem bordas.
+
+| Verificação | Resultado esperado |
+|---|---|
+| Abrir Configurações com as setas e Enter, mudar a resolução e voltar sem aplicar | A rodada continua pausada. Ao reabrir Configurações, a preferência anterior é exibida. |
+| Aplicar 1280 × 720 em janela no executável Windows | A mudança é aplicada se a janela couber na área útil. A preferência continua ao reiniciar. |
+| Alternar para tela cheia sem bordas e escolher 1920 × 1080 ou 3840 × 2160 | A resolução selecionada é enviada à Unity. A imagem ocupa a tela do monitor. |
+| Tentar aplicar uma janela maior que a área útil do monitor | A página orienta a escolher tela cheia ou reduzir a resolução. A preferência anterior fica salva. |
+
 ## Checklist da V2
 
 Cada item corresponde a uma verificação da rubrica. Marque após demonstrar o comportamento no jogo ou no Inspector.
