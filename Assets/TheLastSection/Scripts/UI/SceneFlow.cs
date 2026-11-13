@@ -26,6 +26,9 @@ namespace TheLastSection
         [SerializeField] private string lobbyScene = "Saguao";
         [SerializeField] private Button lobbyButton;
         [SerializeField] private Text lobbyHint;
+        [SerializeField] private string administrationScene = "Administracao";
+        [SerializeField] private Button administrationButton;
+        [SerializeField] private Text administrationHint;
 
         private void Start()
         {
@@ -35,6 +38,7 @@ namespace TheLastSection
             ConfigureAccess(corridorButton, corridorHint, DepotProgress.HasRecord);
             ConfigureAccess(screeningButton, screeningHint, CorridorProgress.HasRecord);
             ConfigureAccess(lobbyButton, lobbyHint, ScreeningProgress.HasRecord);
+            ConfigureAccess(administrationButton, administrationHint, LobbyProgress.HasRecord);
         }
 
         public void PlayCinema()
@@ -76,6 +80,12 @@ namespace TheLastSection
         {
             if (ScreeningProgress.HasRecord)
                 SceneManager.LoadScene(lobbyScene);
+        }
+
+        public void OpenAdministration()
+        {
+            if (LobbyProgress.HasRecord)
+                SceneManager.LoadScene(administrationScene);
         }
 
         private static void ConfigureAccess(Button button, Text hint, bool unlocked)

@@ -210,6 +210,21 @@ O registro da Sala 2 libera o Saguão. Lia identifica Marta no passado com ajuda
 
 A próxima etapa prevista é a Administração, após a validação do Saguão.
 
+## Expansão v1.10 · 12/11/2026
+
+O depoimento de Marta libera a Administração. A fase combina três documentos em duas épocas. O quadro valida a cronologia e aciona a abertura da gaveta do protocolo. O registro aponta para o Arquivo Fechado.
+
+| Verificação da Administração | Resultado esperado |
+|---|---|
+| Abrir o menu antes e depois de salvar o depoimento | A Administração fica disponível após a investigação do Saguão. |
+| Ler os dois documentos no presente e a ordem no passado | A contagem chega a 3/3. Cada documento conta uma vez e fica consultável com J. |
+| Usar o quadro antes de reunir os documentos | O quadro indica que faltam leituras. |
+| Selecionar um documento fora da ordem | A ordenação reinicia em 0/3 e pode ser refeita. |
+| Ordenar a partir de 21h40 | A gaveta abre e revela a cópia do protocolo. |
+| Ler o protocolo e voltar ao menu | O registro aparece em Memórias. Rejogar reinicia o quadro e mantém o registro salvo. |
+
+O Arquivo Fechado fica previsto para a próxima entrega, após a validação da Administração.
+
 ## Checklist da V2
 
 Cada item corresponde a uma verificação da rubrica. Marque após demonstrar o comportamento no jogo ou no Inspector.

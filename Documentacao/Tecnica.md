@@ -6,26 +6,26 @@
 |---|---|
 | Editor | Unity 6000.6.6f1 |
 | Plataforma-alvo | Windows x64 |
-| Configuração da versão | The Last Section 1.9.0, janela inicial 1280 × 720 |
+| Configuração da versão | The Last Section 1.10.0, janela inicial 1280 × 720 |
 | Renderização | URP 17.6.0 |
 | Entrada | Input System 1.20.0 |
 | Interface | Unity UI 2.6.0, Canvas, EventSystem e Input System UI Input Module |
 | Código | C# |
 | Física | CharacterController, BoxCollider e Rigidbody 3D |
 
-As dependências ficam em `Packages/manifest.json` e no arquivo de lock. O mapa `Player` do template fornece os controles. `ProjectSettings/EditorBuildSettings.asset` registra `MenuPrincipal` como cena inicial, seguida de `CinemaPrototipo`, `Bilheteria`, `Manutencao`, `Deposito`, `CorredorServico`, `Sala2` e `Saguao`.
+As dependências ficam em `Packages/manifest.json` e no arquivo de lock. O mapa `Player` do template fornece os controles. `ProjectSettings/EditorBuildSettings.asset` registra `MenuPrincipal` como cena inicial, seguida de `CinemaPrototipo`, `Bilheteria`, `Manutencao`, `Deposito`, `CorredorServico`, `Sala2`, `Saguao` e `Administracao`.
 
 ## Organização
 
 | Local em `Assets/TheLastSection` | Uso |
 |---|---|
-| `Scenes` | Menu, Cabine, Bilheteria, Manutenção, Depósito, Corredor de Serviço, Sala 2 e Saguão editáveis |
-| `Prefabs` | Jogador, projetor, carrinho, poltrona, fragmento, chave, programa de sessão, painel de projeção, gaveta de bilheteria, módulo de manutenção, caixa de arquivo, lanterna, projetor de fotogramas e espectadora Marta |
+| `Scenes` | Menu, Cabine, Bilheteria, Manutenção, Depósito, Corredor de Serviço, Sala 2, Saguão e Administração editáveis |
+| `Prefabs` | Jogador, projetor, carrinho, poltrona, fragmento, chave, programa de sessão, painel de projeção, gaveta de bilheteria, módulo de manutenção, caixa de arquivo, lanterna, projetor de fotogramas, espectadora Marta e gaveta de protocolo |
 | `Materials` | Materiais URP de cores sólidas |
 | `Fonts` | Liberation Sans e licença SIL OFL 1.1 |
 | `Animations` | Controllers Grade, PortaTecnica, Compartimento, GavetaBilheteria e PainelManutencao, Obturador e Marta, com os respectivos clips de abertura |
 | `Audio` | Trilha Sala Vazia e efeito Troca de Rolo em WAV |
-| `Content` | Assets MemoriaCabine, CasoBilheteria, CasoManutencao, CasoDeposito, CasoCorredor, CasoSala2 e CasoSaguao, com textos das pistas, recompensas e soluções |
+| `Content` | Assets MemoriaCabine, CasoBilheteria, CasoManutencao, CasoDeposito, CasoCorredor, CasoSala2, CasoSaguao e CasoAdministracao, com textos das pistas, recompensas e soluções |
 | `Textures` | Fotogramas da Sala 2 em PNG |
 | `Scripts` | Componentes de jogador, cinema e UI |
 
@@ -147,6 +147,20 @@ No prefab **Espectadora Marta**, o Animator **Marta** executa o clip **GestoMart
 
 Os botões de **Comparação de fontes** passam os valores 0, 1 e 2 a **SelectConclusion**. O valor 2 corresponde a **Replacement** em `LobbyConclusion`. O registro da Sala 2 habilita a fase no menu. A conclusão inclui uma página textual em **Memórias**, depois da página ilustrada da Sala 2.
 
+## Administração
+
+A cena **Administracao** reutiliza o jogador e o projetor. **Versões da administração → Passado** contém a ordem de recolhimento. **Presente** contém os outros dois documentos, o quadro e o armário. Os documentos e estações usam BoxColliders para interação.
+
+| Componente | Responsabilidade |
+|---|---|
+| `AdministrationCase` | Armazena os documentos, a abertura e o protocolo no asset CasoAdministracao. |
+| `AdministrationRun` | Registra as leituras por época, valida a cronologia, abre a gaveta e habilita a leitura do protocolo. |
+| `AdministrationStation` | Liga cada collider à ação configurada no Inspector. |
+| `AdministrationHud` | Mostra a contagem, a consulta com J e as escolhas do quadro. |
+| `AdministrationProgress` | Salva a conclusão em `TheLastSection.Administracao.Record`. |
+
+Os botões do quadro passam 0, 1 e 2 a **PlaceFile**, correspondentes à ordem, ao controle da rede e ao relatório. Os textos dos botões são lidos de **CasoAdministracao**. O prefab **Gaveta de protocolo** reutiliza o controlador **GavetaBilheteria** e o clip **AbrirGaveta**. Em **Window → Animation → Animation**, a trilha **Folha → Position.z** tem keyframes nos quadros 0, 12 e 33.
+
 ## Edição e manutenção
 
 - Ajuste velocidades de caminhada, corrida e agachamento, altura do salto e sensibilidade no prefab **Jogador**. O agachamento mantém os pés na mesma altura e testa espaço acima da cápsula ao levantar.
@@ -187,6 +201,6 @@ O Animator aciona o estado **Abrir** após o evento de jogabilidade. A posição
 
 Abra `MenuPrincipal` e use **Play**. O [README](../README.md#instalação-e-execução) tem o percurso de teste.
 
-Para compilar, abra **File → Build Profiles**, selecione **Windows** e a arquitetura **Intel 64-bit**. Confira a ordem das cenas `MenuPrincipal`, `CinemaPrototipo`, `Bilheteria`, `Manutencao`, `Deposito`, `CorredorServico`, `Sala2` e `Saguao`. Use **Build And Run** e salve em `Builds/Windows/TheLastSection.exe`. Mantenha a pasta de saída completa da Unity e confira o percurso, os áudios e os reinícios no executável.
+Para compilar, abra **File → Build Profiles**, selecione **Windows** e a arquitetura **Intel 64-bit**. Confira a ordem das cenas `MenuPrincipal`, `CinemaPrototipo`, `Bilheteria`, `Manutencao`, `Deposito`, `CorredorServico`, `Sala2`, `Saguao` e `Administracao`. Use **Build And Run** e salve em `Builds/Windows/TheLastSection.exe`. Mantenha a pasta de saída completa da Unity e confira o percurso, os áudios e os reinícios no executável.
 
 O projeto-fonte da apresentação inclui `Assets`, `Packages`, `ProjectSettings`, os `.meta`, o README e os três documentos. A pasta de saída da build fica separada do código-fonte.

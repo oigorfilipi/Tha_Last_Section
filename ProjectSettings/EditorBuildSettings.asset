@@ -29,5 +29,8 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/TheLastSection/Scenes/Saguao.unity
     guid: 7b6a854f1ec65840173d40bebc30574e
+  - enabled: 1
+    path: Assets/TheLastSection/Scenes/Administracao.unity
+    guid: 08f19e66191bbbbfd32e2f8eeb9d60dd
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 052faaac586de48259a63d0c4782560b, type: 3}

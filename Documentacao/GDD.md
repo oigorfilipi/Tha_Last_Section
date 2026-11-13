@@ -22,7 +22,7 @@ O projetor permite que Lia percorra o cinema como era naquela noite e como está
 
 ### História de cada fase
 
-A tabela registra o arco planejado da campanha. A cabine está jogável desde a `v1.3`, a bilheteria desde a `v1.4`, a manutenção desde a `v1.5`, o depósito desde a `v1.6`, o corredor de serviço desde a `v1.7`, a Sala 2 desde a `v1.8` e o saguão desde a `v1.9`.
+A tabela registra o arco planejado da campanha. A cabine está jogável desde a `v1.3`, a bilheteria desde a `v1.4`, a manutenção desde a `v1.5`, o depósito desde a `v1.6`, o corredor de serviço desde a `v1.7`, a Sala 2 desde a `v1.8`, o saguão desde a `v1.9` e a Administração desde a `v1.10`.
 
 | Fase | O que acontece | O que Lia descobre |
 |---|---|---|
@@ -220,6 +220,34 @@ A terceira opção conclui a investigação. Uma escolha incorreta permite reler
 
 O depoimento é guardado em **Memórias**. O próximo destino é a Administração, onde Lia poderá procurar a instrução de recolhimento do rolo.
 
+### Fase 8 · Administração e a ordem de recolhimento na v1.10
+
+O depoimento de Marta leva Lia ao escritório. A ordem assinada antes da sessão fica sobre a mesa no passado. No presente, o controle da rede e o relatório de encerramento contam versões incompatíveis da interrupção. O painel **Documentos consultados** reúne as leituras e pode ser aberto com **J**.
+
+**Administração · A ordem de recolhimento**
+
+> Marta viu as entrevistas sumirem da tela. Vou procurar a ordem de recolhimento no escritório do passado e comparar seu horário com os documentos que ficaram no presente.
+
+**Ordem de recolhimento · 21h40**
+
+> Antes da sessão das 22h, a Administração determinou a retirada do rolo original de depoimentos. A cabine deveria usar um rolo de reserva após o sinal de troca.
+
+**Controle da rede · 22h17–22h19**
+
+> A rede permaneceu estável durante o intervalo. Às 22h17 a cabine acionou a abertura da passagem de serviço. O quadro não registrou queda de energia até a saída de Inês, às 22h19.
+
+**Relatório de encerramento · 22h26**
+
+> A interrupção das 22h18 foi atribuída a uma falha elétrica. O relatório enviado à Administração afirma que a mesma projeção voltou após o reparo.
+
+No quadro **O que aconteceu primeiro?**, Lia escolhe os três documentos na sequência em que foram registrados. A ordem é 21h40 → 22h17–22h19 → 22h26. Uma escolha fora da sequência reinicia a ordenação. Com os três documentos ordenados, a gaveta do protocolo abre.
+
+**Cópia do protocolo · Arquivo fechado**
+
+> A ordem de retirada já existia antes da sessão. A rede estava estável durante a interrupção atribuída à falha elétrica. No protocolo, Inês deixou uma anotação: «Guardei a outra parte no arquivo fechado. Helena sabe onde procurar.»
+
+O protocolo fica em **Memórias**. A anotação de Inês direciona Lia ao Arquivo Fechado.
+
 ## Jogabilidade
 
 O jogador explora a sala, identifica um caminho bloqueado, volta ao projetor, muda de época e usa o caminho disponível. O projetor é compartilhado entre os cenários. Cada estado do cinema pode mudar o que o jogador vê e por onde passa.
@@ -271,5 +299,6 @@ A trilha Sala Vazia acompanha a fase em loop. A troca de rolo reproduz um efeito
 - 12/11/2026 · `v1.7`. Lia segue as marcas de Inês com a lanterna e encontra o registro que aponta para a Sala 2.
 - 12/11/2026 · `v1.8`. A projeção da Sala 2 recupera a entrega às 22h17 e indica uma testemunha para a investigação no saguão.
 - 12/11/2026 · `v1.9`. O depoimento de Marta confirma a troca da projeção e indica a Administração como próxima etapa.
+- 12/11/2026 · `v1.10`. Os documentos da Administração situam a ordem de retirada antes da sessão e levam Lia ao Arquivo Fechado.
 - [Guia de Desenvolvimento 3D com Unity — UNITRI](https://ead.unitri.edu.br/pluginfile.php/308379/mod_assign/intro/guia_projeto_jogos_3d_unity_v2.html)
 - [Créditos e instruções de execução](../README.md)

@@ -14,6 +14,7 @@ namespace TheLastSection
         [SerializeField] private CorridorCase corridorCase;
         [SerializeField] private ScreeningCase screeningCase;
         [SerializeField] private LobbyCase lobbyCase;
+        [SerializeField] private AdministrationCase administrationCase;
         [SerializeField] private RawImage picture;
         [SerializeField] private Text pictureCaption;
         [SerializeField] private GameObject overlay;
@@ -96,6 +97,9 @@ namespace TheLastSection
 
             if (LobbyProgress.HasRecord)
                 pages.Add((lobbyCase.RecordTitle + "\n\n" + lobbyCase.RecordBody, null));
+
+            if (AdministrationProgress.HasRecord)
+                pages.Add((administrationCase.RecordTitle + "\n\n" + administrationCase.RecordBody, null));
         }
 
         private void ShowPage()
