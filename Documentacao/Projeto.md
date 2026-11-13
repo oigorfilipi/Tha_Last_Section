@@ -255,6 +255,20 @@ A recuperação do rolo B libera A Última Sessão. A fase reúne o alinhamento 
 
 Após o teste da décima fase, a campanha pode ser revisada de ponta a ponta antes da etapa de refinamento dos sistemas.
 
+## Revisão da campanha v1.12.1 · 13/11/2026
+
+A revisão simulou as condições de conclusão das dez fases e a recarga dos registros a cada etapa. Em paralelo, foram verificados os vínculos das onze cenas no Editor, incluindo o menu, as ações de retorno e reinício e as fontes do HUD. O arquivo **Memórias** agora restringe o foco aos seus controles enquanto está aberto.
+
+| Verificação | Resultado |
+|---|---|
+| Começar com o progresso vazio | A Cabine fica disponível. As outras fases permanecem bloqueadas e Memórias mostra 0/0. |
+| Concluir cada fase e recarregar o progresso | O registro salvo libera a próxima fase. A derrota e a repetição da Cabine preservam as descobertas anteriores. |
+| Voltar ao menu e escolher a mesma fase | Os vínculos carregam novamente a cena correspondente. O progresso salvo continua disponível. |
+| Passar pela Sala 2 e concluir A Última Sessão | Memórias alterna páginas textuais e ilustradas e chega a 10/10. |
+| Navegar até a primeira ou a última página | O botão indisponível devolve o foco para Voltar. Ao fechar, o foco retorna ao menu. |
+
+Os scripts compilaram com as referências da Unity e as 355 verificações de lógica passaram em simulação. O Play Mode automatizado ficou pendente por falha na inicialização da licença. No Editor, o roteiro de teste consiste em abrir Memórias com progresso salvo, navegar com as setas, acionar os controles com Enter e voltar ao menu.
+
 ## Checklist da V2
 
 Cada item corresponde a uma verificação da rubrica. Marque após demonstrar o comportamento no jogo ou no Inspector.

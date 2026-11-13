@@ -2791,6 +2791,7 @@ MonoBehaviour:
   finaleCase: {fileID: 11400000, guid: 680599bdd35c270eb860c12e8db965c3, type: 2}
   picture: {fileID: 3104}
   pictureCaption: {fileID: 3108}
+  menuPanel: {fileID: 1012}
   overlay: {fileID: 1088}
   content: {fileID: 1107}
   pageLabel: {fileID: 1148}
@@ -2973,7 +2974,7 @@ MonoBehaviour:
   m_Name:
   m_EditorClassIdentifier:
   m_Navigation:
-    m_Mode: 0
+    m_Mode: 1
     m_WrapAround: 0
     m_SelectOnUp: {fileID: 0}
     m_SelectOnDown: {fileID: 0}
@@ -3098,7 +3099,7 @@ MonoBehaviour:
   m_Name:
   m_EditorClassIdentifier:
   m_Navigation:
-    m_Mode: 0
+    m_Mode: 1
     m_WrapAround: 0
     m_SelectOnUp: {fileID: 0}
     m_SelectOnDown: {fileID: 0}
@@ -3223,7 +3224,7 @@ MonoBehaviour:
   m_Name:
   m_EditorClassIdentifier:
   m_Navigation:
-    m_Mode: 0
+    m_Mode: 1
     m_WrapAround: 0
     m_SelectOnUp: {fileID: 0}
     m_SelectOnDown: {fileID: 0}

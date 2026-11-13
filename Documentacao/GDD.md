@@ -354,5 +354,6 @@ A trilha Sala Vazia acompanha a fase em loop. A troca de rolo reproduz um efeito
 - 12/11/2026 · `v1.10`. Os documentos da Administração situam a ordem de retirada antes da sessão e levam Lia ao Arquivo Fechado.
 - 12/11/2026 · `v1.11`. Lia recupera o segundo rolo e descobre a ordem de projeção deixada por Helena.
 - 13/11/2026 · `v1.12`. Lia reúne os dois rolos, exibe os depoimentos e encerra a campanha no Cine Aurora.
+- 13/11/2026 · `v1.12.1`. A navegação por teclado fica restrita às páginas e aos controles de Memórias enquanto o arquivo está aberto.
 - [Guia de Desenvolvimento 3D com Unity — UNITRI](https://ead.unitri.edu.br/pluginfile.php/308379/mod_assign/intro/guia_projeto_jogos_3d_unity_v2.html)
 - [Créditos e instruções de execução](../README.md)

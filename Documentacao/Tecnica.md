@@ -6,7 +6,7 @@
 |---|---|
 | Editor | Unity 6000.6.6f1 |
 | Plataforma-alvo | Windows x64 |
-| Configuração da versão | The Last Section 1.12.0, janela inicial 1280 × 720 |
+| Configuração da versão | The Last Section 1.12.1, janela inicial 1280 × 720 |
 | Renderização | URP 17.6.0 |
 | Entrada | Input System 1.20.0 |
 | Interface | Unity UI 2.6.0, Canvas, EventSystem e Input System UI Input Module |
@@ -191,6 +191,10 @@ A cena **UltimaSessao** reutiliza os prefabs **Jogador**, **Projetor**, **Projet
 | `FinaleProgress` | Salva a memória final em `TheLastSection.UltimaSessao.Record` após a última imagem. |
 
 Em **CasoUltimaSessao**, a lista **Shots** determina a ordem, a textura, a identificação, a legenda e o tempo de cada depoimento. A última textura é usada no arquivo de memórias. Para editar a abertura do obturador, selecione o projetor de fotogramas e abra o clip **AbrirObturador** na janela **Animation**.
+
+## Navegação em Memórias
+
+`MemoryArchive` oculta o painel de seleção de fases ao abrir o arquivo e direciona o foco para **Voltar**. Os três botões do arquivo usam navegação horizontal no Inspector. Se **Anterior** ou **Próxima** perder disponibilidade enquanto está em foco, a seleção volta para **Voltar**. Ao fechar o arquivo, o painel de seleção volta e recupera o foco anterior.
 
 ## Edição e manutenção
 

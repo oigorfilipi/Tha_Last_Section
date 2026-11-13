@@ -19,6 +19,7 @@ namespace TheLastSection
         [SerializeField] private FinaleCase finaleCase;
         [SerializeField] private RawImage picture;
         [SerializeField] private Text pictureCaption;
+        [SerializeField] private GameObject menuPanel;
         [SerializeField] private GameObject overlay;
         [SerializeField] private Text content;
         [SerializeField] private Text pageLabel;
@@ -40,6 +41,7 @@ namespace TheLastSection
             ShowPage();
             var eventSystem = EventSystem.current;
             previousSelection = eventSystem != null ? eventSystem.currentSelectedGameObject : null;
+            menuPanel.SetActive(false);
             overlay.SetActive(true);
             if (eventSystem != null)
                 eventSystem.SetSelectedGameObject(closeButton);
@@ -47,7 +49,11 @@ namespace TheLastSection
 
         public void Close()
         {
+            if (!overlay.activeSelf)
+                return;
+
             overlay.SetActive(false);
+            menuPanel.SetActive(true);
             if (EventSystem.current != null)
                 EventSystem.current.SetSelectedGameObject(previousSelection);
         }
@@ -122,8 +128,14 @@ namespace TheLastSection
             pictureCaption.enabled = illustration != null;
             pictureCaption.text = illustration != null ? pages[page].Text : string.Empty;
             pageLabel.text = pages.Count == 0 ? "0/0" : $"{page + 1}/{pages.Count}";
+            var eventSystem = EventSystem.current;
+            var selected = eventSystem != null ? eventSystem.currentSelectedGameObject : null;
             previousButton.interactable = page > 0;
             nextButton.interactable = page + 1 < pages.Count;
+
+            if ((selected == previousButton.gameObject && !previousButton.interactable) ||
+                (selected == nextButton.gameObject && !nextButton.interactable))
+                eventSystem.SetSelectedGameObject(closeButton);
         }
     }
 }
