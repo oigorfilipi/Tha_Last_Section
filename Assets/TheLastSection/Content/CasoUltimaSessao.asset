@@ -1,0 +1,37 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 06ac53aafd1d7e2c6a95d1f1113d96e7, type: 3}
+  m_Name: CasoUltimaSessao
+  m_EditorClassIdentifier:
+  openingTitle: "A Última Sessão · Cine Aurora"
+  openingBody: "O rolo B está comigo. Vou buscar no passado o começo que Helena guardou na cabine e direcionar a luz para a tela. No presente, posso montar a projeção na ordem que ela deixou."
+  cueTitle: "Anotação de Helena"
+  endingTitle: "A Última Sessão · Projeção restaurada"
+  endingBody: "O Aurora voltou a ouvir quem trabalhava e frequentava o cinema. Helena e Inês separaram o filme para salvá-lo. Lia reuniu as duas partes e exibiu os depoimentos até o fim."
+  archiveCase: {fileID: 11400000, guid: f99241d6532a2ac09d5bc9c29dac908f, type: 2}
+  shots:
+  - image: {fileID: 2800000, guid: bbf6021e4a9f238e25baf72d16e9810d, type: 3}
+    title: "Rolo A · Orlando, operador"
+    line: "«Quando o motor engasga, a gente conta os quadros pelo som. Trabalhei vinte e três anos naquela cabine.»"
+    seconds: 5.5
+  - image: {fileID: 2800000, guid: 662c9b5a3a04a77b40667fcf833db176, type: 3}
+    title: "Rolo A · Marta, espectadora"
+    line: "«Meu pai me trazia aqui no domingo. Quando fechar, eu queria que alguém ainda pudesse ver como era.»"
+    seconds: 5.5
+  - image: {fileID: 2800000, guid: 9ab72b076460662ee371d88ca6a964a8, type: 3}
+    title: "Rolo B · Inês, bilheteira"
+    line: "«Pediram para recolher as entrevistas. Guardei a outra metade para que o depoimento de todo mundo chegasse até o fim.»"
+    seconds: 6
+  - image: {fileID: 2800000, guid: 5859b6ab657c22cf239ce806817c199d, type: 3}
+    title: "Rolo B · Helena, projecionista"
+    line: "«Deixei o rolo de reserva rodando enquanto Inês levava a lata. A sessão de hoje termina com as vozes de vocês.»"
+    seconds: 6

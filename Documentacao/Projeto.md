@@ -240,6 +240,21 @@ O protocolo da Administração libera o Arquivo Fechado. A fase combina uma fich
 
 A Última Sessão fica prevista para a próxima entrega, após a validação do Arquivo Fechado.
 
+## Expansão v1.12 · 13/11/2026
+
+A recuperação do rolo B libera A Última Sessão. A fase reúne o alinhamento no passado, a montagem dos dois rolos no presente e uma projeção com quatro depoimentos. A exibição recuperada conclui o arco narrativo planejado para as dez fases.
+
+| Verificação da Última Sessão | Resultado esperado |
+|---|---|
+| Abrir o menu antes e depois de recuperar o rolo B | A décima fase fica disponível após o Arquivo Fechado. |
+| Pegar o rolo A e alinhar a projeção no passado | O rolo desaparece da bancada e a luz de conferência aparece na tela. |
+| Tentar montar B primeiro ou iniciar com uma etapa pendente | O HUD indica o que falta. |
+| Montar A e B no presente e iniciar | O obturador abre, a câmera aponta para a tela e os quatro depoimentos passam na ordem. |
+| Aguardar a última legenda | O encerramento aparece e a memória ilustrada é salva. |
+| Voltar ao menu e rejogar | Memórias mantém o encerramento e a fase reinicia com os encaixes vazios. |
+
+Após o teste da décima fase, a campanha pode ser revisada de ponta a ponta antes da etapa de refinamento dos sistemas.
+
 ## Checklist da V2
 
 Cada item corresponde a uma verificação da rubrica. Marque após demonstrar o comportamento no jogo ou no Inspector.

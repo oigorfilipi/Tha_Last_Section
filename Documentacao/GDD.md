@@ -22,7 +22,7 @@ O projetor permite que Lia percorra o cinema como era naquela noite e como está
 
 ### História de cada fase
 
-A tabela registra o arco planejado da campanha. A cabine está jogável desde a `v1.3`, a bilheteria desde a `v1.4`, a manutenção desde a `v1.5`, o depósito desde a `v1.6`, o corredor de serviço desde a `v1.7`, a Sala 2 desde a `v1.8`, o saguão desde a `v1.9`, a Administração desde a `v1.10` e o Arquivo Fechado desde a `v1.11`.
+A tabela registra o arco da campanha. A cabine está jogável desde a `v1.3`, a bilheteria desde a `v1.4`, a manutenção desde a `v1.5`, o depósito desde a `v1.6`, o corredor de serviço desde a `v1.7`, a Sala 2 desde a `v1.8`, o saguão desde a `v1.9`, a Administração desde a `v1.10`, o Arquivo Fechado desde a `v1.11` e A Última Sessão desde a `v1.12`.
 
 | Fase | O que acontece | O que Lia descobre |
 |---|---|---|
@@ -268,6 +268,38 @@ No passado, Lia seleciona dois porta-rolos para trocá-los de posição. Uma luz
 
 A coleta registra o rolo B e a anotação de Helena em **Memórias**. A ordem dos dois rolos prepara a remontagem da projeção na Última Sessão.
 
+### Fase 10 · A Última Sessão na v1.12
+
+A última fase começa na sala principal do Aurora. Lia já tem o rolo B guardado no Arquivo Fechado. A anotação de Helena, consultável com **J**, indica que o rolo A deve ser exibido primeiro. No passado, Lia recolhe o rolo A na bancada e usa o painel à esquerda para direcionar a luz para a tela. No presente, instala os dois rolos e inicia a projeção.
+
+**A Última Sessão · Cine Aurora**
+
+> O rolo B está comigo. Vou buscar no passado o começo que Helena guardou na cabine e direcionar a luz para a tela. No presente, posso montar a projeção na ordem que ela deixou.
+
+A exibição dura 23 segundos e apresenta quatro fotogramas low poly com legendas. A câmera permanece voltada para a tela durante a sequência.
+
+**Rolo A · Orlando, operador**
+
+> «Quando o motor engasga, a gente conta os quadros pelo som. Trabalhei vinte e três anos naquela cabine.»
+
+**Rolo A · Marta, espectadora**
+
+> «Meu pai me trazia aqui no domingo. Quando fechar, eu queria que alguém ainda pudesse ver como era.»
+
+**Rolo B · Inês, bilheteira**
+
+> «Pediram para recolher as entrevistas. Guardei a outra metade para que o depoimento de todo mundo chegasse até o fim.»
+
+**Rolo B · Helena, projecionista**
+
+> «Deixei o rolo de reserva rodando enquanto Inês levava a lata. A sessão de hoje termina com as vozes de vocês.»
+
+**A Última Sessão · Projeção restaurada**
+
+> O Aurora voltou a ouvir quem trabalhava e frequentava o cinema. Helena e Inês separaram o filme para salvá-lo. Lia reuniu as duas partes e exibiu os depoimentos até o fim.
+
+Ao final da projeção, Lia guarda a memória ilustrada em **Memórias**. O depoimento de Helena revela como a cabine manteve a sessão em andamento enquanto Inês retirava o original. A exibição recomposta encerra a história da campanha.
+
 ## Jogabilidade
 
 O jogador explora a sala, identifica um caminho bloqueado, volta ao projetor, muda de época e usa o caminho disponível. O projetor é compartilhado entre os cenários. Cada estado do cinema pode mudar o que o jogador vê e por onde passa.
@@ -321,5 +353,6 @@ A trilha Sala Vazia acompanha a fase em loop. A troca de rolo reproduz um efeito
 - 12/11/2026 · `v1.9`. O depoimento de Marta confirma a troca da projeção e indica a Administração como próxima etapa.
 - 12/11/2026 · `v1.10`. Os documentos da Administração situam a ordem de retirada antes da sessão e levam Lia ao Arquivo Fechado.
 - 12/11/2026 · `v1.11`. Lia recupera o segundo rolo e descobre a ordem de projeção deixada por Helena.
+- 13/11/2026 · `v1.12`. Lia reúne os dois rolos, exibe os depoimentos e encerra a campanha no Cine Aurora.
 - [Guia de Desenvolvimento 3D com Unity — UNITRI](https://ead.unitri.edu.br/pluginfile.php/308379/mod_assign/intro/guia_projeto_jogos_3d_unity_v2.html)
 - [Créditos e instruções de execução](../README.md)

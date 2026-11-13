@@ -6,27 +6,27 @@
 |---|---|
 | Editor | Unity 6000.6.6f1 |
 | Plataforma-alvo | Windows x64 |
-| Configuração da versão | The Last Section 1.11.0, janela inicial 1280 × 720 |
+| Configuração da versão | The Last Section 1.12.0, janela inicial 1280 × 720 |
 | Renderização | URP 17.6.0 |
 | Entrada | Input System 1.20.0 |
 | Interface | Unity UI 2.6.0, Canvas, EventSystem e Input System UI Input Module |
 | Código | C# |
 | Física | CharacterController, BoxCollider e Rigidbody 3D |
 
-As dependências ficam em `Packages/manifest.json` e no arquivo de lock. O mapa `Player` do template fornece os controles. `ProjectSettings/EditorBuildSettings.asset` registra `MenuPrincipal` como cena inicial, seguida de `CinemaPrototipo`, `Bilheteria`, `Manutencao`, `Deposito`, `CorredorServico`, `Sala2`, `Saguao`, `Administracao` e `ArquivoFechado`.
+As dependências ficam em `Packages/manifest.json` e no arquivo de lock. O mapa `Player` do template fornece os controles. `ProjectSettings/EditorBuildSettings.asset` registra `MenuPrincipal` como cena inicial, seguida de `CinemaPrototipo`, `Bilheteria`, `Manutencao`, `Deposito`, `CorredorServico`, `Sala2`, `Saguao`, `Administracao`, `ArquivoFechado` e `UltimaSessao`.
 
 ## Organização
 
 | Local em `Assets/TheLastSection` | Uso |
 |---|---|
-| `Scenes` | Menu, Cabine, Bilheteria, Manutenção, Depósito, Corredor de Serviço, Sala 2, Saguão, Administração e Arquivo Fechado editáveis |
+| `Scenes` | Menu, Cabine, Bilheteria, Manutenção, Depósito, Corredor de Serviço, Sala 2, Saguão, Administração, Arquivo Fechado e Última Sessão editáveis |
 | `Prefabs` | Jogador, projetor, carrinho, poltrona, fragmento, chave, programa de sessão, painel de projeção, gaveta de bilheteria, módulo de manutenção, caixa de arquivo, lanterna, projetor de fotogramas, espectadora Marta, gaveta de protocolo e porta-rolos de arquivo |
 | `Materials` | Materiais URP de cores sólidas |
 | `Fonts` | Liberation Sans e licença SIL OFL 1.1 |
 | `Animations` | Controllers Grade, PortaTecnica, Compartimento, GavetaBilheteria e PainelManutencao, Obturador, Marta e Arquivo, com os respectivos clips de abertura |
 | `Audio` | Trilha Sala Vazia e efeito Troca de Rolo em WAV |
-| `Content` | Assets MemoriaCabine, CasoBilheteria, CasoManutencao, CasoDeposito, CasoCorredor, CasoSala2, CasoSaguao, CasoAdministracao e CasoArquivo, com textos das pistas, recompensas e soluções |
-| `Textures` | Fotogramas da Sala 2 em PNG |
+| `Content` | Assets MemoriaCabine, CasoBilheteria, CasoManutencao, CasoDeposito, CasoCorredor, CasoSala2, CasoSaguao, CasoAdministracao, CasoArquivo e CasoUltimaSessao, com textos das pistas, recompensas e soluções |
+| `Textures` | Fotogramas da Sala 2 e da Última Sessão em PNG |
 | `Scripts` | Componentes de jogador, cinema e UI |
 
 Na Hierarchy, **Cenário compartilhado** contém geometria e colisões fixas. **Versões do cinema → Passado** contém a chave, o primeiro fragmento e o programa de sessão. **Presente** contém a porta técnica, o carrinho, a placa, o painel, o compartimento com o segundo fragmento e a saída. **Objetos interativos** reúne projetor, grade e estado da partida.
@@ -177,6 +177,21 @@ Em **Investigação do arquivo**, as listas **Past Slots** e **Present Slots** s
 
 No objeto **Compartimento do rolo B**, o Animator **Arquivo** aciona o clip **AbrirArquivo**. Na janela **Animation**, a trilha **Folha → Position.y** tem keyframes nos quadros 0, 9 e 36, com alturas locais 0, 0,15 e 0,89. O BoxCollider acompanha a tampa.
 
+## A Última Sessão
+
+A cena **UltimaSessao** reutiliza os prefabs **Jogador**, **Projetor**, **Projetor de fotogramas** e **Poltrona**. **Versões da sala principal → Passado** contém o rolo A e o comando de alinhamento. **Presente** contém os encaixes, o interruptor e a tela em Canvas World Space.
+
+| Componente | Responsabilidade |
+|---|---|
+| `FinaleCase` | Guarda textos, fotogramas, legendas e durações em CasoUltimaSessao. Reutiliza a anotação de CasoArquivo. |
+| `FinaleRun` | Controla a coleta do rolo A, o alinhamento, a montagem A → B, a reprodução e o encerramento. |
+| `FinaleStation` | Associa cada BoxCollider a uma ação de investigação. |
+| `FinaleScreening` | Troca para a câmera da tela, aciona o obturador e percorre a sequência do asset. |
+| `FinaleHud` | Exibe os objetivos, a anotação e o resultado. Alterna o HUD de investigação com as legendas. |
+| `FinaleProgress` | Salva a memória final em `TheLastSection.UltimaSessao.Record` após a última imagem. |
+
+Em **CasoUltimaSessao**, a lista **Shots** determina a ordem, a textura, a identificação, a legenda e o tempo de cada depoimento. A última textura é usada no arquivo de memórias. Para editar a abertura do obturador, selecione o projetor de fotogramas e abra o clip **AbrirObturador** na janela **Animation**.
+
 ## Edição e manutenção
 
 - Ajuste velocidades de caminhada, corrida e agachamento, altura do salto e sensibilidade no prefab **Jogador**. O agachamento mantém os pés na mesma altura e testa espaço acima da cápsula ao levantar.
@@ -217,6 +232,6 @@ O Animator aciona o estado **Abrir** após o evento de jogabilidade. A posição
 
 Abra `MenuPrincipal` e use **Play**. O [README](../README.md#instalação-e-execução) tem o percurso de teste.
 
-Para compilar, abra **File → Build Profiles**, selecione **Windows** e a arquitetura **Intel 64-bit**. Confira a ordem das cenas `MenuPrincipal`, `CinemaPrototipo`, `Bilheteria`, `Manutencao`, `Deposito`, `CorredorServico`, `Sala2`, `Saguao`, `Administracao` e `ArquivoFechado`. Use **Build And Run** e salve em `Builds/Windows/TheLastSection.exe`. Mantenha a pasta de saída completa da Unity e confira o percurso, os áudios e os reinícios no executável.
+Para compilar, abra **File → Build Profiles**, selecione **Windows** e a arquitetura **Intel 64-bit**. Confira a ordem das cenas `MenuPrincipal`, `CinemaPrototipo`, `Bilheteria`, `Manutencao`, `Deposito`, `CorredorServico`, `Sala2`, `Saguao`, `Administracao`, `ArquivoFechado` e `UltimaSessao`. Use **Build And Run** e salve em `Builds/Windows/TheLastSection.exe`. Mantenha a pasta de saída completa da Unity e confira o percurso, os áudios e os reinícios no executável.
 
 O projeto-fonte da apresentação inclui `Assets`, `Packages`, `ProjectSettings`, os `.meta`, o README e os três documentos. A pasta de saída da build fica separada do código-fonte.

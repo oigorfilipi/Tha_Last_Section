@@ -35,5 +35,8 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/TheLastSection/Scenes/ArquivoFechado.unity
     guid: 874bec875542b1371cff69c281ada1ba
+  - enabled: 1
+    path: Assets/TheLastSection/Scenes/UltimaSessao.unity
+    guid: a387828ad5a0970d74cb3a502d3e66fd
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 052faaac586de48259a63d0c4782560b, type: 3}

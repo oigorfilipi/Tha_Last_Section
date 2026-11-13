@@ -32,6 +32,9 @@ namespace TheLastSection
         [SerializeField] private string archiveScene = "ArquivoFechado";
         [SerializeField] private Button archiveButton;
         [SerializeField] private Text archiveHint;
+        [SerializeField] private string finaleScene = "UltimaSessao";
+        [SerializeField] private Button finaleButton;
+        [SerializeField] private Text finaleHint;
 
         private void Start()
         {
@@ -43,6 +46,7 @@ namespace TheLastSection
             ConfigureAccess(lobbyButton, lobbyHint, ScreeningProgress.HasRecord);
             ConfigureAccess(administrationButton, administrationHint, LobbyProgress.HasRecord);
             ConfigureAccess(archiveButton, archiveHint, AdministrationProgress.HasRecord);
+            ConfigureAccess(finaleButton, finaleHint, ArchiveProgress.HasRecord);
         }
 
         public void PlayCinema()
@@ -96,6 +100,12 @@ namespace TheLastSection
         {
             if (AdministrationProgress.HasRecord)
                 SceneManager.LoadScene(archiveScene);
+        }
+
+        public void OpenFinale()
+        {
+            if (ArchiveProgress.HasRecord)
+                SceneManager.LoadScene(finaleScene);
         }
 
         private static void ConfigureAccess(Button button, Text hint, bool unlocked)
