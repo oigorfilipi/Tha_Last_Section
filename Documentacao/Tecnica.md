@@ -236,6 +236,12 @@ Na cena **MenuPrincipal** e no prefab **Menu de pausa**, `AudioVolumeSettings` r
 
 - [Parâmetros expostos no Audio Mixer da Unity](https://docs.unity3d.com/6000.0/Documentation/ScriptReference/Audio.AudioMixer.SetFloat.html)
 
+## Continuação da campanha
+
+O botão **Continuar** de **MenuPrincipal** chama `SceneFlow.ContinueCampaign`. O destino é a primeira fase pendente na ordem narrativa, calculada pelos registros de conclusão existentes em `PlayerPrefs`. O botão usa os mesmos nomes de cena da seleção de fases. Seu rótulo secundário mostra o destino, e o foco inicial do teclado vai para **Continuar** enquanto houver uma fase pendente.
+
+O atalho inicia uma tentativa da fase selecionada. A conclusão de todas as dez fases desativa **Continuar** e mostra **Campanha concluída**. Para acrescentar uma fase à campanha, atualize a sequência de `NextCampaignPhase`, as referências de **SceneFlow** e a lista de cenas do perfil de build.
+
 ## Navegação em Memórias
 
 `MemoryArchive` oculta o painel de seleção de fases ao abrir o arquivo e direciona o foco para **Voltar**. Os três botões do arquivo usam navegação horizontal no Inspector. Se **Anterior** ou **Próxima** perder disponibilidade enquanto está em foco, a seleção volta para **Voltar**. Ao fechar o arquivo, o painel de seleção volta e recupera o foco anterior.

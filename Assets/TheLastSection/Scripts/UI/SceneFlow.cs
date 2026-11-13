@@ -1,4 +1,5 @@
 using UnityEngine;
+using UnityEngine.EventSystems;
 using UnityEngine.SceneManagement;
 using UnityEngine.UI;
 
@@ -35,6 +36,8 @@ namespace TheLastSection
         [SerializeField] private string finaleScene = "UltimaSessao";
         [SerializeField] private Button finaleButton;
         [SerializeField] private Text finaleHint;
+        [SerializeField] private Button continueCampaignButton;
+        [SerializeField] private Text continueCampaignHint;
 
         private void Start()
         {
@@ -47,6 +50,54 @@ namespace TheLastSection
             ConfigureAccess(administrationButton, administrationHint, LobbyProgress.HasRecord);
             ConfigureAccess(archiveButton, archiveHint, AdministrationProgress.HasRecord);
             ConfigureAccess(finaleButton, finaleHint, ArchiveProgress.HasRecord);
+            ConfigureContinueCampaign();
+        }
+
+        public void ContinueCampaign()
+        {
+            var (scene, _) = NextCampaignPhase();
+            if (scene != null)
+                SceneManager.LoadScene(scene);
+        }
+
+        private void ConfigureContinueCampaign()
+        {
+            if (continueCampaignButton == null)
+                return;
+
+            var (scene, title) = NextCampaignPhase();
+            continueCampaignButton.interactable = scene != null;
+            continueCampaignHint.text = title ?? "Campanha concluída";
+
+            var events = EventSystem.current;
+            if (scene != null && events != null)
+            {
+                events.firstSelectedGameObject = continueCampaignButton.gameObject;
+                events.SetSelectedGameObject(continueCampaignButton.gameObject);
+            }
+        }
+
+        private (string scene, string title) NextCampaignPhase()
+        {
+            var phases = new (string scene, string title, bool completed)[]
+            {
+                (cinemaScene, "Cabine", PhaseOneProgress.HasMemory),
+                (ticketOfficeScene, "Bilheteria", TicketOfficeProgress.HasRecord),
+                (maintenanceScene, "Manutenção", MaintenanceProgress.HasRecord),
+                (depotScene, "Depósito", DepotProgress.HasRecord),
+                (corridorScene, "Corredor de Serviço", CorridorProgress.HasRecord),
+                (screeningScene, "Sala 2", ScreeningProgress.HasRecord),
+                (lobbyScene, "Saguão", LobbyProgress.HasRecord),
+                (administrationScene, "Administração", AdministrationProgress.HasRecord),
+                (archiveScene, "Arquivo Fechado", ArchiveProgress.HasRecord),
+                (finaleScene, "A Última Sessão", FinaleProgress.HasRecord)
+            };
+
+            foreach (var phase in phases)
+                if (!phase.completed)
+                    return (phase.scene, phase.title);
+
+            return (null, null);
         }
 
         public void PlayCinema()

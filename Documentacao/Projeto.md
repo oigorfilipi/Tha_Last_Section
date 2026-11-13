@@ -395,6 +395,17 @@ A página de configurações está disponível antes de entrar em uma fase. O me
 | Alterar uma opção e usar **Voltar** antes de aplicar | A próxima abertura mostra a preferência salva. |
 | Abrir **Memórias** depois de sair de **Configurações** | O arquivo permanece disponível e pode ser fechado normalmente. |
 
+## Refinamento v1.24 — 13/11/2026
+
+O menu principal passou a indicar a próxima fase pendente e a abri-la pelo botão **Continuar**. A etapa usa o progresso salvo pelas conclusões da campanha.
+
+| Verificação | Resultado esperado |
+|---|---|
+| Abrir o menu com um jogo novo | **Continuar** indica **Cabine** e pode ser acionado com **Enter**. |
+| Concluir a Cabine e voltar ao menu | **Continuar** leva à **Bilheteria**. |
+| Sair de uma fase pela pausa antes de concluir e usar **Continuar** | A mesma fase começa uma nova tentativa. |
+| Voltar ao menu depois de concluir A Última Sessão | O rótulo mostra **Campanha concluída**, o botão fica desativado e as fases desbloqueadas podem ser repetidas. |
+
 ## Checklist da V2
 
 Cada item corresponde a uma verificação da rubrica. Marque após demonstrar o comportamento no jogo ou no Inspector.
