@@ -8,10 +8,14 @@ namespace TheLastSection
         [SerializeField] private Button resolutionButton;
         [SerializeField] private Text resolutionValue;
         [SerializeField] private Text modeValue;
+        [SerializeField] private Text qualityValue;
+        [SerializeField] private Text postProcessingValue;
         [SerializeField] private Text status;
 
         private int resolution;
         private FullScreenMode mode;
+        private bool reducedQuality;
+        private bool postProcessing;
 
         public GameObject FirstSelection => resolutionButton.gameObject;
 
@@ -21,6 +25,8 @@ namespace TheLastSection
             var availableMode = DisplaySettings.AvailableMode(resolution, mode);
             status.text = availableMode == mode ? "" : "A janela salva excede a área disponível neste monitor.";
             mode = availableMode;
+            reducedQuality = GameGraphicsSettings.UsesReducedQuality;
+            postProcessing = GameGraphicsSettings.PostProcessingEnabled;
             RefreshLabels();
         }
 
@@ -36,13 +42,28 @@ namespace TheLastSection
             ShowPending();
         }
 
+        public void ToggleQuality()
+        {
+            reducedQuality = !reducedQuality;
+            ShowPending();
+        }
+
+        public void TogglePostProcessing()
+        {
+            postProcessing = !postProcessing;
+            ShowPending();
+        }
+
         public void Apply()
         {
-            if (!DisplaySettings.TryApplyAndSave(resolution, mode))
+            if (!DisplaySettings.TryApplyAndStore(resolution, mode))
             {
                 status.text = "Esta resolução não cabe em janela. Escolha tela cheia ou reduza a resolução.";
                 return;
             }
+
+            GameGraphicsSettings.ApplyAndStore(reducedQuality, postProcessing);
+            PlayerPrefs.Save();
 
 #if UNITY_EDITOR
             status.text = "Preferências salvas. Teste o modo de exibição no executável do Windows.";
@@ -62,6 +83,8 @@ namespace TheLastSection
             var size = DisplaySettings.ResolutionAt(resolution);
             resolutionValue.text = $"{size.x} × {size.y}";
             modeValue.text = mode == FullScreenMode.Windowed ? "Janela" : "Tela cheia sem bordas";
+            qualityValue.text = reducedQuality ? "Econômica" : "Padrão";
+            postProcessingValue.text = postProcessing ? "Ligado" : "Desligado";
         }
     }
 }

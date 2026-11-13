@@ -44,7 +44,7 @@ namespace TheLastSection
             return mode;
         }
 
-        public static bool TryApplyAndSave(int resolution, FullScreenMode mode)
+        public static bool TryApplyAndStore(int resolution, FullScreenMode mode)
         {
             if (AvailableMode(resolution, mode) != mode)
                 return false;
@@ -52,7 +52,6 @@ namespace TheLastSection
             Apply(resolution, mode);
             PlayerPrefs.SetInt(ResolutionKey, resolution);
             PlayerPrefs.SetInt(ModeKey, (int)mode);
-            PlayerPrefs.Save();
             return true;
         }
 

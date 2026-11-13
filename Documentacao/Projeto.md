@@ -359,6 +359,18 @@ O menu de pausa recebeu configurações de vídeo compartilhadas pelas dez fases
 | Alternar para tela cheia sem bordas e escolher 1920 × 1080 ou 3840 × 2160 | A resolução selecionada é enviada à Unity. A imagem ocupa a tela do monitor. |
 | Tentar aplicar uma janela maior que a área útil do monitor | A página orienta a escolher tela cheia ou reduzir a resolução. A preferência anterior fica salva. |
 
+## Refinamento v1.21 — 13/11/2026
+
+As configurações de vídeo agora permitem reduzir a qualidade gráfica e alternar o pós-processamento de forma independente. As escolhas valem para as dez fases e são recuperadas ao reabrir o jogo.
+
+| Verificação | Resultado esperado |
+|---|---|
+| Aplicar qualidade Econômica na Cabine | A cena usa a escala de renderização de 80%. A resolução de saída segue a seleção de vídeo. |
+| Desligar pós-processamento em Padrão e alternar as épocas | Bloom e vinheta saem das duas épocas. A névoa e a transição de época continuam funcionando. |
+| Jogar o Corredor de Serviço em Econômica e testar a lanterna | A lanterna ainda permite revelar as marcas e progredir. |
+| Pausar durante a exibição final e alternar pós-processamento | A câmera que enquadra a tela acompanha a escolha. A projeção retoma ao fechar a pausa. |
+| Voltar sem aplicar e depois reiniciar após aplicar outra escolha | Edições descartadas somem e escolhas aplicadas permanecem. |
+
 ## Checklist da V2
 
 Cada item corresponde a uma verificação da rubrica. Marque após demonstrar o comportamento no jogo ou no Inspector.

@@ -215,6 +215,15 @@ As opções disponíveis são 1280 × 720, 1920 × 1080 e 3840 × 2160. Em janel
 
 - [Resolução da tela na Unity](https://docs.unity3d.com/6000.0/Documentation/ScriptReference/Screen.SetResolution.html)
 
+**Qualidade gráfica** alterna os níveis existentes em **Project Settings → Quality**. **Padrão** usa `PC`, com escala de renderização 1, sombras suaves e sombras de luzes adicionais. **Econômica** usa `Mobile`, com escala 0,8, sombras nítidas da luz principal, sem sombras de luzes adicionais ou oclusão de ambiente em espaço de tela do renderer PC. Ambos os níveis estão incluídos no build Standalone e são encontrados pelo nome. A resolução selecionada continua sendo a resolução de saída.
+
+**Pós-processamento** altera `UniversalAdditionalCameraData.renderPostProcessing` pelo componente `CameraPostProcessingPreference` no prefab **Jogador** e na **Câmera da exibição** de **UltimaSessao**. Desligar a opção retira bloom e vinheta nas duas épocas. A névoa sob `RenderSettings` e o sistema da lanterna continuam ativos. Os dois ajustes podem ser testados em Play Mode.
+
+`GameGraphicsSettings` lê as chaves `TheLastSection.Graphics.ReducedQuality` e `TheLastSection.Graphics.PostProcessing`. **Aplicar** atualiza as quatro preferências de vídeo e chama `PlayerPrefs.Save()` uma vez, após a validação da resolução e do modo. **Esc** e **Voltar** descartam as edições pendentes ao fechar a página.
+
+- [Níveis de qualidade da Unity](https://docs.unity3d.com/6000.0/Documentation/ScriptReference/QualitySettings.SetQualityLevel.html)
+- [Pós-processamento da câmera na URP](https://docs.unity3d.com/Packages/com.unity.render-pipelines.universal@17.0/api/UnityEngine.Rendering.Universal.UniversalAdditionalCameraData.html)
+
 ## Navegação em Memórias
 
 `MemoryArchive` oculta o painel de seleção de fases ao abrir o arquivo e direciona o foco para **Voltar**. Os três botões do arquivo usam navegação horizontal no Inspector. Se **Anterior** ou **Próxima** perder disponibilidade enquanto está em foco, a seleção volta para **Voltar**. Ao fechar o arquivo, o painel de seleção volta e recupera o foco anterior.

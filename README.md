@@ -4,7 +4,7 @@ The Last Section é um quebra-cabeça 3D em primeira pessoa. Num cinema abandona
 
 O projeto é desenvolvido para a V2 de Projeto de Jogos Digitais II da UNITRI. O alvo é Windows e a direção visual é low poly.
 
-## Versão 1.20
+## Versão 1.21
 
 - Menu principal com as fases **Cabine**, **Bilheteria**, **Manutenção**, **Depósito**, **Corredor de Serviço**, **Sala 2**, **Saguão**, **Administração**, **Arquivo Fechado** e **A Última Sessão**. A abertura apresenta Lia, o ingresso de Helena e a missão de recuperar o trecho da última sessão.
 - Objetivo atual no HUD e programa investigável na cabine do passado. A pista permanece consultável com **J** durante a tentativa.
@@ -16,7 +16,7 @@ O projeto é desenvolvido para a V2 de Projeto de Jogos Digitais II da UNITRI. O
 - Os dois rolos do projetor temporal giram em sentidos opostos a cada troca de época. A animação é compartilhada pelas dez fases e pode ser editada na janela Animation.
 - Na **Sala 2**, o fotograma correto aparece gradualmente na tela enquanto o obturador abre.
 - Em **A Última Sessão**, a imagem do primeiro depoimento aparece aos poucos enquanto o obturador abre.
-- Menu de pausa nas dez fases, com **Continuar**, **Configurações** e **Voltar ao menu principal**. As configurações de vídeo permitem escolher 1280 × 720, 1920 × 1080 (padrão) ou 3840 × 2160, em janela ou tela cheia sem bordas. **Aplicar** salva as escolhas.
+- Menu de pausa nas dez fases, com **Continuar**, **Configurações** e **Voltar ao menu principal**. As configurações de vídeo permitem escolher 1280 × 720, 1920 × 1080 (padrão) ou 3840 × 2160, em janela ou tela cheia sem bordas. **Aplicar** salva as escolhas. A mesma página oferece qualidade **Padrão** ou **Econômica** e permite ligar ou desligar o pós-processamento.
 - Música em loop e efeito sonoro a cada troca de rolo. Nas dez fases, a troca exibe **PASSADO** em âmbar ou **PRESENTE** em azul no centro da tela.
 - HUD com pontuação e tempo. A saída exige os dois fragmentos e o ajuste do painel. O esgotamento do tempo causa derrota.
 - A vitória na cabine libera a **Bilheteria**. A leitura do registro da bilheteria libera a **Manutenção**. O registro da Manutenção libera o **Depósito**, onde caixas movidas no passado liberam a passagem no presente. A etiqueta do Depósito libera o **Corredor de Serviço**, onde Lia usa uma lanterna para seguir as marcas de Inês. O registro da saída lateral libera a **Sala 2**, com um puzzle de projeção que recupera o fotograma da entrega. A memória da Sala 2 libera o **Saguão**, onde o jogador compara o depoimento de Marta com o relatório ao público. O depoimento de Marta libera a **Administração**, onde Lia reconstrói a cronologia da retirada do filme. O protocolo da Administração libera o **Arquivo Fechado**, onde a disposição dos porta-rolos muda nas duas épocas. O rolo B libera **A Última Sessão**, que recompõe a projeção e encerra a campanha de dez fases. O menu **Memórias** organiza as descobertas salvas em páginas. O resultado permite tentar novamente ou voltar ao menu. Em **Memórias**, use as setas esquerda e direita para selecionar os controles e **Enter** para acioná-los.
@@ -127,6 +127,7 @@ Unity 6000.6.6f1, C#, URP 17.6.0, Input System 1.20.0 e Unity UI 2.6.0.
 
 | Versão | Entrega |
 |---|---|
+| `v1.21` | Qualidade gráfica e pós-processamento configuráveis, com preferências salvas. |
 | `v1.20` | Resolução e modo de exibição no menu de pausa, com preferências salvas. |
 | `v1.19` | Menu de pausa com navegação por teclado e mouse nas dez fases. |
 | `v1.18` | Entrada animada da imagem na exibição de A Última Sessão. |
