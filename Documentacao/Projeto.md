@@ -283,6 +283,18 @@ As dez fases passaram a exibir um título central ao trocar de época. O aviso u
 
 A próxima etapa prevista é a iluminação dos cenários por época, após a validação do aviso.
 
+## Refinamento v1.14 · 13/11/2026
+
+A iluminação passou a fazer parte da troca de época nas dez fases. Cada época combina um foco voltado para a área de investigação e sua própria paleta. No Presente do Corredor de Serviço, a área das marcas continua dependente da lanterna.
+
+| Verificação | Resultado esperado |
+|---|---|
+| Trocar de época na Cabine ou no Arquivo Fechado | O preenchimento muda de âmbar para azul e o foco da época acompanha os objetos do puzzle. |
+| Examinar o quadro da Manutenção ou a mesa do Saguão | O foco aponta para o controle ou a pista correspondente. |
+| Testar o Corredor de Serviço no presente | O registro lateral recebe o foco frio e as marcas dependem da lanterna. |
+| Restaurar a projeção na Última Sessão | O feixe de alinhamento e a tela continuam respondendo à montagem dos rolos. |
+| Abrir a Hierarchy e selecionar a iluminação de uma época | O alcance, a cor e as sombras são editáveis pelo Inspector. |
+
 ## Checklist da V2
 
 Cada item corresponde a uma verificação da rubrica. Marque após demonstrar o comportamento no jogo ou no Inspector.
