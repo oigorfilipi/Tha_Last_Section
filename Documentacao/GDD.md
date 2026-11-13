@@ -178,7 +178,7 @@ Lia chega à sala pela pista deixada na saída lateral. O projetor da entrada al
 >
 > Confira o quadro antes de recolher a lata.
 
-No presente, Lia usa o console para escolher a lente e o fotograma. Um fotograma incorreto mostra o corredor vazio. A lente incorreta deixa o fotograma da entrega desfocado. O obturador abre ao projetar. A combinação da ficha revela Helena passando a lata a Inês, com o relógio marcado às 22h17. Pela janela da porta, uma espectadora de casaco claro olha na direção da cabine.
+No presente, Lia usa o console para escolher a lente e o fotograma. Um fotograma incorreto mostra o corredor vazio. A lente incorreta deixa o fotograma da entrega desfocado. O obturador abre ao projetar. Com a combinação da ficha, a imagem aparece aos poucos na tela. O fotograma mostra Helena passando a lata a Inês, com o relógio marcado às 22h17. Pela janela da porta, uma espectadora de casaco claro olha na direção da cabine.
 
 **Fotograma 17 · 22h17**
 
@@ -363,5 +363,6 @@ A trilha Sala Vazia acompanha a fase em loop. A troca de rolo reproduz um efeito
 - 13/11/2026 · `v1.14`. As luzes quentes e frias do cenário passam a acompanhar a troca de rolo nas dez fases.
 - 13/11/2026 — `v1.15`. Vinheta, bloom e névoa reforçam a identidade de cada época nas dez fases.
 - 13/11/2026 — `v1.16`. Os rolos do projetor temporal passam a girar a cada troca de época.
+- 13/11/2026 — `v1.17`. A entrada gradual da imagem marca a recuperação do fotograma na Sala 2.
 - [Guia de Desenvolvimento 3D com Unity — UNITRI](https://ead.unitri.edu.br/pluginfile.php/308379/mod_assign/intro/guia_projeto_jogos_3d_unity_v2.html)
 - [Créditos e instruções de execução](../README.md)

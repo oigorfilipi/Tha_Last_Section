@@ -7356,6 +7356,8 @@ GameObject:
   - component: {fileID: 2288}
   - component: {fileID: 2289}
   - component: {fileID: 2290}
+  - component: {fileID: 6510}
+  - component: {fileID: 6511}
   m_Layer: 5
   m_Name: "Fotograma projetado"
   m_TagString: Untagged
@@ -7417,6 +7419,39 @@ MonoBehaviour:
     y: 0
     width: 1
     height: 1
+--- !u!225 &6510
+CanvasGroup:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2287}
+  m_Enabled: 1
+  m_Alpha: 1
+  m_Interactable: 0
+  m_BlocksRaycasts: 0
+  m_IgnoreParentGroups: 0
+--- !u!95 &6511
+Animator:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2287}
+  m_Enabled: 1
+  serializedVersion: 7
+  m_Avatar: {fileID: 0}
+  m_Controller: {fileID: 9100000, guid: b75adb671bde447f9092ec2e6f0e3d36, type: 2}
+  m_CullingMode: 0
+  m_UpdateMode: 0
+  m_ApplyRootMotion: 0
+  m_LinearVelocityBlending: 0
+  m_StabilizeFeet: 0
+  m_AnimatePhysics: 0
+  m_HasTransformHierarchy: 1
+  m_AllowConstantClipSamplingOptimization: 1
+  m_KeepAnimatorStateOnDisable: 1
+  m_WriteDefaultValuesOnDisable: 0
 --- !u!1 &2291
 GameObject:
   m_ObjectHideFlags: 0
@@ -7701,6 +7736,8 @@ MonoBehaviour:
   m_EditorClassIdentifier:
   caseData: {fileID: 11400000, guid: 4f2487e864d54b43d9046d3a7efa14fd, type: 2}
   screen: {fileID: 2290}
+  screenOpacity: {fileID: 6510}
+  screenAnimator: {fileID: 6511}
   shutter: {fileID: 2281}
   record: {fileID: 2291}
 --- !u!114 &2309

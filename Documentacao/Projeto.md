@@ -317,6 +317,16 @@ A troca de época passa a movimentar os rolos no prefab compartilhado **Projetor
 | Pressionar **E** duas vezes antes de os rolos pararem | Cada troca funciona, e a segunda reinicia o movimento. |
 | Repetir em outra fase | O mesmo prefab responde à troca e a ação continua disponível. |
 
+## Refinamento v1.17 — 13/11/2026
+
+A tela da Sala 2 revela a imagem correta com uma animação de opacidade sincronizada à abertura do obturador. A descoberta continua sendo registrada pela leitura à direita da tela.
+
+| Verificação em Play Mode | Resultado esperado |
+|---|---|
+| Projetar com fotograma ou lente incorretos | A imagem de diagnóstico aparece imediatamente. |
+| Projetar com lente de 50 mm e fotograma 17 | A imagem da entrega aparece gradualmente e permanece visível. O registro pode ser lido à direita. |
+| Voltar ao Passado durante ou após o efeito e retornar ao Presente | O fotograma recuperado permanece disponível, e a animação termina se ainda estiver em andamento. |
+
 ## Checklist da V2
 
 Cada item corresponde a uma verificação da rubrica. Marque após demonstrar o comportamento no jogo ou no Inspector.

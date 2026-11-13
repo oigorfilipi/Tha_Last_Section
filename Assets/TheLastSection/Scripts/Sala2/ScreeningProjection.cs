@@ -7,8 +7,13 @@ namespace TheLastSection
 
     public sealed class ScreeningProjection : MonoBehaviour
     {
+        private static readonly int RevealState = Animator.StringToHash("Base Layer.Revelar");
+        private static readonly int VisibleState = Animator.StringToHash("Base Layer.Visivel");
+
         [SerializeField] private ScreeningCase caseData;
         [SerializeField] private RawImage screen;
+        [SerializeField] private CanvasGroup screenOpacity;
+        [SerializeField] private Animator screenAnimator;
         [SerializeField] private Animator shutter;
         [SerializeField] private GameObject record;
 
@@ -57,6 +62,9 @@ namespace TheLastSection
                 record.SetActive(true);
             }
 
+            bool recovered = Result == ScreeningResult.Recovered;
+            screenOpacity.alpha = recovered ? 0f : 1f;
+            screenAnimator.Play(recovered ? RevealState : VisibleState, 0, 0f);
             screen.enabled = true;
             shutter.Play("Abrir", 0, 0f);
         }
