@@ -269,6 +269,20 @@ A revisão simulou as condições de conclusão das dez fases e a recarga dos re
 
 Os scripts compilaram com as referências da Unity e as 355 verificações de lógica passaram em simulação. O Play Mode automatizado ficou pendente por falha na inicialização da licença. No Editor, o roteiro de teste consiste em abrir Memórias com progresso salvo, navegar com as setas, acionar os controles com Enter e voltar ao menu.
 
+## Refinamento v1.13 · 13/11/2026
+
+As dez fases passaram a exibir um título central ao trocar de época. O aviso usa o projetor existente e combina a animação de escala com a curva de opacidade do prefab. A paleta da interface identifica cada época junto com o texto.
+
+| Verificação | Resultado esperado |
+|---|---|
+| Entrar na fase e fechar a abertura | A tela fica livre até a primeira troca de rolo. |
+| Trocar para o passado e voltar ao presente | O centro exibe PASSADO em âmbar e depois PRESENTE em azul. O aviso desaparece após cerca de 1,45 segundo. |
+| Alternar duas vezes rapidamente | A segunda troca reinicia o aviso com o título e a cor da época atual. |
+| Abrir uma pista ou um resultado durante o aviso | O aviso desaparece. A interface da fase continua acessível. |
+| Reiniciar ou voltar ao menu | A cena volta a exibir o aviso somente depois de uma nova troca. |
+
+A próxima etapa prevista é a iluminação dos cenários por época, após a validação do aviso.
+
 ## Checklist da V2
 
 Cada item corresponde a uma verificação da rubrica. Marque após demonstrar o comportamento no jogo ou no Inspector.

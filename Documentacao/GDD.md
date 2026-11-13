@@ -321,6 +321,8 @@ O HUD da fase exibe época atual, missão, próximo objetivo, pista, mira, açã
 
 ## Direção de arte e som
 
+Ao trocar o rolo, **PASSADO** aparece em âmbar sobre fundo quente e **PRESENTE** em azul sobre fundo frio. O título ocupa o centro da tela por cerca de 1,45 segundo e desaparece com uma redução gradual de opacidade. O HUD mantém a indicação da época durante a exploração. Pistas, resultados e a exibição final ficam livres do aviso.
+
 Low poly com silhuetas geométricas, materiais de cor sólida e pouca textura. O presente usa tons frios com a tela apagada. O passado usa luz âmbar e uma tela clara. O projetor dourado e o carrinho ciano facilitam identificar onde interagir.
 
 A trilha Sala Vazia acompanha a fase em loop. A troca de rolo reproduz um efeito curto a cada uso. A porta técnica sobe ao usar a chave. A grade sobe quando o carrinho aciona a placa. As duas animações têm início, movimento intermediário e posição aberta definidos por keyframes. Os dois áudios foram sintetizados para o projeto.
@@ -355,5 +357,6 @@ A trilha Sala Vazia acompanha a fase em loop. A troca de rolo reproduz um efeito
 - 12/11/2026 · `v1.11`. Lia recupera o segundo rolo e descobre a ordem de projeção deixada por Helena.
 - 13/11/2026 · `v1.12`. Lia reúne os dois rolos, exibe os depoimentos e encerra a campanha no Cine Aurora.
 - 13/11/2026 · `v1.12.1`. A navegação por teclado fica restrita às páginas e aos controles de Memórias enquanto o arquivo está aberto.
+- 13/11/2026 · `v1.13`. A troca de rolo recebe um título animado e cores distintas nas dez fases.
 - [Guia de Desenvolvimento 3D com Unity — UNITRI](https://ead.unitri.edu.br/pluginfile.php/308379/mod_assign/intro/guia_projeto_jogos_3d_unity_v2.html)
 - [Créditos e instruções de execução](../README.md)

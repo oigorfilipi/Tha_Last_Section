@@ -4,14 +4,14 @@ The Last Section é um quebra-cabeça 3D em primeira pessoa. Num cinema abandona
 
 O projeto é desenvolvido para a V2 de Projeto de Jogos Digitais II da UNITRI. O alvo é Windows e a direção visual é low poly.
 
-## Versão 1.12.1
+## Versão 1.13
 
 - Menu principal com as fases **Cabine**, **Bilheteria**, **Manutenção**, **Depósito**, **Corredor de Serviço**, **Sala 2**, **Saguão**, **Administração**, **Arquivo Fechado** e **A Última Sessão**. A abertura apresenta Lia, o ingresso de Helena e a missão de recuperar o trecho da última sessão.
 - Objetivo atual no HUD e programa investigável na cabine do passado. A pista permanece consultável com **J** durante a tentativa.
 - Dois fragmentos do mesmo prefab. Cada coleta soma um ponto. A chave da cabine atravessa a troca de época e libera a porta técnica no presente.
 - O carrinho aciona a placa de pressão, abre a grade e inicia o cronômetro. O painel do presente usa a sequência do programa para liberar o fragmento final.
 - Porta técnica, grade e compartimento com clips do Animator e três keyframes de posição em cada um.
-- Música em loop e efeito sonoro a cada troca de rolo.
+- Música em loop e efeito sonoro a cada troca de rolo. Nas dez fases, a troca exibe **PASSADO** em âmbar ou **PRESENTE** em azul no centro da tela.
 - HUD com pontuação e tempo. A saída exige os dois fragmentos e o ajuste do painel. O esgotamento do tempo causa derrota.
 - A vitória na cabine libera a **Bilheteria**. A leitura do registro da bilheteria libera a **Manutenção**. O registro da Manutenção libera o **Depósito**, onde caixas movidas no passado liberam a passagem no presente. A etiqueta do Depósito libera o **Corredor de Serviço**, onde Lia usa uma lanterna para seguir as marcas de Inês. O registro da saída lateral libera a **Sala 2**, com um puzzle de projeção que recupera o fotograma da entrega. A memória da Sala 2 libera o **Saguão**, onde o jogador compara o depoimento de Marta com o relatório ao público. O depoimento de Marta libera a **Administração**, onde Lia reconstrói a cronologia da retirada do filme. O protocolo da Administração libera o **Arquivo Fechado**, onde a disposição dos porta-rolos muda nas duas épocas. O rolo B libera **A Última Sessão**, que recompõe a projeção e encerra a campanha de dez fases. O menu **Memórias** organiza as descobertas salvas em páginas. O resultado permite tentar novamente ou voltar ao menu. Em **Memórias**, use as setas esquerda e direita para selecionar os controles e **Enter** para acioná-los.
 
@@ -107,7 +107,7 @@ O projeto é desenvolvido para a V2 de Projeto de Jogos Digitais II da UNITRI. O
 
 Na Unity, abra **File → Build Profiles**, selecione **Windows** com arquitetura **Intel 64-bit** e confira a ordem `MenuPrincipal`, `CinemaPrototipo`, `Bilheteria`, `Manutencao`, `Deposito`, `CorredorServico`, `Sala2`, `Saguao`, `Administracao`, `ArquivoFechado` e `UltimaSessao`. Use **Build And Run** e escolha `Builds/Windows/TheLastSection.exe` como destino. Ao mover o jogo, leve a pasta de saída inteira.
 
-A configuração usa o nome **The Last Section**, versão `1.12.1` e janela inicial de **1280 × 720**. A demonstração também pode ser feita no Play Mode do Editor.
+A configuração usa o nome **The Last Section**, versão `1.13.0` e janela inicial de **1280 × 720**. A demonstração também pode ser feita no Play Mode do Editor.
 
 ## Tecnologias e documentos
 
@@ -121,6 +121,7 @@ Unity 6000.6.6f1, C#, URP 17.6.0, Input System 1.20.0 e Unity UI 2.6.0.
 
 | Versão | Entrega |
 |---|---|
+| `v1.13` | Título animado e paleta de interface para a troca de época nas dez fases. |
 | `v1.12.1` | Revisão da campanha e correção da navegação por teclado em Memórias. |
 | `v1.12` | A Última Sessão, montagem dos rolos, projeção dos depoimentos e memória final. |
 | `v1.11` | Arquivo Fechado, troca de porta-rolos, compartimento animado e recuperação do rolo B. |

@@ -1,3 +1,4 @@
+using System;
 using UnityEngine;
 
 namespace TheLastSection
@@ -14,6 +15,8 @@ namespace TheLastSection
         [SerializeField] private GameObject pastSet;
         [SerializeField] private CinemaEra initialEra = CinemaEra.Present;
         [SerializeField] private AudioSource switchSound;
+
+        public event Action<CinemaEra> EraChanged;
 
         public CinemaEra CurrentEra { get; private set; }
         public override string Prompt => "[E] Trocar rolo";
@@ -32,6 +35,7 @@ namespace TheLastSection
         {
             SetEra(CurrentEra == CinemaEra.Present ? CinemaEra.Past : CinemaEra.Present);
             switchSound.Play();
+            EraChanged?.Invoke(CurrentEra);
         }
 
         private void SetEra(CinemaEra era)

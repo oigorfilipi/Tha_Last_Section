@@ -3016,6 +3016,7 @@ RectTransform:
   - {fileID: 1383}
   - {fileID: 1387}
   - {fileID: 1391}
+  - {fileID: 6002}
   - {fileID: 1395}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
@@ -7899,6 +7900,32 @@ Transform:
 Transform:
   m_CorrespondingSourceObject: {fileID: 1002, guid: b236e713fd0f847ecb1a199e2d371fdd, type: 3}
   m_PrefabInstance: {fileID: 1253}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &6001
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 1353}
+    m_Modifications:
+    - target: {fileID: 1031, guid: 949d92da6105c6ef1ee5bab6435510f6, type: 3}
+      propertyPath: projector
+      value:
+      objectReference: {fileID: 1183}
+    - target: {fileID: 1031, guid: 949d92da6105c6ef1ee5bab6435510f6, type: 3}
+      propertyPath: playerInteraction
+      value:
+      objectReference: {fileID: 1180}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 949d92da6105c6ef1ee5bab6435510f6, type: 3}
+--- !u!224 &6002 stripped
+RectTransform:
+  m_CorrespondingSourceObject: {fileID: 1002, guid: 949d92da6105c6ef1ee5bab6435510f6, type: 3}
+  m_PrefabInstance: {fileID: 6001}
   m_PrefabAsset: {fileID: 0}
 --- !u!1660057539 &9223372036854775807
 SceneRoots:

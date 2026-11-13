@@ -6,7 +6,7 @@
 |---|---|
 | Editor | Unity 6000.6.6f1 |
 | Plataforma-alvo | Windows x64 |
-| Configuração da versão | The Last Section 1.12.1, janela inicial 1280 × 720 |
+| Configuração da versão | The Last Section 1.13.0, janela inicial 1280 × 720 |
 | Renderização | URP 17.6.0 |
 | Entrada | Input System 1.20.0 |
 | Interface | Unity UI 2.6.0, Canvas, EventSystem e Input System UI Input Module |
@@ -195,6 +195,12 @@ Em **CasoUltimaSessao**, a lista **Shots** determina a ordem, a textura, a ident
 ## Navegação em Memórias
 
 `MemoryArchive` oculta o painel de seleção de fases ao abrir o arquivo e direciona o foco para **Voltar**. Os três botões do arquivo usam navegação horizontal no Inspector. Se **Anterior** ou **Próxima** perder disponibilidade enquanto está em foco, a seleção volta para **Voltar**. Ao fechar o arquivo, o painel de seleção volta e recupera o foco anterior.
+
+## Aviso de troca de época
+
+O prefab **Transição de época** fica sob o Canvas das dez fases, atrás das interfaces de leitura e resultado. **EraTransition** recebe o evento **EraChanged** de **CinemaProjector** após a troca dos objetos da cena. Cada instância referencia o projetor e o componente **PlayerInteraction** da fase. O aviso some quando a interação do jogador é desativada.
+
+No Inspector do prefab, ajuste **Past Color**, **Present Color**, **Past Background**, **Present Background** e a curva **Opacity**. A curva usa tempo normalizado entre 0 e 1. Em **Window → Animation → Animation**, selecione o clip **ExibirEpoca** para editar a escala do cartão nos quadros 0, 12, 20, 63 e 87 a 60 FPS. A duração do clip define o tempo do aviso. O **CanvasGroup** deixa os cliques passarem pela interface.
 
 ## Edição e manutenção
 
