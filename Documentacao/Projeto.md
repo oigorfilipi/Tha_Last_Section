@@ -327,6 +327,16 @@ A tela da Sala 2 revela a imagem correta com uma animação de opacidade sincron
 | Projetar com lente de 50 mm e fotograma 17 | A imagem da entrega aparece gradualmente e permanece visível. O registro pode ser lido à direita. |
 | Voltar ao Passado durante ou após o efeito e retornar ao Presente | O fotograma recuperado permanece disponível, e a animação termina se ainda estiver em andamento. |
 
+## Refinamento v1.18 — 13/11/2026
+
+A imagem do primeiro depoimento aparece gradualmente na tela de A Última Sessão. A animação de entrada usa cinco keyframes de opacidade e acompanha a abertura do obturador.
+
+| Verificação em Play Mode | Resultado esperado |
+|---|---|
+| Alinhar a projeção, montar os dois rolos e acionar o botão central | A câmera enquadra a tela. A imagem de Orlando aparece em 1,2 s. |
+| Assistir até o último depoimento | A tela permanece visível durante os cortes e cada legenda acompanha sua imagem. |
+| Voltar ao menu depois da conclusão e abrir Memórias | A página final exibe o registro e a imagem de Helena. |
+
 ## Checklist da V2
 
 Cada item corresponde a uma verificação da rubrica. Marque após demonstrar o comportamento no jogo ou no Inspector.

@@ -190,11 +190,15 @@ A cena **UltimaSessao** reutiliza os prefabs **Jogador**, **Projetor**, **Projet
 | `FinaleCase` | Guarda textos, fotogramas, legendas e durações em CasoUltimaSessao. Reutiliza a anotação de CasoArquivo. |
 | `FinaleRun` | Controla a coleta do rolo A, o alinhamento, a montagem A → B, a reprodução e o encerramento. |
 | `FinaleStation` | Associa cada BoxCollider a uma ação de investigação. |
-| `FinaleScreening` | Troca para a câmera da tela, aciona o obturador e percorre a sequência do asset. |
+| `FinaleScreening` | Troca para a câmera da tela, aciona o obturador e a entrada do primeiro fotograma e percorre a sequência do asset. |
 | `FinaleHud` | Exibe os objetivos, a anotação e o resultado. Alterna o HUD de investigação com as legendas. |
 | `FinaleProgress` | Salva a memória final em `TheLastSection.UltimaSessao.Record` após a última imagem. |
 
 Em **CasoUltimaSessao**, a lista **Shots** determina a ordem, a textura, a identificação, a legenda e o tempo de cada depoimento. A última textura é usada no arquivo de memórias. Para editar a abertura do obturador, selecione o projetor de fotogramas e abra o clip **AbrirObturador** na janela **Animation**.
+
+Na Hierarchy de **UltimaSessao**, selecione **Fotograma exibido** e abra **Window → Animation → Animation → RevelarProjecaoFinal**. O estado **Revelar** do controller `ProjecaoFinal` anima **Canvas Group → Alpha** nos quadros 0, 9, 24, 48 e 72, a 60 FPS. A tela parte de 0 e chega à opacidade total em 1,2 s. O Animator usa tempo não escalado, assim como o temporizador dos depoimentos. A animação inicia com o primeiro fotograma e a tela mantém a opacidade nos três cortes seguintes. Os tempos de leitura continuam definidos no asset da fase.
+
+- [Modo Unscaled Time do Animator](https://docs.unity3d.com/6000.0/Documentation/ScriptReference/AnimatorUpdateMode.UnscaledTime.html)
 
 ## Navegação em Memórias
 

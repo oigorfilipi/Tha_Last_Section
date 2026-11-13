@@ -6,6 +6,7 @@ namespace TheLastSection
     public sealed class FinaleScreening : MonoBehaviour
     {
         private static readonly int OpenState = Animator.StringToHash("Base Layer.Abrir");
+        private static readonly int RevealState = Animator.StringToHash("Base Layer.Revelar");
 
         [SerializeField] private FinaleRun run;
         [SerializeField] private FinaleCase caseData;
@@ -13,6 +14,7 @@ namespace TheLastSection
         [SerializeField] private Camera screeningCamera;
         [SerializeField] private Animator shutter;
         [SerializeField] private RawImage screen;
+        [SerializeField] private Animator screenAnimator;
         [SerializeField] private Text title;
         [SerializeField] private Text line;
 
@@ -26,12 +28,16 @@ namespace TheLastSection
             playing = true;
             playerCamera.enabled = false;
             screeningCamera.enabled = true;
-            screen.enabled = true;
             shutter.Play(OpenState, 0, 0f);
-            if (caseData.ShotCount > 0)
-                ShowShot();
-            else
+            if (caseData.ShotCount == 0)
+            {
                 Finish();
+                return;
+            }
+
+            ShowShot();
+            screenAnimator.Play(RevealState, 0, 0f);
+            screen.enabled = true;
         }
 
         private void Update()

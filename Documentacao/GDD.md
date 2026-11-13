@@ -276,7 +276,7 @@ A última fase começa na sala principal do Aurora. Lia já tem o rolo B guardad
 
 > O rolo B está comigo. Vou buscar no passado o começo que Helena guardou na cabine e direcionar a luz para a tela. No presente, posso montar a projeção na ordem que ela deixou.
 
-A exibição dura 23 segundos e apresenta quatro fotogramas low poly com legendas. A câmera permanece voltada para a tela durante a sequência.
+A exibição dura 23 segundos e apresenta quatro fotogramas low poly com legendas. A câmera permanece voltada para a tela durante a sequência. A imagem de Orlando aparece aos poucos enquanto o obturador abre. Os cortes seguintes marcam a passagem de um depoimento para o outro.
 
 **Rolo A · Orlando, operador**
 
@@ -364,5 +364,6 @@ A trilha Sala Vazia acompanha a fase em loop. A troca de rolo reproduz um efeito
 - 13/11/2026 — `v1.15`. Vinheta, bloom e névoa reforçam a identidade de cada época nas dez fases.
 - 13/11/2026 — `v1.16`. Os rolos do projetor temporal passam a girar a cada troca de época.
 - 13/11/2026 — `v1.17`. A entrada gradual da imagem marca a recuperação do fotograma na Sala 2.
+- 13/11/2026 — `v1.18`. A entrada gradual do primeiro fotograma marca o início da exibição final.
 - [Guia de Desenvolvimento 3D com Unity — UNITRI](https://ead.unitri.edu.br/pluginfile.php/308379/mod_assign/intro/guia_projeto_jogos_3d_unity_v2.html)
 - [Créditos e instruções de execução](../README.md)
