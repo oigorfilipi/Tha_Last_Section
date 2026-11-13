@@ -22,7 +22,7 @@ O projetor permite que Lia percorra o cinema como era naquela noite e como está
 
 ### História de cada fase
 
-A tabela registra o arco planejado da campanha. A cabine está jogável desde a `v1.3`, a bilheteria desde a `v1.4`, a manutenção desde a `v1.5`, o depósito desde a `v1.6`, o corredor de serviço desde a `v1.7`, a Sala 2 desde a `v1.8`, o saguão desde a `v1.9` e a Administração desde a `v1.10`.
+A tabela registra o arco planejado da campanha. A cabine está jogável desde a `v1.3`, a bilheteria desde a `v1.4`, a manutenção desde a `v1.5`, o depósito desde a `v1.6`, o corredor de serviço desde a `v1.7`, a Sala 2 desde a `v1.8`, o saguão desde a `v1.9`, a Administração desde a `v1.10` e o Arquivo Fechado desde a `v1.11`.
 
 | Fase | O que acontece | O que Lia descobre |
 |---|---|---|
@@ -248,6 +248,26 @@ No quadro **O que aconteceu primeiro?**, Lia escolhe os três documentos na sequ
 
 O protocolo fica em **Memórias**. A anotação de Inês direciona Lia ao Arquivo Fechado.
 
+### Fase 9 · Arquivo Fechado e a metade guardada na v1.11
+
+A anotação de Inês leva Lia ao arquivo. No passado, a ficha de Helena ainda está na bancada à esquerda. Ela explica a disposição dos porta-rolos, identificados por três símbolos.
+
+**Arquivo Fechado · A metade guardada**
+
+> Inês deixou a outra parte do filme no Arquivo Fechado. As etiquetas do armário se soltaram com o tempo. Vou procurar no passado a ficha que Helena usava para identificar os porta-rolos.
+
+**Ficha do armário · Anotação de Helena**
+
+> Da esquerda para a direita: Triângulo, Círculo, Barra. Selecione dois porta-rolos para trocar suas posições. O leitor do armário confere a mesma disposição no presente.
+
+No passado, Lia seleciona dois porta-rolos para trocá-los de posição. Uma luz verde indica o primeiro escolhido. A disposição fica visível nas duas épocas. No presente, o leitor verifica se a ordem é Triângulo, Círculo e Barra. Com a ordem correta, a tampa sobe e dá acesso ao rolo B.
+
+**Rolo B · A outra metade**
+
+> «Lia, deixei o começo na cabine e Inês guardou aqui o resto. Juntos, os dois trechos devolvem a fala a quem estava na tela. Na última sessão, passe primeiro o rolo da cabine e depois este.» — Helena
+
+A coleta registra o rolo B e a anotação de Helena em **Memórias**. A ordem dos dois rolos prepara a remontagem da projeção na Última Sessão.
+
 ## Jogabilidade
 
 O jogador explora a sala, identifica um caminho bloqueado, volta ao projetor, muda de época e usa o caminho disponível. O projetor é compartilhado entre os cenários. Cada estado do cinema pode mudar o que o jogador vê e por onde passa.
@@ -300,5 +320,6 @@ A trilha Sala Vazia acompanha a fase em loop. A troca de rolo reproduz um efeito
 - 12/11/2026 · `v1.8`. A projeção da Sala 2 recupera a entrega às 22h17 e indica uma testemunha para a investigação no saguão.
 - 12/11/2026 · `v1.9`. O depoimento de Marta confirma a troca da projeção e indica a Administração como próxima etapa.
 - 12/11/2026 · `v1.10`. Os documentos da Administração situam a ordem de retirada antes da sessão e levam Lia ao Arquivo Fechado.
+- 12/11/2026 · `v1.11`. Lia recupera o segundo rolo e descobre a ordem de projeção deixada por Helena.
 - [Guia de Desenvolvimento 3D com Unity — UNITRI](https://ead.unitri.edu.br/pluginfile.php/308379/mod_assign/intro/guia_projeto_jogos_3d_unity_v2.html)
 - [Créditos e instruções de execução](../README.md)

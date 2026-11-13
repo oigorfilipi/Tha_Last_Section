@@ -225,6 +225,21 @@ O depoimento de Marta libera a Administração. A fase combina três documentos 
 
 O Arquivo Fechado fica previsto para a próxima entrega, após a validação da Administração.
 
+## Expansão v1.11 · 12/11/2026
+
+O protocolo da Administração libera o Arquivo Fechado. A fase combina uma ficha de Helena, trocas de posição no passado e um leitor no presente. O compartimento guarda a parte restante do filme e a instrução que orienta a Última Sessão.
+
+| Verificação do Arquivo Fechado | Resultado esperado |
+|---|---|
+| Abrir o menu antes e depois de salvar o protocolo | O Arquivo Fechado fica disponível após a Administração. |
+| Selecionar o mesmo porta-rolos duas vezes | A luz verde apaga e a ordem continua igual. |
+| Trocar dois porta-rolos no passado e voltar ao presente | Os símbolos aparecem nas mesmas posições nas duas épocas. |
+| Testar o leitor com a ficha lida e a ordem incorreta | A tampa permanece fechada e o HUD orienta a consultar a ficha. |
+| Testar Triângulo, Círculo e Barra no presente | A tampa sobe e o rolo B fica acessível. |
+| Recolher o rolo B e abrir Memórias | A anotação aparece em nova página. Rejogar restaura o armário e mantém o registro salvo. |
+
+A Última Sessão fica prevista para a próxima entrega, após a validação do Arquivo Fechado.
+
 ## Checklist da V2
 
 Cada item corresponde a uma verificação da rubrica. Marque após demonstrar o comportamento no jogo ou no Inspector.
