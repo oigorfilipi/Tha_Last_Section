@@ -6,7 +6,7 @@
 |---|---|
 | Editor | Unity 6000.6.6f1 |
 | Plataforma-alvo | Windows x64 |
-| Configuração da versão | The Last Section 1.14.0, janela inicial 1280 × 720 |
+| Configuração da versão | The Last Section 1.26.0, padrão de 1920 × 1080 em tela cheia sem bordas |
 | Renderização | URP 17.6.0 |
 | Entrada | Input System 1.20.0 |
 | Interface | Unity UI 2.6.0, Canvas, EventSystem e Input System UI Input Module |
@@ -249,6 +249,14 @@ Na cena **MenuPrincipal**, o componente `NewGameMenu` abre a confirmação, ocul
 **Reiniciar campanha** chama `CampaignProgress.Reset`. O método remove as dez chaves de campanha em `PlayerPrefs` usando as constantes dos responsáveis por cada fase, incluindo os registros opcionais armazenados no progresso da Cabine. O método salva as alterações uma vez e o menu chama `SceneFlow.PlayCinema`. As chaves de vídeo e áudio ficam preservadas. Se uma fase passar a usar outra chave de progresso, inclua-a nesse reset.
 
 - [Exclusão de chaves PlayerPrefs na Unity](https://docs.unity3d.com/6000.0/Documentation/ScriptReference/PlayerPrefs.DeleteKey.html)
+
+## Créditos e saída
+
+Na cena **MenuPrincipal**, os textos da equipe ficam no **Cartão de créditos** e podem ser editados pelo Inspector. Atualize também a seção **Equipe** do GDD se alguma função mudar. `MainMenuCredits` abre a tela, seleciona **Voltar** e restaura o foco em **Créditos** quando o jogador usa **Voltar** ou **Esc**.
+
+O botão **Sair** chama `SceneFlow.QuitGame`. No executável Windows, a ação encerra o jogo. No Editor, termina o Play Mode.
+
+- [Encerramento do Player da Unity](https://docs.unity3d.com/6000.0/Documentation/ScriptReference/Application.Quit.html)
 
 ## Navegação em Memórias
 

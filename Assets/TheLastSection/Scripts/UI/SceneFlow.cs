@@ -167,6 +167,15 @@ namespace TheLastSection
                 hint.enabled = !unlocked;
         }
 
+        public void QuitGame()
+        {
+#if UNITY_EDITOR
+            UnityEditor.EditorApplication.isPlaying = false;
+#else
+            Application.Quit();
+#endif
+        }
+
         public void OpenMenu()
         {
             SceneManager.LoadScene(menuScene);

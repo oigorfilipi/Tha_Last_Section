@@ -417,6 +417,16 @@ O menu principal recebeu **Novo Jogo**. A confirmação avisa que a campanha ser
 | Em um perfil de teste, escolher **Reiniciar campanha** | A Cabine abre. Ao voltar ao menu, **Continuar** indica Cabine, as fases seguintes estão bloqueadas e **Memórias** está vazio. |
 | Ajustar vídeo ou áudio antes de reiniciar a campanha | As mesmas preferências aparecem em **Configurações** depois do reinício. |
 
+## Refinamento v1.26 — 13/11/2026
+
+O menu principal passou a oferecer uma tela de créditos com os quatro integrantes e suas funções. O botão **Sair** encerra a aplicação.
+
+| Verificação | Resultado esperado |
+|---|---|
+| Abrir **Créditos** por clique ou teclado | Aparecem os nomes e as funções registrados no GDD. |
+| Pressionar **Esc** ou acionar **Voltar** | A seleção de fases reaparece com o foco em **Créditos**. |
+| Acionar **Sair** no Editor ou no build Windows | O Play Mode termina no Editor. O executável fecha no Windows. |
+
 ## Checklist da V2
 
 Cada item corresponde a uma verificação da rubrica. Marque após demonstrar o comportamento no jogo ou no Inspector.
