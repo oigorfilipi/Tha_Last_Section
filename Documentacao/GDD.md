@@ -39,11 +39,13 @@ A tabela registra o arco da campanha. A cabine está jogável desde a `v1.3`, a 
 
 ### Fase 1 · Textos jogáveis da v1.1
 
-**O ingresso de Helena**
+**CINE AURORA · O ingresso de Helena**
 
-> Voltei com o ingresso que minha mãe guardou da última sessão. Helena trabalhava na cabine. No verso, a letra dela dizia que trocaram o filme antes do fim.
+> Voltei ao Cine Aurora com o ingresso que minha mãe, Helena, guardou da última sessão. Ela era a projecionista. No verso, escreveu que trocaram o filme antes do fim.
 >
-> Quero recuperar o trecho original. O projetor é minha primeira pista.
+> Quero recuperar o trecho original e entender por que ela guardou esse ingresso. Vou começar pelo projetor.
+
+Na chegada à Cabine, a tela escura revela o cartão e a sala ao fundo em pouco mais de um segundo. **Continuar** ou **Enter** inicia a exploração assim que o jogador quiser.
 
 **Programa da última sessão**
 
@@ -373,5 +375,6 @@ A trilha Sala Vazia acompanha a fase em loop. A troca de rolo reproduz um efeito
 - 13/11/2026 — `v1.24`. O menu principal ganha um atalho para a próxima fase da campanha.
 - 13/11/2026 — `v1.25`. O jogador pode reiniciar a investigação pelo botão **Novo Jogo**.
 - 13/11/2026 — `v1.26`. O menu principal passa a exibir os créditos e a oferecer uma saída do jogo.
+- 13/11/2026 — `v1.27`. A abertura nomeia o Cine Aurora e apresenta a motivação de Lia antes da exploração.
 - [Guia de Desenvolvimento 3D com Unity — UNITRI](https://ead.unitri.edu.br/pluginfile.php/308379/mod_assign/intro/guia_projeto_jogos_3d_unity_v2.html)
 - [Créditos e instruções de execução](../README.md)

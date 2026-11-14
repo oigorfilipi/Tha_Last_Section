@@ -6,7 +6,7 @@
 |---|---|
 | Editor | Unity 6000.6.6f1 |
 | Plataforma-alvo | Windows x64 |
-| Configuração da versão | The Last Section 1.26.0, padrão de 1920 × 1080 em tela cheia sem bordas |
+| Configuração da versão | The Last Section 1.27.0, padrão de 1920 × 1080 em tela cheia sem bordas |
 | Renderização | URP 17.6.0 |
 | Entrada | Input System 1.20.0 |
 | Interface | Unity UI 2.6.0, Canvas, EventSystem e Input System UI Input Module |
@@ -197,6 +197,14 @@ A cena **UltimaSessao** reutiliza os prefabs **Jogador**, **Projetor**, **Projet
 Em **CasoUltimaSessao**, a lista **Shots** determina a ordem, a textura, a identificação, a legenda e o tempo de cada depoimento. A última textura é usada no arquivo de memórias. Para editar a abertura do obturador, selecione o projetor de fotogramas e abra o clip **AbrirObturador** na janela **Animation**.
 
 Na Hierarchy de **UltimaSessao**, selecione **Fotograma exibido** e abra **Window → Animation → Animation → RevelarProjecaoFinal**. O estado **Revelar** do controller `ProjecaoFinal` anima **Canvas Group → Alpha** nos quadros 0, 9, 24, 48 e 72, a 60 FPS. A tela parte de 0 e chega à opacidade total em 1,2 s. O Animator e o temporizador dos depoimentos usam tempo escalado para respeitar o menu de pausa. A animação inicia com o primeiro fotograma e a tela mantém a opacidade nos três cortes seguintes. Os tempos de leitura continuam definidos no asset da fase.
+
+## Abertura da Cabine
+
+Na cena **CinemaPrototipo**, **Interface da partida → Leitura** contém o cartão de abertura e o objeto **Entrada do Cine Aurora**. O controller `AberturaCabine` toca `EntradaCineAurora` ao ativar o objeto. Selecione esse objeto e abra **Window → Animation → Animation** para editar os cinco keyframes de **Canvas Group → Alpha**, nos quadros 0, 9, 24, 45 e 63 a 60 FPS.
+
+Edite **Opening Title** e **Opening Text** no componente `CinemaReadingPanel`, e o texto **Cine Aurora** no cartão. A abertura preserva a trava de leitura da fase. **Continuar** ou **Enter** fecha a leitura mesmo durante a transição. A animação acompanha o tempo da partida e é usada somente na abertura de cada tentativa da Cabine.
+
+- [Curvas na janela Animation da Unity](https://docs.unity3d.com/6000.0/Documentation/Manual/animeditor-AnimationCurves.html)
 
 ## Menu de pausa
 

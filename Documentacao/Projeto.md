@@ -427,6 +427,17 @@ O menu principal passou a oferecer uma tela de créditos com os quatro integrant
 | Pressionar **Esc** ou acionar **Voltar** | A seleção de fases reaparece com o foco em **Créditos**. |
 | Acionar **Sair** no Editor ou no build Windows | O Play Mode termina no Editor. O executável fecha no Windows. |
 
+## Refinamento v1.27 — 13/11/2026
+
+A entrada da Cabine recebeu uma transição de 1,05 s e um texto que identifica o Cine Aurora, a relação de Lia com Helena e o projetor como primeiro ponto de investigação. O GDD reúne o texto que aparece no jogo.
+
+| Verificação em Play Mode | Resultado esperado |
+|---|---|
+| Entrar na Cabine pelo menu | A tela escura revela o cartão da abertura e a sala ao fundo. |
+| Pressionar **Enter** durante ou depois da transição | O cartão fecha, o cursor volta ao jogo e a exploração começa. O cronômetro aguarda a placa de pressão. |
+| Ler o programa no Passado e consultá-lo com **J** | A pista abre diretamente com seu próprio texto. |
+| Pausar durante a abertura e continuar | A leitura e a animação retomam após a pausa. |
+
 ## Checklist da V2
 
 Cada item corresponde a uma verificação da rubrica. Marque após demonstrar o comportamento no jogo ou no Inspector.

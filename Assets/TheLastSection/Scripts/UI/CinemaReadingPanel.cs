@@ -1,4 +1,5 @@
 using UnityEngine;
+using UnityEngine.EventSystems;
 using UnityEngine.InputSystem;
 using UnityEngine.UI;
 
@@ -13,10 +14,14 @@ namespace TheLastSection
         [SerializeField] private string openingTitle;
         [SerializeField, TextArea(3, 8)] private string openingText;
 
+        [SerializeField] private GameObject openingLocation;
+        [SerializeField] private GameObject openingTransition;
+        [SerializeField] private Button continueButton;
+
         private void Start()
         {
             if (run.TryBeginReading())
-                Show(openingTitle, openingText);
+                Show(openingTitle, openingText, isOpening: true);
         }
 
         private void Update()
@@ -59,16 +64,25 @@ namespace TheLastSection
             if (!run.TryEndReading())
                 return;
 
+            var events = EventSystem.current;
+            if (events != null && events.currentSelectedGameObject == continueButton.gameObject)
+                events.SetSelectedGameObject(null);
+
             overlay.SetActive(false);
             Cursor.lockState = CursorLockMode.Locked;
             Cursor.visible = false;
         }
 
-        private void Show(string title, string content)
+        private void Show(string title, string content, bool isOpening = false)
         {
             heading.text = title;
             body.text = content;
+            openingLocation.SetActive(isOpening);
+            openingTransition.SetActive(isOpening);
             overlay.SetActive(true);
+            if (isOpening)
+                EventSystem.current?.SetSelectedGameObject(continueButton.gameObject);
+
             Cursor.lockState = CursorLockMode.None;
             Cursor.visible = true;
         }
