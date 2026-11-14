@@ -438,6 +438,18 @@ A entrada da Cabine recebeu uma transição de 1,05 s e um texto que identifica 
 | Ler o programa no Passado e consultá-lo com **J** | A pista abre diretamente com seu próprio texto. |
 | Pausar durante a abertura e continuar | A leitura e a animação retomam após a pausa. |
 
+## Refinamento v1.28 — 13/11/2026
+
+As dez fases receberam duas ambiências do Cine Aurora, com transição de 0,85 s ao trocar de época. Os clips são originais e estão ligados ao prefab **Projetor**.
+
+| Verificação em Play Mode | Resultado esperado |
+|---|---|
+| Abrir a Cabine no Presente e pressionar **E** diante do projetor | O ar do Presente cede lugar ao motor e à película do Passado. |
+| Trocar de época duas vezes em sequência | O volume inverte suavemente a partir do ponto da troca. |
+| Pausar durante a mudança de som e continuar | A pausa interrompe a reprodução e a mistura retoma do mesmo ponto. |
+| Ajustar **Música** para 0% e manter **Efeitos** | A ambiência e a troca de rolo continuam audíveis. |
+| Ajustar **Efeitos** para 0%, aplicar e retomar | A ambiência e a troca de rolo ficam inaudíveis. A trilha segue o volume de **Música**. |
+
 ## Checklist da V2
 
 Cada item corresponde a uma verificação da rubrica. Marque após demonstrar o comportamento no jogo ou no Inspector.
