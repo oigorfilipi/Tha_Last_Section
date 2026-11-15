@@ -31,6 +31,10 @@ namespace TheLastSection
         private float verticalSpeed;
         private bool isCrouching;
 
+        public float GroundDistance { get; private set; }
+        public bool IsSprinting { get; private set; }
+        public bool IsCrouching => isCrouching;
+
         private void Start()
         {
             controller = GetComponent<CharacterController>();
@@ -49,6 +53,7 @@ namespace TheLastSection
 
         private void Update()
         {
+            GroundDistance = 0f;
             if (PauseMenu.BlocksGameplayInput)
                 return;
 
@@ -61,20 +66,28 @@ namespace TheLastSection
 
             UpdateStance(hasControl && crouch.IsPressed());
             var input = hasControl ? Vector2.ClampMagnitude(move.ReadValue<Vector2>(), 1f) : Vector2.zero;
-            var speed = isCrouching ? crouchSpeed : walkSpeed;
-            if (hasControl && !isCrouching && sprint.IsPressed())
-                speed = sprintSpeed;
+            IsSprinting = hasControl && !isCrouching && sprint.IsPressed();
+            var speed = IsSprinting ? sprintSpeed : isCrouching ? crouchSpeed : walkSpeed;
 
             var horizontal = (transform.right * input.x + transform.forward * input.y) * speed;
-            if (controller.isGrounded && verticalSpeed <= 0f)
+            var wasGrounded = controller.isGrounded;
+            if (wasGrounded && verticalSpeed <= 0f)
                 verticalSpeed = hasControl && !isCrouching && jump.WasPressedThisFrame()
                     ? Mathf.Sqrt(2f * gravity * jumpHeight)
                     : -2f;
 
+            var canCountSteps = wasGrounded && verticalSpeed <= 0f && input.sqrMagnitude > 0f;
             verticalSpeed -= gravity * Time.deltaTime;
             var collisions = controller.Move((horizontal + Vector3.up * verticalSpeed) * Time.deltaTime);
             if ((collisions & CollisionFlags.Above) != 0 && verticalSpeed > 0f)
                 verticalSpeed = 0f;
+
+            if (canCountSteps && (collisions & CollisionFlags.Below) != 0)
+            {
+                var velocity = controller.velocity;
+                var horizontalSpeed = new Vector2(velocity.x, velocity.z).magnitude;
+                GroundDistance = horizontalSpeed * Time.deltaTime;
+            }
         }
 
         private void UpdateStance(bool wantsCrouch)

@@ -331,6 +331,8 @@ A imagem do Passado mantém bordas quentes e discretas, com névoa mais distante
 
 A trilha Sala Vazia acompanha a fase em loop. No Passado, o pulso do motor e o ruído da película dão a sensação de uma cabine em funcionamento. No Presente, o ar atravessa a sala fechada. O som de uma época cede lugar ao da outra em menos de um segundo. A troca de rolo reproduz um efeito curto e faz os dois rolos do projetor girarem. As marcas escuras nas faces dos rolos tornam o movimento legível no modelo low poly. Na Cabine, o estalo da fechadura confirma o uso da chave e o raspar metálico acompanha a porta técnica. Com o carrinho sobre a placa, a grade sobe com uma sequência de batidas mais pesadas. Esse som também marca a abertura da saída lateral no Corredor de Serviço. As duas animações têm início, movimento intermediário e posição aberta definidos por keyframes. A trilha, o efeito de troca, as duas ambiências e os sons de abertura foram sintetizados para o projeto.
 
+Lia usa calçados que batem de forma seca no piso do cinema. A corrida aumenta o ritmo e a intensidade dos passos, enquanto agachar deixa o som mais baixo. Quatro variações curtas reduzem a repetição enquanto ela explora.
+
 ## Equipe
 
 | Integrante | Responsabilidades |
@@ -378,5 +380,6 @@ A trilha Sala Vazia acompanha a fase em loop. No Passado, o pulso do motor e o r
 - 13/11/2026 — `v1.27`. A abertura nomeia o Cine Aurora e apresenta a motivação de Lia antes da exploração.
 - 13/11/2026 — `v1.28`. Cada época recebe uma ambiência própria, compartilhada pela campanha.
 - 15/11/2026 — `v1.29`. Sons mecânicos reforçam a abertura de passagens na Cabine e no Corredor de Serviço.
+- 15/11/2026 — `v1.30`. A caminhada, a corrida e o agachamento passam a ter cadências e intensidades próprias.
 - [Guia de Desenvolvimento 3D com Unity — UNITRI](https://ead.unitri.edu.br/pluginfile.php/308379/mod_assign/intro/guia_projeto_jogos_3d_unity_v2.html)
 - [Créditos e instruções de execução](../README.md)

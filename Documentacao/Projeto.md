@@ -462,6 +462,18 @@ A porta técnica e a grade da Cabine ganharam efeitos 3D ligados aos clipes de a
 | Completar as marcas do Corredor de Serviço | A grade da saída lateral abre com o mesmo efeito. |
 | Aplicar **Efeitos sonoros** em 0% antes de acionar um mecanismo | O mecanismo abre normalmente e o efeito fica inaudível. |
 
+## Refinamento v1.30 — 15/11/2026
+
+O prefab **Jogador**, usado nas dez fases, ganhou um sistema de passos com ritmo e volume definidos pelo deslocamento de Lia.
+
+| Verificação em Play Mode | Resultado esperado |
+|---|---|
+| Avançar com **W** e segurar **Shift esquerdo** em seguida | A corrida aumenta o ritmo e o volume dos passos. |
+| Mover-se com **C** pressionado | Os passos ficam mais espaçados e suaves. |
+| Soltar **W**, correr contra uma parede ou pular com **Espaço** | Os passos param quando Lia deixa de avançar ou fica no ar. |
+| Abrir a pausa com **Esc** e retomar | Nenhum passo novo durante a pausa. O som volta com o movimento. |
+| Aplicar **Efeitos sonoros** em 0% | Os passos ficam inaudíveis. |
+
 ## Checklist da V2
 
 Cada item corresponde a uma verificação da rubrica. Marque após demonstrar o comportamento no jogo ou no Inspector.

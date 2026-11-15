@@ -6,7 +6,7 @@
 |---|---|
 | Editor | Unity 6000.6.6f1 |
 | Plataforma-alvo | Windows x64 |
-| Configuração da versão | The Last Section 1.29.0, padrão de 1920 × 1080 em tela cheia sem bordas |
+| Configuração da versão | The Last Section 1.30.0, padrão de 1920 × 1080 em tela cheia sem bordas |
 | Renderização | URP 17.6.0 |
 | Entrada | Input System 1.20.0 |
 | Interface | Unity UI 2.6.0, Canvas, EventSystem e Input System UI Input Module |
@@ -24,7 +24,7 @@ As dependências ficam em `Packages/manifest.json` e no arquivo de lock. O mapa 
 | `Materials` | Materiais URP de cores sólidas |
 | `Fonts` | Liberation Sans e licença SIL OFL 1.1 |
 | `Animations` | Controllers Grade, PortaTecnica, Compartimento, GavetaBilheteria e PainelManutencao, Obturador, Marta e Arquivo, com os respectivos clips de abertura |
-| `Audio` | Trilha, troca de rolo, ambiências de época e efeitos de mecanismos em WAV |
+| `Audio` | Trilha, troca de rolo, ambiências de época, sons de mecanismos e passos em WAV |
 | `Content` | Assets MemoriaCabine, CasoBilheteria, CasoManutencao, CasoDeposito, CasoCorredor, CasoSala2, CasoSaguao, CasoAdministracao, CasoArquivo e CasoUltimaSessao, com textos das pistas, recompensas e soluções |
 | `Textures` | Fotogramas da Sala 2 e da Última Sessão em PNG |
 | `Scripts` | Componentes de jogador, cinema e UI |
@@ -36,6 +36,7 @@ Na Hierarchy, **Cenário compartilhado** contém geometria e colisões fixas. **
 | Componente | Entrada ou condição | Efeito |
 |---|---|---|
 | `FirstPersonController` | Move, Look, Sprint, Jump e Crouch do mapa Player | Aplica movimento, salto, corrida, gravidade e agachamento com redução de cápsula e câmera |
+| `PlayerFootsteps` | Deslocamento efetivo no chão do `FirstPersonController` | Reproduz os passos conforme a postura e a velocidade |
 | `PlayerInteraction` | Projetor, programa ou porta técnica na mira e E pressionado | Exibe a ação e chama o `CinemaInteractable` encontrado |
 | `CinemaProjector` | Interação válida | Alterna os grupos de época e reproduz o efeito sonoro |
 | `KeyPickup` | Jogador entra no trigger da chave | Registra a chave na tentativa e esconde o objeto |
@@ -281,6 +282,16 @@ Na cena `CinemaPrototipo`, selecione **Porta técnica** ou **Grade do corredor t
 Na janela **Animation**, os clipes `AbrirPortaTecnica` e `AbrirGrade` têm um Animation Event no quadro 1 (60 fps). O marcador chama `AnimationSound.PlayAnimationSound` com o AudioClip que está no campo **Object**. A batida final e o decaimento estão no próprio áudio. Se a duração do movimento mudar, ajuste o ponto de disparo na janela **Animation** e revise a duração do áudio para alinhar a batida ao fim do movimento.
 
 - [Animation Events na Unity](https://docs.unity.com/en-us/engine/6000.6/manual/animation-section/animation-mecanim/animation-clips/animation-editor-guide/script-animation-window-event)
+
+## Passos de Lia
+
+O prefab **Jogador** reúne `PlayerFootsteps` e um `AudioSource` de uso exclusivo para os passos. O campo **Clips** contém quatro variações originais reproduzidas em sequência. A fonte é 2D e usa o grupo **Efeitos** no mixer.
+
+O `FirstPersonController` mede quanto o jogador avançou no plano horizontal após `CharacterController.Move`, quando havia entrada de movimento e contato com o chão durante o quadro. `PlayerFootsteps` soma essa distância em `LateUpdate`. Empurrar contra uma parede ou permanecer no ar não acumula passos. A pausa suspende o áudio e a contagem da distância.
+
+Os campos **Walk Step Distance**, **Sprint Step Distance** e **Crouch Step Distance** controlam a distância por passo. Com as velocidades do prefab, os intervalos em piso plano são aproximadamente 0,43 s, 0,29 s e 0,62 s, respectivamente. Os campos **Gain** regulam a intensidade por postura.
+
+- [Velocidade do CharacterController](https://docs.unity3d.com/6000.0/Documentation/ScriptReference/CharacterController-velocity.html)
 
 ## Navegação em Memórias
 
