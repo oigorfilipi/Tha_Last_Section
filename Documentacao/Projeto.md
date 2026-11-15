@@ -509,6 +509,17 @@ O prefab **Painel de projeção** ganhou avisos distintos de erro e solução. O
 | Apertar **E** novamente com o painel resolvido | O aviso de solução não se repete. |
 | Aplicar **Efeitos sonoros** em 0% e repetir em uma nova tentativa | Os resultados do painel continuam funcionando em silêncio. |
 
+## Refinamento v1.34 — 15/11/2026
+
+A Cabine ganhou efeitos originais de vitória e derrota. O som acompanha o resultado da tentativa e reusa o grupo **Efeitos**.
+
+| Verificação em Play Mode | Resultado esperado |
+|---|---|
+| Recuperar os dois fragmentos, resolver o painel e alcançar a saída verde | O tema de vitória toca uma vez ao abrir **Trecho recuperado**. |
+| Energizar o painel e deixar o cronômetro chegar a zero | O tema de derrota toca uma vez junto de **O tempo acabou**. |
+| Observar a tela de resultado e escolher **Tentar novamente** | O tema não se repete na tela. A nova partida começa com o cronômetro cheio e sem aviso de resultado. |
+| Ajustar **Efeitos sonoros** para 0% antes do desfecho | O resultado aparece em silêncio. |
+
 ## Checklist da V2
 
 Cada item corresponde a uma verificação da rubrica. Marque após demonstrar o comportamento no jogo ou no Inspector.

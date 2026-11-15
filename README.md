@@ -4,7 +4,7 @@ The Last Section é um quebra-cabeça 3D em primeira pessoa. Num cinema abandona
 
 O projeto é desenvolvido para a V2 de Projeto de Jogos Digitais II da UNITRI. O alvo é Windows e a direção visual é low poly.
 
-## Versão 1.33
+## Versão 1.34
 
 - Menu principal com as fases **Cabine**, **Bilheteria**, **Manutenção**, **Depósito**, **Corredor de Serviço**, **Sala 2**, **Saguão**, **Administração**, **Arquivo Fechado** e **A Última Sessão**. A abertura apresenta Lia, o ingresso de Helena e a missão de recuperar o trecho da última sessão.
 - A Cabine abre com uma transição do preto para o cartão **Cine Aurora**, que apresenta a volta de Lia e o ingresso de Helena. **Continuar** ou **Enter** inicia a exploração.
@@ -26,7 +26,7 @@ O projeto é desenvolvido para a V2 de Projeto de Jogos Digitais II da UNITRI. O
 - O **Passado** tem motor e ruído de película. O **Presente** tem corrente de ar e ruído de sala vazia. Os sons se misturam brevemente ao trocar de época.
 - Nas dez fases, Lia tem passos de caminhada e de corrida com ritmos diferentes. Agachar reduz a intensidade. Os passos acompanham o deslocamento no chão. O salto tem um som de impulsão, e a aterrissagem soa mais forte conforme a velocidade da queda.
 - Música em loop e efeito sonoro a cada troca de rolo. Nas dez fases, a troca exibe **PASSADO** em âmbar ou **PRESENTE** em azul no centro da tela.
-- HUD com pontuação e tempo. A saída exige os dois fragmentos e o ajuste do painel. O esgotamento do tempo causa derrota.
+- HUD com pontuação e tempo. A saída exige os dois fragmentos e o ajuste do painel. O esgotamento do tempo causa derrota. Na Cabine, a vitória e o fim do tempo têm temas sonoros distintos.
 - A vitória na cabine libera a **Bilheteria**. A leitura do registro da bilheteria libera a **Manutenção**. O registro da Manutenção libera o **Depósito**, onde caixas movidas no passado liberam a passagem no presente. A etiqueta do Depósito libera o **Corredor de Serviço**, onde Lia usa uma lanterna para seguir as marcas de Inês. O registro da saída lateral libera a **Sala 2**, com um puzzle de projeção que recupera o fotograma da entrega. A memória da Sala 2 libera o **Saguão**, onde o jogador compara o depoimento de Marta com o relatório ao público. O depoimento de Marta libera a **Administração**, onde Lia reconstrói a cronologia da retirada do filme. O protocolo da Administração libera o **Arquivo Fechado**, onde a disposição dos porta-rolos muda nas duas épocas. O rolo B libera **A Última Sessão**, que recompõe a projeção e encerra a campanha de dez fases. O menu **Memórias** organiza as descobertas salvas em páginas. O resultado permite tentar novamente ou voltar ao menu. Em **Memórias**, use as setas esquerda e direita para selecionar os controles e **Enter** para acioná-los.
 
 ## Instalação e execução
@@ -121,7 +121,7 @@ O projeto é desenvolvido para a V2 de Projeto de Jogos Digitais II da UNITRI. O
 
 Na Unity, abra **File → Build Profiles**, selecione **Windows** com arquitetura **Intel 64-bit** e confira a ordem `MenuPrincipal`, `CinemaPrototipo`, `Bilheteria`, `Manutencao`, `Deposito`, `CorredorServico`, `Sala2`, `Saguao`, `Administracao`, `ArquivoFechado` e `UltimaSessao`. Use **Build And Run** e escolha `Builds/Windows/TheLastSection.exe` como destino. Ao mover o jogo, leve a pasta de saída inteira.
 
-O executável usa o nome **The Last Section**, versão `1.33.0` e exibição padrão de **1920 × 1080** em tela cheia sem bordas. A demonstração também pode ser feita no Play Mode do Editor.
+O executável usa o nome **The Last Section**, versão `1.34.0` e exibição padrão de **1920 × 1080** em tela cheia sem bordas. A demonstração também pode ser feita no Play Mode do Editor.
 
 ## Tecnologias e documentos
 
@@ -135,6 +135,7 @@ Unity 6000.6.6f1, C#, URP 17.6.0, Input System 1.20.0 e Unity UI 2.6.0.
 
 | Versão | Entrega |
 |---|---|
+| `v1.34` | Sons de vitória e derrota na Cabine. |
 | `v1.33` | Sons de acerto e erro no painel de projeção da Cabine. |
 | `v1.32` | Sons de coleta distintos para a chave e os fragmentos da Cabine. |
 | `v1.31` | Sons de impulsão e aterrissagem nas dez fases. |
@@ -184,6 +185,6 @@ Equipe acadêmica formada por Igor Filipi Teixeira de Oliveira, Heloisa, Isaac e
 - [@heloisl](https://github.com/heloisl)
 - [@Gorgommel](https://github.com/Gorgommel)
 
-A cena usa primitivas e componentes do template Universal 3D da Unity. A trilha **Sala Vazia** e o efeito **Troca de Rolo** foram sintetizados para o projeto com ondas senoidais. As ambiências e os efeitos de mecanismos, movimentação, coleta e painel também são originais, sintetizados com tons e ruído.
+A cena usa primitivas e componentes do template Universal 3D da Unity. A trilha **Sala Vazia** e o efeito **Troca de Rolo** foram sintetizados para o projeto com ondas senoidais. As ambiências e os efeitos de mecanismos, movimentação, coleta, painel e resultado também são originais, sintetizados com tons e ruído.
 
 A interface usa **Liberation Sans**, distribuída sob a SIL Open Font License 1.1. O texto da licença acompanha a fonte em `Assets/TheLastSection/Fonts`.

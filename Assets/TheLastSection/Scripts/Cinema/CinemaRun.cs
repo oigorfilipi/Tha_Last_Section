@@ -19,6 +19,7 @@ namespace TheLastSection
 
         public event Action KeyCollected;
         public event Action FragmentCollected;
+        public event Action<RunResult> Finished;
 
         public int Fragments { get; private set; }
         public bool HasKey { get; private set; }
@@ -124,6 +125,8 @@ namespace TheLastSection
             SetPlayerControl(false);
             if (result == RunResult.Won)
                 PhaseOneProgress.RecordVictory(HasReadIncident);
+
+            Finished?.Invoke(result);
         }
 
         private void SetPlayerControl(bool enabled)

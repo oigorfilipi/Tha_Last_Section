@@ -1667,6 +1667,7 @@ GameObject:
   - component: {fileID: 1199}
   - component: {fileID: 6730}
   - component: {fileID: 6731}
+  - component: {fileID: 6732}
   m_Layer: 0
   m_Name: "Estado da partida"
   m_TagString: Untagged
@@ -9883,6 +9884,22 @@ MonoBehaviour:
   fragmentClip: {fileID: 8300000, guid: eac38317ba614a3e9bfced66a238dcaa, type: 3}
   keyGain: 0.72
   fragmentGain: 0.64
+--- !u!114 &6732
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1196}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6ce72c9b833147bba6c28f751201c683, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  source: {fileID: 6730}
+  victoryClip: {fileID: 8300000, guid: 98d474dd110749acac1dbe9eb17d8b58, type: 3}
+  defeatClip: {fileID: 8300000, guid: ac5274c082f2483c93f90355a9ee1dab, type: 3}
+  gain: 0.78
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0

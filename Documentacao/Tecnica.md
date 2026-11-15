@@ -6,7 +6,7 @@
 |---|---|
 | Editor | Unity 6000.6.6f1 |
 | Plataforma-alvo | Windows x64 |
-| Configuração da versão | The Last Section 1.33.0, padrão de 1920 × 1080 em tela cheia sem bordas |
+| Configuração da versão | The Last Section 1.34.0, padrão de 1920 × 1080 em tela cheia sem bordas |
 | Renderização | URP 17.6.0 |
 | Entrada | Input System 1.20.0 |
 | Interface | Unity UI 2.6.0, Canvas, EventSystem e Input System UI Input Module |
@@ -24,7 +24,7 @@ As dependências ficam em `Packages/manifest.json` e no arquivo de lock. O mapa 
 | `Materials` | Materiais URP de cores sólidas |
 | `Fonts` | Liberation Sans e licença SIL OFL 1.1 |
 | `Animations` | Controllers Grade, PortaTecnica, Compartimento, GavetaBilheteria e PainelManutencao, Obturador, Marta e Arquivo, com os respectivos clips de abertura |
-| `Audio` | Trilha, troca de rolo, ambiências de época, sons de mecanismos, movimentação, coleta e painel em WAV |
+| `Audio` | Trilha, troca de rolo, ambiências de época, sons de mecanismos, movimentação, coleta, painel e resultado em WAV |
 | `Content` | Assets MemoriaCabine, CasoBilheteria, CasoManutencao, CasoDeposito, CasoCorredor, CasoSala2, CasoSaguao, CasoAdministracao, CasoArquivo e CasoUltimaSessao, com textos das pistas, recompensas e soluções |
 | `Textures` | Fotogramas da Sala 2 e da Última Sessão em PNG |
 | `Scripts` | Componentes de jogador, cinema e UI |
@@ -41,6 +41,7 @@ Na Hierarchy, **Cenário compartilhado** contém geometria e colisões fixas. **
 | `CinemaProjector` | Interação válida | Alterna os grupos de época e reproduz o efeito sonoro |
 | `KeyPickup` | Jogador entra no trigger da chave | Registra a chave na tentativa e esconde o objeto |
 | `CabinPickupAudio` | Eventos de coleta do `CinemaRun` | Reproduz o efeito correspondente pelo grupo **Efeitos** |
+| `CabinResultAudio` | Evento `CinemaRun.Finished` | Reproduz o clipe de vitória ou derrota uma vez por tentativa |
 | `TechnicalDoor` | Interação com a chave obtida | Libera a colisão e aciona o Animator da porta |
 | `PushRigidbody` | Contato do jogador contra um Rigidbody dinâmico | Aplica força horizontal |
 | `CartPressurePlate` | Collider do carrinho configurado entra no trigger | Muda a cor da placa, libera a grade e inicia a contagem regressiva |
@@ -309,6 +310,12 @@ O `AudioSource` 2D do mesmo objeto usa o grupo **Efeitos**. A fonte permanece at
 Abra o prefab **Painel de projeção** no Inspector. O componente `ProjectionPanelAudio` tem os campos **Accepted Clip** e **Rejected Clip**. A fonte 2D do mesmo objeto usa o grupo **Efeitos**. Ajuste o nível no campo **Volume** do `AudioSource`.
 
 O `ProjectionPanel` emite `SequenceRejected` após zerar uma ordem incorreta e `ProjectionRestored` após restaurar a projeção e abrir o compartimento. Cada novo aviso substitui a reprodução anterior do painel. O som de coleta do fragmento tem sua própria fonte.
+
+## Sons de vitória e derrota na Cabine
+
+Em `CinemaPrototipo`, selecione **Estado da partida**. O componente `CabinResultAudio` usa a mesma fonte 2D das coletas, ligada ao grupo **Efeitos**. Os campos **Victory Clip**, **Defeat Clip** e **Gain** configuram os sons no Inspector.
+
+O `CinemaRun` emite `Finished` após atualizar o estado, desabilitar o controle e registrar a vitória quando aplicável. O áudio começa nesse momento, junto à apresentação do resultado no HUD.
 
 ## Navegação em Memórias
 
