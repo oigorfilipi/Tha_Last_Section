@@ -520,6 +520,25 @@ A Cabine ganhou efeitos originais de vitória e derrota. O som acompanha o resul
 | Observar a tela de resultado e escolher **Tentar novamente** | O tema não se repete na tela. A nova partida começa com o cronômetro cheio e sem aviso de resultado. |
 | Ajustar **Efeitos sonoros** para 0% antes do desfecho | O resultado aparece em silêncio. |
 
+## Revisão v1.35 — 15/11/2026
+
+A revisão cobriu o fluxo do menu à Bilheteria. Os scripts de jogo passaram pelos cenários simulados com chamadas de cena e armazenamento substituídos por versões em memória. A inspeção dos arquivos das cenas conferiu os botões, as referências do HUD e as instâncias dos prefabs. O Editor registrou a compilação e a importação dos áudios de resultado da v1.34. A rodada integral em Play Mode segue pendente para conferir navegação, colisões, áudio e persistência entre sessões.
+
+| Fluxo verificado | Resultado na simulação |
+|---|---|
+| **Continuar** sem progresso | Destino **Cabine** e Bilheteria bloqueada. |
+| Abertura, troca de época e início do cronômetro | **Continuar** libera o controle. A troca ativa a época correta e o cronômetro começa com o carrinho sobre a placa. |
+| Pista, chave, pontuação e painel | A pista permanece consultável, os fragmentos pontuam uma vez e a sequência correta abre o compartimento. |
+| Derrota e nova tentativa | A tela e o som aparecem uma vez em **00:00**. A derrota mantém a Bilheteria bloqueada. O reinício volta a **0/2** e **03:00**. |
+| Vitória e retorno ao menu | A saída exige os dois fragmentos e a projeção restaurada. O resultado registra a memória, libera a Bilheteria e muda o destino de **Continuar**. |
+| Novo Jogo cancelado ou confirmado | Cancelar mantém o progresso. Confirmar limpa a campanha e preserva a preferência de áudio. |
+
+### Roteiro em Play Mode
+
+1. Abra `MenuPrincipal.unity` e entre na Cabine. Se a instalação já tiver progresso, selecione **Cabine** no menu. Para verificar que a Bilheteria começa bloqueada, use um perfil sem progresso.
+2. Ative a placa e espere a derrota. Use **Tentar novamente** e confira a abertura, o retorno ao Presente, **0/2** e **03:00**.
+3. Jogue até a vitória, selecione **Voltar ao menu** e abra **Bilheteria**. Se a Bilheteria ainda não foi concluída, confira que **Continuar** aponta para ela. Reabra o jogo para confirmar que o desbloqueio foi salvo.
+
 ## Checklist da V2
 
 Cada item corresponde a uma verificação da rubrica. Marque após demonstrar o comportamento no jogo ou no Inspector.
