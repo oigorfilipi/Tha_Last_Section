@@ -486,6 +486,17 @@ O áudio de movimento do prefab **Jogador** passou a reproduzir a impulsão e o 
 | Sair da borda de uma plataforma alta o bastante | O impacto toca ao chegar ao chão e cresce conforme a velocidade da queda. |
 | Pausar durante um salto e retomar | O impacto ocorre ao reencontrar o chão depois da pausa. |
 
+## Refinamento v1.32 — 15/11/2026
+
+A Cabine passou a usar dois efeitos originais de coleta. Os fragmentos compartilham um efeito. A reprodução acompanha a atualização do estado da tentativa.
+
+| Verificação em Play Mode | Resultado esperado |
+|---|---|
+| No Passado, coletar a chave e o primeiro fragmento | A chave produz um tilintar e o fragmento toca um clique com um tom curto quando soma um ponto. |
+| Resolver o painel no Presente e recolher o fragmento final | O segundo fragmento repete a confirmação sonora e soma o segundo ponto. |
+| Ficar na posição de um fragmento já recolhido | O efeito toca uma vez por coleta. |
+| Aplicar **Efeitos sonoros** em 0% antes de recolher um item | A coleta atualiza a tentativa e o efeito fica inaudível. |
+
 ## Checklist da V2
 
 Cada item corresponde a uma verificação da rubrica. Marque após demonstrar o comportamento no jogo ou no Inspector.

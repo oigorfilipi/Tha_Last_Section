@@ -333,6 +333,8 @@ A trilha Sala Vazia acompanha a fase em loop. No Passado, o pulso do motor e o r
 
 Lia usa calçados que batem de forma seca no piso do cinema. A corrida aumenta o ritmo e a intensidade dos passos, enquanto agachar deixa o som mais baixo. Quatro variações curtas reduzem a repetição enquanto ela explora. A impulsão do salto tem um atrito breve, e o retorno ao chão tem uma batida mais grave. Quedas mais rápidas produzem um impacto mais forte.
 
+Um tilintar metálico confirma que Lia pegou a chave. Os fragmentos têm um clique seguido de um tom suave e usam a mesma assinatura sonora nas duas épocas.
+
 ## Equipe
 
 | Integrante | Responsabilidades |
@@ -382,5 +384,6 @@ Lia usa calçados que batem de forma seca no piso do cinema. A corrida aumenta o
 - 15/11/2026 — `v1.29`. Sons mecânicos reforçam a abertura de passagens na Cabine e no Corredor de Serviço.
 - 15/11/2026 — `v1.30`. A caminhada, a corrida e o agachamento passam a ter cadências e intensidades próprias.
 - 15/11/2026 — `v1.31`. Lia ganha sons distintos de impulsão e aterrissagem.
+- 15/11/2026 — `v1.32`. Chave e fragmentos ganham confirmações sonoras de coleta na Cabine.
 - [Guia de Desenvolvimento 3D com Unity — UNITRI](https://ead.unitri.edu.br/pluginfile.php/308379/mod_assign/intro/guia_projeto_jogos_3d_unity_v2.html)
 - [Créditos e instruções de execução](../README.md)

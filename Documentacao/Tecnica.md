@@ -6,7 +6,7 @@
 |---|---|
 | Editor | Unity 6000.6.6f1 |
 | Plataforma-alvo | Windows x64 |
-| Configuração da versão | The Last Section 1.31.0, padrão de 1920 × 1080 em tela cheia sem bordas |
+| Configuração da versão | The Last Section 1.32.0, padrão de 1920 × 1080 em tela cheia sem bordas |
 | Renderização | URP 17.6.0 |
 | Entrada | Input System 1.20.0 |
 | Interface | Unity UI 2.6.0, Canvas, EventSystem e Input System UI Input Module |
@@ -24,7 +24,7 @@ As dependências ficam em `Packages/manifest.json` e no arquivo de lock. O mapa 
 | `Materials` | Materiais URP de cores sólidas |
 | `Fonts` | Liberation Sans e licença SIL OFL 1.1 |
 | `Animations` | Controllers Grade, PortaTecnica, Compartimento, GavetaBilheteria e PainelManutencao, Obturador, Marta e Arquivo, com os respectivos clips de abertura |
-| `Audio` | Trilha, troca de rolo, ambiências de época, sons de mecanismos e movimentação em WAV |
+| `Audio` | Trilha, troca de rolo, ambiências de época, sons de mecanismos, movimentação e coleta em WAV |
 | `Content` | Assets MemoriaCabine, CasoBilheteria, CasoManutencao, CasoDeposito, CasoCorredor, CasoSala2, CasoSaguao, CasoAdministracao, CasoArquivo e CasoUltimaSessao, com textos das pistas, recompensas e soluções |
 | `Textures` | Fotogramas da Sala 2 e da Última Sessão em PNG |
 | `Scripts` | Componentes de jogador, cinema e UI |
@@ -40,6 +40,7 @@ Na Hierarchy, **Cenário compartilhado** contém geometria e colisões fixas. **
 | `PlayerInteraction` | Projetor, programa ou porta técnica na mira e E pressionado | Exibe a ação e chama o `CinemaInteractable` encontrado |
 | `CinemaProjector` | Interação válida | Alterna os grupos de época e reproduz o efeito sonoro |
 | `KeyPickup` | Jogador entra no trigger da chave | Registra a chave na tentativa e esconde o objeto |
+| `CabinPickupAudio` | Eventos de coleta do `CinemaRun` | Reproduz o efeito correspondente pelo grupo **Efeitos** |
 | `TechnicalDoor` | Interação com a chave obtida | Libera a colisão e aciona o Animator da porta |
 | `PushRigidbody` | Contato do jogador contra um Rigidbody dinâmico | Aplica força horizontal |
 | `CartPressurePlate` | Collider do carrinho configurado entra no trigger | Muda a cor da placa, libera a grade e inicia a contagem regressiva |
@@ -295,6 +296,12 @@ O `FirstPersonController` emite `Jumped` ao iniciar um salto válido e `Landed` 
 
 - [Movimento e colisões do CharacterController](https://docs.unity3d.com/6000.0/Documentation/ScriptReference/CharacterController.Move.html)
 - [Velocidade do CharacterController](https://docs.unity3d.com/6000.0/Documentation/ScriptReference/CharacterController-velocity.html)
+
+## Sons de coleta da Cabine
+
+Em `CinemaPrototipo`, selecione **Estado da partida**. O componente `CabinPickupAudio` recebe os eventos `KeyCollected` e `FragmentCollected`, emitidos pelo `CinemaRun` depois de atualizar a chave ou a pontuação. As coletas recusadas não emitem eventos.
+
+O `AudioSource` 2D do mesmo objeto usa o grupo **Efeitos**. A fonte permanece ativa quando o prefab coletado é desativado. Use **Key Clip**, **Fragment Clip** e seus campos **Gain** para ajustar os sons pelo Inspector.
 
 ## Navegação em Memórias
 

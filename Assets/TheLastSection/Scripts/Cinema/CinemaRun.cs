@@ -1,3 +1,4 @@
+using System;
 using UnityEngine;
 
 namespace TheLastSection
@@ -15,6 +16,9 @@ namespace TheLastSection
         [SerializeField, Min(1)] private int requiredFragments = 2;
         [SerializeField] private FirstPersonController playerController;
         [SerializeField] private PlayerInteraction playerInteraction;
+
+        public event Action KeyCollected;
+        public event Action FragmentCollected;
 
         public int Fragments { get; private set; }
         public bool HasKey { get; private set; }
@@ -50,6 +54,7 @@ namespace TheLastSection
                 return false;
 
             Fragments++;
+            FragmentCollected?.Invoke();
             return true;
         }
 
@@ -59,6 +64,7 @@ namespace TheLastSection
                 return false;
 
             HasKey = true;
+            KeyCollected?.Invoke();
             return true;
         }
 

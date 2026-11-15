@@ -1665,6 +1665,8 @@ GameObject:
   m_Component:
   - component: {fileID: 1197}
   - component: {fileID: 1199}
+  - component: {fileID: 6730}
+  - component: {fileID: 6731}
   m_Layer: 0
   m_Name: "Estado da partida"
   m_TagString: Untagged
@@ -9837,6 +9839,50 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: ca7ccd2d441a45208d55923ceb112379, type: 3}
   m_Name:
   m_EditorClassIdentifier:
+--- !u!82 &6730
+AudioSource:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1196}
+  m_Enabled: 1
+  serializedVersion: 4
+  OutputAudioMixerGroup: {fileID: 24300004, guid: 4c12cf320a0143e9878f608b8a5de853, type: 2}
+  m_Resource: {fileID: 0}
+  m_audioClip: {fileID: 0}
+  m_PlayOnAwake: 0
+  m_Volume: 1
+  m_Pitch: 1
+  Loop: 0
+  Mute: 0
+  Spatialize: 0
+  SpatializePostEffects: 0
+  Priority: 128
+  DopplerLevel: 0
+  MinDistance: 1
+  MaxDistance: 500
+  Pan2D: 0
+  rolloffMode: 0
+  BypassEffects: 0
+  BypassListenerEffects: 0
+  BypassReverbZones: 0
+--- !u!114 &6731
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1196}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7aec9357497e446487a6e0a92136a4f3, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  keyClip: {fileID: 8300000, guid: 7de53dce8ec44ddb971350150971d681, type: 3}
+  fragmentClip: {fileID: 8300000, guid: eac38317ba614a3e9bfced66a238dcaa, type: 3}
+  keyGain: 0.72
+  fragmentGain: 0.64
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0
