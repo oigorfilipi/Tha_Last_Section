@@ -539,6 +539,23 @@ A revisão cobriu o fluxo do menu à Bilheteria. Os scripts de jogo passaram pel
 2. Ative a placa e espere a derrota. Use **Tentar novamente** e confira a abertura, o retorno ao Presente, **0/2** e **03:00**.
 3. Jogue até a vitória, selecione **Voltar ao menu** e abra **Bilheteria**. Se a Bilheteria ainda não foi concluída, confira que **Continuar** aponta para ela. Reabra o jogo para confirmar que o desbloqueio foi salvo.
 
+## Revisão v1.36 — 15/11/2026
+
+A revisão cobriu as fases 2 a 5 até o desbloqueio da Sala 2. A inspeção dos arquivos das cenas confirmou os vínculos do menu, do HUD, dos controles de reinício e dos objetos dos puzzles. A simulação executou os scripts do projeto com colisões, callbacks e armazenamento substituídos por versões controladas em memória.
+
+| Fase | Caso verificado na simulação | Próximo desbloqueio |
+|---|---|---|
+| Bilheteria | O canhoto e o mapa liberam o teste das gavetas. A gaveta central revela o registro. A leitura conclui a fase. | Manutenção |
+| Manutenção | O módulo e o diagrama permitem testar o circuito. A combinação Cabine e Corredor libera o registro. A leitura conclui a fase. | Depósito |
+| Depósito | Cada vaga recusa a caixa incorreta. A reposição restaura as versões das caixas nas duas épocas. A etiqueta no Presente salva a conclusão. | Corredor de Serviço |
+| Corredor de Serviço | A lanterna é recolhida no Passado. No Presente, as três marcas exigem luz, linha de visão e ordem. Só a leitura do registro salva a conclusão. | Sala 2 |
+
+O reinício recria a tentativa de cada fase e preserva as descobertas salvas. O menu **Memórias** apresentou cinco páginas em ordem, da Cabine ao Corredor, no cenário simulado.
+
+### Roteiro em Play Mode
+
+Siga, no README, os passos de Bilheteria, Manutenção, Depósito e Corredor de Serviço. Em cada fase, tente uma interação incorreta antes de resolver o puzzle. Volte ao menu após ler o registro e confira o destino de **Continuar**. Repita uma das fases pelo botão de reinício e, depois de completar o Corredor, abra **Memórias** e **Sala 2**. No Editor, ainda é preciso conferir o empurrão das caixas, a mira da lanterna, o HUD e a persistência após fechar e reabrir o jogo.
+
 ## Checklist da V2
 
 Cada item corresponde a uma verificação da rubrica. Marque após demonstrar o comportamento no jogo ou no Inspector.
