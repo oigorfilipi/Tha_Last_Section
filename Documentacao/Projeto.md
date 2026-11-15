@@ -556,6 +556,24 @@ O reinício recria a tentativa de cada fase e preserva as descobertas salvas. O 
 
 Siga, no README, os passos de Bilheteria, Manutenção, Depósito e Corredor de Serviço. Em cada fase, tente uma interação incorreta antes de resolver o puzzle. Volte ao menu após ler o registro e confira o destino de **Continuar**. Repita uma das fases pelo botão de reinício e, depois de completar o Corredor, abra **Memórias** e **Sala 2**. No Editor, ainda é preciso conferir o empurrão das caixas, a mira da lanterna, o HUD e a persistência após fechar e reabrir o jogo.
 
+## Revisão v1.37 — 15/11/2026
+
+A revisão cobriu as fases 6 a 10. Os arquivos das cenas confirmaram os vínculos do menu, do HUD, dos botões de escolha e dos prefabs. Os scripts foram exercitados com chamadas de cena, tempo, renderização e armazenamento simulados.
+
+| Fase | Caso verificado na simulação |
+|---|---|
+| Sala 2 | A ficha habilita o teste. O console distingue fotograma incorreto de falta de foco. A lente de 50 mm e o fotograma 17 revelam a imagem. Ler o registro libera o Saguão. |
+| Saguão | A comparação exige o relato de Marta e o relatório. A conclusão de que houve substituição salva o depoimento e libera a Administração. |
+| Administração | Documentos repetidos contam uma vez. Errar a ordem zera o quadro. A ordem de recolhimento, o controle da rede e o relatório abrem a gaveta. Ler o protocolo libera o Arquivo Fechado. |
+| Arquivo Fechado | Selecionar duas vezes o mesmo porta-rolos cancela a seleção. A ordem Triângulo, Círculo e Barra é aceita no Presente. Recolher o rolo B libera A Última Sessão. |
+| A Última Sessão | A projeção exige alinhamento e os dois rolos montados. A pausa suspende a troca de depoimentos. A conclusão é salva uma vez após o quarto trecho. |
+
+A simulação verificou que cada reinício restaura o estado da tentativa. Depois do final, **Continuar** fica desativado com o texto **Campanha concluída**, a Última Sessão pode ser jogada novamente e **Memórias** apresenta dez páginas. A Sala 2 e o encerramento usam páginas ilustradas.
+
+### Roteiro em Play Mode
+
+Siga, no README, o percurso da Sala 2 a A Última Sessão. Tente uma combinação incorreta em cada puzzle que aceita escolhas e confira **Continuar** após cada registro. Na projeção final, pause no meio de um depoimento e confirme imagem, câmera, legenda e som ao retomar. Volte ao menu, abra **Memórias** até **10/10** e confira o estado após fechar e reabrir o jogo.
+
 ## Checklist da V2
 
 Cada item corresponde a uma verificação da rubrica. Marque após demonstrar o comportamento no jogo ou no Inspector.
