@@ -474,6 +474,18 @@ O prefab **Jogador**, usado nas dez fases, ganhou um sistema de passos com ritmo
 | Abrir a pausa com **Esc** e retomar | Nenhum passo novo durante a pausa. O som volta com o movimento. |
 | Aplicar **Efeitos sonoros** em 0% | Os passos ficam inaudíveis. |
 
+## Refinamento v1.31 — 15/11/2026
+
+O áudio de movimento do prefab **Jogador** passou a reproduzir a impulsão e o impacto da aterrissagem. A mesma fonte do grupo **Efeitos** recebe os passos e os dois novos clipes.
+
+| Verificação em Play Mode | Resultado esperado |
+|---|---|
+| Entrar na Cabine e esperar o jogador ficar parado no piso | A acomodação do jogador na cena fica em silêncio. |
+| Pular no lugar com **Espaço** | A impulsão soa no começo do salto e uma batida única marca o retorno ao chão. |
+| Pular durante a corrida ou pressionar **Espaço** de novo no ar | A impulsão só toca no salto aceito. O ritmo dos passos volta ao avançar no piso. |
+| Sair da borda de uma plataforma alta o bastante | O impacto toca ao chegar ao chão e cresce conforme a velocidade da queda. |
+| Pausar durante um salto e retomar | O impacto ocorre ao reencontrar o chão depois da pausa. |
+
 ## Checklist da V2
 
 Cada item corresponde a uma verificação da rubrica. Marque após demonstrar o comportamento no jogo ou no Inspector.

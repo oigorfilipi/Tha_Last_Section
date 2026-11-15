@@ -1,3 +1,4 @@
+using System;
 using UnityEngine;
 using UnityEngine.InputSystem;
 
@@ -30,6 +31,10 @@ namespace TheLastSection
         private float pitch;
         private float verticalSpeed;
         private bool isCrouching;
+        private bool hasTouchedGround;
+
+        public event Action Jumped;
+        public event Action<float> Landed;
 
         public float GroundDistance { get; private set; }
         public bool IsSprinting { get; private set; }
@@ -71,10 +76,10 @@ namespace TheLastSection
 
             var horizontal = (transform.right * input.x + transform.forward * input.y) * speed;
             var wasGrounded = controller.isGrounded;
-            if (wasGrounded && verticalSpeed <= 0f)
-                verticalSpeed = hasControl && !isCrouching && jump.WasPressedThisFrame()
-                    ? Mathf.Sqrt(2f * gravity * jumpHeight)
-                    : -2f;
+            var canJumpFromGround = wasGrounded && verticalSpeed <= 0f;
+            var jumped = canJumpFromGround && hasControl && !isCrouching && jump.WasPressedThisFrame();
+            if (canJumpFromGround)
+                verticalSpeed = jumped ? Mathf.Sqrt(2f * gravity * jumpHeight) : -2f;
 
             var canCountSteps = wasGrounded && verticalSpeed <= 0f && input.sqrMagnitude > 0f;
             verticalSpeed -= gravity * Time.deltaTime;
@@ -82,7 +87,14 @@ namespace TheLastSection
             if ((collisions & CollisionFlags.Above) != 0 && verticalSpeed > 0f)
                 verticalSpeed = 0f;
 
-            if (canCountSteps && (collisions & CollisionFlags.Below) != 0)
+            var isGrounded = (collisions & CollisionFlags.Below) != 0;
+            if (jumped)
+                Jumped?.Invoke();
+            if (!wasGrounded && isGrounded && hasTouchedGround && verticalSpeed < 0f)
+                Landed?.Invoke(-verticalSpeed);
+            hasTouchedGround |= wasGrounded || isGrounded;
+
+            if (canCountSteps && isGrounded)
             {
                 var velocity = controller.velocity;
                 var horizontalSpeed = new Vector2(velocity.x, velocity.z).magnitude;
@@ -131,6 +143,7 @@ namespace TheLastSection
 
         private void OnDisable()
         {
+            hasTouchedGround = false;
             SetCursorLocked(false);
         }
 

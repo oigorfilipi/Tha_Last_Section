@@ -622,3 +622,9 @@ MonoBehaviour:
   walkGain: 0.62
   sprintGain: 0.9
   crouchGain: 0.33
+  jumpClip: {fileID: 8300000, guid: a32068d4567a4efda6b8e65f2f960225, type: 3}
+  landingClip: {fileID: 8300000, guid: dcf9a76e00c24a6e9fc50f4284c1be72, type: 3}
+  jumpGain: 0.56
+  landingGain: 0.92
+  minimumLandingSpeed: 4
+  fullLandingSpeed: 8
