@@ -1,3 +1,4 @@
+using System;
 using UnityEngine;
 
 namespace TheLastSection
@@ -22,6 +23,9 @@ namespace TheLastSection
         [SerializeField] private BoxCollider compartmentCover;
         [SerializeField] private GameObject compartmentContents;
 
+        public event Action SequenceRejected;
+        public event Action ProjectionRestored;
+
         public int AcceptedSymbols { get; private set; }
         public bool LastInputWasWrong { get; private set; }
         public bool IsSolved => run.HasRestoredProjection;
@@ -42,6 +46,7 @@ namespace TheLastSection
             if (LastInputWasWrong)
             {
                 AcceptedSymbols = 0;
+                SequenceRejected?.Invoke();
                 return;
             }
 
@@ -52,6 +57,7 @@ namespace TheLastSection
             compartmentAnimator.Play(OpenState, 0, 0f);
             compartmentCover.enabled = false;
             compartmentContents.SetActive(true);
+            ProjectionRestored?.Invoke();
         }
     }
 }

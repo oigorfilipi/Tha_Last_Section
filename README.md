@@ -4,7 +4,7 @@ The Last Section é um quebra-cabeça 3D em primeira pessoa. Num cinema abandona
 
 O projeto é desenvolvido para a V2 de Projeto de Jogos Digitais II da UNITRI. O alvo é Windows e a direção visual é low poly.
 
-## Versão 1.32
+## Versão 1.33
 
 - Menu principal com as fases **Cabine**, **Bilheteria**, **Manutenção**, **Depósito**, **Corredor de Serviço**, **Sala 2**, **Saguão**, **Administração**, **Arquivo Fechado** e **A Última Sessão**. A abertura apresenta Lia, o ingresso de Helena e a missão de recuperar o trecho da última sessão.
 - A Cabine abre com uma transição do preto para o cartão **Cine Aurora**, que apresenta a volta de Lia e o ingresso de Helena. **Continuar** ou **Enter** inicia a exploração.
@@ -35,8 +35,8 @@ O projeto é desenvolvido para a V2 de Projeto de Jogos Digitais II da UNITRI. O
 2. Abra `Assets/TheLastSection/Scenes/MenuPrincipal.unity` e use **Play → Cabine**. Leia o ingresso e clique em **Continuar** ou pressione **Enter**.
 3. Mire no projetor e pressione **E** para ir ao passado. Passe à direita da tela, examine o programa no suporte da cabine e recolha a chave e o primeiro fragmento. Pressione **J** no presente para conferir a pista.
 4. Volte ao projetor e pressione **E** para retornar ao presente. Se quiser o registro adicional, examine a ficha em um suporte à esquerda da tela. Use a chave na porta dourada à direita.
-5. Empurre o carrinho ciano até a placa dourada. O cronômetro inicia e a grade abre. Após a grade, aponte para os botões do painel e use **E**. Uma ordem errada zera a sequência.
-6. Consulte o programa com **J** e acione **Estrela → Círculo → Lua**. Aproxime-se da frente do compartimento aberto para recolher o fragmento por contato. Depois pise na saída verde.
+5. Empurre o carrinho ciano até a placa dourada. O cronômetro inicia e a grade abre. Após a grade, aponte para os botões do painel e use **E**. Uma ordem errada zera a sequência e toca um aviso grave.
+6. Consulte o programa com **J** e acione **Estrela → Círculo → Lua**. A sequência correta toca três notas ascendentes e abre o compartimento. Aproxime-se da frente do compartimento aberto para recolher o fragmento por contato. Depois pise na saída verde.
 7. Na vitória, leia a memória e abra **Memórias** no menu. Feche e reabra o jogo para conferir o progresso salvo.
 8. Para testar a derrota, energize o painel e espere o tempo chegar a zero. Após cada resultado, **Tentar novamente** restaura a pista pendente, `0/2`, o painel desligado e `03:00`.
 
@@ -121,7 +121,7 @@ O projeto é desenvolvido para a V2 de Projeto de Jogos Digitais II da UNITRI. O
 
 Na Unity, abra **File → Build Profiles**, selecione **Windows** com arquitetura **Intel 64-bit** e confira a ordem `MenuPrincipal`, `CinemaPrototipo`, `Bilheteria`, `Manutencao`, `Deposito`, `CorredorServico`, `Sala2`, `Saguao`, `Administracao`, `ArquivoFechado` e `UltimaSessao`. Use **Build And Run** e escolha `Builds/Windows/TheLastSection.exe` como destino. Ao mover o jogo, leve a pasta de saída inteira.
 
-O executável usa o nome **The Last Section**, versão `1.32.0` e exibição padrão de **1920 × 1080** em tela cheia sem bordas. A demonstração também pode ser feita no Play Mode do Editor.
+O executável usa o nome **The Last Section**, versão `1.33.0` e exibição padrão de **1920 × 1080** em tela cheia sem bordas. A demonstração também pode ser feita no Play Mode do Editor.
 
 ## Tecnologias e documentos
 
@@ -135,6 +135,7 @@ Unity 6000.6.6f1, C#, URP 17.6.0, Input System 1.20.0 e Unity UI 2.6.0.
 
 | Versão | Entrega |
 |---|---|
+| `v1.33` | Sons de acerto e erro no painel de projeção da Cabine. |
 | `v1.32` | Sons de coleta distintos para a chave e os fragmentos da Cabine. |
 | `v1.31` | Sons de impulsão e aterrissagem nas dez fases. |
 | `v1.30` | Passos de caminhada, corrida e agachamento nas dez fases. |
@@ -183,6 +184,6 @@ Equipe acadêmica formada por Igor Filipi Teixeira de Oliveira, Heloisa, Isaac e
 - [@heloisl](https://github.com/heloisl)
 - [@Gorgommel](https://github.com/Gorgommel)
 
-A cena usa primitivas e componentes do template Universal 3D da Unity. A trilha **Sala Vazia** e o efeito **Troca de Rolo** foram sintetizados para o projeto com ondas senoidais. As ambiências e os efeitos de mecanismos, movimentação e coleta também são originais, sintetizados com tons e ruído.
+A cena usa primitivas e componentes do template Universal 3D da Unity. A trilha **Sala Vazia** e o efeito **Troca de Rolo** foram sintetizados para o projeto com ondas senoidais. As ambiências e os efeitos de mecanismos, movimentação, coleta e painel também são originais, sintetizados com tons e ruído.
 
 A interface usa **Liberation Sans**, distribuída sob a SIL Open Font License 1.1. O texto da licença acompanha a fonte em `Assets/TheLastSection/Fonts`.

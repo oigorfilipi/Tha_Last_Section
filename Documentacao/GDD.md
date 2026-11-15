@@ -335,6 +335,8 @@ Lia usa calçados que batem de forma seca no piso do cinema. A corrida aumenta o
 
 Um tilintar metálico confirma que Lia pegou a chave. Os fragmentos têm um clique seguido de um tom suave e usam a mesma assinatura sonora nas duas épocas.
 
+No painel da Cabine, notas graves e descendentes acompanham o reinício de uma sequência incorreta. Três notas ascendentes marcam a restauração da projeção e a abertura do compartimento.
+
 ## Equipe
 
 | Integrante | Responsabilidades |
@@ -385,5 +387,6 @@ Um tilintar metálico confirma que Lia pegou a chave. Os fragmentos têm um cliq
 - 15/11/2026 — `v1.30`. A caminhada, a corrida e o agachamento passam a ter cadências e intensidades próprias.
 - 15/11/2026 — `v1.31`. Lia ganha sons distintos de impulsão e aterrissagem.
 - 15/11/2026 — `v1.32`. Chave e fragmentos ganham confirmações sonoras de coleta na Cabine.
+- 15/11/2026 — `v1.33`. O painel de projeção sinaliza por som a ordem incorreta e a solução.
 - [Guia de Desenvolvimento 3D com Unity — UNITRI](https://ead.unitri.edu.br/pluginfile.php/308379/mod_assign/intro/guia_projeto_jogos_3d_unity_v2.html)
 - [Créditos e instruções de execução](../README.md)

@@ -497,6 +497,18 @@ A Cabine passou a usar dois efeitos originais de coleta. Os fragmentos compartil
 | Ficar na posição de um fragmento já recolhido | O efeito toca uma vez por coleta. |
 | Aplicar **Efeitos sonoros** em 0% antes de recolher um item | A coleta atualiza a tentativa e o efeito fica inaudível. |
 
+## Refinamento v1.33 — 15/11/2026
+
+O prefab **Painel de projeção** ganhou avisos distintos de erro e solução. Os efeitos acompanham o reinício da sequência e a abertura do compartimento.
+
+| Verificação em Play Mode | Resultado esperado |
+|---|---|
+| Pressionar **E** em um botão com o painel ainda desabilitado | A entrada não produz aviso sonoro. |
+| Ler o programa, acionar a placa e começar com **Lua** | Um aviso grave toca e a sequência fica em **0/3**. |
+| Inserir **Estrela → Círculo → Lua** | O som ascendente toca na última entrada e o compartimento abre. |
+| Apertar **E** novamente com o painel resolvido | O aviso de solução não se repete. |
+| Aplicar **Efeitos sonoros** em 0% e repetir em uma nova tentativa | Os resultados do painel continuam funcionando em silêncio. |
+
 ## Checklist da V2
 
 Cada item corresponde a uma verificação da rubrica. Marque após demonstrar o comportamento no jogo ou no Inspector.
