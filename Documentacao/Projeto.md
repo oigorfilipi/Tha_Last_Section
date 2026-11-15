@@ -450,6 +450,18 @@ As dez fases receberam duas ambiências do Cine Aurora, com transição de 0,85 
 | Ajustar **Música** para 0% e manter **Efeitos** | A ambiência e a troca de rolo continuam audíveis. |
 | Ajustar **Efeitos** para 0%, aplicar e retomar | A ambiência e a troca de rolo ficam inaudíveis. A trilha segue o volume de **Música**. |
 
+## Refinamento v1.29 — 15/11/2026
+
+A porta técnica e a grade da Cabine ganharam efeitos 3D ligados aos clipes de abertura. Como o Corredor de Serviço usa o mesmo clipe de grade, a saída lateral também recebeu os componentes que reproduzem o efeito.
+
+| Verificação em Play Mode | Resultado esperado |
+|---|---|
+| Tentar abrir a porta técnica antes de coletar a chave | A porta continua fechada e o efeito de abertura fica em silêncio. |
+| Coletar a chave no Passado, voltar ao Presente e usar **E** na porta | A fechadura estala e o metal raspa enquanto a porta sobe. |
+| Empurrar o carrinho sobre a placa de pressão | A grade abre com batidas metálicas e o cronômetro começa. |
+| Completar as marcas do Corredor de Serviço | A grade da saída lateral abre com o mesmo efeito. |
+| Aplicar **Efeitos sonoros** em 0% antes de acionar um mecanismo | O mecanismo abre normalmente e o efeito fica inaudível. |
+
 ## Checklist da V2
 
 Cada item corresponde a uma verificação da rubrica. Marque após demonstrar o comportamento no jogo ou no Inspector.

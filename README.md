@@ -4,14 +4,14 @@ The Last Section é um quebra-cabeça 3D em primeira pessoa. Num cinema abandona
 
 O projeto é desenvolvido para a V2 de Projeto de Jogos Digitais II da UNITRI. O alvo é Windows e a direção visual é low poly.
 
-## Versão 1.28
+## Versão 1.29
 
 - Menu principal com as fases **Cabine**, **Bilheteria**, **Manutenção**, **Depósito**, **Corredor de Serviço**, **Sala 2**, **Saguão**, **Administração**, **Arquivo Fechado** e **A Última Sessão**. A abertura apresenta Lia, o ingresso de Helena e a missão de recuperar o trecho da última sessão.
 - A Cabine abre com uma transição do preto para o cartão **Cine Aurora**, que apresenta a volta de Lia e o ingresso de Helena. **Continuar** ou **Enter** inicia a exploração.
 - Objetivo atual no HUD e programa investigável na cabine do passado. A pista permanece consultável com **J** durante a tentativa.
 - Dois fragmentos do mesmo prefab. Cada coleta soma um ponto. A chave da cabine atravessa a troca de época e libera a porta técnica no presente.
 - O carrinho aciona a placa de pressão, abre a grade e inicia o cronômetro. O painel do presente usa a sequência do programa para liberar o fragmento final.
-- Porta técnica, grade e compartimento com clips do Animator e três keyframes de posição em cada um.
+- Porta técnica, grade e compartimento com clips do Animator e três keyframes de posição em cada um. Na Cabine, a porta e a grade reproduzem efeitos 3D durante a abertura. A grade do Corredor de Serviço usa o mesmo efeito.
 - A iluminação das dez fases acompanha a troca de época. O **Passado** usa luz âmbar nas áreas em uso, e o **Presente** destaca pontos de interesse com luz azul e sombras suaves. No Corredor de Serviço, as marcas ainda dependem da lanterna.
 - Vinheta e bloom por época nas dez fases, com névoa mais próxima no Presente e mais distante no Passado. Os efeitos são ajustáveis pelo Inspector.
 - Os dois rolos do projetor temporal giram em sentidos opostos a cada troca de época. A animação é compartilhada pelas dez fases e pode ser editada na janela Animation.
@@ -120,7 +120,7 @@ O projeto é desenvolvido para a V2 de Projeto de Jogos Digitais II da UNITRI. O
 
 Na Unity, abra **File → Build Profiles**, selecione **Windows** com arquitetura **Intel 64-bit** e confira a ordem `MenuPrincipal`, `CinemaPrototipo`, `Bilheteria`, `Manutencao`, `Deposito`, `CorredorServico`, `Sala2`, `Saguao`, `Administracao`, `ArquivoFechado` e `UltimaSessao`. Use **Build And Run** e escolha `Builds/Windows/TheLastSection.exe` como destino. Ao mover o jogo, leve a pasta de saída inteira.
 
-O executável usa o nome **The Last Section**, versão `1.28.0` e exibição padrão de **1920 × 1080** em tela cheia sem bordas. A demonstração também pode ser feita no Play Mode do Editor.
+O executável usa o nome **The Last Section**, versão `1.29.0` e exibição padrão de **1920 × 1080** em tela cheia sem bordas. A demonstração também pode ser feita no Play Mode do Editor.
 
 ## Tecnologias e documentos
 
@@ -134,6 +134,7 @@ Unity 6000.6.6f1, C#, URP 17.6.0, Input System 1.20.0 e Unity UI 2.6.0.
 
 | Versão | Entrega |
 |---|---|
+| `v1.29` | Sons 3D sincronizados com a abertura da porta técnica e das grades. |
 | `v1.28` | Ambiências de Passado e Presente, com transição sonora nas dez fases. |
 | `v1.27` | Abertura da Cabine com transição por keyframes e motivação de Lia. |
 | `v1.26` | Tela de créditos e ação Sair no menu principal. |
@@ -178,6 +179,6 @@ Equipe acadêmica formada por Igor Filipi Teixeira de Oliveira, Heloisa, Isaac e
 - [@heloisl](https://github.com/heloisl)
 - [@Gorgommel](https://github.com/Gorgommel)
 
-A cena usa primitivas e componentes do template Universal 3D da Unity. A trilha **Sala Vazia** e o efeito **Troca de Rolo** foram sintetizados para o projeto com ondas senoidais. As duas ambiências também são originais, sintetizadas com tons e ruído.
+A cena usa primitivas e componentes do template Universal 3D da Unity. A trilha **Sala Vazia** e o efeito **Troca de Rolo** foram sintetizados para o projeto com ondas senoidais. As ambiências e os efeitos de abertura da porta e da grade também são originais, sintetizados com tons e ruído.
 
 A interface usa **Liberation Sans**, distribuída sob a SIL Open Font License 1.1. O texto da licença acompanha a fonte em `Assets/TheLastSection/Fonts`.

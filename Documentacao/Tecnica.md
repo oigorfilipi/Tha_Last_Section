@@ -6,7 +6,7 @@
 |---|---|
 | Editor | Unity 6000.6.6f1 |
 | Plataforma-alvo | Windows x64 |
-| Configuração da versão | The Last Section 1.28.0, padrão de 1920 × 1080 em tela cheia sem bordas |
+| Configuração da versão | The Last Section 1.29.0, padrão de 1920 × 1080 em tela cheia sem bordas |
 | Renderização | URP 17.6.0 |
 | Entrada | Input System 1.20.0 |
 | Interface | Unity UI 2.6.0, Canvas, EventSystem e Input System UI Input Module |
@@ -24,7 +24,7 @@ As dependências ficam em `Packages/manifest.json` e no arquivo de lock. O mapa 
 | `Materials` | Materiais URP de cores sólidas |
 | `Fonts` | Liberation Sans e licença SIL OFL 1.1 |
 | `Animations` | Controllers Grade, PortaTecnica, Compartimento, GavetaBilheteria e PainelManutencao, Obturador, Marta e Arquivo, com os respectivos clips de abertura |
-| `Audio` | Trilha, troca de rolo e ambiências de época em WAV |
+| `Audio` | Trilha, troca de rolo, ambiências de época e efeitos de mecanismos em WAV |
 | `Content` | Assets MemoriaCabine, CasoBilheteria, CasoManutencao, CasoDeposito, CasoCorredor, CasoSala2, CasoSaguao, CasoAdministracao, CasoArquivo e CasoUltimaSessao, com textos das pistas, recompensas e soluções |
 | `Textures` | Fotogramas da Sala 2 e da Última Sessão em PNG |
 | `Scripts` | Componentes de jogador, cinema e UI |
@@ -273,6 +273,14 @@ Abra **Projetor** no Inspector. Os filhos **Aurora - Presente** e **Aurora - Pas
 O menu de pausa interrompe a reprodução pelo AudioListener e congela a mistura. O grupo **Efeitos** controla as ambiências e o som do projetor. **Música** controla a trilha.
 
 - [Pausa de áudio na Unity](https://docs.unity3d.com/6000.0/Documentation/ScriptReference/AudioListener-pause.html)
+
+## Sons da porta técnica e das grades
+
+Na cena `CinemaPrototipo`, selecione **Porta técnica** ou **Grade do corredor técnico**. Na cena `CorredorServico`, selecione **Grade da saída lateral**. Os três objetos têm `Animator`, `AudioSource` 3D e `AnimationSound` no mesmo GameObject. O grupo **Efeitos** recebe as fontes, com **Min Distance** de 3 e **Max Distance** de 13 unidades para a atenuação linear. **Volume** regula cada mecanismo separadamente.
+
+Na janela **Animation**, os clipes `AbrirPortaTecnica` e `AbrirGrade` têm um Animation Event no quadro 1 (60 fps). O marcador chama `AnimationSound.PlayAnimationSound` com o AudioClip que está no campo **Object**. A batida final e o decaimento estão no próprio áudio. Se a duração do movimento mudar, ajuste o ponto de disparo na janela **Animation** e revise a duração do áudio para alinhar a batida ao fim do movimento.
+
+- [Animation Events na Unity](https://docs.unity.com/en-us/engine/6000.6/manual/animation-section/animation-mecanim/animation-clips/animation-editor-guide/script-animation-window-event)
 
 ## Navegação em Memórias
 
