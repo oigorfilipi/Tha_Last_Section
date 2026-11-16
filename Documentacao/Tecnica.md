@@ -6,7 +6,7 @@
 |---|---|
 | Editor | Unity 6000.6.6f1 |
 | Plataforma-alvo | Windows x64 |
-| Configuração da versão | The Last Section 1.37.0, padrão de 1920 × 1080 em tela cheia sem bordas |
+| Configuração da versão | The Last Section 1.37.1, padrão de 1920 × 1080 em tela cheia sem bordas |
 | Renderização | URP 17.6.0 |
 | Entrada | Input System 1.20.0 |
 | Interface | Unity UI 2.6.0, Canvas, EventSystem e Input System UI Input Module |
@@ -43,7 +43,7 @@ Na Hierarchy, **Cenário compartilhado** contém geometria e colisões fixas. **
 | `CabinPickupAudio` | Eventos de coleta do `CinemaRun` | Reproduz o efeito correspondente pelo grupo **Efeitos** |
 | `CabinResultAudio` | Evento `CinemaRun.Finished` | Reproduz o clipe de vitória ou derrota uma vez por tentativa |
 | `TechnicalDoor` | Interação com a chave obtida | Libera a colisão e aciona o Animator da porta |
-| `PushRigidbody` | Contato do jogador contra um Rigidbody dinâmico | Aplica força horizontal |
+| `PushRigidbody` | Deslocamento horizontal solicitado pelo jogador e contato com um Rigidbody dinâmico | Aplica um impulso horizontal por corpo durante cada movimento do controlador, proporcional ao tempo do quadro |
 | `CartPressurePlate` | Collider do carrinho configurado entra no trigger | Muda a cor da placa, libera a grade e inicia a contagem regressiva |
 | `ProjectionButton` | Botão na mira e E pressionado | Envia o símbolo selecionado ao painel |
 | `ProjectionPanelAudio` | Ordem incorreta ou projeção restaurada | Reproduz o aviso correspondente pelo grupo **Efeitos** |

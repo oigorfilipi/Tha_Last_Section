@@ -1,3 +1,4 @@
+using System.Collections.Generic;
 using UnityEngine;
 
 namespace TheLastSection
@@ -8,16 +9,27 @@ namespace TheLastSection
         [SerializeField, Min(0f)] private float pushForce = 55f;
         [SerializeField, Min(0f)] private float maxPushSpeed = 2.5f;
 
+        private readonly HashSet<Rigidbody> pushedBodies = new HashSet<Rigidbody>();
+        private Vector3 direction;
+
+        internal void BeginMove(Vector3 horizontalVelocity)
+        {
+            direction = horizontalVelocity.normalized;
+            pushedBodies.Clear();
+        }
+
         private void OnControllerColliderHit(ControllerColliderHit hit)
         {
             var body = hit.collider.attachedRigidbody;
-            if (body == null || body.isKinematic)
+            if (!isActiveAndEnabled || body == null || body.isKinematic || Vector3.Dot(direction, hit.normal) >= -0.1f)
                 return;
 
-            var direction = Vector3.ProjectOnPlane(hit.moveDirection, Vector3.up).normalized;
-            if (Vector3.Dot(direction, -hit.normal) > 0.1f &&
-                Vector3.Dot(body.linearVelocity, direction) < maxPushSpeed)
-                body.AddForce(direction * pushForce, ForceMode.Force);
+            var speedAvailable = maxPushSpeed - Vector3.Dot(body.linearVelocity, direction);
+            if (speedAvailable <= 0f || !pushedBodies.Add(body))
+                return;
+
+            var impulse = Mathf.Min(pushForce * Time.deltaTime, body.mass * speedAvailable);
+            body.AddForce(direction * impulse, ForceMode.Impulse);
         }
     }
 }

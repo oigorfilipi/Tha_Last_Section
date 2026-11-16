@@ -574,6 +574,12 @@ A simulação verificou que cada reinício restaura o estado da tentativa. Depoi
 
 Siga, no README, o percurso da Sala 2 a A Última Sessão. Tente uma combinação incorreta em cada puzzle que aceita escolhas e confira **Continuar** após cada registro. Na projeção final, pause no meio de um depoimento e confirme imagem, câmera, legenda e som ao retomar. Volte ao menu, abra **Memórias** até **10/10** e confira o estado após fechar e reabrir o jogo.
 
+## Correção v1.37.1 — 15/11/2026
+
+Durante o teste em Play Mode, o carrinho da Cabine deixou de responder ao empurrão. A implementação dependia da direção retornada pelo contato do `CharacterController` e aplicava uma força fixa a cada chamada, tornando o empurrão sensível à frequência dos quadros. O controlador agora fornece a direção horizontal da entrada. O componente aplica um impulso proporcional ao tempo do quadro e contabiliza cada corpo uma vez por movimento.
+
+Para validar na Cabine, abra a porta técnica com a chave no Presente. Fique entre o carrinho e a parede direita, vire para a placa dourada e caminhe contra ele. Ao alcançar a placa, a grade deve abrir e o cronômetro deve começar. No Depósito, empurre cada caixa para a vaga da sua cor no Passado e confira o reposicionamento no Presente.
+
 ## Checklist da V2
 
 Cada item corresponde a uma verificação da rubrica. Marque após demonstrar o comportamento no jogo ou no Inspector.

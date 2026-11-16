@@ -20,6 +20,7 @@ namespace TheLastSection
 
         private readonly Collider[] headroomHits = new Collider[16];
         private CharacterController controller;
+        private PushRigidbody pushRigidbody;
         private InputAction move;
         private InputAction look;
         private InputAction sprint;
@@ -43,6 +44,7 @@ namespace TheLastSection
         private void Start()
         {
             controller = GetComponent<CharacterController>();
+            pushRigidbody = GetComponent<PushRigidbody>();
             standingHeight = controller.height;
             standingCenter = controller.center;
             standingView = viewPivot.localPosition;
@@ -83,6 +85,7 @@ namespace TheLastSection
 
             var canCountSteps = wasGrounded && verticalSpeed <= 0f && input.sqrMagnitude > 0f;
             verticalSpeed -= gravity * Time.deltaTime;
+            pushRigidbody?.BeginMove(horizontal);
             var collisions = controller.Move((horizontal + Vector3.up * verticalSpeed) * Time.deltaTime);
             if ((collisions & CollisionFlags.Above) != 0 && verticalSpeed > 0f)
                 verticalSpeed = 0f;
