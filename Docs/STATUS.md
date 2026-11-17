@@ -4,11 +4,19 @@ Atualizado em **17/11/2026**. Projeto: `I:/1 - Projetos Pessoais/Jogos/ProvaGabr
 
 ## Ponto exato de retomada
 
-- **2B.1 implementada em v1.40.** O projetor recusa a troca se uma caixa de colisão da outra época invadir o espaço do jogador. Compilação e geometria aprovadas, Play Mode pendente.
-- Retomar pelos casos de [2B.1](VALIDACAO_2B1.md) e pelos casos físicos de [2A](VALIDACAO_2A.md). A última tentativa do Editor por linha de comando ficou bloqueada pelo licenciamento na 2A.
-- Base auditada: `098c42d` (`v1.37.1`). Auditoria: `0bd7360` (`v1.38`). Validação inicial 2A: `519d9b6` (`v1.39`). Versão do aplicativo: **1.40**.
-- Próxima tarefa do Roadmap: **2B.2 · Leitura e mecanismos**. Aguardar autorização.
+- **2B.2 implementada em v1.41.** As colisões acompanham as folhas animadas na Cabine. A tampa revela o fragmento ao abrir, e as caixas e vagas do Depósito usam quadrado e círculo.
+- Compilação e verificações estáticas passaram. A nova tentativa de iniciar o Editor ficou bloqueada pelo licenciamento. Retomar pelos roteiros [2B.2](VALIDACAO_2B2.md), [2B.1](VALIDACAO_2B1.md) e [2A](VALIDACAO_2A.md) para os casos em jogo.
+- Base auditada: `098c42d` (`v1.37.1`). Auditoria: `0bd7360` (`v1.38`). Validação inicial 2A: `519d9b6` (`v1.39`). Segurança temporal: `07a99e3` (`v1.40`). Versão do aplicativo: **1.41**.
+- Próxima tarefa do Roadmap: **2C.1 · Progressão e salvamento**. Aguardar autorização.
 - Alteração preexistente preservada fora das entregas: `Assets/TheLastSection/Materials/Pele quente.mat`. SHA-256 conferido: `92402ee0b2b01b8fe4081fb00d1d041249aa9737ae7910fbbd7c3d08a111139e`.
+
+## Execução da etapa 2B.2
+
+Na Cabine, os colisores da porta técnica, da grade e do compartimento foram vinculados ao filho animado **Folha**. O novo `CompartmentRelease.cs` recebe um evento de `AbrirCompartimento.anim`, ativa o gatilho do fragmento ao fim da abertura e informa o estado ao HUD. O painel de projeção foi religado ao novo componente.
+
+A cena do Depósito ganhou dez instâncias do prefab `Marcador de carga`, com duas marcas por caixa e uma por vaga. O mapa de `CasoDeposito.asset` e o objetivo no HUD descrevem a relação entre formas e vagas. O roteiro vincula os símbolos aos casos de interação, encaixe e reposição.
+
+Compilação isolada para Editor e Player, leitura de 11 recursos e seis verificações estáticas passaram. O Play Mode continua pendente. Versionamento local: `[Correção] Sincronizados os mecanismos e identificadas as vagas - v1.41`, tag `v1.41`.
 
 ## Execução da etapa 2B.1
 
@@ -50,7 +58,7 @@ A base e os **247 hashes do inventário** foram reconferidos, sem diferenças. A
 ## Prioridades para a próxima sessão
 
 1. **2A / A-001 e A-008:** executar os nove casos pendentes na Cabine e no Depósito, incluindo vitória, derrota e reinícios (T-02/03).
-2. **2B.1:** executar as trocas livres e recusadas do roteiro. **2B.2:** depois de autorizada, verificar coleta, sincronização das colisões com a animação e identificação das caixas sem depender de cor.
+2. **2B.1 e 2B.2:** verificar no jogo trocas livres e recusadas, colisores durante as animações, coleta e leitura das formas em monocromia.
 3. **2C:** validar fase a fase, save/reinício e continuidade; o fluxo atual volta ao menu para Continuar, e não salva estado intermediário.
 4. **2D:** conferir o perfil URP com quatro scripts ausentes e sete recursos legados do Renderer; antecipar apenas se bloquearem os testes anteriores.
 5. Só depois: mapas, prova de Toon Shading nas duas qualidades, corpo/animações e demais etapas do ROADMAP.

@@ -24,6 +24,10 @@ A compilação isolada passou para Player e Editor. Foram conferidos comandos, c
 
 Em v1.40, a revisão de segurança temporal adicionou uma recusa de troca quando um obstáculo da outra época invadiria o espaço de Lia. A compilação e a análise geométrica passaram. O [roteiro na Unity](../Docs/VALIDACAO_2B1.md) preserva as coordenadas para validar as recusas e as trocas normais.
 
+## Leitura e mecanismos — v1.41, 17/11/2026
+
+Na Cabine, porta, grade e compartimento mantêm a colisão na folha móvel. A abertura revela o fragmento e o HUD informa quando ele está disponível. No Depósito, as formas nas caixas e vagas correspondem à pista de armazenamento. A compilação e a conferência dos recursos passaram. O Editor ficou bloqueado pelo licenciamento. [Roteiro para verificar as duas cenas](../Docs/VALIDACAO_2B2.md).
+
 ## Cronograma acadêmico de referência
 
 A tabela abaixo reproduz os marcos do guia, não as datas reais de execução dos commits. O histórico subsequente registra a evolução efetiva. A cópia do guia informa apresentação em **03/12**, divergindo de 05/12 citado inicialmente; confirmar com a disciplina se houve mudança. Build é recomendada, não obrigatória.

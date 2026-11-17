@@ -1731,7 +1731,6 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 1209}
-  - component: {fileID: 1210}
   - component: {fileID: 1229}
   - component: {fileID: 1230}
   - component: {fileID: 6720}
@@ -1768,6 +1767,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 1212}
+  - component: {fileID: 1210}
   m_Layer: 0
   m_Name: "Folha"
   m_TagString: Untagged
@@ -1935,7 +1935,6 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 1232}
-  - component: {fileID: 1233}
   - component: {fileID: 1289}
   - component: {fileID: 6722}
   - component: {fileID: 6723}
@@ -1972,6 +1971,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 1235}
+  - component: {fileID: 1233}
   m_Layer: 0
   m_Name: "Folha"
   m_TagString: Untagged
@@ -2512,8 +2512,8 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 1299}
-  - component: {fileID: 1335}
   - component: {fileID: 1336}
+  - component: {fileID: 8500}
   m_Layer: 0
   m_Name: "Compartimento de Helena"
   m_TagString: Untagged
@@ -2722,6 +2722,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 1326}
+  - component: {fileID: 1335}
   m_Layer: 0
   m_Name: "Folha"
   m_TagString: Untagged
@@ -5538,7 +5539,7 @@ BoxCollider:
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1208}
+  m_GameObject: {fileID: 1211}
   m_Material: {fileID: 0}
   m_IncludeLayers:
     serializedVersion: 2
@@ -5552,7 +5553,7 @@ BoxCollider:
   m_Enabled: 1
   serializedVersion: 3
   m_Size: {x: 1.48, y: 2.3, z: 0.34}
-  m_Center: {x: 0, y: 1.15, z: 0}
+  m_Center: {x: 0, y: 0, z: 0}
 --- !u!33 &1215
 MeshFilter:
   m_ObjectHideFlags: 0
@@ -5696,14 +5697,13 @@ MonoBehaviour:
   m_EditorClassIdentifier:
   run: {fileID: 1199}
   animator: {fileID: 1229}
-  blocker: {fileID: 1210}
 --- !u!65 &1233
 BoxCollider:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1231}
+  m_GameObject: {fileID: 1234}
   m_Material: {fileID: 0}
   m_IncludeLayers:
     serializedVersion: 2
@@ -5717,7 +5717,7 @@ BoxCollider:
   m_Enabled: 1
   serializedVersion: 3
   m_Size: {x: 0.25, y: 2.5, z: 3.2}
-  m_Center: {x: 0, y: 1.25, z: 0}
+  m_Center: {x: 0, y: 0.01, z: 0}
 --- !u!33 &1238
 MeshFilter:
   m_ObjectHideFlags: 0
@@ -6174,7 +6174,6 @@ MonoBehaviour:
   run: {fileID: 1199}
   cart: {fileID: 1195}
   gateAnimator: {fileID: 1289}
-  gateBlocker: {fileID: 1233}
   plateSurface: {fileID: 1295}
   activeMaterial: {fileID: 2100000, guid: 75c09a3e78231f7a65eaee9ec21f0488, type: 2}
 --- !u!33 &1302
@@ -6477,7 +6476,7 @@ BoxCollider:
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1298}
+  m_GameObject: {fileID: 1325}
   m_Material: {fileID: 0}
   m_IncludeLayers:
     serializedVersion: 2
@@ -6491,7 +6490,7 @@ BoxCollider:
   m_Enabled: 1
   serializedVersion: 3
   m_Size: {x: 1.1, y: 1.04, z: 0.12}
-  m_Center: {x: 0, y: 0.67, z: -0.45}
+  m_Center: {x: 0, y: 0, z: -0.45}
 --- !u!95 &1336
 Animator:
   m_ObjectHideFlags: 0
@@ -6513,6 +6512,19 @@ Animator:
   m_AllowConstantClipSamplingOptimization: 1
   m_KeepAnimatorStateOnDisable: 1
   m_WriteDefaultValuesOnDisable: 0
+--- !u!114 &8500
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1298}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 89ab863cd14c443baa8c8b94a73d924e, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  contents: {fileID: 1337}
 --- !u!33 &1348
 MeshFilter:
   m_ObjectHideFlags: 0
@@ -8687,17 +8699,9 @@ PrefabInstance:
       value:
       objectReference: {fileID: 1199}
     - target: {fileID: 1015, guid: 2046a2c23ac4630ecedd3276fff2cb57, type: 3}
-      propertyPath: compartmentAnimator
+      propertyPath: compartment
       value:
-      objectReference: {fileID: 1336}
-    - target: {fileID: 1015, guid: 2046a2c23ac4630ecedd3276fff2cb57, type: 3}
-      propertyPath: compartmentCover
-      value:
-      objectReference: {fileID: 1335}
-    - target: {fileID: 1015, guid: 2046a2c23ac4630ecedd3276fff2cb57, type: 3}
-      propertyPath: compartmentContents
-      value:
-      objectReference: {fileID: 1337}
+      objectReference: {fileID: 8500}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []

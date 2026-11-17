@@ -15,6 +15,6 @@ MonoBehaviour:
   openingTitle: "Depósito do Cine Aurora"
   openingBody: "O quadro da manutenção indica que a cabine liberou o acesso ao depósito às 22h17. Vou seguir a rota de Inês e procurar a marca que ela deixou junto das caixas."
   diagramTitle: "Mapa de armazenamento"
-  diagramBody: "Cada caixa tem uma vaga na mesma fileira.\n\nCaixa azul · vaga à esquerda\nCaixa âmbar · vaga à direita\n\nPosicione as duas no passado e confira o corredor no presente."
+  diagramBody: "Combine os símbolos na mesma fileira.\n\nCaixa com quadrado · vaga à esquerda\nCaixa com círculo · vaga à direita\n\nPosicione as duas no passado e confira o corredor no presente."
   recordTitle: "Etiqueta de transferência · 22h17"
   recordBody: "Lata lacrada encaminhada pela passagem de serviço. Inês marcou a rota com duas faixas no rodapé. A próxima pista está no corredor de serviço."

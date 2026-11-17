@@ -136,7 +136,7 @@ A leitura confirma a descoberta e salva o registro no arquivo de memórias. O te
 
 ### Fase 4 · Depósito e etiqueta de transferência na v1.6
 
-O registro da manutenção leva Lia ao depósito. No presente, duas caixas bloqueiam a passagem de serviço. No passado, a sala ainda tem espaço para manobrar e o mapa indica onde guardar cada caixa. Lia empurra a azul para a vaga à esquerda da própria fileira e a âmbar para a direita. O HUD conta as duas vagas, que ficam verdes ao receber a caixa correta.
+O registro da manutenção leva Lia ao depósito. No presente, duas caixas bloqueiam a passagem de serviço. No passado, a sala ainda tem espaço para manobrar e o mapa indica onde guardar cada caixa. Lia combina o quadrado com a vaga à esquerda da própria fileira e o círculo com a vaga à direita. O HUD conta as duas vagas, que ficam verdes ao receber a caixa correta.
 
 **Depósito do Cine Aurora**
 
@@ -144,10 +144,10 @@ O registro da manutenção leva Lia ao depósito. No presente, duas caixas bloqu
 
 **Mapa de armazenamento**
 
-> Cada caixa tem uma vaga na mesma fileira.
+> Combine os símbolos na mesma fileira.
 >
-> Caixa azul · vaga à esquerda
-> Caixa âmbar · vaga à direita
+> Caixa com quadrado · vaga à esquerda
+> Caixa com círculo · vaga à direita
 >
 > Posicione as duas no passado e confira o corredor no presente.
 
@@ -315,6 +315,8 @@ Ao final da projeção, Lia guarda a memória ilustrada em **Memórias**. O depo
 ## Jogabilidade
 
 Desde a v1.40, se uma parede, móvel ou caixa da outra época ocupar o espaço de Lia, o projetor mantém a época atual. O aviso orienta o jogador a se afastar antes de tentar novamente.
+
+Na Cabine, o HUD indica que a tampa ainda está abrindo após a sequência correta. Lia recolhe o fragmento por contato pela frente do compartimento quando a tampa termina de subir.
 
 O jogador explora a sala, identifica um caminho bloqueado, volta ao projetor, muda de época e usa o caminho disponível. O projetor é compartilhado entre os cenários. Cada estado do cinema pode mudar o que o jogador vê e por onde passa.
 

@@ -26,6 +26,8 @@ Objetivo: assegurar que as regras existentes possam ser compreendidas, concluíd
 
 **Situação de 2B.1:** implementação em v1.40 após o pedido de continuidade. A troca é recusada quando um colisor de destino invade a cápsula do jogador. A inspeção cobriu as dez cenas. A geometria e a compilação passaram e a validação em jogo segue no [roteiro 2B.1](VALIDACAO_2B1.md).
 
+**Situação de 2B.2:** implementação em v1.41. A colisão acompanha as folhas animadas, o clipe libera o fragmento e formas distinguem as caixas e vagas. A próxima etapa é 2C.1, após autorização. [Verificações e Play Mode](VALIDACAO_2B2.md).
+
 | Entrega pequena | Trabalho proposto | Dependências / aceitação |
 |---|---|---|
 | **2A · Movimento e objetos físicos** | Reproduzir na Unity caminhada, corrida, salto, agachar/levantar, carrinho/placa da Cabine e caixas/reposição do Depósito. Corrigir apenas o que falhar; avaliar recuperação do carrinho se houver encurralamento real. | A-001/008. T-02 e rota completa da Cabine T-03 aprovados; sem trocar o controlador por outro sistema nem redesenhar os mapas. Registrar posições/casos de falha. |

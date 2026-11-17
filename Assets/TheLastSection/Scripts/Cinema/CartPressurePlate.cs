@@ -10,7 +10,6 @@ namespace TheLastSection
         [SerializeField] private CinemaRun run;
         [SerializeField] private Transform cart;
         [SerializeField] private Animator gateAnimator;
-        [SerializeField] private BoxCollider gateBlocker;
         [SerializeField] private Renderer plateSurface;
         [SerializeField] private Material activeMaterial;
 
@@ -25,7 +24,6 @@ namespace TheLastSection
             IsOpen = true;
             run.StartCountdown();
             plateSurface.sharedMaterial = activeMaterial;
-            gateBlocker.enabled = false;
             gateAnimator.Play(OpenState, 0, 0f);
         }
     }

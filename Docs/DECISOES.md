@@ -29,6 +29,8 @@ Atualizado em 17/11/2026. O usuário autorizou 2A após a auditoria. O escopo e 
 | D-023 | 17/11/2026 | Usar 03/12 como data da apresentação indicada na cópia do guia, registrando a diferença com 05/12 do pedido inicial. | Não alterar silenciosamente o cronograma nem afirmar prazo institucional atualizado sem confirmação. |
 | D-024 | 17/11/2026 | Registrar a compilação e as verificações estáticas de 2A e manter a física pendente de Play Mode. | O serviço de licenciamento bloqueou a abertura do Editor na sessão de teste. O roteiro permite reproduzir as falhas antes de decidir uma correção. |
 | D-025 | 17/11/2026 | Recusar a troca ocupada e pedir que o jogador se afaste. | A inspeção mostrou obstáculos chegando à posição do jogador. A recusa preserva a posição e mantém vigentes os grupos, objetos e efeitos da época atual. |
+| D-026 | 17/11/2026 | Mover os BoxColliders junto com as folhas e liberar o fragmento por evento do clipe. | A passagem acompanha a abertura visual e a coleta por contato começa quando a tampa já liberou a boca do compartimento. |
+| D-027 | 17/11/2026 | Usar quadrado e círculo em caixas e vagas, com descrição no mapa e no HUD. | Os pares ficam legíveis pela forma. As marcas visuais são instâncias do mesmo prefab sem colisores e os encaixes continuam definidos pelo Inspector. |
 
 ## Propostas que ainda precisam de decisão
 

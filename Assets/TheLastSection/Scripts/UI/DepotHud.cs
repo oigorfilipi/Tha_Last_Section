@@ -89,7 +89,9 @@ namespace TheLastSection
             if (!inPast)
                 return "Troque para o passado e libere a passagem";
 
-            return run.HasDiagram ? "Empurre cada caixa para a vaga da mesma cor" : "Leia o mapa ou siga as marcas das vagas";
+            return run.HasDiagram
+                ? "Empurre cada caixa para a vaga com o mesmo símbolo"
+                : "Leia o mapa ou combine os símbolos das caixas e vagas";
         }
     }
 }

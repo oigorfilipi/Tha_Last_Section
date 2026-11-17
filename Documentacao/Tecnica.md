@@ -18,7 +18,7 @@ O save atual usa PlayerPrefs para conclusões/memórias e preferências. Continu
 |---|---|
 | Editor | Unity 6000.6.6f1 |
 | Plataforma-alvo | Windows x64 |
-| Configuração da versão | The Last Section 1.40, padrão de 1920 × 1080 em tela cheia sem bordas |
+| Configuração da versão | The Last Section 1.41, padrão de 1920 × 1080 em tela cheia sem bordas |
 | Renderização | URP 17.6.0 |
 | Entrada | Input System 1.20.0 |
 | Interface | Unity UI 2.6.0, Canvas, EventSystem e Input System UI Input Module |
@@ -61,7 +61,8 @@ Em v1.40, `CinemaProjector.SwitchEra` consulta `EraCollisionCheck` antes de ativ
 | `CartPressurePlate` | Collider do carrinho configurado entra no trigger | Muda a cor da placa, libera a grade e inicia a contagem regressiva |
 | `ProjectionButton` | Botão na mira e E pressionado | Envia o símbolo selecionado ao painel |
 | `ProjectionPanelAudio` | Ordem incorreta ou projeção restaurada | Reproduz o aviso correspondente pelo grupo **Efeitos** |
-| `ProjectionPanel` | Sequência fornecida pelos botões com energia e pista descoberta | Valida o símbolo, atualiza o progresso e revela o compartimento ao completar a sequência |
+| `ProjectionPanel` | Sequência fornecida pelos botões com energia e pista descoberta | Valida o símbolo, atualiza o progresso e inicia a abertura ao completar a sequência |
+| `CompartmentRelease` | Evento `RevealFragment` em `AbrirCompartimento` | Ativa o grupo de conteúdo ao fim do deslocamento da tampa |
 | `FilmFragment` | Jogador toca o trigger durante a partida | Registra a coleta e desativa a instância |
 | `ExitZone` | Jogador entra no trigger | Solicita vitória ao estado da partida |
 | `CinemaClue` | Interação com o programa no passado ou a ficha no presente | Entrega conteúdo ao painel de leitura e identifica o tipo da pista |
@@ -104,6 +105,8 @@ A cena **Manutencao** usa o jogador e o projetor existentes. O prefab **Módulo 
 ## Depósito
 
 **Deposito** reutiliza os prefabs **Jogador**, **Projetor** e os materiais URP. Na Hierarchy, **Estrutura do depósito** agrupa piso, teto e paredes compartilhadas. **Versões do depósito → Passado** contém o mapa, a reposição, duas caixas móveis e suas vagas. **Presente** contém a passagem, as caixas com colisão estática e a etiqueta.
+
+O prefab **Marcador de carga** contém uma placa escura e o símbolo claro. A malha do símbolo é Cube para o quadrado, com override para Cylinder no círculo. As instâncias são filhas das caixas e das vagas e não acrescentam colisores. A pista em `CasoDeposito.asset` e o HUD usam as mesmas formas.
 
 | Componente | Responsabilidade |
 |---|---|
@@ -356,7 +359,7 @@ Para ajustar uma cena, abra o grupo da época no Inspector e edite **Color**, **
 - Em **Estado da partida**, edite **Duration Seconds** e use **Required Fragments** de acordo com o número de fragmentos na fase.
 - Nas instâncias de **Fragmento de filme**, vincule **Estado da partida**. O trigger com Rigidbody cinemático detecta entrada ou permanência, com coleta única. Na instância **Fragmento final**, os overrides do BoxCollider estendem o alcance para a frente do compartimento.
 - No prefab **Carrinho de rolos**, ajuste massa e amortecimento. A força por contato fica no prefab **Jogador**.
-- Em **Placa de pressão**, confira o carrinho aceito, o Animator, o BoxCollider da grade e a superfície da placa. O clip **Abrir Grade** move o filho **Folha**.
+- Em **Placa de pressão**, confira o carrinho aceito, o Animator e a superfície da placa. O BoxCollider fica na **Folha** da grade, movida pelo clipe **AbrirGrade**.
 - Na instância **Chave da cabine**, vincule **Estado da partida**. Em **Porta técnica**, confira o Animator, o BoxCollider e o estado da partida.
 - Na instância **Painel de projeção**, configure **First**, **Second** e **Third**. Mantenha os símbolos em ordem correspondente ao programa e confira as referências do estado da partida, Animator, BoxCollider da tampa e grupo de conteúdo.
 - No prefab **Programa de sessão**, edite **Title** e **Content**. Na instância do passado, vincule **Reader** ao componente **CinemaReadingPanel** da interface.
@@ -395,6 +398,8 @@ Na Bilheteria, selecione uma gaveta e abra o clip **AbrirGaveta** na janela Anim
 Na Manutenção, selecione **Compartimento do registro** e abra **AbrirPainelManutencao**. A trilha **Folha → Position.y** tem os quadros 0, 9 e 36, com altura local de 1,16 até 2,59.
 
 O Animator aciona o estado **Abrir** após o evento de jogabilidade. A posição inicial do objeto **Folha** corresponde ao primeiro keyframe.
+
+Na Cabine, os três BoxColliders sólidos estão nas folhas. O evento `RevealFragment` no quadro 35 de `AbrirCompartimento` ativa o grupo de conteúdo após a borda da tampa passar da abertura. Porta e compartimento conservam o estado do Animator ao sair do Presente. Consulte os vínculos e o roteiro em [VALIDACAO_2B2](../Docs/VALIDACAO_2B2.md).
 
 ### Rolos do projetor temporal
 

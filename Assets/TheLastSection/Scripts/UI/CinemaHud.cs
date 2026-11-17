@@ -60,7 +60,9 @@ namespace TheLastSection
                 return "Tempo começa quando o carrinho chega à placa";
 
             if (run.HasRestoredProjection)
-                return "Projeção ajustada. Compartimento aberto.";
+                return projectionPanel.IsCompartmentOpen
+                    ? "Projeção ajustada. Compartimento aberto."
+                    : "Projeção ajustada. Compartimento abrindo.";
 
             if (projectionPanel.LastInputWasWrong)
                 return "Ordem incorreta. Sequência reiniciada em 0/3.";
@@ -93,6 +95,9 @@ namespace TheLastSection
 
             if (!run.HasRestoredProjection)
                 return "Use o programa no painel de símbolos após a grade";
+
+            if (!projectionPanel.IsCompartmentOpen)
+                return "Aguarde a abertura do compartimento";
 
             return run.Fragments == run.RequiredFragments
                 ? "Siga até a marca verde para sair"

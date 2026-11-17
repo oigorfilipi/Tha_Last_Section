@@ -607,9 +607,7 @@ MonoBehaviour:
   first: 0
   second: 1
   third: 2
-  compartmentAnimator: {fileID: 0}
-  compartmentCover: {fileID: 0}
-  compartmentContents: {fileID: 0}
+  compartment: {fileID: 0}
 --- !u!33 &1020
 MeshFilter:
   m_ObjectHideFlags: 0

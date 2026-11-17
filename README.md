@@ -4,6 +4,10 @@ The Last Section é um quebra-cabeça 3D em primeira pessoa. Num cinema abandona
 
 O projeto é desenvolvido para a V2 de Projeto de Jogos Digitais II da UNITRI. O alvo é Windows e a direção visual é low poly.
 
+## Leitura e mecanismos — v1.41
+
+Na Cabine, a colisão acompanha a porta, a grade e a tampa durante a abertura. O fragmento final fica disponível por contato no fim da animação. No Depósito, quadrado e círculo indicam as vagas das caixas. Confira os testes feitos e os casos de Play Mode no [roteiro 2B.2](Docs/VALIDACAO_2B2.md).
+
 ## Segurança temporal — v1.40
 
 Se a outra época tiver um obstáculo no espaço que Lia ocupa, o projetor mantém a época atual e pede que ela se afaste e tente novamente. A compilação e os testes geométricos passaram. Os testes em jogo estão no [roteiro da etapa 2B.1](Docs/VALIDACAO_2B1.md).
@@ -93,7 +97,7 @@ A direção futura é Low-Poly Stylized com Cel Shading, Presente azul acolhedor
 
 1. Com o registro da Manutenção salvo, abra **Depósito** no menu e leia a abertura.
 2. No passado, consulte o mapa à esquerda da entrada com **E**. Depois da leitura, **J** reabre o mapa.
-3. Empurre a caixa azul para a vaga à esquerda da sua fileira e a âmbar para a vaga à direita. Cada vaga fica verde ao receber a caixa correspondente. O comando de reposição, à esquerda da entrada no passado, devolve as duas caixas ao início.
+3. Empurre a caixa com **quadrado** para a vaga à esquerda da sua fileira e a caixa com **círculo** para a vaga à direita. As marcas ficam no tampo, na frente das caixas e no chão junto às vagas. O comando de reposição, à esquerda da entrada no passado, devolve as duas caixas ao início.
 4. Com `2/2` no HUD, volte ao projetor e troque para o presente. Atravesse a passagem, leia a etiqueta de Inês com **E** e encontre a nova página em **Memórias**.
 
 ## Fase 5 · Corredor de Serviço
@@ -142,7 +146,7 @@ A direção futura é Low-Poly Stylized com Cel Shading, Presente azul acolhedor
 
 Na Unity, abra **File → Build Profiles**, selecione **Windows** com arquitetura **Intel 64-bit** e confira a ordem `MenuPrincipal`, `CinemaPrototipo`, `Bilheteria`, `Manutencao`, `Deposito`, `CorredorServico`, `Sala2`, `Saguao`, `Administracao`, `ArquivoFechado` e `UltimaSessao`. Use **Build And Run** e escolha `Builds/Windows/TheLastSection.exe` como destino. Ao mover o jogo, leve a pasta de saída inteira.
 
-O executável usa o nome **The Last Section**, versão `1.40` e exibição padrão de **1920 × 1080** em tela cheia sem bordas. A demonstração também pode ser feita no Play Mode do Editor.
+O executável usa o nome **The Last Section**, versão `1.41` e exibição padrão de **1920 × 1080** em tela cheia sem bordas. A demonstração também pode ser feita no Play Mode do Editor.
 
 ## Tecnologias e documentos
 
@@ -156,6 +160,7 @@ Unity 6000.6.6f1, C#, URP 17.6.0, Input System 1.20.0 e Unity UI 2.6.0.
 
 | Versão | Entrega |
 |---|---|
+| `v1.41` | Colisões acompanham as folhas na Cabine, a abertura libera o fragmento, e formas identificam caixas e vagas no Depósito. |
 | `v1.40` | Projetor recusa a alternância quando um obstáculo da outra época ocupa o espaço de Lia. |
 | `v1.39` | Verificações estáticas da etapa 2A e roteiro de testes em Unity para movimento e física da Cabine e do Depósito. |
 | `v1.38` | Auditoria e planejamento da revisão Passado e Presente, sem alterações no jogo; registros de continuidade, inventário e validação pendente. |

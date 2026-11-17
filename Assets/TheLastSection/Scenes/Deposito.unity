@@ -1659,6 +1659,8 @@ Transform:
   - {fileID: 1192}
   - {fileID: 1194}
   - {fileID: 1198}
+  - {fileID: 8501}
+  - {fileID: 8503}
   m_Father: {fileID: 1100}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1189
@@ -1694,6 +1696,8 @@ Transform:
   - {fileID: 1203}
   - {fileID: 1205}
   - {fileID: 1209}
+  - {fileID: 8505}
+  - {fileID: 8507}
   m_Father: {fileID: 1098}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1193
@@ -1864,6 +1868,7 @@ Transform:
   - {fileID: 1225}
   - {fileID: 1229}
   - {fileID: 1233}
+  - {fileID: 8517}
   m_Father: {fileID: 1100}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1216
@@ -2065,6 +2070,8 @@ Transform:
   - {fileID: 1243}
   - {fileID: 1245}
   - {fileID: 1249}
+  - {fileID: 8509}
+  - {fileID: 8511}
   m_Father: {fileID: 1100}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1240
@@ -2100,6 +2107,8 @@ Transform:
   - {fileID: 1254}
   - {fileID: 1256}
   - {fileID: 1260}
+  - {fileID: 8513}
+  - {fileID: 8515}
   m_Father: {fileID: 1098}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1244
@@ -2270,6 +2279,7 @@ Transform:
   - {fileID: 1276}
   - {fileID: 1280}
   - {fileID: 1284}
+  - {fileID: 8519}
   m_Father: {fileID: 1100}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1267
@@ -8443,6 +8453,358 @@ PrefabInstance:
 RectTransform:
   m_CorrespondingSourceObject: {fileID: 1002, guid: 9acf429d38f14b5a98125e0a0d158719, type: 3}
   m_PrefabInstance: {fileID: 6600}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &8500
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 1188}
+    m_Modifications:
+    - target: {fileID: 1001, guid: 3592adf1b6f449e3ad5d3208a170d5c3, type: 3}
+      propertyPath: m_Name
+      value: "Marca de Quadrado no tampo"
+      objectReference: {fileID: 0}
+    - target: {fileID: 1002, guid: 3592adf1b6f449e3ad5d3208a170d5c3, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 1.31
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 3592adf1b6f449e3ad5d3208a170d5c3, type: 3}
+--- !u!4 &8501 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 1002, guid: 3592adf1b6f449e3ad5d3208a170d5c3, type: 3}
+  m_PrefabInstance: {fileID: 8500}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &8502
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 1188}
+    m_Modifications:
+    - target: {fileID: 1001, guid: 3592adf1b6f449e3ad5d3208a170d5c3, type: 3}
+      propertyPath: m_Name
+      value: "Marca de Quadrado na frente"
+      objectReference: {fileID: 0}
+    - target: {fileID: 1002, guid: 3592adf1b6f449e3ad5d3208a170d5c3, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0.72
+      objectReference: {fileID: 0}
+    - target: {fileID: 1002, guid: 3592adf1b6f449e3ad5d3208a170d5c3, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: -0.46
+      objectReference: {fileID: 0}
+    - target: {fileID: 1002, guid: 3592adf1b6f449e3ad5d3208a170d5c3, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0.7071068
+      objectReference: {fileID: 0}
+    - target: {fileID: 1002, guid: 3592adf1b6f449e3ad5d3208a170d5c3, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.7071068
+      objectReference: {fileID: 0}
+    - target: {fileID: 1002, guid: 3592adf1b6f449e3ad5d3208a170d5c3, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: -90
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 3592adf1b6f449e3ad5d3208a170d5c3, type: 3}
+--- !u!4 &8503 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 1002, guid: 3592adf1b6f449e3ad5d3208a170d5c3, type: 3}
+  m_PrefabInstance: {fileID: 8502}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &8504
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 1190}
+    m_Modifications:
+    - target: {fileID: 1001, guid: 3592adf1b6f449e3ad5d3208a170d5c3, type: 3}
+      propertyPath: m_Name
+      value: "Marca de Quadrado no tampo"
+      objectReference: {fileID: 0}
+    - target: {fileID: 1002, guid: 3592adf1b6f449e3ad5d3208a170d5c3, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 1.31
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 3592adf1b6f449e3ad5d3208a170d5c3, type: 3}
+--- !u!4 &8505 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 1002, guid: 3592adf1b6f449e3ad5d3208a170d5c3, type: 3}
+  m_PrefabInstance: {fileID: 8504}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &8506
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 1190}
+    m_Modifications:
+    - target: {fileID: 1001, guid: 3592adf1b6f449e3ad5d3208a170d5c3, type: 3}
+      propertyPath: m_Name
+      value: "Marca de Quadrado na frente"
+      objectReference: {fileID: 0}
+    - target: {fileID: 1002, guid: 3592adf1b6f449e3ad5d3208a170d5c3, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0.72
+      objectReference: {fileID: 0}
+    - target: {fileID: 1002, guid: 3592adf1b6f449e3ad5d3208a170d5c3, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: -0.46
+      objectReference: {fileID: 0}
+    - target: {fileID: 1002, guid: 3592adf1b6f449e3ad5d3208a170d5c3, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0.7071068
+      objectReference: {fileID: 0}
+    - target: {fileID: 1002, guid: 3592adf1b6f449e3ad5d3208a170d5c3, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.7071068
+      objectReference: {fileID: 0}
+    - target: {fileID: 1002, guid: 3592adf1b6f449e3ad5d3208a170d5c3, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: -90
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 3592adf1b6f449e3ad5d3208a170d5c3, type: 3}
+--- !u!4 &8507 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 1002, guid: 3592adf1b6f449e3ad5d3208a170d5c3, type: 3}
+  m_PrefabInstance: {fileID: 8506}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &8508
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 1239}
+    m_Modifications:
+    - target: {fileID: 1001, guid: 3592adf1b6f449e3ad5d3208a170d5c3, type: 3}
+      propertyPath: m_Name
+      value: "Marca de Círculo no tampo"
+      objectReference: {fileID: 0}
+    - target: {fileID: 1002, guid: 3592adf1b6f449e3ad5d3208a170d5c3, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 1.31
+      objectReference: {fileID: 0}
+    - target: {fileID: 1009, guid: 3592adf1b6f449e3ad5d3208a170d5c3, type: 3}
+      propertyPath: m_Mesh
+      value:
+      objectReference: {fileID: 10206, guid: 0000000000000000e000000000000000, type: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 3592adf1b6f449e3ad5d3208a170d5c3, type: 3}
+--- !u!4 &8509 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 1002, guid: 3592adf1b6f449e3ad5d3208a170d5c3, type: 3}
+  m_PrefabInstance: {fileID: 8508}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &8510
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 1239}
+    m_Modifications:
+    - target: {fileID: 1001, guid: 3592adf1b6f449e3ad5d3208a170d5c3, type: 3}
+      propertyPath: m_Name
+      value: "Marca de Círculo na frente"
+      objectReference: {fileID: 0}
+    - target: {fileID: 1002, guid: 3592adf1b6f449e3ad5d3208a170d5c3, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0.72
+      objectReference: {fileID: 0}
+    - target: {fileID: 1002, guid: 3592adf1b6f449e3ad5d3208a170d5c3, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: -0.46
+      objectReference: {fileID: 0}
+    - target: {fileID: 1002, guid: 3592adf1b6f449e3ad5d3208a170d5c3, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0.7071068
+      objectReference: {fileID: 0}
+    - target: {fileID: 1002, guid: 3592adf1b6f449e3ad5d3208a170d5c3, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.7071068
+      objectReference: {fileID: 0}
+    - target: {fileID: 1002, guid: 3592adf1b6f449e3ad5d3208a170d5c3, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: -90
+      objectReference: {fileID: 0}
+    - target: {fileID: 1009, guid: 3592adf1b6f449e3ad5d3208a170d5c3, type: 3}
+      propertyPath: m_Mesh
+      value:
+      objectReference: {fileID: 10206, guid: 0000000000000000e000000000000000, type: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 3592adf1b6f449e3ad5d3208a170d5c3, type: 3}
+--- !u!4 &8511 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 1002, guid: 3592adf1b6f449e3ad5d3208a170d5c3, type: 3}
+  m_PrefabInstance: {fileID: 8510}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &8512
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 1241}
+    m_Modifications:
+    - target: {fileID: 1001, guid: 3592adf1b6f449e3ad5d3208a170d5c3, type: 3}
+      propertyPath: m_Name
+      value: "Marca de Círculo no tampo"
+      objectReference: {fileID: 0}
+    - target: {fileID: 1002, guid: 3592adf1b6f449e3ad5d3208a170d5c3, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 1.31
+      objectReference: {fileID: 0}
+    - target: {fileID: 1009, guid: 3592adf1b6f449e3ad5d3208a170d5c3, type: 3}
+      propertyPath: m_Mesh
+      value:
+      objectReference: {fileID: 10206, guid: 0000000000000000e000000000000000, type: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 3592adf1b6f449e3ad5d3208a170d5c3, type: 3}
+--- !u!4 &8513 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 1002, guid: 3592adf1b6f449e3ad5d3208a170d5c3, type: 3}
+  m_PrefabInstance: {fileID: 8512}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &8514
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 1241}
+    m_Modifications:
+    - target: {fileID: 1001, guid: 3592adf1b6f449e3ad5d3208a170d5c3, type: 3}
+      propertyPath: m_Name
+      value: "Marca de Círculo na frente"
+      objectReference: {fileID: 0}
+    - target: {fileID: 1002, guid: 3592adf1b6f449e3ad5d3208a170d5c3, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0.72
+      objectReference: {fileID: 0}
+    - target: {fileID: 1002, guid: 3592adf1b6f449e3ad5d3208a170d5c3, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: -0.46
+      objectReference: {fileID: 0}
+    - target: {fileID: 1002, guid: 3592adf1b6f449e3ad5d3208a170d5c3, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0.7071068
+      objectReference: {fileID: 0}
+    - target: {fileID: 1002, guid: 3592adf1b6f449e3ad5d3208a170d5c3, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.7071068
+      objectReference: {fileID: 0}
+    - target: {fileID: 1002, guid: 3592adf1b6f449e3ad5d3208a170d5c3, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: -90
+      objectReference: {fileID: 0}
+    - target: {fileID: 1009, guid: 3592adf1b6f449e3ad5d3208a170d5c3, type: 3}
+      propertyPath: m_Mesh
+      value:
+      objectReference: {fileID: 10206, guid: 0000000000000000e000000000000000, type: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 3592adf1b6f449e3ad5d3208a170d5c3, type: 3}
+--- !u!4 &8515 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 1002, guid: 3592adf1b6f449e3ad5d3208a170d5c3, type: 3}
+  m_PrefabInstance: {fileID: 8514}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &8516
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 1215}
+    m_Modifications:
+    - target: {fileID: 1001, guid: 3592adf1b6f449e3ad5d3208a170d5c3, type: 3}
+      propertyPath: m_Name
+      value: "Marca de Quadrado na vaga"
+      objectReference: {fileID: 0}
+    - target: {fileID: 1002, guid: 3592adf1b6f449e3ad5d3208a170d5c3, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -0.01
+      objectReference: {fileID: 0}
+    - target: {fileID: 1002, guid: 3592adf1b6f449e3ad5d3208a170d5c3, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: -1.06
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 3592adf1b6f449e3ad5d3208a170d5c3, type: 3}
+--- !u!4 &8517 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 1002, guid: 3592adf1b6f449e3ad5d3208a170d5c3, type: 3}
+  m_PrefabInstance: {fileID: 8516}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &8518
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 1266}
+    m_Modifications:
+    - target: {fileID: 1001, guid: 3592adf1b6f449e3ad5d3208a170d5c3, type: 3}
+      propertyPath: m_Name
+      value: "Marca de Círculo na vaga"
+      objectReference: {fileID: 0}
+    - target: {fileID: 1002, guid: 3592adf1b6f449e3ad5d3208a170d5c3, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -0.01
+      objectReference: {fileID: 0}
+    - target: {fileID: 1002, guid: 3592adf1b6f449e3ad5d3208a170d5c3, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: -1.06
+      objectReference: {fileID: 0}
+    - target: {fileID: 1009, guid: 3592adf1b6f449e3ad5d3208a170d5c3, type: 3}
+      propertyPath: m_Mesh
+      value:
+      objectReference: {fileID: 10206, guid: 0000000000000000e000000000000000, type: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 3592adf1b6f449e3ad5d3208a170d5c3, type: 3}
+--- !u!4 &8519 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 1002, guid: 3592adf1b6f449e3ad5d3208a170d5c3, type: 3}
+  m_PrefabInstance: {fileID: 8518}
   m_PrefabAsset: {fileID: 0}
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
