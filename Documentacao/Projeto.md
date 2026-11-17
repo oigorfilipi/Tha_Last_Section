@@ -2,9 +2,23 @@
 
 ## Objetivo e escopo
 
-The Last Section é o jogo 3D da equipe para a V2 de Projeto de Jogos Digitais II da UNITRI. O escopo aprovado é uma fase curta com troca de épocas, dois desafios, começo e resultados verificáveis. A entrega acadêmica inclui o projeto Unity inspecionável, o GDD atualizado, créditos e apresentação presencial.
+The Last Section é o jogo 3D da equipe para a V2 de Projeto de Jogos Digitais II da UNITRI, em revisão sob a visão Passado e Presente. O escopo inicial de uma fase curta evoluiu para dez fases com exploração, pistas temporais, puzzles, memórias e desbloqueios. A entrega acadêmica inclui o projeto Unity inspecionável, o GDD atualizado, créditos e apresentação presencial. A nova visão artística e de terror psicológico está planejada; não está implementada nesta auditoria.
 
-## Etapas
+## Auditoria v1.38 — 17/11/2026
+
+A auditoria iniciada em 16/11 foi interrompida pela indisponibilidade do ambiente e retomada com acesso aos arquivos. Os registros iniciais foram conferidos: AUDITORIA ainda estava em rascunho; relatórios auxiliares preservavam a análise. Foram consolidados sem repetir as verificações concluídas, após confirmar que os 247 arquivos inventariados mantinham os mesmos hashes.
+
+Resultados: inspeção dos 91 scripts próprios, 11 cenas, 20 prefabs, materiais, animações, áudio, imagens, conteúdo, configurações e dependências; revisão individual das dez fases; achados priorizados; critérios acadêmicos e roteiro de testes. As compilações isoladas anteriores passaram para Editor/Player. Não houve Play Mode, build, medição de desempenho ou escuta dos sons nesta auditoria. A ausência de erro estático não comprova campanha concluível.
+
+Principais prioridades: testar e estabilizar carrinho/caixas e movimentação; verificar segurança da alternância; validar progressão/save e avanço de fase; conferir referências gráficas ausentes; revisar mapas antes de integrar nova arte. Há quatro scripts não resolvidos no Volume padrão e sete referências antigas de depuração no Renderer, sem efeito de execução reproduzido. A nova monocromia depende de eliminar uso exclusivo de cores nos puzzles.
+
+Entregas de continuidade: [AGENTS](../AGENTS.md), [AUDITORIA](../Docs/AUDITORIA.md), [ROADMAP](../Docs/ROADMAP.md), [STATUS](../Docs/STATUS.md), [DECISOES](../Docs/DECISOES.md), inventário e evidências. O GDD mantém histórias geral e das dez fases; a Técnica mantém o mapa de implementação. Nenhum recurso do jogo foi alterado. A modificação preexistente de `Pele quente.mat` foi preservada e excluída da entrega documental.
+
+A etapa seguinte proposta é **2A: validação de movimento, carrinho/placa e caixas/reposição**, com correções condicionadas à reprodução e à autorização do usuário. O roadmap detalha as dez etapas, subdivididas em entregas pequenas. O estado do commit/tag e da publicação remota está em STATUS; não pressupor publicação por existir histórico local.
+
+## Cronograma acadêmico de referência
+
+A tabela abaixo reproduz os marcos do guia, não as datas reais de execução dos commits. O histórico subsequente registra a evolução efetiva. A cópia do guia informa apresentação em **03/12**, divergindo de 05/12 citado inicialmente; confirmar com a disciplina se houve mudança. Build é recomendada, não obrigatória.
 
 | Data | Versão | Entrega |
 |---|---|---|
@@ -582,7 +596,7 @@ Para validar na Cabine, abra a porta técnica com a chave no Presente. Fique ent
 
 ## Checklist da V2
 
-Cada item corresponde a uma verificação da rubrica. Marque após demonstrar o comportamento no jogo ou no Inspector.
+Cada item corresponde a uma verificação da rubrica ou a uma obrigação de apresentação. Marque após demonstrar o comportamento no jogo ou no Inspector. A auditoria v1.38 não marcou requisitos de execução como aprovados: consulte a matriz AC-01–20 e os testes T-01–12 em [AUDITORIA](../Docs/AUDITORIA.md). As histórias e roteiros anteriores permanecem como histórico; para o percurso atual use README e a matriz de auditoria.
 
 ### Mecânicas e C#
 

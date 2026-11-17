@@ -1,5 +1,17 @@
 # Documentação técnica
 
+## Auditoria técnica v1.38 — 17/11/2026
+
+Esta versão documenta a base de código `098c42d` / aplicativo `1.37.1`. Não altera scripts, cenas, prefabs, shaders, pacotes ou PlayerSettings. A [auditoria](../Docs/AUDITORIA.md) concentra os achados e a matriz de validação; [STATUS](../Docs/STATUS.md) define a retomada.
+
+Inspeção: 91 scripts próprios, 11 cenas, 20 prefabs e demais recursos, com 247 arquivos inventariados e hashes inalterados na retomada. Compilação isolada Roslyn dos scripts passou para Player e `UNITY_EDITOR` com 349 referências, sem executar a Unity. A checagem de 17.511 referências serializadas encontrou quatro scripts não localizados em `Assets/Settings/DefaultVolumeProfile.asset` e sete recursos antigos de depuração em `Assets/Settings/PC_Renderer.asset`; não foram removidos. O perfil padrão está vinculado às configurações globais URP. Impacto no Editor/Console pendente.
+
+Pontos a preservar: controlador e interação existentes, estados de cada puzzle, conteúdo em assets, Animator/keyframes e contratos de progresso. Riscos para a próxima revisão: empurrão precisa de Play Mode; alternância não verifica ocupação do destino; colliders de algumas passagens liberam antes do fim da abertura. Não refazer esses sistemas sem reproduzir o problema.
+
+O modo Padrão usa **Forward+** e o Econômico usa **Forward**, ambos na URP. Todos os materiais próprios usam URP/Lit. Toon Shading ainda não existe e deverá suportar ambos, luzes adicionais e a lanterna. P&B não pode depender exclusivamente de pós-processamento desativável. A implementação do corpo completo deve preservar o controlador e suas referências.
+
+O save atual usa PlayerPrefs para conclusões/memórias e preferências. Continuar não restaura tentativa intermediária. Alterar `companyName`/`productName`, nomes de cenas ou IDs persistidos requer avaliar migração. Não apagar o progresso pessoal durante testes. As etapas de implementação e seus critérios estão no [ROADMAP](../Docs/ROADMAP.md); métricas de desempenho, build e execução integral ainda não foram obtidas.
+
 ## Ambiente
 
 | Item | Configuração |

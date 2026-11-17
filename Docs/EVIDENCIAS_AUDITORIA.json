@@ -1,0 +1,520 @@
+{
+  "date": "2026-11-16",
+  "base": "098c42d",
+  "method": "Static serialized references and source inspection; not Unity runtime",
+  "yamlFilesScanned": 118,
+  "yamlParseLimit": [
+    {
+      "error": "Exception calling \"Deserialize\" with \"1\" argument(s): \"(Lin: 548, Col: 23, Chr: 14678) - (Lin: 548, Col: 41, Chr: 14696): Error while deserializing node [Scalar [anchor = , tag = , value = 0x01004b9000490000, style = Plain, isPlainImplicit = True, isQuotedImplicit = False]]\"",
+      "path": "I:\\1 - Projetos Pessoais\\Jogos\\ProvaGabriel-V2\\My project\\ProjectSettings\\ProjectSettings.asset",
+      "id": "1"
+    }
+  ],
+  "referenceOccurrences": 17511,
+  "missingExternal": [
+    {
+      "file": "Assets/Settings/DefaultVolumeProfile.asset",
+      "guid": "60f3b30c03e6ba64d9a27dc9dba8f28d"
+    },
+    {
+      "file": "Assets/Settings/DefaultVolumeProfile.asset",
+      "guid": "0fd9ee276a1023e439cf7a9c393195fa"
+    },
+    {
+      "file": "Assets/Settings/DefaultVolumeProfile.asset",
+      "guid": "5a00a63fdd6bd2a45ab1f2d869305ffd"
+    },
+    {
+      "file": "Assets/Settings/DefaultVolumeProfile.asset",
+      "guid": "74955a4b0b4243bc87231e8b59ed9140"
+    },
+    {
+      "file": "Assets/Settings/PC_Renderer.asset",
+      "guid": "e5c6678ed2aaa91408dd3df699057aae"
+    },
+    {
+      "file": "Assets/Settings/PC_Renderer.asset",
+      "guid": "03cfc4915c15d504a9ed85ecc404e607"
+    },
+    {
+      "file": "Assets/Settings/PC_Renderer.asset",
+      "guid": "53a11f4ebaebf4049b3638ef78dc9664"
+    },
+    {
+      "file": "Assets/Settings/PC_Renderer.asset",
+      "guid": "8f96cd657dc40064aa21efcc7e50a2e7"
+    },
+    {
+      "file": "Assets/Settings/PC_Renderer.asset",
+      "guid": "57d7c4c16e2765b47a4d2069b311bffe"
+    },
+    {
+      "file": "Assets/Settings/PC_Renderer.asset",
+      "guid": "24ec0e140fb444a44ab96ee80844e18e"
+    },
+    {
+      "file": "Assets/Settings/PC_Renderer.asset",
+      "guid": "b9a23f869c4fd45f19c5ada54dd82176"
+    }
+  ],
+  "missingLocal": [],
+  "duplicateLocalIds": [],
+  "buttonsChecked": 69,
+  "buttonProblems": [],
+  "textsChecked": 223,
+  "textsWithoutFont": [],
+  "changedScripts": [],
+  "audio": [
+    {
+      "path": "Assets\\TheLastSection\\Audio\\Abertura da grade.wav",
+      "code": 1,
+      "channels": 1,
+      "rate": 32000,
+      "byteRate": 64000,
+      "bits": 16,
+      "seconds": 0.98,
+      "peak": 0.6958,
+      "rms": 0.151,
+      "samplesAtFullScale": 0,
+      "bytes": 62764
+    },
+    {
+      "path": "Assets\\TheLastSection\\Audio\\Abertura da porta técnica.wav",
+      "code": 1,
+      "channels": 1,
+      "rate": 32000,
+      "byteRate": 64000,
+      "bits": 16,
+      "seconds": 0.77,
+      "peak": 0.6958,
+      "rms": 0.1533,
+      "samplesAtFullScale": 0,
+      "bytes": 49324
+    },
+    {
+      "path": "Assets\\TheLastSection\\Audio\\Aterrissagem.wav",
+      "code": 1,
+      "channels": 1,
+      "rate": 32000,
+      "byteRate": 64000,
+      "bits": 16,
+      "seconds": 0.246,
+      "peak": 0.6653,
+      "rms": 0.115,
+      "samplesAtFullScale": 0,
+      "bytes": 15788
+    },
+    {
+      "path": "Assets\\TheLastSection\\Audio\\Aurora - Passado.wav",
+      "code": 1,
+      "channels": 1,
+      "rate": 24000,
+      "byteRate": 48000,
+      "bits": 16,
+      "seconds": 8,
+      "peak": 0.46,
+      "rms": 0.0907,
+      "samplesAtFullScale": 0,
+      "bytes": 384044
+    },
+    {
+      "path": "Assets\\TheLastSection\\Audio\\Aurora - Presente.wav",
+      "code": 1,
+      "channels": 1,
+      "rate": 24000,
+      "byteRate": 48000,
+      "bits": 16,
+      "seconds": 8,
+      "peak": 0.46,
+      "rms": 0.0948,
+      "samplesAtFullScale": 0,
+      "bytes": 384044
+    },
+    {
+      "path": "Assets\\TheLastSection\\Audio\\Cabine - Derrota.wav",
+      "code": 1,
+      "channels": 1,
+      "rate": 32000,
+      "byteRate": 64000,
+      "bits": 16,
+      "seconds": 0.79,
+      "peak": 0.5798,
+      "rms": 0.1191,
+      "samplesAtFullScale": 0,
+      "bytes": 50604
+    },
+    {
+      "path": "Assets\\TheLastSection\\Audio\\Cabine - Vitoria.wav",
+      "code": 1,
+      "channels": 1,
+      "rate": 32000,
+      "byteRate": 64000,
+      "bits": 16,
+      "seconds": 0.99,
+      "peak": 0.5798,
+      "rms": 0.1146,
+      "samplesAtFullScale": 0,
+      "bytes": 63404
+    },
+    {
+      "path": "Assets\\TheLastSection\\Audio\\Coleta da chave.wav",
+      "code": 1,
+      "channels": 1,
+      "rate": 32000,
+      "byteRate": 64000,
+      "bits": 16,
+      "seconds": 0.237,
+      "peak": 0.5798,
+      "rms": 0.0916,
+      "samplesAtFullScale": 0,
+      "bytes": 15212
+    },
+    {
+      "path": "Assets\\TheLastSection\\Audio\\Coleta do fragmento.wav",
+      "code": 1,
+      "channels": 1,
+      "rate": 32000,
+      "byteRate": 64000,
+      "bits": 16,
+      "seconds": 0.274,
+      "peak": 0.5707,
+      "rms": 0.1307,
+      "samplesAtFullScale": 0,
+      "bytes": 17580
+    },
+    {
+      "path": "Assets\\TheLastSection\\Audio\\Impulsao.wav",
+      "code": 1,
+      "channels": 1,
+      "rate": 32000,
+      "byteRate": 64000,
+      "bits": 16,
+      "seconds": 0.158,
+      "peak": 0.5096,
+      "rms": 0.1074,
+      "samplesAtFullScale": 0,
+      "bytes": 10156
+    },
+    {
+      "path": "Assets\\TheLastSection\\Audio\\Painel - Acerto.wav",
+      "code": 1,
+      "channels": 1,
+      "rate": 32000,
+      "byteRate": 64000,
+      "bits": 16,
+      "seconds": 0.37,
+      "peak": 0.5646,
+      "rms": 0.1559,
+      "samplesAtFullScale": 0,
+      "bytes": 23724
+    },
+    {
+      "path": "Assets\\TheLastSection\\Audio\\Painel - Erro.wav",
+      "code": 1,
+      "channels": 1,
+      "rate": 32000,
+      "byteRate": 64000,
+      "bits": 16,
+      "seconds": 0.235,
+      "peak": 0.5646,
+      "rms": 0.1415,
+      "samplesAtFullScale": 0,
+      "bytes": 15084
+    },
+    {
+      "path": "Assets\\TheLastSection\\Audio\\Passo 01.wav",
+      "code": 1,
+      "channels": 1,
+      "rate": 32000,
+      "byteRate": 64000,
+      "bits": 16,
+      "seconds": 0.176,
+      "peak": 0.5798,
+      "rms": 0.1129,
+      "samplesAtFullScale": 0,
+      "bytes": 11308
+    },
+    {
+      "path": "Assets\\TheLastSection\\Audio\\Passo 02.wav",
+      "code": 1,
+      "channels": 1,
+      "rate": 32000,
+      "byteRate": 64000,
+      "bits": 16,
+      "seconds": 0.184,
+      "peak": 0.5798,
+      "rms": 0.1085,
+      "samplesAtFullScale": 0,
+      "bytes": 11820
+    },
+    {
+      "path": "Assets\\TheLastSection\\Audio\\Passo 03.wav",
+      "code": 1,
+      "channels": 1,
+      "rate": 32000,
+      "byteRate": 64000,
+      "bits": 16,
+      "seconds": 0.171,
+      "peak": 0.5798,
+      "rms": 0.1167,
+      "samplesAtFullScale": 0,
+      "bytes": 10988
+    },
+    {
+      "path": "Assets\\TheLastSection\\Audio\\Passo 04.wav",
+      "code": 1,
+      "channels": 1,
+      "rate": 32000,
+      "byteRate": 64000,
+      "bits": 16,
+      "seconds": 0.191,
+      "peak": 0.5798,
+      "rms": 0.0925,
+      "samplesAtFullScale": 0,
+      "bytes": 12268
+    },
+    {
+      "path": "Assets\\TheLastSection\\Audio\\Sala Vazia.wav",
+      "code": 1,
+      "channels": 1,
+      "rate": 22050,
+      "byteRate": 44100,
+      "bits": 16,
+      "seconds": 12,
+      "peak": 0.3101,
+      "rms": 0.0823,
+      "samplesAtFullScale": 0,
+      "bytes": 529244
+    },
+    {
+      "path": "Assets\\TheLastSection\\Audio\\Troca de Rolo.wav",
+      "code": 1,
+      "channels": 1,
+      "rate": 22050,
+      "byteRate": 44100,
+      "bits": 16,
+      "seconds": 0.72,
+      "peak": 0.6232,
+      "rms": 0.0789,
+      "samplesAtFullScale": 0,
+      "bytes": 31796
+    }
+  ],
+  "clips": [
+    {
+      "path": "Assets/TheLastSection/Animations/AbrirArquivo.anim",
+      "duration": 0.6,
+      "rate": 60,
+      "loop": 0,
+      "tracks": [
+        {
+          "path": "Folha",
+          "keyframes": 3
+        }
+      ],
+      "events": []
+    },
+    {
+      "path": "Assets/TheLastSection/Animations/AbrirCompartimento.anim",
+      "duration": 0.6,
+      "rate": 60,
+      "loop": 0,
+      "tracks": [
+        {
+          "path": "Folha",
+          "keyframes": 3
+        }
+      ],
+      "events": []
+    },
+    {
+      "path": "Assets/TheLastSection/Animations/AbrirGaveta.anim",
+      "duration": 0.55,
+      "rate": 60,
+      "loop": 0,
+      "tracks": [
+        {
+          "path": "Folha",
+          "keyframes": 3
+        }
+      ],
+      "events": []
+    },
+    {
+      "path": "Assets/TheLastSection/Animations/AbrirGrade.anim",
+      "duration": 0.85,
+      "rate": 60,
+      "loop": 0,
+      "tracks": [
+        {
+          "path": "Folha",
+          "keyframes": 3
+        }
+      ],
+      "events": [
+        {
+          "time": 0.016666668,
+          "functionName": "PlayAnimationSound",
+          "data": "",
+          "objectReferenceParameter": {
+            "fileID": 8300000,
+            "guid": "e6f68d04c44341478db7789b7b3d0cb4",
+            "type": 3
+          },
+          "floatParameter": 0,
+          "intParameter": 0,
+          "messageOptions": 0
+        }
+      ]
+    },
+    {
+      "path": "Assets/TheLastSection/Animations/AbrirObturador.anim",
+      "duration": 0.85,
+      "rate": 60,
+      "loop": 0,
+      "tracks": [
+        {
+          "path": "Folha",
+          "keyframes": 3
+        }
+      ],
+      "events": []
+    },
+    {
+      "path": "Assets/TheLastSection/Animations/AbrirPainelManutencao.anim",
+      "duration": 0.6,
+      "rate": 60,
+      "loop": 0,
+      "tracks": [
+        {
+          "path": "Folha",
+          "keyframes": 3
+        }
+      ],
+      "events": []
+    },
+    {
+      "path": "Assets/TheLastSection/Animations/AbrirPortaTecnica.anim",
+      "duration": 0.65,
+      "rate": 60,
+      "loop": 0,
+      "tracks": [
+        {
+          "path": "Folha",
+          "keyframes": 3
+        }
+      ],
+      "events": [
+        {
+          "time": 0.016666668,
+          "functionName": "PlayAnimationSound",
+          "data": "",
+          "objectReferenceParameter": {
+            "fileID": 8300000,
+            "guid": "4b2c38d9156f4be2a092a684a44281ca",
+            "type": 3
+          },
+          "floatParameter": 0,
+          "intParameter": 0,
+          "messageOptions": 0
+        }
+      ]
+    },
+    {
+      "path": "Assets/TheLastSection/Animations/EntradaCineAurora.anim",
+      "duration": 1.05,
+      "rate": 60,
+      "loop": 0,
+      "tracks": [
+        {
+          "path": "",
+          "attribute": "m_Alpha",
+          "keyframes": 5
+        }
+      ],
+      "events": []
+    },
+    {
+      "path": "Assets/TheLastSection/Animations/ExibirEpoca.anim",
+      "duration": 1.45,
+      "rate": 60,
+      "loop": 0,
+      "tracks": [
+        {
+          "path": "Cartao",
+          "keyframes": 5
+        }
+      ],
+      "events": []
+    },
+    {
+      "path": "Assets/TheLastSection/Animations/GestoMarta.anim",
+      "duration": 2.6,
+      "rate": 60,
+      "loop": 1,
+      "tracks": [
+        {
+          "path": "Punho/Mao",
+          "keyframes": 3
+        }
+      ],
+      "events": []
+    },
+    {
+      "path": "Assets/TheLastSection/Animations/GirarRolosProjetor.anim",
+      "duration": 1.5,
+      "rate": 60,
+      "loop": 0,
+      "tracks": [
+        {
+          "path": "Rolo esquerdo/Eixo",
+          "keyframes": 5
+        },
+        {
+          "path": "Rolo direito/Eixo",
+          "keyframes": 5
+        }
+      ],
+      "events": []
+    },
+    {
+      "path": "Assets/TheLastSection/Animations/RevelarFotogramaSala2.anim",
+      "duration": 0.9,
+      "rate": 60,
+      "loop": 0,
+      "tracks": [
+        {
+          "path": "",
+          "attribute": "m_Alpha",
+          "keyframes": 5
+        }
+      ],
+      "events": []
+    },
+    {
+      "path": "Assets/TheLastSection/Animations/RevelarProjecaoFinal.anim",
+      "duration": 1.2,
+      "rate": 60,
+      "loop": 0,
+      "tracks": [
+        {
+          "path": "",
+          "attribute": "m_Alpha",
+          "keyframes": 5
+        }
+      ],
+      "events": []
+    }
+  ],
+  "unknownOwnAssets": [],
+  "continuity": {
+    "verifiedOn": "2026-11-17",
+    "inventoriedFiles": 247,
+    "hashDifferences": 0,
+    "gameplayModified": false,
+    "unityPlayModeExecuted": false,
+    "windowsBuildExecuted": false,
+    "sourceCompilation": "Inspeção anterior: 91 scripts / 349 referências, Player e UNITY_EDITOR; não repetida",
+    "preservedMaterialSha256": "92402ee0b2b01b8fe4081fb00d1d041249aa9737ae7910fbbd7c3d08a111139e"
+  }
+}

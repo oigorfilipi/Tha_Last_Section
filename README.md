@@ -4,7 +4,20 @@ The Last Section é um quebra-cabeça 3D em primeira pessoa. Num cinema abandona
 
 O projeto é desenvolvido para a V2 de Projeto de Jogos Digitais II da UNITRI. O alvo é Windows e a direção visual é low poly.
 
-## Versão 1.37.1
+## Auditoria v1.38 — 17/11/2026
+
+Entrega exclusivamente documental da revisão **Passado e Presente**. O aplicativo mantém a base **1.37.1**: nenhuma melhoria de gameplay, cena, material ou configuração foi aplicada nesta etapa.
+
+- [Auditoria completa](Docs/AUDITORIA.md): cobertura, problemas priorizados, revisão das dez fases, checklist acadêmico e testes pendentes na Unity.
+- [Roadmap incremental](Docs/ROADMAP.md): entregas pequenas e critérios de aceitação, começando pela validação de movimentação, carrinho e caixas.
+- [Estado de continuidade](Docs/STATUS.md) e [decisões](Docs/DECISOES.md): próximo passo, restrições e situação do versionamento. Orientações gerais em [AGENTS.md](AGENTS.md).
+- [Inventário de arquivos](Docs/INVENTARIO_AUDITORIA.csv) e [evidências estáticas](Docs/EVIDENCIAS_AUDITORIA.json): resultados preservados da inspeção. Os 247 arquivos inventariados permaneceram iguais na retomada.
+
+Foram inspecionados 91 scripts próprios, 11 cenas e 20 prefabs, além dos demais recursos e configurações. A compilação isolada passou para Editor/Player; **Play Mode, campanha completa, build e desempenho não foram validados nesta auditoria**. Onze referências externas de configurações gráficas precisam de conferência no Editor. Aprovação da implementação seguinte ainda é necessária.
+
+A direção futura é Low-Poly Stylized com Cel Shading, Presente azul acolhedor e Passado preto e branco opressivo. Isso está planejado, não implementado. A história vigente e as histórias das dez fases permanecem no [GDD](Documentacao/GDD.md).
+
+## Funcionalidades da base 1.37.1
 
 - Menu principal com as fases **Cabine**, **Bilheteria**, **Manutenção**, **Depósito**, **Corredor de Serviço**, **Sala 2**, **Saguão**, **Administração**, **Arquivo Fechado** e **A Última Sessão**. A abertura apresenta Lia, o ingresso de Helena e a missão de recuperar o trecho da última sessão.
 - A Cabine abre com uma transição do preto para o cartão **Cine Aurora**, que apresenta a volta de Lia e o ingresso de Helena. **Continuar** ou **Enter** inicia a exploração.
@@ -135,6 +148,7 @@ Unity 6000.6.6f1, C#, URP 17.6.0, Input System 1.20.0 e Unity UI 2.6.0.
 
 | Versão | Entrega |
 |---|---|
+| `v1.38` | Auditoria e planejamento da revisão Passado e Presente, sem alterações no jogo; registros de continuidade, inventário e validação pendente. |
 | `v1.37.1` | Correção do empurrão do carrinho da Cabine e das caixas do Depósito. |
 | `v1.37` | Revisão da Sala 2 até o encerramento, incluindo os depoimentos e o arquivo de Memórias. |
 | `v1.36` | Revisão dos puzzles e dos desbloqueios da Bilheteria até a Sala 2. |

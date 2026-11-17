@@ -2,7 +2,17 @@
 
 ## Identidade
 
-**The Last Section** é um quebra-cabeça de exploração 3D em primeira pessoa para Windows. Destina-se a jogadores que gostam de mistério ambiental e de puzzles resolvidos observando mudanças no espaço. A sessão planejada tem uma fase curta.
+**The Last Section** é um quebra-cabeça de exploração 3D em primeira pessoa para Windows. Destina-se a jogadores que gostam de mistério ambiental e de puzzles resolvidos observando mudanças no espaço. A base atual possui dez fases, ligadas por memórias e desbloqueios; o avanço ocorre pelo menu. O escopo inicial de uma fase curta foi ampliado durante o desenvolvimento.
+
+## Revisão Passado e Presente — 17/11/2026
+
+A entrega documental `v1.38` audita a base jogável `v1.37.1`. A história abaixo e os textos de cada fase descrevem o conteúdo existente; não foram substituídos por um enredo novo. A campanha não foi percorrida em Play Mode nesta auditoria. O [diagnóstico](../Docs/AUDITORIA.md) e o [roadmap](../Docs/ROADMAP.md) distinguem implementação, riscos e propostas.
+
+Direção aprovada para as próximas entregas: Low-Poly Stylized trabalhado, Cel Shading, Presente azulado/acolhedor com detalhes inquietantes e Passado integralmente preto e branco/opressivo, com exceções cromáticas somente se justificadas na narrativa. O foco evolui para terror psicológico e mistério, com pistas ambientais, sem depender de sustos gratuitos. A apresentação atual ainda usa passado âmbar e presente frio/fechado.
+
+A justificativa narrativa desse novo contraste precisa ser proposta e aprovada antes de alterar fatos sobre Lia, Helena, Inês e a retirada dos depoimentos. O plano preserva a investigação e suas recompensas, ampliando exploração e consequências espaciais. Cada mapa terá introdução, objetivo, puzzle temporal, descoberta, recompensa e encerramento documentados antes da sua revisão. Não há autorização nesta etapa para implementar a reformulação.
+
+Corpo completo, animações de locomoção/interação, introdução cinematográfica pulável, novas ambiências, segredos e conquistas são metas futuras. A câmera atual permanece em primeira pessoa; corpo completo não implica troca automática de perspectiva. Puzzles baseados em cor precisam de símbolos/formas antes da monocromia, especialmente o Depósito.
 
 ## História do jogo
 
@@ -390,5 +400,6 @@ No painel da Cabine, notas graves e descendentes acompanham o reinício de uma s
 - 15/11/2026 — `v1.33`. O painel de projeção sinaliza por som a ordem incorreta e a solução.
 - 15/11/2026 — `v1.34`. O desfecho da Cabine recebe sons distintos para vitória e derrota.
 - 15/11/2026 — `v1.37.1`. O empurrão por contato segue a direção em que o jogador tenta andar.
+- 17/11/2026 — `v1.38`. Auditoria documental; escopo atual corrigido para dez fases e nova direção artística/narrativa registrada como planejamento. Histórias e comportamentos existentes preservados; testes em Unity pendentes.
 - [Guia de Desenvolvimento 3D com Unity — UNITRI](https://ead.unitri.edu.br/pluginfile.php/308379/mod_assign/intro/guia_projeto_jogos_3d_unity_v2.html)
 - [Créditos e instruções de execução](../README.md)

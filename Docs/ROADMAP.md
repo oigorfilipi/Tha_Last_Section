@@ -1,0 +1,127 @@
+# Roadmap de revisão
+
+Consolidado em **17/11/2026** a partir da [auditoria](AUDITORIA.md). Somente a etapa 1 está autorizada e entregue como inspeção de arquivos/documentação. Os testes de execução permanecem pendentes. **Nenhuma entrega de implementação abaixo começou.** Cada entrega termina com demonstração, registro e autorização do usuário para a seguinte.
+
+## Critérios comuns de entrega
+
+- Trabalhar sobre a base existente, preservando alterações do usuário e recursos funcionais.
+- Definir um comportamento pequeno, seus arquivos afetados e um teste com resultado observável.
+- Validar caminho correto, erro/ação fora de ordem, pausa, reinício e persistência quando envolvidos. Teste estático não substitui Play Mode.
+- Não declarar concluída uma integração ainda não executada. Se o ambiente não permitir testar, registrar limitação e roteiro; aguardar a validação necessária antes de avançar sobre essa dependência.
+- Atualizar README, GDD, Técnica, Projeto e registros de Docs conforme a mudança. Histórias geral e por fase permanecem no GDD, separadas de propostas.
+- Versionar em commit/tag incrementais; registrar separadamente push/release. Não reservar versões futuras como se já existissem.
+- Não incluir melhoria visual ampla em correção de gameplay. Quando um símbolo, feedback ou interface for necessário à solução, limitar a alteração ao requisito da entrega.
+
+## Etapa 1 — Auditoria e diagnóstico
+
+**Situação:** inspeção estática/documentação concluídas; validação em Unity pendente.
+
+Entregues: inventário com hashes, cobertura de código e recursos, análise individual das dez fases, achados priorizados, checklist acadêmico, testes T-01–12, decisões e este plano. Não foram alterados recursos do jogo. Compilações isoladas anteriores foram reaproveitadas após confirmação de conteúdo idêntico.
+
+## Etapa 2 — Correção da gameplay
+
+Objetivo: assegurar que as regras existentes possam ser compreendidas, concluídas e repetidas antes de ampliar mapas.
+
+| Entrega pequena | Trabalho proposto | Dependências / aceitação |
+|---|---|---|
+| **2A · Movimento e objetos físicos** | Reproduzir na Unity caminhada, corrida, salto, agachar/levantar, carrinho/placa da Cabine e caixas/reposição do Depósito. Corrigir apenas o que falhar; avaliar recuperação do carrinho se houver encurralamento real. | A-001/008. T-02 e rota completa da Cabine T-03 aprovados; sem trocar o controlador por outro sistema nem redesenhar os mapas. Registrar posições/casos de falha. |
+| 2B.1 · Segurança temporal | Testar geometria exclusiva e objetos móveis ao alternar; definir rejeição de troca ou reposicionamento seguro somente conforme casos observados, com feedback claro. | A-002. Dez cenas verificadas por grupos, começando Cabine/Depósito; jogador não preso/sem chão, estados preservados. |
+| 2B.2 · Leitura e mecanismos | Validar coleta no compartimento, alcance de interação e liberação das colisões durante animação. Dar símbolos/formas às caixas/vagas antes de P&B. | A-010/011. Puzzle executável sem distinção de matiz; bloqueio físico acompanha abertura sem impedir saída. |
+| 2C.1 · Progressão e salvamento | Testar conclusões, memórias, reset e primeira fase incompleta; esclarecer o significado de Continuar. Definir se haverá checkpoints antes de criá-los. | A-004/007. T-10 em dados de teste; save pessoal preservado; nenhum desbloqueio indevido ou repetição de recompensa. |
+| 2C.2 · Avanço de fase | Adicionar avanço para próxima fase no resultado, mantendo repetir/menu; última fase tem encerramento próprio. Evitar cliques duplicados e carregar somente destino desbloqueado. | A-003 e 2C.1. Caminho Menu → fases 1–10 → final funciona, inclusive após fechar/reabrir. O refinamento cinematográfico virá na etapa 8. |
+| 2C.3 · Validação da campanha | Percorrer uma fase por entrega, usando T-05/06. Corrigir objetivos, pistas, estados e bloqueios demonstrados. | Não reimplementar puzzles que já passaram. Cada fase conclui, repete e libera a seguinte antes de avançar à próxima revisão. |
+| 2D · Integridade gráfica da base | Conferir no Inspector/Console quatro scripts do Volume padrão e sete referências antigas do Renderer; reparar só dependências com efeito comprovado. | A-005/006. Conservar engine/pacotes; validar as duas qualidades. Se isso impedir 2A, antecipar somente o reparo indispensável e registrar a dependência. |
+
+**Saída da etapa:** campanha atual validada em execução, sem bloqueios conhecidos pendentes; critérios acadêmicos de física, dois desafios, vitória/derrota e reinícios preservados. A aceitação de uma fase não valida automaticamente as outras nove.
+
+## Etapa 3 — Reconstrução e ampliação dos mapas
+
+Objetivo: exploração com propósito, orientação espacial e relações temporais mais fortes. Antes de editar cada cena, definir sua pequena planta e atualizar no GDD o objetivo, a descoberta narrativa e a recompensa. Não construir dez mapas de uma vez.
+
+| Entrega / fase | Espaços e função propostos | Identidade do desafio a preservar/aprofundar |
+|---|---|---|
+| 3A · Cabine | Chegada, projeção e acesso técnico; teto e ocultação da trajetória das portas | Ensino de época, investigação, carrinho e painel; manter derrota/reinício demonstráveis |
+| 3B · Bilheteria | Fila, guichês e arquivo interno | Cruzar assento/mapa e localizar registro |
+| 3C · Manutenção | Bancada, quadro e ligação de serviço | Recuperar ferramenta e reconstruir circuito entre épocas |
+| 3D · Depósito | Triagem, estoque e rota de manobra | Alterar disposição no Passado para abrir passagem no Presente |
+| 3E · Corredor de Serviço | Posto de vigia, curva e saída lateral | Lanterna, alcance e observação de pistas ambientais |
+| 3F · Sala 2 | Consulta, console e inspeção da tela | Ajustar projeção e interpretar resultado visual |
+| 3G · Saguão | Espera, mural e acesso administrativo | Testemunho temporal e contradição entre fontes |
+| 3H · Administração | Recepção, sala e protocolo | Reconstruir cronologia com significado, além de ordenar números |
+| 3I · Arquivo Fechado | Catálogo, estantes e mecanismo | Combinar posição/símbolo entre épocas para recuperar B |
+| 3J · A Última Sessão | Entrada principal da sala e projeção final | Recombinar aprendizados e recompensar a investigação |
+
+Cada revisão começa com a cena atual, utiliza prefabs e produz primeiro um percurso funcional. Uma área secundária precisa conter pista, interação, recompensa ou finalidade atmosférica especificada. Não aumentar metros/salas sem finalidade. Passagens devem acomodar cápsula, objetos físicos e câmera; testar as duas épocas, portas e retorno. O acabamento visual completo fica na etapa 4.
+
+**Dependência narrativa:** a justificativa da nova relação emocional das épocas precisa ser decidida antes de alterar fatos e objetos narrativos dos mapas. Antecipar o documento de intenção da etapa 6 é permitido; não antecipa toda a produção de efeitos/cutscenes.
+
+## Etapa 4 — Reformulação visual
+
+| Entrega | Escopo | Aceitação |
+|---|---|---|
+| 4A · Prova visual em uma fase | Paletas, materiais Toon com faixas, hard shadows e resposta à luz. Provar primeiro em Cabine, incluindo objetos representativos da lanterna. | Forward+ e Forward, efeitos on/off, Presente azul acolhedor e Passado P&B legível. Nenhum puzzle perde informação. Medir custo no hardware-alvo. Aprovação visual antes de replicar. |
+| 4B · Kit Low-Poly Stylized | Arquitetura, móveis, máquinas e decoração com silhuetas próprias, pivôs/escala corretos, materiais compartilhados e prefabs/variants quando úteis. | Selecionáveis/editáveis, colisores simples coerentes e identidade uniforme. Fontes e licenças registradas. Sem substituição de toda a cena por gerador em runtime. |
+| 4C · Propagação por fase | Aplicar kit/paleta/iluminação a uma fase de cada vez, priorizando orientação do jogador. | Percurso e renderização aprovados novamente nessa fase; evitar luzes/contornos que escondam pistas. |
+
+P&B e leitura de luz são identidade essencial, não uma opção pesada que desaparece ao desligar pós-processamento. Contornos, bloom e névoa devem complementar as faixas; contornos são condicionais à estética e desempenho. Névoa volumétrica real não é requisito de implementação imediato: avaliar alternativas estilizadas leves.
+
+## Etapa 5 — Personagens e animações
+
+1. **5A:** visual corporal completo de Lia com cabeça, tronco, membros e mãos/pés estilizados; integrar rig ao prefab existente. Decidir apresentação do corpo pela câmera em primeira pessoa antes de animar. Não mudar para terceira pessoa sem decisão explícita.
+2. **5B:** idle, caminhar, correr, saltar/aterrissar, agachar e transições ligadas aos estados reais do controlador; evitar câmera vendo dentro da cabeça e clipping nas ferramentas.
+3. **5C:** interagir/coletar/manipular, sem atrasar indevidamente o comando; testar interrupções por pausa, troca temporal e resultado.
+4. **5D:** aprimorar Marta e mecanismos, um conjunto por entrega. Preservar clips editáveis com keyframes Unity e sincronizar colisores/sons quando aplicável.
+
+Aceitação: visual e animação correspondem à ação; locomover/empurrar continua funcionando; todos os recursos são inspecionáveis, sem lógica dependente de nomes frágeis de ossos não documentados.
+
+## Etapa 6 — Atmosfera e narrativa
+
+1. **6A — documento e mapa de revelações:** preservar fatos aprovados da investigação e propor como o Presente aparentemente feliz se relaciona com o Passado opressivo. Identificar o que cada fase conta por espaço, texto, som e ação. Aprovar antes de mudar o enredo.
+2. **6B — um trecho piloto:** suspense ambiental, pista oculta e consequência temporal com contexto; nada de sustos aleatórios. Atualizar textos da fase e a história no GDD.
+3. **6C — integração por capítulo/fase:** distribuir revelações e respiros, evitando repetição dos cartões e incompatibilidade entre memórias e cena.
+
+Aceitação: jogador consegue explicar objetivo, motivo, descoberta e próximo passo; roteiro não revela o final cedo; desconforto não compromete legibilidade. A proposta 6A pode preceder a produção dos mapas por dependência narrativa, com registro da alteração de ordem.
+
+## Etapa 7 — Áudio e efeitos
+
+1. **7A:** grupo Ambiente separado, integração das preferências e migração dos valores sem resetar escolhas existentes; testar sliders no menu e pausa.
+2. **7B:** ambiências e trilhas por época/área, variações e transições; comparar loops por escuta, registrar origem/licença e conservar fontes editáveis.
+3. **7C:** passos por superfície, mecanismos, coleta, puzzle, descobertas e conclusão; spatial blend/atenuação coerentes, sem duplicar eventos.
+4. **7D:** partículas e feedback temporal/contextual leves, ajustáveis quando pesados; validar carga e leitura no modo Econômico.
+
+Aceitação: controles independentes funcionam após reabrir, sons não saturam nem se sobrepõem de forma indevida, feedback se repete quando deve e dispara uma vez por evento único. Validar áudio por escuta, não apenas por referência no Inspector.
+
+## Etapa 8 — Cutscenes, menus e transições
+
+1. **8A:** introdução após Novo Jogo, com câmera/iluminação e trilha planejadas; avaliar Timeline/Cinemachine compatíveis com a versão fixada antes de adicionar pacotes. Pular em qualquer momento precisa produzir o mesmo estado inicial que assistir até o fim. Testar pausa, retorno ao menu e repetir Novo Jogo.
+2. **8B:** composição cinematográfica do menu, hierarquia de Novo Jogo/Continuar/Seleção de Fases/Configurações/Créditos/Sair; nenhuma opção sem ação real. Definir idioma dos rótulos de forma consistente. Conquistas aparece apenas com sistema pronto na etapa 9.
+3. **8C:** pausa, HUD, interação, resultados e configurações responsivas; feedback de aplicar/salvar/carregar. Resoluções 720p/1080p/4K, padrão Full HD; preservar suporte atual.
+4. **8D:** transições de fase/época e final, curtas e puláveis quando narrativas. Restaurar câmera, controle, áudio e estado mesmo em interrupções.
+
+Aceitação: fluxo completo Menu → introdução/skip → gameplay → resultado → próxima fase; opção Continuar respeita save; nenhum estado preso em fade, carregamento ou pausa.
+
+## Etapa 9 — Segredos e conquistas
+
+1. **9A:** definir IDs estáveis, tabela de condições, ícones, progresso e política de reset; decidir se Novo Jogo preserva conquistas de perfil. Reutilizar eventos de gameplay já confiáveis.
+2. **9B:** entregar um segredo encontrável por pista e uma conquista persistente, com feedback visual/sonoro; testar repetir/coletar/reabrir sem duplicar.
+3. **9C:** expandir por fase e criar tela de conquistas com estados bloqueado/desbloqueado/progresso. Incluir primeira/todas as fases, final, primeiro/todos os segredos, áreas e puzzles especiais existentes.
+
+Aceitação: condição observável, IDs únicos, contagem correta, persistência após fechar/reabrir e política de migração documentada. Não criar conquista para evento que o jogo não consegue detectar ou para área ainda inexistente.
+
+## Etapa 10 — Polimento, otimização e testes finais
+
+1. **10A:** campanha completa em save limpo e existente; entradas fora de ordem, pausa, reinício, Novo Jogo, skip e configurações. Registrar regressões com evidência.
+2. **10B:** medir Profiler/Frame Debugger e build no hardware-alvo; otimizar apenas custos encontrados. Comparar memória após repetir cenas e reduzir luzes/passes/GC com preservação da gameplay.
+3. **10C:** conferir vinte itens da rubrica, origem dos recursos e explicações por integrante; atualizar documentos, créditos e instruções.
+4. **10D:** empacotar fonte e build Windows testada quando disponível; registrar limitações e publicar versão/tag/release reais. Não usar a falta de build para inventar reprovação acadêmica: o guia permite apresentação pelo Editor.
+
+## Dependências e decisões ainda abertas
+
+- Nome comercial definitivo e eventual migração de identificadores/saves.
+- Justificativa narrativa do contraste novo, preservando ou revisando explicitamente fatos existentes.
+- Política de checkpoint intermediário e reset de conquistas futuras.
+- Hardware-alvo e orçamento de desempenho, definidos por medição antes de prometer FPS.
+- Enquadramento do corpo completo na câmera atual; não há autorização para trocar o tipo de câmera nesta auditoria.
+- Dez fases conectadas por progressão são a base. Converter tudo em um mundo contínuo é uma mudança de escopo separada.
+
+Essas decisões não impedem concluir a auditoria nem começar **2A**, após autorização. A entrega acadêmica e a visão completa de produto têm escopos distintos; preservar uma versão demonstrável enquanto o refinamento evolui.

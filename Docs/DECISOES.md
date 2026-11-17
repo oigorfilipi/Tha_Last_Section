@@ -1,0 +1,44 @@
+# Registro de decisões
+
+Consolidado em 17/11/2026. As decisões de direção/planejamento não significam implementação. Somente auditoria e documentação estão autorizadas nesta entrega.
+
+| ID | Data | Decisão | Motivo / consequência |
+|---|---|---|---|
+| D-001 | 16/11/2026 | Executar apenas auditoria nesta entrega. | A instrução inicial delimita explicitamente esta execução; correções ficam na próxima etapa. |
+| D-002 | 16/11/2026 | Preservar o projeto e os sistemas existentes. | Melhorar de forma incremental; remoções dependem de análise de referências e justificativa técnica. |
+| D-003 | 16/11/2026 | Registrar continuidade em arquivos versionados. | Retomadas devem depender do repositório, não do histórico do chat. |
+| D-004 | 16/11/2026 | Tratar Low-Poly Stylized, Cel Shading, presente azul acolhedor e passado monocromático opressivo como direção-alvo. | Não confundir intenção artística com recursos já implementados. |
+| D-005 | 16/11/2026 | Preservar identificadores técnicos The Last Section. | “Passado e Presente” é usado no novo pedido; renomeação técnica e migração de saves não foram solicitadas nesta auditoria. |
+| D-006 | 16/11/2026 | Separar inspeção estática, simulação, Play Mode e perfil de desempenho. | Não apresentar indícios como bugs reproduzidos nem métricas estimadas como medições. |
+| D-007 | 17/11/2026 | Reaproveitar as verificações anteriores após conferir os 247 hashes do inventário. | Nenhum arquivo inventariado mudou; não repetir compilação/inspeção sem motivo. Consolidar evidências duráveis em Docs. |
+| D-008 | 17/11/2026 | Tratar v1.38 como entrega documental, mantendo o aplicativo em 1.37.1. | O novo commit/tag identifica a auditoria; não houve mudança de comportamento, pacote ou PlayerSettings. |
+| D-009 | 17/11/2026 | Priorizar teste real de movimento, carrinho e caixas na próxima entrega 2A. | Física é requisito acadêmico e foi alvo de relato recente. Corrigir apenas após reproduzir; não considerar compilação isolada como prova física. |
+| D-010 | 17/11/2026 | Preservar vitória, derrota, pontuação e reinício da Cabine durante a reformulação. | Esses comportamentos sustentam a demonstração da rubrica; terror psicológico não autoriza retirar derrota sem alternativa equivalente aprovada. |
+| D-011 | 17/11/2026 | Eliminar dependência exclusiva de cor antes de aplicar P&B ao Passado. | Caixas/vagas do Depósito precisam de símbolos ou formas legíveis. Não resolver incompatibilidade ignorando o requisito de monocromia. |
+| D-012 | 17/11/2026 | Separar a identidade P&B dos efeitos gráficos opcionais. | Desligar pós-processamento não pode tornar o Passado colorido nem ocultar informações essenciais. Solução técnica será provada na etapa 4A. |
+| D-013 | 17/11/2026 | Provar Toon Shading nos renderers Forward+ e Forward antes de propagar. | A qualidade Econômica usa outro renderer; luzes adicionais e lanterna fazem parte da gameplay. Não aprovar o shader apenas com uma luz direcional. |
+| D-014 | 17/11/2026 | Manter Unity 6000.6.6f1 e dependências da base durante estabilização. | Migração de engine/pacotes só com necessidade demonstrada e validação própria. Referências antigas não justificam apagar configurações indiscriminadamente. |
+| D-015 | 17/11/2026 | Preservar a história implementada até aprovar a revisão narrativa. | O novo contraste emocional é aprovado como direção, mas não define sozinho novos fatos sobre Lia, Helena e o fechamento do cinema. |
+| D-016 | 17/11/2026 | Antecipar planejamento narrativo quando necessário ao mapa, sem antecipar toda a produção audiovisual. | Objetos e áreas precisam de propósito; a dependência justifica revisar o GDD antes da etapa 6 de execução. |
+| D-017 | 17/11/2026 | Revisar uma fase por entrega e medir a ampliação por função, não tamanho. | Dez fases existentes serão aproveitadas. Nenhuma será considerada pronta somente por carregar. |
+| D-018 | 17/11/2026 | Manter contratos de save atuais até decisão explícita sobre checkpoints/migração. | Continuar seleciona a primeira fase incompleta; Novo Jogo apaga campanha e conserva preferências. Testes não devem apagar o progresso pessoal. |
+| D-019 | 17/11/2026 | Integrar novo corpo/rig ao controlador existente, mantendo a câmera atual como base. | A auditoria verificou primeira pessoa; corpo completo não implica automaticamente troca para terceira pessoa. |
+| D-020 | 17/11/2026 | Registrar fonte/licença dos novos recursos e completar rastreabilidade dos existentes. | Sons são declarados originais e fonte tem licença; imagens/fontes de produção precisam de registro explícito antes de distribuição final. |
+| D-021 | 17/11/2026 | Conquistas dependem de IDs/eventos/save estáveis e não aparecem no menu antes de funcionarem. | Evita botões decorativos, duplicação de desbloqueio e perda de progresso. |
+| D-022 | 17/11/2026 | Conservar o checklist acadêmico separado das metas de qualidade do produto. | Guia permite uma fase completa e apresentação pelo Editor; dez fases, Toon, conquistas e cutscenes são requisitos adicionais do usuário. |
+| D-023 | 17/11/2026 | Usar 03/12 como data da apresentação indicada na cópia do guia, registrando a diferença com 05/12 do pedido inicial. | Não alterar silenciosamente o cronograma nem afirmar prazo institucional atualizado sem confirmação. |
+
+## Propostas que ainda precisam de decisão
+
+| ID | Tema | Base para decidir na etapa correspondente |
+|---|---|---|
+| P-001 | Nome comercial definitivo e renomeação técnica | “Passado e Presente” identifica a visão nova; repositório, namespaces, cenas e produto seguem The Last Section. Qualquer mudança de company/product exige analisar os dados salvos. |
+| P-002 | Explicação ficcional do Presente acolhedor e Passado opressivo | Propor revisão no GDD preservando ou explicitamente alterando o arco existente. Aprovar antes de mudar pistas/fatos da campanha. |
+| P-003 | Checkpoints no meio da fase | Comparar duração após ampliar mapas com custo de salvar itens, mecanismos e época. Contrato atual salva conclusões, não tentativa intermediária. |
+| P-004 | Reset de conquistas e segredos | Definir se pertencem ao perfil ou à campanha antes de implementar Novo Jogo com esses sistemas. |
+| P-005 | Hardware-alvo e desempenho aceitável | Registrar máquina e medir os dois níveis de qualidade. Sem promessa de FPS baseada apenas na estética low-poly. |
+| P-006 | Apresentação do corpo completo e idioma final da UI | Preservar primeira pessoa e rótulos atuais até decisão; corpo, câmera e textos precisam de coerência, sem mudar controles implicitamente. |
+
+## Decisões que esta auditoria não tomou
+
+Não autorizou implementar o roadmap, reconstruir o jogo, trocar engine/pipeline, excluir recursos ou renomear saves. Não declarou campanha aprovada em Play Mode, ausência de erros no Console atual, desempenho medido, titularidade de todo asset ou publicação GitHub concluída. O resultado real do versionamento está em STATUS e no Git.
