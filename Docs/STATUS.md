@@ -4,11 +4,25 @@ Atualizado em **17/11/2026**. Projeto: `I:/1 - Projetos Pessoais/Jogos/ProvaGabr
 
 ## Ponto exato de retomada
 
-- **2B.2 implementada em v1.41.** As colisões acompanham as folhas animadas na Cabine. A tampa revela o fragmento ao abrir, e as caixas e vagas do Depósito usam quadrado e círculo.
-- Compilação e verificações estáticas passaram. A nova tentativa de iniciar o Editor ficou bloqueada pelo licenciamento. Retomar pelos roteiros [2B.2](VALIDACAO_2B2.md), [2B.1](VALIDACAO_2B1.md) e [2A](VALIDACAO_2A.md) para os casos em jogo.
-- Base auditada: `098c42d` (`v1.37.1`). Auditoria: `0bd7360` (`v1.38`). Validação inicial 2A: `519d9b6` (`v1.39`). Segurança temporal: `07a99e3` (`v1.40`). Versão do aplicativo: **1.41**.
-- Próxima tarefa do Roadmap: **2C.1 · Progressão e salvamento**. Aguardar autorização.
+- **2C.1 implementada em v1.42.** Continuar e a seleção de fases usam a primeira conclusão pendente. Registros fora de ordem conservam os dados e deixam os acessos posteriores bloqueados até preencher a lacuna. O menu informa que a fase começa do início.
+- Compilação isolada dos 93 scripts aprovada para Editor e Player. Os testes de lógica cobriram 1.024 combinações, repetição das memórias, confirmação de Novo Jogo e preferências. A persistência nativa e o fluxo em jogo aguardam os casos de [2C.1](VALIDACAO_2C1.md).
+- Base auditada: `098c42d` (`v1.37.1`). Auditoria: `0bd7360` (`v1.38`). Etapas anteriores: `519d9b6` (`v1.39`), `07a99e3` (`v1.40`) e `15472cc` (`v1.41`). Versão do aplicativo: **1.42**.
+- Próxima tarefa do Roadmap: **2C.2 · Avanço de fase**. Aguardar autorização.
 - Alteração preexistente preservada fora das entregas: `Assets/TheLastSection/Materials/Pele quente.mat`. SHA-256 conferido: `92402ee0b2b01b8fe4081fb00d1d041249aa9737ae7910fbbd7c3d08a111139e`.
+
+## Execução da etapa 2C.1
+
+A execução foi interrompida por desconexão após aplicar as mudanças e executar os testes de lógica. Na retomada, foram conferidos o diff e os arquivos auxiliares. O ajuste do rótulo da cena MenuPrincipal estava gravado e a compilação completa foi confirmada.
+
+A divergência entre acesso de fase e Continuar foi reproduzida com somente o registro do Corredor salvo. A correção usa `CampaignProgress.FirstIncompletePhase` e `IsPhaseUnlocked` em todos os pontos de acesso de `SceneFlow`. As dez chaves de PlayerPrefs e suas funções de gravação foram preservadas.
+
+A estrutura YAML de MenuPrincipal foi validada com 390 objetos, e os 11 destinos estão no perfil de build. A nova tentativa na cópia isolada registrou timeout de licenciamento aos 60 s e falha de inicialização após cerca de 75 s, sem alcançar Play Mode. O processo de teste foi encerrado aos 90 s.
+
+Os testes executaram os arquivos reais de lógica com substitutos das APIs de PlayerPrefs, UI e cenas. Passaram as 1.024 combinações de conclusão, recompensas repetidas, ficha cumulativa da Cabine, páginas de Memórias, cancelamento/dupla confirmação de Novo Jogo e preservação de oito valores externos à campanha. Um segundo processo leu cinco conclusões, a ficha e preferências de um JSON isolado. Esses resultados não validam a persistência nativa da Unity.
+
+Arquivos de implementação desta entrega: `CampaignProgress.cs`, `SceneFlow.cs`, `MenuPrincipal.unity` e `ProjectSettings/ProjectSettings.asset`. Documentos atualizados: AGENTS, README, GDD, Técnica, Projeto, AUDITORIA, ROADMAP, STATUS, DECISOES e o novo `VALIDACAO_2C1.md`.
+
+Versionamento local: `[Correção] Unificados os desbloqueios e a retomada da campanha - v1.42`, tag `v1.42`. A publicação remota permanece pendente. A continuidade da tentativa intermediária permanece em P-003 para decisão após os mapas.
 
 ## Execução da etapa 2B.2
 
@@ -59,7 +73,7 @@ A base e os **247 hashes do inventário** foram reconferidos, sem diferenças. A
 
 1. **2A / A-001 e A-008:** executar os nove casos pendentes na Cabine e no Depósito, incluindo vitória, derrota e reinícios (T-02/03).
 2. **2B.1 e 2B.2:** verificar no jogo trocas livres e recusadas, colisores durante as animações, coleta e leitura das formas em monocromia.
-3. **2C:** validar fase a fase, save/reinício e continuidade; o fluxo atual volta ao menu para Continuar, e não salva estado intermediário.
+3. **2C.1:** executar o roteiro de save/reinício na Unity. **2C.2:** após autorização, implementar avanço direto no resultado. O fluxo atual usa menu e Continuar para abrir a próxima fase.
 4. **2D:** conferir o perfil URP com quatro scripts ausentes e sete recursos legados do Renderer; antecipar apenas se bloquearem os testes anteriores.
 5. Só depois: mapas, prova de Toon Shading nas duas qualidades, corpo/animações e demais etapas do ROADMAP.
 

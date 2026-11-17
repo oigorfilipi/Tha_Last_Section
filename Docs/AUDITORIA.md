@@ -341,6 +341,8 @@ Antes de testar, usar o Editor da versão registrada, preservar o save pessoal, 
 
 ## 10. Encerramento e continuidade
 
+**Acompanhamento 2C.1 — v1.42.** Uma combinação de save fora de ordem permitia abrir uma fase posterior enquanto Continuar indicava a Cabine. A regra foi unificada em CampaignProgress e o menu passou a indicar que a tentativa começa no início da fase. A lógica de 1.024 combinações, memórias, preferências e reset foi testada com APIs substitutas. A-004 e A-007 seguem com validação de execução pendente em [VALIDACAO_2C1](VALIDACAO_2C1.md).
+
 A inspeção estática e o planejamento estão consolidados. Não houve alterações em scripts, cenas, prefabs, materiais, pacotes ou configurações nesta entrega. A direção futura está separada do comportamento implementado. O [ROADMAP](ROADMAP.md) divide a execução em entregas pequenas; [DECISOES](DECISOES.md) registra limites e dependências; [STATUS](STATUS.md) informa o ponto exato de retomada e o resultado das operações de versão.
 
 A tarefa **2A** foi autorizada após esta auditoria. O [registro de validação](VALIDACAO_2A.md) documenta as verificações executadas e os casos T-02/T-03 ainda pendentes de Play Mode. A-001 e A-008 aguardam reprodução em jogo.

@@ -1,6 +1,6 @@
 # Registro de decisões
 
-Atualizado em 17/11/2026. O usuário autorizou 2A após a auditoria. O escopo e o estado de execução estão em [STATUS](STATUS.md).
+Atualizado em 17/11/2026. O usuário autorizou as entregas até 2C.1. O escopo e o estado de execução estão em [STATUS](STATUS.md).
 
 | ID | Data | Decisão | Motivo / consequência |
 |---|---|---|---|
@@ -31,6 +31,8 @@ Atualizado em 17/11/2026. O usuário autorizou 2A após a auditoria. O escopo e 
 | D-025 | 17/11/2026 | Recusar a troca ocupada e pedir que o jogador se afaste. | A inspeção mostrou obstáculos chegando à posição do jogador. A recusa preserva a posição e mantém vigentes os grupos, objetos e efeitos da época atual. |
 | D-026 | 17/11/2026 | Mover os BoxColliders junto com as folhas e liberar o fragmento por evento do clipe. | A passagem acompanha a abertura visual e a coleta por contato começa quando a tampa já liberou a boca do compartimento. |
 | D-027 | 17/11/2026 | Usar quadrado e círculo em caixas e vagas, com descrição no mapa e no HUD. | Os pares ficam legíveis pela forma. As marcas visuais são instâncias do mesmo prefab sem colisores e os encaixes continuam definidos pelo Inspector. |
+| D-028 | 17/11/2026 | Usar a primeira fase pendente para Continuar e para os acessos da seleção. | Um registro isolado fora de ordem não libera cenas posteriores à lacuna. As memórias já registradas continuam armazenadas. |
+| D-029 | 17/11/2026 | Manter o salvamento por conclusão e informar o início da tentativa no menu. | A duração e os estados dos mapas ampliados orientarão a decisão sobre checkpoints intermediários em P-003. Os testes desta entrega usam dados isolados. |
 
 ## Propostas que ainda precisam de decisão
 

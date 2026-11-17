@@ -28,6 +28,8 @@ Objetivo: assegurar que as regras existentes possam ser compreendidas, concluíd
 
 **Situação de 2B.2:** implementação em v1.41. A colisão acompanha as folhas animadas, o clipe libera o fragmento e formas distinguem as caixas e vagas. A próxima etapa é 2C.1, após autorização. [Verificações e Play Mode](VALIDACAO_2B2.md).
 
+**Situação de 2C.1:** implementação em v1.42 após autorização. A seleção de fases e Continuar compartilham a ordem de conclusões. Os testes de lógica e a compilação passaram. Os casos de save nativo e carregamento de cenas estão em [VALIDACAO_2C1](VALIDACAO_2C1.md). Checkpoints intermediários serão reavaliados após definir a duração dos mapas. A próxima tarefa é 2C.2.
+
 | Entrega pequena | Trabalho proposto | Dependências / aceitação |
 |---|---|---|
 | **2A · Movimento e objetos físicos** | Reproduzir na Unity caminhada, corrida, salto, agachar/levantar, carrinho/placa da Cabine e caixas/reposição do Depósito. Corrigir apenas o que falhar; avaliar recuperação do carrinho se houver encurralamento real. | A-001/008. T-02 e rota completa da Cabine T-03 aprovados; sem trocar o controlador por outro sistema nem redesenhar os mapas. Registrar posições/casos de falha. |

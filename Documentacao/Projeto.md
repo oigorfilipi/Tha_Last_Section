@@ -28,6 +28,10 @@ Em v1.40, a revisão de segurança temporal adicionou uma recusa de troca quando
 
 Na Cabine, porta, grade e compartimento mantêm a colisão na folha móvel. A abertura revela o fragmento e o HUD informa quando ele está disponível. No Depósito, as formas nas caixas e vagas correspondem à pista de armazenamento. A compilação e a conferência dos recursos passaram. O Editor ficou bloqueado pelo licenciamento. [Roteiro para verificar as duas cenas](../Docs/VALIDACAO_2B2.md).
 
+## Progressão e salvamento — v1.42, 17/11/2026
+
+A etapa 2C.1 foi retomada após uma desconexão do ambiente. Foi corrigida a divergência entre os acessos da seleção de fases e o destino de Continuar em saves com registros fora de ordem. O menu agora informa **Do início da fase**. A compilação isolada dos 93 scripts passou para Editor e Player. Os testes de lógica verificaram as 1.024 combinações de conclusão, memórias cumulativas, confirmação de Novo Jogo e preferências. O salvamento nativo e o fluxo em jogo ficam no [roteiro 2C.1](../Docs/VALIDACAO_2C1.md).
+
 ## Cronograma acadêmico de referência
 
 A tabela abaixo reproduz os marcos do guia, não as datas reais de execução dos commits. O histórico subsequente registra a evolução efetiva. A cópia do guia informa apresentação em **03/12**, divergindo de 05/12 citado inicialmente; confirmar com a disciplina se houve mudança. Build é recomendada, não obrigatória.

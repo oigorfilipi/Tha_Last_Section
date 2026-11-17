@@ -41,15 +41,15 @@ namespace TheLastSection
 
         private void Start()
         {
-            ConfigureAccess(ticketOfficeButton, ticketOfficeHint, PhaseOneProgress.HasMemory);
-            ConfigureAccess(maintenanceButton, maintenanceHint, TicketOfficeProgress.HasRecord);
-            ConfigureAccess(depotButton, depotHint, MaintenanceProgress.HasRecord);
-            ConfigureAccess(corridorButton, corridorHint, DepotProgress.HasRecord);
-            ConfigureAccess(screeningButton, screeningHint, CorridorProgress.HasRecord);
-            ConfigureAccess(lobbyButton, lobbyHint, ScreeningProgress.HasRecord);
-            ConfigureAccess(administrationButton, administrationHint, LobbyProgress.HasRecord);
-            ConfigureAccess(archiveButton, archiveHint, AdministrationProgress.HasRecord);
-            ConfigureAccess(finaleButton, finaleHint, ArchiveProgress.HasRecord);
+            ConfigureAccess(ticketOfficeButton, ticketOfficeHint, CampaignProgress.IsPhaseUnlocked(1));
+            ConfigureAccess(maintenanceButton, maintenanceHint, CampaignProgress.IsPhaseUnlocked(2));
+            ConfigureAccess(depotButton, depotHint, CampaignProgress.IsPhaseUnlocked(3));
+            ConfigureAccess(corridorButton, corridorHint, CampaignProgress.IsPhaseUnlocked(4));
+            ConfigureAccess(screeningButton, screeningHint, CampaignProgress.IsPhaseUnlocked(5));
+            ConfigureAccess(lobbyButton, lobbyHint, CampaignProgress.IsPhaseUnlocked(6));
+            ConfigureAccess(administrationButton, administrationHint, CampaignProgress.IsPhaseUnlocked(7));
+            ConfigureAccess(archiveButton, archiveHint, CampaignProgress.IsPhaseUnlocked(8));
+            ConfigureAccess(finaleButton, finaleHint, CampaignProgress.IsPhaseUnlocked(9));
             ConfigureContinueCampaign();
         }
 
@@ -67,7 +67,7 @@ namespace TheLastSection
 
             var (scene, title) = NextCampaignPhase();
             continueCampaignButton.interactable = scene != null;
-            continueCampaignHint.text = title ?? "Campanha concluída";
+            continueCampaignHint.text = title != null ? title + "\nDo início da fase" : "Campanha concluída";
 
             var events = EventSystem.current;
             if (scene != null && events != null)
@@ -79,25 +79,22 @@ namespace TheLastSection
 
         private (string scene, string title) NextCampaignPhase()
         {
-            var phases = new (string scene, string title, bool completed)[]
+            var phases = new (string scene, string title)[]
             {
-                (cinemaScene, "Cabine", PhaseOneProgress.HasMemory),
-                (ticketOfficeScene, "Bilheteria", TicketOfficeProgress.HasRecord),
-                (maintenanceScene, "Manutenção", MaintenanceProgress.HasRecord),
-                (depotScene, "Depósito", DepotProgress.HasRecord),
-                (corridorScene, "Corredor de Serviço", CorridorProgress.HasRecord),
-                (screeningScene, "Sala 2", ScreeningProgress.HasRecord),
-                (lobbyScene, "Saguão", LobbyProgress.HasRecord),
-                (administrationScene, "Administração", AdministrationProgress.HasRecord),
-                (archiveScene, "Arquivo Fechado", ArchiveProgress.HasRecord),
-                (finaleScene, "A Última Sessão", FinaleProgress.HasRecord)
+                (cinemaScene, "Cabine"),
+                (ticketOfficeScene, "Bilheteria"),
+                (maintenanceScene, "Manutenção"),
+                (depotScene, "Depósito"),
+                (corridorScene, "Corredor de Serviço"),
+                (screeningScene, "Sala 2"),
+                (lobbyScene, "Saguão"),
+                (administrationScene, "Administração"),
+                (archiveScene, "Arquivo Fechado"),
+                (finaleScene, "A Última Sessão")
             };
 
-            foreach (var phase in phases)
-                if (!phase.completed)
-                    return (phase.scene, phase.title);
-
-            return (null, null);
+            var index = CampaignProgress.FirstIncompletePhase;
+            return index < phases.Length ? phases[index] : (null, null);
         }
 
         public void PlayCinema()
@@ -107,55 +104,55 @@ namespace TheLastSection
 
         public void OpenTicketOffice()
         {
-            if (PhaseOneProgress.HasMemory)
+            if (CampaignProgress.IsPhaseUnlocked(1))
                 SceneManager.LoadScene(ticketOfficeScene);
         }
 
         public void OpenMaintenance()
         {
-            if (TicketOfficeProgress.HasRecord)
+            if (CampaignProgress.IsPhaseUnlocked(2))
                 SceneManager.LoadScene(maintenanceScene);
         }
 
         public void OpenDepot()
         {
-            if (MaintenanceProgress.HasRecord)
+            if (CampaignProgress.IsPhaseUnlocked(3))
                 SceneManager.LoadScene(depotScene);
         }
 
         public void OpenCorridor()
         {
-            if (DepotProgress.HasRecord)
+            if (CampaignProgress.IsPhaseUnlocked(4))
                 SceneManager.LoadScene(corridorScene);
         }
 
         public void OpenScreening()
         {
-            if (CorridorProgress.HasRecord)
+            if (CampaignProgress.IsPhaseUnlocked(5))
                 SceneManager.LoadScene(screeningScene);
         }
 
         public void OpenLobby()
         {
-            if (ScreeningProgress.HasRecord)
+            if (CampaignProgress.IsPhaseUnlocked(6))
                 SceneManager.LoadScene(lobbyScene);
         }
 
         public void OpenAdministration()
         {
-            if (LobbyProgress.HasRecord)
+            if (CampaignProgress.IsPhaseUnlocked(7))
                 SceneManager.LoadScene(administrationScene);
         }
 
         public void OpenArchive()
         {
-            if (AdministrationProgress.HasRecord)
+            if (CampaignProgress.IsPhaseUnlocked(8))
                 SceneManager.LoadScene(archiveScene);
         }
 
         public void OpenFinale()
         {
-            if (ArchiveProgress.HasRecord)
+            if (CampaignProgress.IsPhaseUnlocked(9))
                 SceneManager.LoadScene(finaleScene);
         }
 

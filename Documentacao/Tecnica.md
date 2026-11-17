@@ -18,7 +18,7 @@ O save atual usa PlayerPrefs para conclusões/memórias e preferências. Continu
 |---|---|
 | Editor | Unity 6000.6.6f1 |
 | Plataforma-alvo | Windows x64 |
-| Configuração da versão | The Last Section 1.41, padrão de 1920 × 1080 em tela cheia sem bordas |
+| Configuração da versão | The Last Section 1.42, padrão de 1920 × 1080 em tela cheia sem bordas |
 | Renderização | URP 17.6.0 |
 | Entrada | Input System 1.20.0 |
 | Interface | Unity UI 2.6.0, Canvas, EventSystem e Input System UI Input Module |
@@ -267,9 +267,11 @@ Na cena **MenuPrincipal** e no prefab **Menu de pausa**, `AudioVolumeSettings` r
 
 ## Continuação da campanha
 
-O botão **Continuar** de **MenuPrincipal** chama `SceneFlow.ContinueCampaign`. O destino é a primeira fase pendente na ordem narrativa, calculada pelos registros de conclusão existentes em `PlayerPrefs`. O botão usa os mesmos nomes de cena da seleção de fases. Seu rótulo secundário mostra o destino, e o foco inicial do teclado vai para **Continuar** enquanto houver uma fase pendente.
+O botão **Continuar** de **MenuPrincipal** chama `SceneFlow.ContinueCampaign`. `CampaignProgress.FirstIncompletePhase` consulta as dez conclusões na ordem narrativa. `IsPhaseUnlocked` aplica essa ordem aos botões e aos métodos de abertura. A primeira fase pendente e as anteriores ficam acessíveis. Registros posteriores a uma lacuna permanecem armazenados e a campanha precisa completar a lacuna para liberar os acessos seguintes.
 
-O atalho inicia uma tentativa da fase selecionada. A conclusão de todas as dez fases desativa **Continuar** e mostra **Campanha concluída**. Para acrescentar uma fase à campanha, atualize a sequência de `NextCampaignPhase`, as referências de **SceneFlow** e a lista de cenas do perfil de build.
+O atalho inicia uma tentativa da fase selecionada. O rótulo mostra o destino e **Do início da fase**. A conclusão das dez fases desativa **Continuar** e mostra **Campanha concluída**. Para acrescentar uma fase, atualize a ordem de conclusões em `CampaignProgress`, os destinos em `NextCampaignPhase`, as referências de **SceneFlow**, o reset e a lista de cenas do perfil de build.
+
+As dez chaves de progresso e o uso de PlayerPrefs são compatíveis com a base anterior. As funções de gravação de cada fase continuam idempotentes e a Cabine acumula a ficha opcional por bits. A repetição das páginas de Memórias reconstrói a lista após limpá-la. Consulte os testes isolados e as verificações de persistência nativa pendentes em [VALIDACAO_2C1](../Docs/VALIDACAO_2C1.md).
 
 ## Novo Jogo
 

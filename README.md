@@ -4,6 +4,10 @@ The Last Section é um quebra-cabeça 3D em primeira pessoa. Num cinema abandona
 
 O projeto é desenvolvido para a V2 de Projeto de Jogos Digitais II da UNITRI. O alvo é Windows e a direção visual é low poly.
 
+## Progressão e salvamento — v1.42
+
+Continuar indica a primeira fase pendente e avisa **Do início da fase**. A seleção de fases e seus métodos de abertura agora verificam todas as conclusões anteriores, corrigindo o desbloqueio indevido em saves com registros fora de ordem. As memórias existentes são preservadas. O salvamento registra conclusões de fases, e cada tentativa incompleta recomeça do início. Os resultados dos testes e o roteiro na Unity estão em [VALIDACAO_2C1](Docs/VALIDACAO_2C1.md).
+
 ## Leitura e mecanismos — v1.41
 
 Na Cabine, a colisão acompanha a porta, a grade e a tampa durante a abertura. O fragmento final fica disponível por contato no fim da animação. No Depósito, quadrado e círculo indicam as vagas das caixas. Confira os testes feitos e os casos de Play Mode no [roteiro 2B.2](Docs/VALIDACAO_2B2.md).
@@ -146,7 +150,7 @@ A direção futura é Low-Poly Stylized com Cel Shading, Presente azul acolhedor
 
 Na Unity, abra **File → Build Profiles**, selecione **Windows** com arquitetura **Intel 64-bit** e confira a ordem `MenuPrincipal`, `CinemaPrototipo`, `Bilheteria`, `Manutencao`, `Deposito`, `CorredorServico`, `Sala2`, `Saguao`, `Administracao`, `ArquivoFechado` e `UltimaSessao`. Use **Build And Run** e escolha `Builds/Windows/TheLastSection.exe` como destino. Ao mover o jogo, leve a pasta de saída inteira.
 
-O executável usa o nome **The Last Section**, versão `1.41` e exibição padrão de **1920 × 1080** em tela cheia sem bordas. A demonstração também pode ser feita no Play Mode do Editor.
+O executável usa o nome **The Last Section**, versão `1.42` e exibição padrão de **1920 × 1080** em tela cheia sem bordas. A demonstração também pode ser feita no Play Mode do Editor.
 
 ## Tecnologias e documentos
 
@@ -160,6 +164,7 @@ Unity 6000.6.6f1, C#, URP 17.6.0, Input System 1.20.0 e Unity UI 2.6.0.
 
 | Versão | Entrega |
 |---|---|
+| `v1.42` | Unificação das regras de desbloqueio e retomada da campanha, aviso de início da fase e verificação de memórias e reset. |
 | `v1.41` | Colisões acompanham as folhas na Cabine, a abertura libera o fragmento, e formas identificam caixas e vagas no Depósito. |
 | `v1.40` | Projetor recusa a alternância quando um obstáculo da outra época ocupa o espaço de Lia. |
 | `v1.39` | Verificações estáticas da etapa 2A e roteiro de testes em Unity para movimento e física da Cabine e do Depósito. |
