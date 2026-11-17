@@ -26,9 +26,12 @@ namespace TheLastSection
         [SerializeField] private PlayerInteraction playerInteraction;
         [SerializeField] private GameObject record;
 
+        private DrawerPosition? openedDrawer;
+
         public bool HasTicket { get; private set; }
         public bool HasMap { get; private set; }
-        public bool IsDrawerOpen { get; private set; }
+        public bool HasRequiredClues => HasTicket && HasMap;
+        public bool IsDrawerOpen => openedDrawer.HasValue;
         public bool TriedWrongDrawer { get; private set; }
         public bool IsComplete { get; private set; }
         public TicketOfficeDocument Document { get; private set; }
@@ -76,16 +79,18 @@ namespace TheLastSection
             Present(TicketOfficeDocument.None);
         }
 
+        public bool IsDrawerOpenAt(DrawerPosition drawer) => openedDrawer == drawer;
+
         public bool TryOpenDrawer(DrawerPosition drawer)
         {
-            if (Document != TicketOfficeDocument.None || !HasTicket || !HasMap || IsDrawerOpen)
+            if (Document != TicketOfficeDocument.None || !HasRequiredClues || IsDrawerOpen)
                 return false;
 
             TriedWrongDrawer = drawer != caseData.Solution;
             if (TriedWrongDrawer)
                 return false;
 
-            IsDrawerOpen = true;
+            openedDrawer = drawer;
             record.SetActive(true);
             return true;
         }

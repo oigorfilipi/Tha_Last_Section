@@ -12,7 +12,16 @@ namespace TheLastSection
         [SerializeField] private DrawerPosition drawer;
         [SerializeField] private string drawerName;
 
-        public override string Prompt => run.IsDrawerOpen ? "Registro disponível" : "[E] " + drawerName;
+        public override string Prompt
+        {
+            get
+            {
+                if (run.IsDrawerOpen)
+                    return run.IsDrawerOpenAt(drawer) ? "Registro disponível nesta gaveta" : drawerName;
+
+                return run.HasRequiredClues ? "[E] " + drawerName : "Leia as duas pistas antes de abrir";
+            }
+        }
 
         public override void Interact()
         {

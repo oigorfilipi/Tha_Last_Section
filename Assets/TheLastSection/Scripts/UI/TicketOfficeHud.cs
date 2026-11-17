@@ -104,7 +104,7 @@ namespace TheLastSection
                 return "Leia o registro revelado na gaveta";
 
             if (run.TriedWrongDrawer)
-                return "Gaveta vazia. Compare o assento com o mapa.";
+                return "Gaveta incorreta. Consulte as pistas com [J].";
 
             return "Use o canhoto e o mapa para escolher uma gaveta";
         }

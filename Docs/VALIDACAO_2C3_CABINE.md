@@ -29,4 +29,4 @@ Use Unity 6000.6.6f1. Abra MenuPrincipal e selecione Cabine. Para conferir o des
 | Fragmento e vitória | Aguarde a tampa terminar de subir. Encoste pela frente do compartimento, confira 2/2 e atravesse a saída verde. Na vitória, Próxima fase abre a Bilheteria. Confira o registro da Cabine em Memórias após sair e reabrir. |
 | Derrota e repetição | Em nova tentativa com memória já salva, ative a placa e deixe o tempo chegar a zero. Próxima fase fica oculto. Tentar novamente restaura a abertura, 0/2, 03:00 parado, a pista pendente e os mecanismos fechados. |
 
-A próxima revisão de 2C.3 é a Bilheteria, após a validação da Cabine e a autorização do usuário.
+A [revisão da Bilheteria](VALIDACAO_2C3_BILHETERIA.md) foi autorizada e concluída em código e configuração. Estes casos da Cabine ainda aguardam Play Mode.

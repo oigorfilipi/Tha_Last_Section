@@ -32,7 +32,9 @@ Objetivo: assegurar que as regras existentes possam ser compreendidas, concluíd
 
 **Situação de 2C.2:** implementada em v1.43. O resultado permite seguir para a próxima fase desbloqueada e o epílogo da Última Sessão permite encerrar a campanha. A compilação e os testes de lógica/configuração passaram. Renderização do HUD, carregamento e save nativos dependem do [roteiro 2C.2](VALIDACAO_2C2.md).
 
-**Situação de 2C.3 · Cabine:** em v1.44, o HUD explica a coleta por contato e indica o item que falta. A compilação, os testes de lógica e a conferência dos recursos passaram. O licenciamento manteve a rota em jogo pendente. Termine os [casos da Cabine](VALIDACAO_2C3_CABINE.md) antes da revisão da Bilheteria.
+**Situação de 2C.3 · Cabine:** em v1.44, o HUD explica a coleta por contato e indica o item que falta. A compilação, os testes de lógica e a conferência dos recursos passaram. O licenciamento manteve a rota em jogo pendente. Os [casos da Cabine](VALIDACAO_2C3_CABINE.md) aguardam execução.
+
+**Situação de 2C.3 · Bilheteria:** em v1.45, a mira acompanha as duas pistas e a gaveta realmente aberta. Testes isolados de conclusão, repetição e avanço passaram. Consulte o [roteiro da Bilheteria](VALIDACAO_2C3_BILHETERIA.md) para confirmar a fase em jogo. A próxima entrega autorizável é a revisão da Manutenção.
 
 | Entrega pequena | Trabalho proposto | Dependências / aceitação |
 |---|---|---|

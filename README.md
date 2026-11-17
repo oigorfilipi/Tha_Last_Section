@@ -4,6 +4,10 @@ The Last Section é um quebra-cabeça 3D em primeira pessoa. Num cinema abandona
 
 O projeto é desenvolvido para a V2 de Projeto de Jogos Digitais II da UNITRI. O alvo é Windows e a direção visual é low poly.
 
+## Revisão da Bilheteria — v1.45
+
+A mira informa quando ainda faltam pistas para abrir as gavetas. Após a escolha correta, só a gaveta aberta indica o registro. Se a escolha falhar, o objetivo lembra de consultar o canhoto e o mapa com **J**. Use o [roteiro da Bilheteria](Docs/VALIDACAO_2C3_BILHETERIA.md) para testar o avanço à Manutenção.
+
 ## Revisão da Cabine — v1.44
 
 O objetivo explica que a chave e os fragmentos são coletados por contato. Na parte do Passado, examine o programa com **E** e encoste nos itens. Depois da primeira coleta, o HUD aponta o item que falta. Consulte o [roteiro da Cabine](Docs/VALIDACAO_2C3_CABINE.md) para testar a fase do início até a Bilheteria.
@@ -95,8 +99,8 @@ A direção futura é Low-Poly Stylized com Cel Shading, Presente azul acolhedor
 
 1. Conclua a cabine uma vez. Se a memória já estiver salva, abra **Bilheteria** diretamente no menu.
 2. No presente, use **E** no canhoto do balcão esquerdo. Troque para o passado e leia o mapa à direita. Consulte as pistas com **J**.
-3. Volte ao presente. Compare o assento do canhoto com as faixas do mapa e abra a gaveta correspondente com **E**. Uma gaveta errada indica que a pista deve ser conferida.
-4. Leia o registro revelado para concluir. Volte ao menu e confira a nova entrada em **Memórias**.
+3. Volte ao presente. Compare o assento do canhoto com as faixas do mapa e abra a gaveta correspondente com **E**. Uma escolha errada mantém a gaveta fechada e sugere consultar as pistas com **J**.
+4. Leia o registro em frente à gaveta aberta para concluir. Use **Próxima fase** para abrir a Manutenção ou volte ao menu para conferir a nova entrada em **Memórias**.
 
 ## Fase 3 · Manutenção
 
@@ -158,7 +162,7 @@ A direção futura é Low-Poly Stylized com Cel Shading, Presente azul acolhedor
 
 Na Unity, abra **File → Build Profiles**, selecione **Windows** com arquitetura **Intel 64-bit** e confira a ordem `MenuPrincipal`, `CinemaPrototipo`, `Bilheteria`, `Manutencao`, `Deposito`, `CorredorServico`, `Sala2`, `Saguao`, `Administracao`, `ArquivoFechado` e `UltimaSessao`. Use **Build And Run** e escolha `Builds/Windows/TheLastSection.exe` como destino. Ao mover o jogo, leve a pasta de saída inteira.
 
-O executável usa o nome **The Last Section**, versão `1.44` e exibição padrão de **1920 × 1080** em tela cheia sem bordas. A demonstração também pode ser feita no Play Mode do Editor.
+O executável usa o nome **The Last Section**, versão `1.45` e exibição padrão de **1920 × 1080** em tela cheia sem bordas. A demonstração também pode ser feita no Play Mode do Editor.
 
 ## Tecnologias e documentos
 
@@ -172,6 +176,7 @@ Unity 6000.6.6f1, C#, URP 17.6.0, Input System 1.20.0 e Unity UI 2.6.0.
 
 | Versão | Entrega |
 |---|---|
+| `v1.45` | Avisos das gavetas da Bilheteria acompanham as pistas e a posição aberta. |
 | `v1.44` | Objetivos da Cabine acompanham o item restante e orientam a coleta por contato. |
 | `v1.43` | Avanço direto no resultado, repetição da fase atual e retorno ao menu pelo encerramento do epílogo. |
 | `v1.42` | Unificação das regras de desbloqueio e retomada da campanha, aviso de início da fase e verificação de memórias e reset. |

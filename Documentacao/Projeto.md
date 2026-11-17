@@ -40,6 +40,10 @@ A etapa 2C.2 conectou os resultados da campanha. O botão de avanço exige a con
 
 A primeira entrega de 2C.3 reproduziu e corrigiu a instrução de coleta que permanecia igual após pegar um dos itens. A lógica de vitória, derrota e avanço passou nos ensaios isolados. O [roteiro da Cabine](../Docs/VALIDACAO_2C3_CABINE.md) registra o que depende da execução em jogo. A Bilheteria é a próxima fase da revisão.
 
+## Revisão da Bilheteria — v1.45, 17/11/2026
+
+A segunda entrega de 2C.3 corrigiu os avisos das gavetas e verificou em testes isolados as duas ordens de leitura, a tentativa incorreta, a abertura, o registro e o avanço. O [roteiro da Bilheteria](../Docs/VALIDACAO_2C3_BILHETERIA.md) mantém os critérios de execução em jogo. A revisão continua pela Manutenção após autorização.
+
 ## Cronograma acadêmico de referência
 
 A tabela abaixo reproduz os marcos do guia, não as datas reais de execução dos commits. O histórico subsequente registra a evolução efetiva. A cópia do guia informa apresentação em **03/12**, divergindo de 05/12 citado inicialmente; confirmar com a disciplina se houve mudança. Build é recomendada, não obrigatória.

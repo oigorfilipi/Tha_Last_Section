@@ -4,11 +4,19 @@ Atualizado em **17/11/2026**. Projeto: `I:/1 - Projetos Pessoais/Jogos/ProvaGabr
 
 ## Ponto exato de retomada
 
-- **2C.3 · Cabine revisada em v1.44.** O HUD informa que a coleta é por contato e indica somente a chave ou o fragmento que falta. Após recuperar os dois, orienta a voltar ao projetor.
-- A compilação dos 93 scripts, as 36 verificações de lógica e a conferência de 542 objetos da cena passaram. O Editor ficou bloqueado no licenciamento. O [roteiro da Cabine](VALIDACAO_2C3_CABINE.md) mantém pendentes o percurso físico, a apresentação do HUD e a confirmação do fluxo na Unity.
-- Base auditada: `098c42d` (`v1.37.1`). Auditoria: `0bd7360` (`v1.38`). Entrega anterior: `a649a0b` (`v1.43`). Versão do aplicativo: **1.44**.
-- Na sequência do Roadmap, executar a Cabine na Unity e obter autorização para revisar a **Bilheteria** na próxima entrega de 2C.3.
+- **2C.3 · Bilheteria revisada em v1.45.** A mira informa quando faltam pistas, oferece a ação de abrir depois das duas leituras e indica o registro apenas na gaveta aberta. Uma escolha errada orienta a consultar as pistas com J.
+- A compilação dos 93 scripts, 44 verificações de lógica e a conferência de 476 objetos da cena passaram. As verificações em jogo da [Cabine](VALIDACAO_2C3_CABINE.md) e da [Bilheteria](VALIDACAO_2C3_BILHETERIA.md) permanecem pendentes devido ao bloqueio de licenciamento.
+- Base auditada: `098c42d` (`v1.37.1`). Auditoria: `0bd7360` (`v1.38`). Entrega anterior: `aec06d8` (`v1.44`). Versão do aplicativo: **1.45**.
+- Próxima fase da revisão 2C.3: **Manutenção**, após autorização.
 - Alteração preexistente preservada fora das entregas: `Assets/TheLastSection/Materials/Pele quente.mat`. SHA-256 conferido: `92402ee0b2b01b8fe4081fb00d1d041249aa9737ae7910fbbd7c3d08a111139e`.
+
+## Execução da etapa 2C.3 · Bilheteria
+
+A lógica anunciava o atalho para abrir as gavetas antes das pistas e atribuía o registro a todas as gavetas depois da abertura. O teste reproduziu os dois comportamentos. A correção usa o estado das pistas e a posição da gaveta aberta em `TicketOfficeRun.cs`. `TicketOfficeDrawer.cs` aplica esse estado à mira e `TicketOfficeHud.cs` indica a consulta com J após uma escolha errada.
+
+Foram verificados a configuração do canhoto e do mapa, o procedimento com os documentos nas duas ordens, a abertura do Animator por chamada, a leitura conclusiva, a ausência de gravação duplicada e o destino Manutenção. O [roteiro da Bilheteria](VALIDACAO_2C3_BILHETERIA.md) reúne os testes pendentes em jogo. A autorização para seguir permitiu a revisão da Bilheteria com o Play Mode da Cabine ainda pendente.
+
+Versionamento local: `[Correção] Corrigidos os avisos das gavetas da Bilheteria - v1.45`, tag `v1.45`. Publicação remota pendente.
 
 ## Execução da etapa 2C.3 · Cabine
 
@@ -87,7 +95,7 @@ A base e os **247 hashes do inventário** foram reconferidos, sem diferenças. A
 
 1. **2A / A-001 e A-008:** executar os nove casos pendentes na Cabine e no Depósito, incluindo vitória, derrota e reinícios (T-02/03).
 2. **2B.1 e 2B.2:** verificar no jogo trocas livres e recusadas, colisores durante as animações, coleta e leitura das formas em monocromia.
-3. **2C.1:** executar o roteiro de save/reinício na Unity. **2C.2:** confirmar o avanço e o encerramento na Unity. **2C.3:** executar o roteiro da Cabine antes de passar à Bilheteria.
+3. **2C.1:** executar o roteiro de save/reinício na Unity. **2C.2:** confirmar o avanço e o encerramento na Unity. **2C.3:** executar os roteiros pendentes da Cabine e da Bilheteria.
 4. **2D:** conferir o perfil URP com quatro scripts ausentes e sete recursos legados do Renderer; antecipar apenas se bloquearem os testes anteriores.
 5. Só depois: mapas, prova de Toon Shading nas duas qualidades, corpo/animações e demais etapas do ROADMAP.
 

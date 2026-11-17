@@ -103,7 +103,7 @@ Lia leva a indicação de Helena à bilheteria. O canhoto ficou no balcão esque
 > Assentos 03 e 04 · Gaveta central
 > Assentos 05 e 06 · Gaveta direita
 
-A solução é a **gaveta central**, correspondente ao assento 04. Depois de abri-la, Lia ainda precisa ler o registro. A leitura conclui a fase e libera a entrada no arquivo de memórias.
+A solução é a **gaveta central**, correspondente ao assento 04. A interação é oferecida quando Lia conhece as duas pistas. Uma escolha incorreta mantém a gaveta fechada e sugere consultar as pistas com **J**. Depois de abri-la, Lia ainda precisa ler o registro. A leitura conclui a fase e libera a entrada no arquivo de memórias.
 
 **Registro de retirada**
 

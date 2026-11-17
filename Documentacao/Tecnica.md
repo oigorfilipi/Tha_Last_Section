@@ -18,7 +18,7 @@ O save atual usa PlayerPrefs para conclusões/memórias e preferências. Continu
 |---|---|
 | Editor | Unity 6000.6.6f1 |
 | Plataforma-alvo | Windows x64 |
-| Configuração da versão | The Last Section 1.44, padrão de 1920 × 1080 em tela cheia sem bordas |
+| Configuração da versão | The Last Section 1.45, padrão de 1920 × 1080 em tela cheia sem bordas |
 | Renderização | URP 17.6.0 |
 | Entrada | Input System 1.20.0 |
 | Interface | Unity UI 2.6.0, Canvas, EventSystem e Input System UI Input Module |
@@ -82,7 +82,7 @@ A cena **Bilheteria** usa os prefabs **Jogador**, **Projetor** e três instânci
 | `TicketOfficeCase` | Define abertura, textos das pistas, registro e gaveta correta no asset CasoBilheteria. |
 | `TicketOfficeRun` | Controla a descoberta das duas pistas, a leitura, a tentativa nas gavetas e a conclusão. |
 | `TicketOfficeEvidence` | Abre a leitura do documento associado ao collider. |
-| `TicketOfficeDrawer` | Envia a posição da gaveta à investigação e aciona o Animator se a escolha for aceita. |
+| `TicketOfficeDrawer` | Consulta as pistas e a posição aberta em `TicketOfficeRun` para montar o aviso da mira. Envia a escolha e aciona o Animator se ela for aceita. |
 | `TicketOfficeHud` | Apresenta objetivo atual, progresso, consulta das pistas e resultado. |
 | `TicketOfficeProgress` | Salva a descoberta uma vez em `TheLastSection.Bilheteria.Record`. |
 
