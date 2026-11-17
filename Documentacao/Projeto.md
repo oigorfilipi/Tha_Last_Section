@@ -16,6 +16,10 @@ Entregas de continuidade: [AGENTS](../AGENTS.md), [AUDITORIA](../Docs/AUDITORIA.
 
 A etapa seguinte proposta é **2A: validação de movimento, carrinho/placa e caixas/reposição**, com correções condicionadas à reprodução e à autorização do usuário. O roadmap detalha as dez etapas, subdivididas em entregas pequenas. O estado do commit/tag e da publicação remota está em STATUS; não pressupor publicação por existir histórico local.
 
+## Validação inicial 2A — v1.39, 17/11/2026
+
+A compilação isolada passou para Player e Editor. Foram conferidos comandos, configuração do jogador, ligação de carrinho e placa, identificação das caixas pelas vagas e comando de reposição. O Editor em linha de comando ficou aguardando o serviço de licenciamento, deixando os casos jogáveis pendentes. O [registro da etapa 2A](../Docs/VALIDACAO_2A.md) contém o observado e o procedimento para confirmar física, vitória, derrota e reinício na Unity. Nenhuma falha de gameplay foi reproduzida nesta sessão.
+
 ## Cronograma acadêmico de referência
 
 A tabela abaixo reproduz os marcos do guia, não as datas reais de execução dos commits. O histórico subsequente registra a evolução efetiva. A cópia do guia informa apresentação em **03/12**, divergindo de 05/12 citado inicialmente; confirmar com a disciplina se houve mudança. Build é recomendada, não obrigatória.

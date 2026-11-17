@@ -1,0 +1,38 @@
+# Validação 2A — Cabine e Depósito
+
+Registro de 17/11/2026. Base de gameplay `098c42d` (`1.37.1`), com a auditoria `0bd7360` (`v1.38`). Escopo autorizado: movimento, colisões, carrinho e placa da Cabine, caixas, vagas e reposição do Depósito. A etapa continua pendente de Play Mode.
+
+## Verificações executadas
+
+| Verificação | Resultado |
+|---|---|
+| Integridade da base | 101 arquivos relevantes conferidos por SHA-256 contra o inventário da auditoria, sem diferença. Inclui scripts, as duas cenas, os prefabs envolvidos, ações de entrada e configurações de física/tempo. |
+| Compilação C# | Roslyn compilou 91 scripts próprios com 349 referências da instalação da Unity, nas configurações Player e `UNITY_EDITOR`. |
+| Entrada do jogador | Mapa Player ligado ao prefab Jogador. Conferidos WASD, Shift esquerdo, Espaço, C e E, além da configuração de cápsula, velocidades e salto. |
+| Carrinho e placa | O carrinho tem Rigidbody dinâmico e collider sólido. A placa é trigger, aponta para a instância correta do carrinho e tem referências à grade, ao Animator e à tentativa de 180 s. A folga nominal inicial entre carrinho e parede direita é de 1,06 m, com cápsula de 0,68 m de diâmetro. Essa medida vale para a posição inicial serializada. |
+| Caixas e reposição | Cada vaga é trigger e aponta para seu próprio Rigidbody no Passado e para a contraparte no Presente. As caixas começam nas mesmas posições nas duas épocas e seus indicadores começam desligados. O botão de reposição tem collider sólido para a mira e aciona as duas vagas pelo estado do Depósito. |
+| Inicialização Unity 6000.6.6f1 | Em uma cópia com nome de produto próprio para isolar os dados de teste, o Editor em linha de comando registrou conexão recusada com o cliente de licenciamento. Uma tentativa mais longa registrou `Timed-out after 60.00s, waiting for Licensing to initialize`. O Editor não chegou a abrir uma cena. |
+
+A compilação e as verificações acima cobrem configuração e código. Caminhada, agachamento, resposta dos Rigidbodies, gatilhos e conclusão das fases aguardam execução. A sessão não determinou a causa da indisponibilidade do serviço de licenciamento. Nenhum defeito de gameplay foi reproduzido e não houve correção de código, cena ou prefab nesta entrega. Os relatos de empurrão e de possível encurralamento continuam abertos para reprodução.
+
+## Roteiro manual na Unity
+
+Abra o projeto no Unity Hub com a versão **6000.6.6f1**. Para os testes que gravam conclusão, use uma cópia de teste com `Product Name` diferente, por exemplo `TLS-2A-Teste`. As pastas `Assets` (com `.meta`), `Packages` e `ProjectSettings` são suficientes para abrir a cópia. Mantenha o save pessoal fora dos ensaios de vitória e Novo Jogo.
+
+Abra `Assets/TheLastSection/Scenes/CinemaPrototipo.unity` e pressione Play. Feche o cartão inicial e clique na aba Game para capturar o mouse. Para o Depósito, abra `Assets/TheLastSection/Scenes/Deposito.unity` diretamente no Editor e feche a leitura inicial. O passo a passo narrativo está no [README](../README.md).
+
+| Caso | Ação na aba Game | Resultado esperado | Registro desta entrega |
+|---|---|---|---|
+| 2A-01 · Movimento | Caminhe com WASD, segure Shift esquerdo e pressione Espaço em piso livre. Segure C ao caminhar, solte C e tente pular enquanto agachado. | Corrida anda mais rápido, salto termina no chão, agachamento abaixa câmera e cápsula e reduz velocidade. A ação de pular fica indisponível enquanto agachado. | Pendente de Play Mode |
+| 2A-02 · Colisão | Caminhe contra a parede e salte perto dela. Agache junto a um obstáculo baixo, solte C e saia para uma área livre. Se não houver um vão baixo adequado na cena, faça esse caso com um cubo de teste só na cópia. | Jogador fica do lado correto da parede, pousa no piso, permanece agachado sob o bloqueio e se levanta ao sair. | Pendente de Play Mode |
+| 2A-03 · Porta e placa | Leia o programa e pegue chave e fragmento no Passado. No Presente, abra a porta técnica com E. Caminhe e pule sobre a placa sem o carrinho. | A porta exige a chave. Apenas o carrinho ativa a placa, a grade e o relógio. | Pendente de Play Mode |
+| 2A-04 · Empurrão | No Presente, fique entre o carrinho ciano e a parede direita, vire para a placa e pressione W contra ele. Faça tentativas separadas com caminhada e corrida. | O carrinho responde ao contato, alcança a placa, abre a grade e inicia a contagem uma vez. A grade permanece aberta após retirar o carrinho, conforme a regra atual. | Pendente de Play Mode |
+| 2A-05 · Recuperação | Em outra tentativa antes da ativação da placa, empurre o carrinho para a parede e depois para um canto. Tente recuperá-lo empurrando de lado. Alterne a época pelo projetor e volte à área técnica. | Verificar se é possível recuperar o carrinho e concluir. Se ficar preso, registrar a posição do carrinho e do jogador, direção de contato, passos anteriores e se o reinício recupera a tentativa. | Pendente de Play Mode |
+| 2A-06 · Caixas e vagas | No Passado do Depósito, empurre as caixas pelas laterais. Em uma tentativa, leve uma à vaga da outra. Reponha e leve cada caixa à vaga correta. | A errada não conta. As corretas encaixam, ficam fixas e atualizam o painel uma vez cada. Com 2/2, a troca para o Presente mostra os volumes fora da passagem. | Pendente de Play Mode |
+| 2A-07 · Reposição | No Passado, mire no comando à esquerda da entrada e pressione E após mover uma caixa e novamente após estacionar as duas. Troque para o Presente após repor. | A mira mostra `[E] Repor as duas caixas`. O painel volta a 0/2, as caixas retornam às posições iniciais, os indicadores apagam e as contrapartes bloqueiam a passagem novamente. É possível empurrar e encaixar outra vez. | Pendente de Play Mode |
+| 2A-08 · Vitória e reinício | Passe pela grade, tente uma sequência errada e faça Estrela → Círculo → Lua. Recolha o fragmento pela frente do compartimento, confira 2/2 e atravesse a saída. Em seguida, use Tentar novamente. | Vitória, pontuação sem duplicação, memória e desbloqueio da Bilheteria no save de teste. Ao reiniciar: 0/2, relógio em 03:00 parado, carrinho na posição inicial, grade fechada e pistas a descobrir. | Pendente de Play Mode |
+| 2A-09 · Derrota e reinício | Ative a placa em outra tentativa, abra a leitura com J, confirme a pausa e feche. Aguarde a contagem chegar a zero e use Tentar novamente. | A leitura congela a contagem. Ao esgotar o tempo, aparece derrota. Reiniciar restaura os mesmos estados iniciais do caso anterior. | Pendente de Play Mode |
+
+Em caso de falha, anote a cena, o caso, a sequência de ações, o esperado e o observado. Para carrinho ou caixas, inclua época, ângulo do empurrão e posição no Inspector. Guarde a primeira mensagem de erro associada do Console, se houver.
+
+O resultado dos casos em jogo determina se há correção a aplicar à etapa 2A. A próxima tarefa do Roadmap é **2B.1 · Segurança temporal**, condicionada à validação de 2A e à autorização do usuário.

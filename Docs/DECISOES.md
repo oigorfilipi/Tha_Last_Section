@@ -1,6 +1,6 @@
 # Registro de decisões
 
-Consolidado em 17/11/2026. As decisões de direção/planejamento não significam implementação. Somente auditoria e documentação estão autorizadas nesta entrega.
+Atualizado em 17/11/2026. O usuário autorizou 2A após a auditoria. O escopo e o estado de execução estão em [STATUS](STATUS.md).
 
 | ID | Data | Decisão | Motivo / consequência |
 |---|---|---|---|
@@ -27,6 +27,7 @@ Consolidado em 17/11/2026. As decisões de direção/planejamento não significa
 | D-021 | 17/11/2026 | Conquistas dependem de IDs/eventos/save estáveis e não aparecem no menu antes de funcionarem. | Evita botões decorativos, duplicação de desbloqueio e perda de progresso. |
 | D-022 | 17/11/2026 | Conservar o checklist acadêmico separado das metas de qualidade do produto. | Guia permite uma fase completa e apresentação pelo Editor; dez fases, Toon, conquistas e cutscenes são requisitos adicionais do usuário. |
 | D-023 | 17/11/2026 | Usar 03/12 como data da apresentação indicada na cópia do guia, registrando a diferença com 05/12 do pedido inicial. | Não alterar silenciosamente o cronograma nem afirmar prazo institucional atualizado sem confirmação. |
+| D-024 | 17/11/2026 | Registrar a compilação e as verificações estáticas de 2A e manter a física pendente de Play Mode. | O serviço de licenciamento bloqueou a abertura do Editor na sessão de teste. O roteiro permite reproduzir as falhas antes de decidir uma correção. |
 
 ## Propostas que ainda precisam de decisão
 

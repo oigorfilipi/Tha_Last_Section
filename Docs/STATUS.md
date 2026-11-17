@@ -4,11 +4,21 @@ Atualizado em **17/11/2026**. Projeto: `I:/1 - Projetos Pessoais/Jogos/ProvaGabr
 
 ## Ponto exato de retomada
 
-- **Etapa 1 encerrada como auditoria estática e planejamento.** Os testes de execução na Unity permanecem pendentes; não confundir esse encerramento documental com aprovação da gameplay.
-- **Aguardar autorização para 2A.** Próxima entrega proposta: validar movimentação, carrinho/placa da Cabine e caixas/reposição do Depósito na Unity, depois corrigir somente problemas reproduzidos. Não começar mapas, arte ou dez fases de uma vez.
-- Base auditada: `098c42d`, tag `v1.37.1`; versão do aplicativo continua **1.37.1**. Entrega documental: **v1.38**.
-- Autorização vigente: exclusivamente auditoria, documentação e planejamento. Nenhum script, cena, prefab, material, pacote ou configuração do jogo foi alterado por esta entrega.
-- Alteração preexistente preservada e excluída do commit documental: `Assets/TheLastSection/Materials/Pele quente.mat`. SHA-256 conferido: `92402ee0b2b01b8fe4081fb00d1d041249aa9737ae7910fbbd7c3d08a111139e`.
+- **Etapa 2A autorizada e iniciada.** Verificações estáticas passaram e o Play Mode aguarda execução. O Editor em modo de linha de comando ficou aguardando a inicialização do serviço de licenciamento.
+- Retomar pelos casos 2A-01 a 2A-09 em [VALIDACAO_2A.md](VALIDACAO_2A.md). Corrigir defeitos reproduzidos e repetir os casos afetados.
+- Base auditada: `098c42d`, tag `v1.37.1`. Versão do aplicativo: **1.37.1**. Auditoria: `0bd7360` (`v1.38`). Registro das verificações de 2A: **v1.39**.
+- A autorização de implementação cobre 2A. A tarefa seguinte é **2B.1 · Segurança temporal**, a aguardar autorização do usuário.
+- Alteração preexistente preservada fora das entregas: `Assets/TheLastSection/Materials/Pele quente.mat`. SHA-256 conferido: `92402ee0b2b01b8fe4081fb00d1d041249aa9737ae7910fbbd7c3d08a111139e`.
+
+## Execução da etapa 2A
+
+Foram conferidos 101 hashes, seis grupos de verificações sobre entradas, cápsula, empurrão, placa, vagas e reposição, além de uma nova compilação Player/Editor dos 91 scripts. O Editor não abriu as cenas durante o teste em cópia isolada. O log registrou a conexão com o cliente de licenciamento recusada e o esgotamento do prazo de 60 s para inicializar o serviço.
+
+A etapa não teve defeito de gameplay reproduzido nem correção aplicada. O registro versionado inclui o roteiro detalhado para confirmar controles, colisões, empurrão, recuperação em cantos, encaixe, reposição e vitória/derrota com reinício. O material local continua fora do diff documental.
+
+Arquivos da entrega: `AGENTS.md`, `Docs/AUDITORIA.md`, `Docs/ROADMAP.md`, `Docs/STATUS.md`, `Docs/DECISOES.md`, `Docs/VALIDACAO_2A.md`, `Documentacao/Projeto.md` e `README.md`.
+
+Versionamento local: `[Testes] Registrada a validação inicial da etapa 2A - v1.39`. Tag documental `v1.39`. Sem publicação remota nesta etapa.
 
 ## O que foi recuperado e concluído
 
@@ -31,7 +41,7 @@ A base e os **247 hashes do inventário** foram reconferidos, sem diferenças. A
 
 ## Prioridades para a próxima sessão
 
-1. **2A / A-001 e A-008:** obter evidência da física na Cabine e no Depósito; testar movimento, coleta, reposição e ambos os resultados da Cabine (T-02/03).
+1. **2A / A-001 e A-008:** executar os nove casos pendentes na Cabine e no Depósito, incluindo vitória, derrota e reinícios (T-02/03).
 2. **2B:** investigar segurança da troca temporal, sincronização das colisões com animação e identificação das caixas sem depender de cor.
 3. **2C:** validar fase a fase, save/reinício e continuidade; o fluxo atual volta ao menu para Continuar, e não salva estado intermediário.
 4. **2D:** conferir o perfil URP com quatro scripts ausentes e sete recursos legados do Renderer; antecipar apenas se bloquearem os testes anteriores.
@@ -49,7 +59,7 @@ A base e os **247 hashes do inventário** foram reconferidos, sem diferenças. A
 
 Auxiliares usados na inspeção original: `C:/Users/Igore/AppData/Local/Temp/TLS-audit-20261116/` (extract.ps1, inspect.cjs, detail.cjs, followup.cjs, validate.cjs, compile-current.ps1 e seus resultados). Esses arquivos temporários podem desaparecer; a retomada deve se apoiar em Docs e no código. Não copiar Library, logs com identificadores de licença ou binários auxiliares para o repositório.
 
-## Versionamento e publicação
+## Versionamento e publicação da auditoria v1.38
 
 - Mensagem da entrega: `[Documentação] Registrada a auditoria e o plano de revisão - v1.38`.
 - Tag documental correspondente: `v1.38`. Consultar o hash real no Git com `git show --no-patch v1.38`; não inserir um hash autorreferente no próprio commit.

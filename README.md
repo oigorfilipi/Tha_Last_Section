@@ -4,6 +4,10 @@ The Last Section é um quebra-cabeça 3D em primeira pessoa. Num cinema abandona
 
 O projeto é desenvolvido para a V2 de Projeto de Jogos Digitais II da UNITRI. O alvo é Windows e a direção visual é low poly.
 
+## Validação inicial da etapa 2A — v1.39
+
+Compilação e configuração de movimento, carrinho/placa e caixas/reposição conferidas. O Play Mode ficou pendente porque a inicialização do serviço de licenciamento da Unity não terminou durante a tentativa. O [roteiro da etapa 2A](Docs/VALIDACAO_2A.md) cobre os ensaios da Cabine e do Depósito. Esta versão registra a validação inicial da base jogável 1.37.1.
+
 ## Auditoria v1.38 — 17/11/2026
 
 Entrega exclusivamente documental da revisão **Passado e Presente**. O aplicativo mantém a base **1.37.1**: nenhuma melhoria de gameplay, cena, material ou configuração foi aplicada nesta etapa.
@@ -148,6 +152,7 @@ Unity 6000.6.6f1, C#, URP 17.6.0, Input System 1.20.0 e Unity UI 2.6.0.
 
 | Versão | Entrega |
 |---|---|
+| `v1.39` | Verificações estáticas da etapa 2A e roteiro de testes em Unity para movimento e física da Cabine e do Depósito. |
 | `v1.38` | Auditoria e planejamento da revisão Passado e Presente, sem alterações no jogo; registros de continuidade, inventário e validação pendente. |
 | `v1.37.1` | Correção do empurrão do carrinho da Cabine e das caixas do Depósito. |
 | `v1.37` | Revisão da Sala 2 até o encerramento, incluindo os depoimentos e o arquivo de Memórias. |

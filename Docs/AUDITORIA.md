@@ -343,4 +343,4 @@ Antes de testar, usar o Editor da versão registrada, preservar o save pessoal, 
 
 A inspeção estática e o planejamento estão consolidados. Não houve alterações em scripts, cenas, prefabs, materiais, pacotes ou configurações nesta entrega. A direção futura está separada do comportamento implementado. O [ROADMAP](ROADMAP.md) divide a execução em entregas pequenas; [DECISOES](DECISOES.md) registra limites e dependências; [STATUS](STATUS.md) informa o ponto exato de retomada e o resultado das operações de versão.
 
-A próxima entrega proposta é **2A: validar movimentação, carrinho/placa e caixas/reposição na Unity, corrigindo somente problemas reproduzidos após autorização**. Não iniciar implementação automaticamente ao terminar este relatório.
+A tarefa **2A** foi autorizada após esta auditoria. O [registro de validação](VALIDACAO_2A.md) documenta as verificações executadas e os casos T-02/T-03 ainda pendentes de Play Mode. A-001 e A-008 aguardam reprodução em jogo.

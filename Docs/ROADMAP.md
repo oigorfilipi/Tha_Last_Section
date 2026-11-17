@@ -1,6 +1,6 @@
 # Roadmap de revisão
 
-Consolidado em **17/11/2026** a partir da [auditoria](AUDITORIA.md). Somente a etapa 1 está autorizada e entregue como inspeção de arquivos/documentação. Os testes de execução permanecem pendentes. **Nenhuma entrega de implementação abaixo começou.** Cada entrega termina com demonstração, registro e autorização do usuário para a seguinte.
+Consolidado em **17/11/2026** a partir da [auditoria](AUDITORIA.md). A etapa 1 está concluída. O usuário autorizou a tarefa 2A, que iniciou pela validação dos controles e da física. Cada entrega termina com demonstração, registro e autorização do usuário para a seguinte.
 
 ## Critérios comuns de entrega
 
@@ -21,6 +21,8 @@ Entregues: inventário com hashes, cobertura de código e recursos, análise ind
 ## Etapa 2 — Correção da gameplay
 
 Objetivo: assegurar que as regras existentes possam ser compreendidas, concluídas e repetidas antes de ampliar mapas.
+
+**Situação de 2A:** compilação e configuração conferidas. A inicialização do licenciamento bloqueou a execução na Unity. Os casos de Play Mode estão registrados em [VALIDACAO_2A.md](VALIDACAO_2A.md). A próxima tarefa é 2B.1, após validar 2A e obter autorização.
 
 | Entrega pequena | Trabalho proposto | Dependências / aceitação |
 |---|---|---|

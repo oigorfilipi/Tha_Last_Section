@@ -2,11 +2,11 @@
 
 ## Escopo e autorização
 - Trabalhar neste projeto Unity existente. Não recriar o projeto nem descartar sistemas funcionais.
-- A execução iniciada em 16/11/2026 autoriza somente auditoria, documentação e planejamento. Não implementar correções de gameplay, mapas, arte ou sistemas nesta etapa.
+- A auditoria iniciada em 16/11/2026 foi concluída em v1.38. O usuário autorizou a tarefa 2A em 17/11/2026, com escopo de movimento, colisões, carrinho, placa, caixas e reposição. Consultar `Docs/VALIDACAO_2A.md` para a validação pendente. A etapa 2B.1 depende de autorização própria.
 - Realizar entregas pequenas, verificáveis e funcionais. Ao concluir cada etapa, apresentar resultados e aguardar autorização para a próxima.
 - Antes de trabalhar, ler `Docs/STATUS.md`, `Docs/ROADMAP.md`, `Docs/DECISOES.md` e os achados pertinentes de `Docs/AUDITORIA.md`. Atualizar esses registros ao concluir o trabalho.
 - Não afirmar execução, testes, commits, push ou releases sem evidência. Diferenciar inspeção estática, simulação e teste real no Unity Editor/build.
-- Auditoria consolidada em 17/11/2026: consultar `Docs/INVENTARIO_AUDITORIA.csv` e `Docs/EVIDENCIAS_AUDITORIA.json` para a cobertura anterior. Não repetir análises concluídas quando a base não mudou; conferir hashes/estado Git e priorizar pendências. A conclusão documental não autoriza iniciar a entrega 2A.
+- Consultar `Docs/INVENTARIO_AUDITORIA.csv` e `Docs/EVIDENCIAS_AUDITORIA.json` para a cobertura anterior. Conferir hashes e estado Git antes de decidir se uma verificação precisa ser repetida.
 
 ## Preservação e organização
 - Verificar `git status` antes de editar e preservar alterações do usuário. No início desta auditoria existe uma modificação preexistente em `Assets/TheLastSection/Materials/Pele quente.mat`; não incluí-la em commits desta etapa.
