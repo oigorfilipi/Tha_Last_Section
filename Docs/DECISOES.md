@@ -1,6 +1,6 @@
 # Registro de decisões
 
-Atualizado em 17/11/2026. O usuário autorizou as entregas até 2C.2. O escopo e o estado de execução estão em [STATUS](STATUS.md).
+Atualizado em 17/11/2026. O usuário autorizou as entregas até 2C.3 na Cabine. O escopo e o estado de execução estão em [STATUS](STATUS.md).
 
 | ID | Data | Decisão | Motivo / consequência |
 |---|---|---|---|
@@ -34,6 +34,7 @@ Atualizado em 17/11/2026. O usuário autorizou as entregas até 2C.2. O escopo e
 | D-028 | 17/11/2026 | Usar a primeira fase pendente para Continuar e para os acessos da seleção. | Um registro isolado fora de ordem não libera cenas posteriores à lacuna. As memórias já registradas continuam armazenadas. |
 | D-029 | 17/11/2026 | Manter o salvamento por conclusão e informar o início da tentativa no menu. | A duração e os estados dos mapas ampliados orientarão a decisão sobre checkpoints intermediários em P-003. Os testes desta entrega usam dados isolados. |
 | D-030 | 17/11/2026 | Avançar do resultado pela sucessora da fase em execução e validar o desbloqueio antes de carregar. | Em uma repetição, a sucessora continua sendo previsível mesmo quando outra fase é a primeira pendente. Repetir abre a fase em execução. O epílogo já existente oferece Encerrar campanha e retorna ao menu. |
+| D-031 | 17/11/2026 | O objetivo da Cabine orienta a coleta por contato e acompanha a chave e o fragmento separadamente. | O jogador pode pegar os dois em qualquer ordem. O HUD distingue a coleta automática das ações na mira com E. |
 
 ## Propostas que ainda precisam de decisão
 

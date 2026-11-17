@@ -348,3 +348,5 @@ A inspeção estática e o planejamento estão consolidados. Não houve alteraç
 A tarefa **2A** foi autorizada após esta auditoria. O [registro de validação](VALIDACAO_2A.md) documenta as verificações executadas e os casos T-02/T-03 ainda pendentes de Play Mode. A-001 e A-008 aguardam reprodução em jogo.
 
 **Acompanhamento 2C.2 — v1.43.** A-003 recebeu avanço direto nas nove primeiras fases e saída explícita pelo epílogo final. A lógica de desbloqueio, os cliques repetidos e a configuração serializada passaram na verificação isolada. Os testes de navegação e conclusão na Unity estão no [roteiro 2C.2](VALIDACAO_2C2.md).
+
+**Acompanhamento 2C.3 · Cabine — v1.44.** O objetivo pedia ambos os itens mesmo após a primeira coleta. A correção mostra o item que falta e orienta o contato. A leitura da cena e a lógica da tentativa passaram. Os casos que dependem de colisões, cursor, renderização, Animator e save nativo estão no [roteiro da Cabine](VALIDACAO_2C3_CABINE.md).

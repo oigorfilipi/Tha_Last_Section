@@ -81,9 +81,15 @@ namespace TheLastSection
                 if (!hasClue)
                     return "Examine o programa no suporte da cabine";
 
-                return hasBoothItems
-                    ? "Volte ao projetor e troque para o presente"
-                    : "Recolha a chave e o fragmento na cabine";
+                if (hasBoothItems)
+                    return "Volte ao projetor e troque para o presente";
+
+                if (run.HasKey)
+                    return "Encoste no fragmento da cabine";
+
+                return boothFragment.IsCollected
+                    ? "Encoste na chave da cabine"
+                    : "Encoste na chave e no fragmento da cabine";
             }
 
             if (!hasClue || !hasBoothItems)
@@ -103,7 +109,7 @@ namespace TheLastSection
 
             return run.Fragments == run.RequiredFragments
                 ? "Siga até a marca verde para sair"
-                : "Recolha o fragmento no compartimento aberto";
+                : "Encoste no fragmento no compartimento aberto";
         }
     }
 }

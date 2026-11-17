@@ -316,7 +316,7 @@ Ao final da projeção, Lia guarda a memória ilustrada em **Memórias**. O depo
 
 Desde a v1.40, se uma parede, móvel ou caixa da outra época ocupar o espaço de Lia, o projetor mantém a época atual. O aviso orienta o jogador a se afastar antes de tentar novamente.
 
-Na Cabine, o HUD indica que a tampa ainda está abrindo após a sequência correta. Lia recolhe o fragmento por contato pela frente do compartimento quando a tampa termina de subir.
+Na Cabine, o objetivo distingue a inspeção do programa com **E** da coleta por contato. Depois de obter a chave ou o primeiro fragmento, aponta somente o item restante. O HUD indica que a tampa ainda está abrindo após a sequência correta. Lia recolhe o fragmento por contato pela frente do compartimento quando a tampa termina de subir.
 
 O jogador explora a sala, identifica um caminho bloqueado, volta ao projetor, muda de época e usa o caminho disponível. O projetor é compartilhado entre os cenários. Cada estado do cinema pode mudar o que o jogador vê e por onde passa.
 

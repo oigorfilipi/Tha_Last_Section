@@ -30,7 +30,9 @@ Objetivo: assegurar que as regras existentes possam ser compreendidas, concluíd
 
 **Situação de 2C.1:** implementação em v1.42 após autorização. A seleção de fases e Continuar compartilham a ordem de conclusões. Os testes de lógica e a compilação passaram. Os casos de save nativo e carregamento de cenas estão em [VALIDACAO_2C1](VALIDACAO_2C1.md). Checkpoints intermediários serão reavaliados após definir a duração dos mapas.
 
-**Situação de 2C.2:** implementada em v1.43. O resultado permite seguir para a próxima fase desbloqueada e o epílogo da Última Sessão permite encerrar a campanha. A compilação e os testes de lógica/configuração passaram. Renderização do HUD, carregamento e save nativos dependem do [roteiro 2C.2](VALIDACAO_2C2.md). A próxima entrega, 2C.3, começa pela validação da Cabine após autorização.
+**Situação de 2C.2:** implementada em v1.43. O resultado permite seguir para a próxima fase desbloqueada e o epílogo da Última Sessão permite encerrar a campanha. A compilação e os testes de lógica/configuração passaram. Renderização do HUD, carregamento e save nativos dependem do [roteiro 2C.2](VALIDACAO_2C2.md).
+
+**Situação de 2C.3 · Cabine:** em v1.44, o HUD explica a coleta por contato e indica o item que falta. A compilação, os testes de lógica e a conferência dos recursos passaram. O licenciamento manteve a rota em jogo pendente. Termine os [casos da Cabine](VALIDACAO_2C3_CABINE.md) antes da revisão da Bilheteria.
 
 | Entrega pequena | Trabalho proposto | Dependências / aceitação |
 |---|---|---|

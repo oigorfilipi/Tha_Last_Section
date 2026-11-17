@@ -18,7 +18,7 @@ O save atual usa PlayerPrefs para conclusões/memórias e preferências. Continu
 |---|---|
 | Editor | Unity 6000.6.6f1 |
 | Plataforma-alvo | Windows x64 |
-| Configuração da versão | The Last Section 1.43, padrão de 1920 × 1080 em tela cheia sem bordas |
+| Configuração da versão | The Last Section 1.44, padrão de 1920 × 1080 em tela cheia sem bordas |
 | Renderização | URP 17.6.0 |
 | Entrada | Input System 1.20.0 |
 | Interface | Unity UI 2.6.0, Canvas, EventSystem e Input System UI Input Module |
@@ -68,7 +68,7 @@ Em v1.40, `CinemaProjector.SwitchEra` consulta `EraCollisionCheck` antes de ativ
 | `CinemaClue` | Interação com o programa no passado ou a ficha no presente | Entrega conteúdo ao painel de leitura e identifica o tipo da pista |
 | `CinemaReadingPanel` | Abertura da fase, interação com a pista ou tecla J | Exibe o ingresso ou o programa e coordena a leitura com o estado da tentativa |
 | `CinemaRun` | Coleta, leitura, saída ou fim do cronômetro | Controla chave, pista descoberta, pontuação, suspensão durante a leitura e resultado |
-| `CinemaHud` | Estado da partida | Exibe época, objetivo, pontuação, tempo e resultado |
+| `CinemaHud` | Estado da partida e coleta na Cabine | Exibe época, objetivo, pontuação, tempo e resultado. Usa `CinemaRun.HasKey` e `FilmFragment.IsCollected` para indicar o item que falta. |
 | `PhaseOneProgress` | Vitória na cabine | Salva a memória e a ficha opcional de modo cumulativo com PlayerPrefs |
 | `MemoryArchive` | Botão Memórias no menu | Exibe uma página por fase concluída e habilita Anterior e Próxima quando aplicável |
 | `SceneFlow` | Ações de navegação no menu e no resultado | Abre cenas, repete a fase atual e aplica a ordem de desbloqueio ao avanço |

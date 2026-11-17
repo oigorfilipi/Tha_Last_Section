@@ -4,6 +4,10 @@ The Last Section é um quebra-cabeça 3D em primeira pessoa. Num cinema abandona
 
 O projeto é desenvolvido para a V2 de Projeto de Jogos Digitais II da UNITRI. O alvo é Windows e a direção visual é low poly.
 
+## Revisão da Cabine — v1.44
+
+O objetivo explica que a chave e os fragmentos são coletados por contato. Na parte do Passado, examine o programa com **E** e encoste nos itens. Depois da primeira coleta, o HUD aponta o item que falta. Consulte o [roteiro da Cabine](Docs/VALIDACAO_2C3_CABINE.md) para testar a fase do início até a Bilheteria.
+
 ## Avanço entre fases — v1.43
 
 Da Cabine ao Arquivo Fechado, **Próxima fase** aparece após a vitória. **Jogar novamente** abre a mesma fase do início e **Voltar ao menu** mantém as conclusões salvas. Se o tempo da Cabine acabar, o resultado oferece repetição e retorno ao menu. Na Última Sessão, a conclusão exibe o epílogo e **Encerrar campanha** retorna ao menu. Os casos conferidos e o roteiro de Play Mode estão em [VALIDACAO_2C2](Docs/VALIDACAO_2C2.md).
@@ -66,11 +70,11 @@ A direção futura é Low-Poly Stylized com Cel Shading, Presente azul acolhedor
 
 1. Abra a pasta raiz no Unity Hub com **6000.6.6f1**.
 2. Abra `Assets/TheLastSection/Scenes/MenuPrincipal.unity` e use **Play → Cabine**. Leia o ingresso e clique em **Continuar** ou pressione **Enter**.
-3. Mire no projetor e pressione **E** para ir ao passado. Passe à direita da tela, examine o programa no suporte da cabine e recolha a chave e o primeiro fragmento. Pressione **J** no presente para conferir a pista.
+3. Mire no projetor e pressione **E** para ir ao passado. Passe à direita da tela, examine o programa no suporte da cabine com **E** e encoste na chave e no primeiro fragmento. A ordem da coleta é livre. Pressione **J** no presente para conferir a pista.
 4. Volte ao projetor e pressione **E** para retornar ao presente. Se quiser o registro adicional, examine a ficha em um suporte à esquerda da tela. Use a chave na porta dourada à direita.
 5. Fique entre o carrinho ciano e a parede direita, vire para a placa dourada e caminhe contra o carrinho com **W** para empurrá-lo. O cronômetro inicia e a grade abre. Após a grade, aponte para os botões do painel e use **E**. Uma ordem errada zera a sequência e toca um aviso grave.
 6. Consulte o programa com **J** e acione **Estrela → Círculo → Lua**. A sequência correta toca três notas ascendentes e abre o compartimento. Aproxime-se da frente do compartimento aberto para recolher o fragmento por contato. Depois pise na saída verde.
-7. Na vitória, leia a memória e abra **Memórias** no menu. Feche e reabra o jogo para conferir o progresso salvo.
+7. Na vitória, leia a memória e clique em **Próxima fase** para abrir a Bilheteria. No menu, consulte **Memórias**. Feche e reabra o jogo para conferir o progresso salvo.
 8. Para testar a derrota, energize o painel e espere o tempo chegar a zero. Após cada resultado, **Tentar novamente** restaura a pista pendente, `0/2`, o painel desligado e `03:00`.
 
 | Controle | Ação |
@@ -154,7 +158,7 @@ A direção futura é Low-Poly Stylized com Cel Shading, Presente azul acolhedor
 
 Na Unity, abra **File → Build Profiles**, selecione **Windows** com arquitetura **Intel 64-bit** e confira a ordem `MenuPrincipal`, `CinemaPrototipo`, `Bilheteria`, `Manutencao`, `Deposito`, `CorredorServico`, `Sala2`, `Saguao`, `Administracao`, `ArquivoFechado` e `UltimaSessao`. Use **Build And Run** e escolha `Builds/Windows/TheLastSection.exe` como destino. Ao mover o jogo, leve a pasta de saída inteira.
 
-O executável usa o nome **The Last Section**, versão `1.43` e exibição padrão de **1920 × 1080** em tela cheia sem bordas. A demonstração também pode ser feita no Play Mode do Editor.
+O executável usa o nome **The Last Section**, versão `1.44` e exibição padrão de **1920 × 1080** em tela cheia sem bordas. A demonstração também pode ser feita no Play Mode do Editor.
 
 ## Tecnologias e documentos
 
@@ -168,6 +172,7 @@ Unity 6000.6.6f1, C#, URP 17.6.0, Input System 1.20.0 e Unity UI 2.6.0.
 
 | Versão | Entrega |
 |---|---|
+| `v1.44` | Objetivos da Cabine acompanham o item restante e orientam a coleta por contato. |
 | `v1.43` | Avanço direto no resultado, repetição da fase atual e retorno ao menu pelo encerramento do epílogo. |
 | `v1.42` | Unificação das regras de desbloqueio e retomada da campanha, aviso de início da fase e verificação de memórias e reset. |
 | `v1.41` | Colisões acompanham as folhas na Cabine, a abertura libera o fragmento, e formas identificam caixas e vagas no Depósito. |

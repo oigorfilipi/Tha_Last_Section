@@ -4,11 +4,17 @@ Atualizado em **17/11/2026**. Projeto: `I:/1 - Projetos Pessoais/Jogos/ProvaGabr
 
 ## Ponto exato de retomada
 
-- **2C.2 implementada em v1.43.** O resultado avança para a próxima fase desbloqueada, repete a fase atual ou volta ao menu. A Última Sessão usa o epílogo existente para encerrar a campanha.
-- Compilação isolada de 93 scripts para Editor e Player, testes de 1.024 combinações de save em dez fases e inspeção das referências do novo botão aprovados. O fluxo em jogo está pendente em [2C.2](VALIDACAO_2C2.md).
-- Base auditada: `098c42d` (`v1.37.1`). Auditoria: `0bd7360` (`v1.38`). Última entrega anterior: `286e5bd` (`v1.42`). Versão do aplicativo: **1.43**.
-- Próxima tarefa do Roadmap: **2C.3 · Validação da campanha**, uma fase por entrega, começando pela Cabine. Aguardar autorização.
+- **2C.3 · Cabine revisada em v1.44.** O HUD informa que a coleta é por contato e indica somente a chave ou o fragmento que falta. Após recuperar os dois, orienta a voltar ao projetor.
+- A compilação dos 93 scripts, as 36 verificações de lógica e a conferência de 542 objetos da cena passaram. O Editor ficou bloqueado no licenciamento. O [roteiro da Cabine](VALIDACAO_2C3_CABINE.md) mantém pendentes o percurso físico, a apresentação do HUD e a confirmação do fluxo na Unity.
+- Base auditada: `098c42d` (`v1.37.1`). Auditoria: `0bd7360` (`v1.38`). Entrega anterior: `a649a0b` (`v1.43`). Versão do aplicativo: **1.44**.
+- Na sequência do Roadmap, executar a Cabine na Unity e obter autorização para revisar a **Bilheteria** na próxima entrega de 2C.3.
 - Alteração preexistente preservada fora das entregas: `Assets/TheLastSection/Materials/Pele quente.mat`. SHA-256 conferido: `92402ee0b2b01b8fe4081fb00d1d041249aa9737ae7910fbbd7c3d08a111139e`.
+
+## Execução da etapa 2C.3 · Cabine
+
+A lógica anterior repetia a instrução dos dois itens mesmo após coletar um. O teste reproduziu o texto antigo e passou com as duas ordens de coleta após a correção. O rótulo do fragmento final também indica coleta por contato. A alteração de jogo está em `CinemaHud.cs` e a versão em `ProjectSettings/ProjectSettings.asset`. As verificações incluíram o ciclo até a Bilheteria, o tempo esgotado e o reinício com APIs substitutas.
+
+Versionamento local: `[Correção] Atualizados os objetivos de coleta da Cabine - v1.44`, tag `v1.44`. Publicação remota pendente.
 
 ## Execução da etapa 2C.2
 
@@ -81,7 +87,7 @@ A base e os **247 hashes do inventário** foram reconferidos, sem diferenças. A
 
 1. **2A / A-001 e A-008:** executar os nove casos pendentes na Cabine e no Depósito, incluindo vitória, derrota e reinícios (T-02/03).
 2. **2B.1 e 2B.2:** verificar no jogo trocas livres e recusadas, colisores durante as animações, coleta e leitura das formas em monocromia.
-3. **2C.1:** executar o roteiro de save/reinício na Unity. **2C.2:** confirmar o avanço e o encerramento na Unity. **2C.3:** após autorização, validar a Cabine antes de passar à segunda fase.
+3. **2C.1:** executar o roteiro de save/reinício na Unity. **2C.2:** confirmar o avanço e o encerramento na Unity. **2C.3:** executar o roteiro da Cabine antes de passar à Bilheteria.
 4. **2D:** conferir o perfil URP com quatro scripts ausentes e sete recursos legados do Renderer; antecipar apenas se bloquearem os testes anteriores.
 5. Só depois: mapas, prova de Toon Shading nas duas qualidades, corpo/animações e demais etapas do ROADMAP.
 
