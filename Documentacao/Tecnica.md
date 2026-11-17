@@ -18,7 +18,7 @@ O save atual usa PlayerPrefs para conclusões/memórias e preferências. Continu
 |---|---|
 | Editor | Unity 6000.6.6f1 |
 | Plataforma-alvo | Windows x64 |
-| Configuração da versão | The Last Section 1.37.1, padrão de 1920 × 1080 em tela cheia sem bordas |
+| Configuração da versão | The Last Section 1.40, padrão de 1920 × 1080 em tela cheia sem bordas |
 | Renderização | URP 17.6.0 |
 | Entrada | Input System 1.20.0 |
 | Interface | Unity UI 2.6.0, Canvas, EventSystem e Input System UI Input Module |
@@ -44,6 +44,8 @@ As dependências ficam em `Packages/manifest.json` e no arquivo de lock. O mapa 
 Na Hierarchy, **Cenário compartilhado** contém geometria e colisões fixas. **Versões do cinema → Passado** contém a chave, o primeiro fragmento e o programa de sessão. **Presente** contém a porta técnica, o carrinho, a placa, o painel, o compartimento com o segundo fragmento e a saída. **Objetos interativos** reúne projetor, grade e estado da partida.
 
 ## Componentes e fluxo
+
+Em v1.40, `CinemaProjector.SwitchEra` consulta `EraCollisionCheck` antes de ativar o grupo de destino. A verificação combina o `CharacterController` atual com os BoxColliders que ficariam ativos, calculando a menor distância entre o eixo da cápsula e cada caixa. Ignora triggers e objetos ou colisores desligados. Uma recusa mantém os dois grupos no estado anterior e usa o texto de interação já exibido pelo HUD. Os casos de teste e os limites estão em [VALIDACAO_2B1](../Docs/VALIDACAO_2B1.md).
 
 | Componente | Entrada ou condição | Efeito |
 |---|---|---|

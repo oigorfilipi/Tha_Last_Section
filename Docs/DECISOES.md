@@ -28,6 +28,7 @@ Atualizado em 17/11/2026. O usuário autorizou 2A após a auditoria. O escopo e 
 | D-022 | 17/11/2026 | Conservar o checklist acadêmico separado das metas de qualidade do produto. | Guia permite uma fase completa e apresentação pelo Editor; dez fases, Toon, conquistas e cutscenes são requisitos adicionais do usuário. |
 | D-023 | 17/11/2026 | Usar 03/12 como data da apresentação indicada na cópia do guia, registrando a diferença com 05/12 do pedido inicial. | Não alterar silenciosamente o cronograma nem afirmar prazo institucional atualizado sem confirmação. |
 | D-024 | 17/11/2026 | Registrar a compilação e as verificações estáticas de 2A e manter a física pendente de Play Mode. | O serviço de licenciamento bloqueou a abertura do Editor na sessão de teste. O roteiro permite reproduzir as falhas antes de decidir uma correção. |
+| D-025 | 17/11/2026 | Recusar a troca ocupada e pedir que o jogador se afaste. | A inspeção mostrou obstáculos chegando à posição do jogador. A recusa preserva a posição e mantém vigentes os grupos, objetos e efeitos da época atual. |
 
 ## Propostas que ainda precisam de decisão
 

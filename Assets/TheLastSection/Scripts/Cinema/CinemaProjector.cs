@@ -16,10 +16,15 @@ namespace TheLastSection
         [SerializeField] private CinemaEra initialEra = CinemaEra.Present;
         [SerializeField] private AudioSource switchSound;
 
+        private CharacterController player;
+        private float blockedUntil;
+
         public event Action<CinemaEra> EraChanged;
 
         public CinemaEra CurrentEra { get; private set; }
-        public override string Prompt => "[E] Trocar rolo";
+        public override string Prompt => Time.unscaledTime < blockedUntil
+            ? "Sem espaço na outra época. Afaste-se e tente novamente."
+            : "[E] Trocar rolo";
 
         public override void Interact()
         {
@@ -33,7 +38,19 @@ namespace TheLastSection
 
         public void SwitchEra()
         {
-            SetEra(CurrentEra == CinemaEra.Present ? CinemaEra.Past : CinemaEra.Present);
+            var next = CurrentEra == CinemaEra.Present ? CinemaEra.Past : CinemaEra.Present;
+            var destination = next == CinemaEra.Past ? pastSet : presentSet;
+            if (player == null)
+                player = FindAnyObjectByType<FirstPersonController>()?.GetComponent<CharacterController>();
+
+            if (player == null || !EraCollisionCheck.HasSpace(player, destination))
+            {
+                blockedUntil = Time.unscaledTime + 2f;
+                return;
+            }
+
+            blockedUntil = 0f;
+            SetEra(next);
             switchSound.Play();
             EraChanged?.Invoke(CurrentEra);
         }

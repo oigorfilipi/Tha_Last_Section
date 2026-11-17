@@ -314,6 +314,8 @@ Ao final da projeção, Lia guarda a memória ilustrada em **Memórias**. O depo
 
 ## Jogabilidade
 
+Desde a v1.40, se uma parede, móvel ou caixa da outra época ocupar o espaço de Lia, o projetor mantém a época atual. O aviso orienta o jogador a se afastar antes de tentar novamente.
+
 O jogador explora a sala, identifica um caminho bloqueado, volta ao projetor, muda de época e usa o caminho disponível. O projetor é compartilhado entre os cenários. Cada estado do cinema pode mudar o que o jogador vê e por onde passa.
 
 | Desafio | Ações planejadas |

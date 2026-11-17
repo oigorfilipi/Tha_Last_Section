@@ -4,11 +4,19 @@ Atualizado em **17/11/2026**. Projeto: `I:/1 - Projetos Pessoais/Jogos/ProvaGabr
 
 ## Ponto exato de retomada
 
-- **Etapa 2A autorizada e iniciada.** Verificações estáticas passaram e o Play Mode aguarda execução. O Editor em modo de linha de comando ficou aguardando a inicialização do serviço de licenciamento.
-- Retomar pelos casos 2A-01 a 2A-09 em [VALIDACAO_2A.md](VALIDACAO_2A.md). Corrigir defeitos reproduzidos e repetir os casos afetados.
-- Base auditada: `098c42d`, tag `v1.37.1`. Versão do aplicativo: **1.37.1**. Auditoria: `0bd7360` (`v1.38`). Registro das verificações de 2A: **v1.39**.
-- A autorização de implementação cobre 2A. A tarefa seguinte é **2B.1 · Segurança temporal**, a aguardar autorização do usuário.
+- **2B.1 implementada em v1.40.** O projetor recusa a troca se uma caixa de colisão da outra época invadir o espaço do jogador. Compilação e geometria aprovadas, Play Mode pendente.
+- Retomar pelos casos de [2B.1](VALIDACAO_2B1.md) e pelos casos físicos de [2A](VALIDACAO_2A.md). A última tentativa do Editor por linha de comando ficou bloqueada pelo licenciamento na 2A.
+- Base auditada: `098c42d` (`v1.37.1`). Auditoria: `0bd7360` (`v1.38`). Validação inicial 2A: `519d9b6` (`v1.39`). Versão do aplicativo: **1.40**.
+- Próxima tarefa do Roadmap: **2B.2 · Leitura e mecanismos**. Aguardar autorização.
 - Alteração preexistente preservada fora das entregas: `Assets/TheLastSection/Materials/Pele quente.mat`. SHA-256 conferido: `92402ee0b2b01b8fe4081fb00d1d041249aa9737ae7910fbbd7c3d08a111139e`.
+
+## Execução da etapa 2B.1
+
+O pedido para seguir autorizou trabalhar na segurança temporal. O levantamento de geometria nas dez fases encontrou posições de conflito no Depósito, Corredor de Serviço, Sala 2, Arquivo Fechado e A Última Sessão. A Cabine e as quatro outras cenas foram incluídas na busca. O piso principal de todas fica fora dos grupos de época.
+
+Arquivos de implementação: `CinemaProjector.cs`, novo `EraCollisionCheck.cs` com `.meta` e `ProjectSettings/ProjectSettings.asset` (versão do aplicativo). A checagem ocorre antes de alternar os grupos. Em caso de recusa, o aviso aparece no HUD e a época atual continua ativa. Foram compilados 92 scripts em Player/Editor e executados 13 testes do cálculo da cápsula contra caixas que passaram. O [roteiro](VALIDACAO_2B1.md) registra as coordenadas e os casos em jogo pendentes.
+
+Versionamento local: `[Correção] Protegida a troca de época contra colisões - v1.40`, tag `v1.40`.
 
 ## Execução da etapa 2A
 
@@ -42,7 +50,7 @@ A base e os **247 hashes do inventário** foram reconferidos, sem diferenças. A
 ## Prioridades para a próxima sessão
 
 1. **2A / A-001 e A-008:** executar os nove casos pendentes na Cabine e no Depósito, incluindo vitória, derrota e reinícios (T-02/03).
-2. **2B:** investigar segurança da troca temporal, sincronização das colisões com animação e identificação das caixas sem depender de cor.
+2. **2B.1:** executar as trocas livres e recusadas do roteiro. **2B.2:** depois de autorizada, verificar coleta, sincronização das colisões com a animação e identificação das caixas sem depender de cor.
 3. **2C:** validar fase a fase, save/reinício e continuidade; o fluxo atual volta ao menu para Continuar, e não salva estado intermediário.
 4. **2D:** conferir o perfil URP com quatro scripts ausentes e sete recursos legados do Renderer; antecipar apenas se bloquearem os testes anteriores.
 5. Só depois: mapas, prova de Toon Shading nas duas qualidades, corpo/animações e demais etapas do ROADMAP.

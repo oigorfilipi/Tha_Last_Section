@@ -20,6 +20,10 @@ A etapa seguinte proposta é **2A: validação de movimento, carrinho/placa e ca
 
 A compilação isolada passou para Player e Editor. Foram conferidos comandos, configuração do jogador, ligação de carrinho e placa, identificação das caixas pelas vagas e comando de reposição. O Editor em linha de comando ficou aguardando o serviço de licenciamento, deixando os casos jogáveis pendentes. O [registro da etapa 2A](../Docs/VALIDACAO_2A.md) contém o observado e o procedimento para confirmar física, vitória, derrota e reinício na Unity. Nenhuma falha de gameplay foi reproduzida nesta sessão.
 
+## Segurança temporal — v1.40, 17/11/2026
+
+Em v1.40, a revisão de segurança temporal adicionou uma recusa de troca quando um obstáculo da outra época invadiria o espaço de Lia. A compilação e a análise geométrica passaram. O [roteiro na Unity](../Docs/VALIDACAO_2B1.md) preserva as coordenadas para validar as recusas e as trocas normais.
+
 ## Cronograma acadêmico de referência
 
 A tabela abaixo reproduz os marcos do guia, não as datas reais de execução dos commits. O histórico subsequente registra a evolução efetiva. A cópia do guia informa apresentação em **03/12**, divergindo de 05/12 citado inicialmente; confirmar com a disciplina se houve mudança. Build é recomendada, não obrigatória.

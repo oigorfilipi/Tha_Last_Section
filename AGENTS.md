@@ -2,7 +2,7 @@
 
 ## Escopo e autorização
 - Trabalhar neste projeto Unity existente. Não recriar o projeto nem descartar sistemas funcionais.
-- A auditoria iniciada em 16/11/2026 foi concluída em v1.38. O usuário autorizou a tarefa 2A em 17/11/2026, com escopo de movimento, colisões, carrinho, placa, caixas e reposição. Consultar `Docs/VALIDACAO_2A.md` para a validação pendente. A etapa 2B.1 depende de autorização própria.
+- A auditoria foi concluída em v1.38. Em 17/11/2026, o usuário autorizou 2A e depois pediu para seguir à segurança temporal, tarefa 2B.1. Os roteiros pendentes de Play Mode estão em `Docs/VALIDACAO_2A.md` e `Docs/VALIDACAO_2B1.md`. A tarefa 2B.2 depende de nova autorização.
 - Realizar entregas pequenas, verificáveis e funcionais. Ao concluir cada etapa, apresentar resultados e aguardar autorização para a próxima.
 - Antes de trabalhar, ler `Docs/STATUS.md`, `Docs/ROADMAP.md`, `Docs/DECISOES.md` e os achados pertinentes de `Docs/AUDITORIA.md`. Atualizar esses registros ao concluir o trabalho.
 - Não afirmar execução, testes, commits, push ou releases sem evidência. Diferenciar inspeção estática, simulação e teste real no Unity Editor/build.

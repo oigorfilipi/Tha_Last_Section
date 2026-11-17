@@ -22,7 +22,9 @@ Entregues: inventário com hashes, cobertura de código e recursos, análise ind
 
 Objetivo: assegurar que as regras existentes possam ser compreendidas, concluídas e repetidas antes de ampliar mapas.
 
-**Situação de 2A:** compilação e configuração conferidas. A inicialização do licenciamento bloqueou a execução na Unity. Os casos de Play Mode estão registrados em [VALIDACAO_2A.md](VALIDACAO_2A.md). A próxima tarefa é 2B.1, após validar 2A e obter autorização.
+**Situação de 2A:** compilação e configuração conferidas. A inicialização do licenciamento bloqueou a execução na Unity. Os casos de Play Mode estão registrados em [VALIDACAO_2A.md](VALIDACAO_2A.md).
+
+**Situação de 2B.1:** implementação em v1.40 após o pedido de continuidade. A troca é recusada quando um colisor de destino invade a cápsula do jogador. A inspeção cobriu as dez cenas. A geometria e a compilação passaram e a validação em jogo segue no [roteiro 2B.1](VALIDACAO_2B1.md).
 
 | Entrega pequena | Trabalho proposto | Dependências / aceitação |
 |---|---|---|

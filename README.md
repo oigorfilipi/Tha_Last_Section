@@ -4,6 +4,10 @@ The Last Section é um quebra-cabeça 3D em primeira pessoa. Num cinema abandona
 
 O projeto é desenvolvido para a V2 de Projeto de Jogos Digitais II da UNITRI. O alvo é Windows e a direção visual é low poly.
 
+## Segurança temporal — v1.40
+
+Se a outra época tiver um obstáculo no espaço que Lia ocupa, o projetor mantém a época atual e pede que ela se afaste e tente novamente. A compilação e os testes geométricos passaram. Os testes em jogo estão no [roteiro da etapa 2B.1](Docs/VALIDACAO_2B1.md).
+
 ## Validação inicial da etapa 2A — v1.39
 
 Compilação e configuração de movimento, carrinho/placa e caixas/reposição conferidas. O Play Mode ficou pendente porque a inicialização do serviço de licenciamento da Unity não terminou durante a tentativa. O [roteiro da etapa 2A](Docs/VALIDACAO_2A.md) cobre os ensaios da Cabine e do Depósito. Esta versão registra a validação inicial da base jogável 1.37.1.
@@ -138,7 +142,7 @@ A direção futura é Low-Poly Stylized com Cel Shading, Presente azul acolhedor
 
 Na Unity, abra **File → Build Profiles**, selecione **Windows** com arquitetura **Intel 64-bit** e confira a ordem `MenuPrincipal`, `CinemaPrototipo`, `Bilheteria`, `Manutencao`, `Deposito`, `CorredorServico`, `Sala2`, `Saguao`, `Administracao`, `ArquivoFechado` e `UltimaSessao`. Use **Build And Run** e escolha `Builds/Windows/TheLastSection.exe` como destino. Ao mover o jogo, leve a pasta de saída inteira.
 
-O executável usa o nome **The Last Section**, versão `1.37.1` e exibição padrão de **1920 × 1080** em tela cheia sem bordas. A demonstração também pode ser feita no Play Mode do Editor.
+O executável usa o nome **The Last Section**, versão `1.40` e exibição padrão de **1920 × 1080** em tela cheia sem bordas. A demonstração também pode ser feita no Play Mode do Editor.
 
 ## Tecnologias e documentos
 
@@ -152,6 +156,7 @@ Unity 6000.6.6f1, C#, URP 17.6.0, Input System 1.20.0 e Unity UI 2.6.0.
 
 | Versão | Entrega |
 |---|---|
+| `v1.40` | Projetor recusa a alternância quando um obstáculo da outra época ocupa o espaço de Lia. |
 | `v1.39` | Verificações estáticas da etapa 2A e roteiro de testes em Unity para movimento e física da Cabine e do Depósito. |
 | `v1.38` | Auditoria e planejamento da revisão Passado e Presente, sem alterações no jogo; registros de continuidade, inventário e validação pendente. |
 | `v1.37.1` | Correção do empurrão do carrinho da Cabine e das caixas do Depósito. |
