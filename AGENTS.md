@@ -2,7 +2,7 @@
 
 ## Escopo e autorização
 - Trabalhar neste projeto Unity existente. Não recriar o projeto nem descartar sistemas funcionais.
-- A auditoria foi concluída em v1.38. Em 17/11/2026, o usuário autorizou as tarefas 2A, 2B.1, 2B.2 e 2C.1. Consultar os roteiros `Docs/VALIDACAO_2A.md`, `Docs/VALIDACAO_2B1.md`, `Docs/VALIDACAO_2B2.md` e `Docs/VALIDACAO_2C1.md` para a execução pendente na Unity. A tarefa 2C.2 depende de nova autorização.
+- A auditoria foi concluída em v1.38. Em 17/11/2026, o usuário autorizou as tarefas 2A, 2B.1, 2B.2, 2C.1 e 2C.2. Consultar os roteiros `Docs/VALIDACAO_2A.md`, `Docs/VALIDACAO_2B1.md`, `Docs/VALIDACAO_2B2.md`, `Docs/VALIDACAO_2C1.md` e `Docs/VALIDACAO_2C2.md` para a execução pendente na Unity. A próxima entrega é 2C.3, começando pela Cabine após autorização.
 - Realizar entregas pequenas, verificáveis e funcionais. Ao concluir cada etapa, apresentar resultados e aguardar autorização para a próxima.
 - Antes de trabalhar, ler `Docs/STATUS.md`, `Docs/ROADMAP.md`, `Docs/DECISOES.md` e os achados pertinentes de `Docs/AUDITORIA.md`. Atualizar esses registros ao concluir o trabalho.
 - Não afirmar execução, testes, commits, push ou releases sem evidência. Diferenciar inspeção estática, simulação e teste real no Unity Editor/build.

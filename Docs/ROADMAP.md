@@ -28,7 +28,9 @@ Objetivo: assegurar que as regras existentes possam ser compreendidas, concluíd
 
 **Situação de 2B.2:** implementação em v1.41. A colisão acompanha as folhas animadas, o clipe libera o fragmento e formas distinguem as caixas e vagas. A próxima etapa é 2C.1, após autorização. [Verificações e Play Mode](VALIDACAO_2B2.md).
 
-**Situação de 2C.1:** implementação em v1.42 após autorização. A seleção de fases e Continuar compartilham a ordem de conclusões. Os testes de lógica e a compilação passaram. Os casos de save nativo e carregamento de cenas estão em [VALIDACAO_2C1](VALIDACAO_2C1.md). Checkpoints intermediários serão reavaliados após definir a duração dos mapas. A próxima tarefa é 2C.2.
+**Situação de 2C.1:** implementação em v1.42 após autorização. A seleção de fases e Continuar compartilham a ordem de conclusões. Os testes de lógica e a compilação passaram. Os casos de save nativo e carregamento de cenas estão em [VALIDACAO_2C1](VALIDACAO_2C1.md). Checkpoints intermediários serão reavaliados após definir a duração dos mapas.
+
+**Situação de 2C.2:** implementada em v1.43. O resultado permite seguir para a próxima fase desbloqueada e o epílogo da Última Sessão permite encerrar a campanha. A compilação e os testes de lógica/configuração passaram. Renderização do HUD, carregamento e save nativos dependem do [roteiro 2C.2](VALIDACAO_2C2.md). A próxima entrega, 2C.3, começa pela validação da Cabine após autorização.
 
 | Entrega pequena | Trabalho proposto | Dependências / aceitação |
 |---|---|---|

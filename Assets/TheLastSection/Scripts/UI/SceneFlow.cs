@@ -1,3 +1,4 @@
+using System;
 using UnityEngine;
 using UnityEngine.EventSystems;
 using UnityEngine.SceneManagement;
@@ -39,6 +40,10 @@ namespace TheLastSection
         [SerializeField] private Button continueCampaignButton;
         [SerializeField] private Text continueCampaignHint;
 
+        [SerializeField] private Button campaignAdvanceButton;
+
+        private bool isLoadingScene;
+
         private void Start()
         {
             ConfigureAccess(ticketOfficeButton, ticketOfficeHint, CampaignProgress.IsPhaseUnlocked(1));
@@ -51,13 +56,20 @@ namespace TheLastSection
             ConfigureAccess(archiveButton, archiveHint, CampaignProgress.IsPhaseUnlocked(8));
             ConfigureAccess(finaleButton, finaleHint, CampaignProgress.IsPhaseUnlocked(9));
             ConfigureContinueCampaign();
+
+            if (campaignAdvanceButton != null)
+            {
+                var phaseIndex = CurrentPhaseIndex(CampaignPhases());
+                campaignAdvanceButton.interactable = CampaignProgress.IsPhaseUnlocked(phaseIndex);
+                campaignAdvanceButton.onClick.AddListener(AdvanceCampaign);
+            }
         }
 
         public void ContinueCampaign()
         {
             var (scene, _) = NextCampaignPhase();
             if (scene != null)
-                SceneManager.LoadScene(scene);
+                LoadSceneOnce(scene);
         }
 
         private void ConfigureContinueCampaign()
@@ -79,7 +91,13 @@ namespace TheLastSection
 
         private (string scene, string title) NextCampaignPhase()
         {
-            var phases = new (string scene, string title)[]
+            var phases = CampaignPhases();
+            var index = CampaignProgress.FirstIncompletePhase;
+            return index < phases.Length ? phases[index] : (null, null);
+        }
+
+        private (string scene, string title)[] CampaignPhases() =>
+            new (string scene, string title)[]
             {
                 (cinemaScene, "Cabine"),
                 (ticketOfficeScene, "Bilheteria"),
@@ -93,67 +111,85 @@ namespace TheLastSection
                 (finaleScene, "A Última Sessão")
             };
 
-            var index = CampaignProgress.FirstIncompletePhase;
-            return index < phases.Length ? phases[index] : (null, null);
+        private static int CurrentPhaseIndex((string scene, string title)[] phases)
+        {
+            var currentScene = SceneManager.GetActiveScene().name;
+            return Array.FindIndex(phases, phase => phase.scene == currentScene);
+        }
+
+        private void AdvanceCampaign()
+        {
+            var phases = CampaignPhases();
+            var currentIndex = CurrentPhaseIndex(phases);
+            var nextIndex = currentIndex + 1;
+
+            // The next phase is unlocked only after the campaign is complete through this scene.
+            if (currentIndex >= 0 && nextIndex < phases.Length && CampaignProgress.IsPhaseUnlocked(nextIndex))
+                LoadSceneOnce(phases[nextIndex].scene);
+        }
+
+        public void ReplayPhase()
+        {
+            LoadSceneOnce(SceneManager.GetActiveScene().name);
         }
 
         public void PlayCinema()
         {
-            SceneManager.LoadScene(cinemaScene);
+            LoadSceneOnce(cinemaScene);
         }
 
         public void OpenTicketOffice()
         {
             if (CampaignProgress.IsPhaseUnlocked(1))
-                SceneManager.LoadScene(ticketOfficeScene);
+                LoadSceneOnce(ticketOfficeScene);
         }
 
         public void OpenMaintenance()
         {
             if (CampaignProgress.IsPhaseUnlocked(2))
-                SceneManager.LoadScene(maintenanceScene);
+                LoadSceneOnce(maintenanceScene);
         }
 
         public void OpenDepot()
         {
             if (CampaignProgress.IsPhaseUnlocked(3))
-                SceneManager.LoadScene(depotScene);
+                LoadSceneOnce(depotScene);
         }
 
         public void OpenCorridor()
         {
             if (CampaignProgress.IsPhaseUnlocked(4))
-                SceneManager.LoadScene(corridorScene);
+                LoadSceneOnce(corridorScene);
         }
 
         public void OpenScreening()
         {
             if (CampaignProgress.IsPhaseUnlocked(5))
-                SceneManager.LoadScene(screeningScene);
+                LoadSceneOnce(screeningScene);
         }
 
         public void OpenLobby()
         {
             if (CampaignProgress.IsPhaseUnlocked(6))
-                SceneManager.LoadScene(lobbyScene);
+                LoadSceneOnce(lobbyScene);
         }
 
         public void OpenAdministration()
         {
             if (CampaignProgress.IsPhaseUnlocked(7))
-                SceneManager.LoadScene(administrationScene);
+                LoadSceneOnce(administrationScene);
         }
 
         public void OpenArchive()
         {
             if (CampaignProgress.IsPhaseUnlocked(8))
-                SceneManager.LoadScene(archiveScene);
+                LoadSceneOnce(archiveScene);
         }
 
         public void OpenFinale()
         {
             if (CampaignProgress.IsPhaseUnlocked(9))
-                SceneManager.LoadScene(finaleScene);
+                LoadSceneOnce(finaleScene);
         }
 
         private static void ConfigureAccess(Button button, Text hint, bool unlocked)
@@ -162,6 +198,21 @@ namespace TheLastSection
                 button.interactable = unlocked;
             if (hint != null)
                 hint.enabled = !unlocked;
+        }
+
+        private void LoadSceneOnce(string scene)
+        {
+            if (isLoadingScene)
+                return;
+
+            if (!Application.CanStreamedLevelBeLoaded(scene))
+            {
+                Debug.LogError($"Cena fora do perfil de build: {scene}", this);
+                return;
+            }
+
+            isLoadingScene = true;
+            SceneManager.LoadScene(scene);
         }
 
         public void QuitGame()
@@ -175,7 +226,7 @@ namespace TheLastSection
 
         public void OpenMenu()
         {
-            SceneManager.LoadScene(menuScene);
+            LoadSceneOnce(menuScene);
         }
     }
 }

@@ -21,6 +21,7 @@ namespace TheLastSection
         [SerializeField] private Text timerLabel;
         [SerializeField] private Text keyLabel;
         [SerializeField] private GameObject resultPanel;
+        [SerializeField] private GameObject nextPhaseButton;
         [SerializeField] private Text resultLabel;
         [SerializeField] private Text resultDetails;
         [SerializeField] private CinemaMemory memory;
@@ -50,6 +51,7 @@ namespace TheLastSection
                     ? memory.Title + "\n\n" + memory.Body +
                         (PhaseOneProgress.HasIncident ? "\n\nFicha de ocorrência arquivada." : "")
                     : $"Fragmentos recuperados  {run.Fragments}/{run.RequiredFragments}";
+                nextPhaseButton.SetActive(won);
                 resultPanel.SetActive(true);
             }
         }

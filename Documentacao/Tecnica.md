@@ -18,7 +18,7 @@ O save atual usa PlayerPrefs para conclusões/memórias e preferências. Continu
 |---|---|
 | Editor | Unity 6000.6.6f1 |
 | Plataforma-alvo | Windows x64 |
-| Configuração da versão | The Last Section 1.42, padrão de 1920 × 1080 em tela cheia sem bordas |
+| Configuração da versão | The Last Section 1.43, padrão de 1920 × 1080 em tela cheia sem bordas |
 | Renderização | URP 17.6.0 |
 | Entrada | Input System 1.20.0 |
 | Interface | Unity UI 2.6.0, Canvas, EventSystem e Input System UI Input Module |
@@ -71,7 +71,7 @@ Em v1.40, `CinemaProjector.SwitchEra` consulta `EraCollisionCheck` antes de ativ
 | `CinemaHud` | Estado da partida | Exibe época, objetivo, pontuação, tempo e resultado |
 | `PhaseOneProgress` | Vitória na cabine | Salva a memória e a ficha opcional de modo cumulativo com PlayerPrefs |
 | `MemoryArchive` | Botão Memórias no menu | Exibe uma página por fase concluída e habilita Anterior e Próxima quando aplicável |
-| `SceneFlow` | Clique em Jogar, Tentar novamente ou Voltar ao menu | Carrega a cena correspondente e recria o estado ao reiniciar |
+| `SceneFlow` | Ações de navegação no menu e no resultado | Abre cenas, repete a fase atual e aplica a ordem de desbloqueio ao avanço |
 
 ## Bilheteria
 
@@ -268,6 +268,8 @@ Na cena **MenuPrincipal** e no prefab **Menu de pausa**, `AudioVolumeSettings` r
 ## Continuação da campanha
 
 O botão **Continuar** de **MenuPrincipal** chama `SceneFlow.ContinueCampaign`. `CampaignProgress.FirstIncompletePhase` consulta as dez conclusões na ordem narrativa. `IsPhaseUnlocked` aplica essa ordem aos botões e aos métodos de abertura. A primeira fase pendente e as anteriores ficam acessíveis. Registros posteriores a uma lacuna permanecem armazenados e a campanha precisa completar a lacuna para liberar os acessos seguintes.
+
+Nos resultados das nove primeiras fases, o prefab **Próxima fase** usa Button, Image e Text da Unity. Na cena, arraste seu Button para **Campaign Advance Button**, no `SceneFlow`. O componente usa o índice da cena em execução e exige que a sucessora esteja desbloqueada. O prefab da Cabine também está referenciado em **Next Phase Button**, no `CinemaHud`, para aparecer apenas após vitória. As demais fases exibem o prefab no grupo de resultado. **Jogar novamente** chama `ReplayPhase`, que usa a cena em execução. **Encerrar campanha** chama `OpenMenu` no epílogo existente da Última Sessão. O mesmo componente valida o destino no build e ignora cliques posteriores à primeira solicitação aceita.
 
 O atalho inicia uma tentativa da fase selecionada. O rótulo mostra o destino e **Do início da fase**. A conclusão das dez fases desativa **Continuar** e mostra **Campanha concluída**. Para acrescentar uma fase, atualize a ordem de conclusões em `CampaignProgress`, os destinos em `NextCampaignPhase`, as referências de **SceneFlow**, o reset e a lista de cenas do perfil de build.
 
