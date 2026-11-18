@@ -84,6 +84,10 @@ A etapa 2D removeu subassets de volume sem referência e dados obsoletos de depu
 
 A etapa 3A marcou três trechos do percurso, fechou a cobertura e ocultou a subida da porta atrás da verga. A inspeção geométrica comparou quatro estados com a versão anterior. O [roteiro do mapa da Cabine](../Docs/VALIDACAO_3A_CABINE.md) mantém pendente a verificação de visibilidade, física e conclusão no Editor.
 
+## Revisão do mapa da Bilheteria — v1.56, 18/11/2026
+
+A etapa 3B organizou o acesso aos guichês e distinguiu as áreas de atendimento e arquivo. A inspeção geométrica confirmou a circulação e os pontos de mira. Os testes isolados confirmaram as duas ordens de pistas, o registro e a transição para Manutenção. A execução na Unity está no [roteiro do mapa da Bilheteria](../Docs/VALIDACAO_3B_BILHETERIA.md).
+
 ## Cronograma acadêmico de referência
 
 A tabela abaixo reproduz os marcos do guia, não as datas reais de execução dos commits. O histórico subsequente registra a evolução efetiva. A cópia do guia informa apresentação em **03/12**, divergindo de 05/12 citado inicialmente; confirmar com a disciplina se houve mudança. Build é recomendada, não obrigatória.

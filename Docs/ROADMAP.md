@@ -87,7 +87,9 @@ Cada revisão começa com a cena atual, utiliza prefabs e produz primeiro um per
 
 **Dependência narrativa:** a justificativa da nova relação emocional das épocas precisa ser decidida antes de alterar fatos e objetos narrativos dos mapas. Antecipar o documento de intenção da etapa 6 é permitido; não antecipa toda a produção de efeitos/cutscenes.
 
-**Situação de 3A · Cabine.** A v1.55 distingue a chegada, a sala de projeção e a área técnica com cobertura, vigas, tapete e seis placas reutilizáveis. O ajuste visual da verga mantém sua colisão original. A circulação foi comparada em quatro estados. O [roteiro do mapa da Cabine](VALIDACAO_3A_CABINE.md) registra a conferência em Play Mode. A próxima entrega planejada é a Bilheteria, após autorização.
+**Situação de 3A · Cabine.** A v1.55 distingue a chegada, a sala de projeção e a área técnica com cobertura, vigas, tapete e seis placas reutilizáveis. O ajuste visual da verga mantém sua colisão original. A circulação foi comparada em quatro estados. O [roteiro do mapa da Cabine](VALIDACAO_3A_CABINE.md) registra a conferência em Play Mode.
+
+**Situação de 3B · Bilheteria.** A v1.56 organiza a fila, os dois guichês e o arquivo da fila B. As placas de época orientam as pistas, e as gavetas são identificadas por posição. A inspeção em planta confirmou a circulação e os acessos de interação. Consulte o [roteiro do mapa da Bilheteria](VALIDACAO_3B_BILHETERIA.md) para o Play Mode pendente. A próxima revisão planejada é a Manutenção, após autorização.
 
 ## Etapa 4 — Reformulação visual
 

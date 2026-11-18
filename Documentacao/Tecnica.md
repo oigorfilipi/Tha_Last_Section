@@ -18,7 +18,7 @@ O save atual usa PlayerPrefs para conclusões/memórias e preferências. Continu
 |---|---|
 | Editor | Unity 6000.6.6f1 |
 | Plataforma-alvo | Windows x64 |
-| Configuração da versão | The Last Section 1.55, padrão de 1920 × 1080 em tela cheia sem bordas |
+| Configuração da versão | The Last Section 1.56, padrão de 1920 × 1080 em tela cheia sem bordas |
 | Renderização | URP 17.6.0 |
 | Entrada | Input System 1.20.0 |
 | Interface | Unity UI 2.6.0, Canvas, EventSystem e Input System UI Input Module |
@@ -74,6 +74,8 @@ Em v1.40, `CinemaProjector.SwitchEra` consulta `EraCollisionCheck` antes de ativ
 | `SceneFlow` | Ações de navegação no menu e no resultado | Abre cenas, repete a fase atual e aplica a ordem de desbloqueio ao avanço |
 
 ## Bilheteria
+
+Em **Estrutura da bilheteria**, dois **Divisores de fila** definem a chegada e deixam os lados livres junto ao projetor. O prefab usa MeshRenderer e BoxCollider nos postes e na travessa. A mudança de piso e a travessa marcam a entrada do arquivo. O prefab **Placa de orientação** é compartilhado com a Cabine. Nas instâncias, edite **Texto** para ajustar os rótulos, ou mova a instância na hierarquia de época.
 
 A cena **Bilheteria** usa os prefabs **Jogador**, **Projetor** e três instâncias de **Gaveta de bilheteria**. O projetor alterna os grupos **Presente** e **Passado**. O canhoto e as gavetas pertencem ao presente. O mapa pertence ao passado.
 

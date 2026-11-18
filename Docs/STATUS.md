@@ -4,11 +4,19 @@ Atualizado em **18/11/2026**. Projeto: `I:/1 - Projetos Pessoais/Jogos/ProvaGabr
 
 ## Ponto exato de retomada
 
-- **3A · Mapa da Cabine revisado em v1.55.** Teto, tapete e seis placas distinguem a chegada, a projeção e a área técnica. A verga técnica passou a cobrir a fechadura durante a subida da porta.
-- Os 93 scripts compilaram. Os quatro estados de circulação e a rota nominal do carrinho passaram na inspeção geométrica. Os ensaios isolados da Cabine e da campanha passaram. Validação em jogo pendente no [roteiro do mapa da Cabine](VALIDACAO_3A_CABINE.md).
-- Base auditada: `098c42d` (`v1.37.1`). Auditoria: `0bd7360` (`v1.38`). Entrega anterior: `7012f7f` (`v1.54`). Versão do aplicativo: **1.55**.
-- Próxima frente prevista: **3B · Revisão do mapa da Bilheteria**, após autorização.
+- **3B · Mapa da Bilheteria revisado em v1.56.** A fila ganhou dois divisores. O piso e a travessa distinguem o arquivo da área dos guichês. Oito placas identificam os locais e as gavetas.
+- Os 93 scripts compilaram. Os testes em planta verificaram a circulação e o alcance da mira. Os 44 ensaios isolados da Bilheteria e a regressão da campanha passaram. Validação em jogo pendente no [roteiro do mapa da Bilheteria](VALIDACAO_3B_BILHETERIA.md).
+- Base auditada: `098c42d` (`v1.37.1`). Auditoria: `0bd7360` (`v1.38`). Entrega anterior: `8f78943` (`v1.55`). Versão do aplicativo: **1.56**.
+- Próxima frente prevista: **3C · Revisão do mapa da Manutenção**, após autorização.
 - Alteração preexistente preservada fora das entregas: `Assets/TheLastSection/Materials/Pele quente.mat`. SHA-256 conferido: `92402ee0b2b01b8fe4081fb00d1d041249aa9737ae7910fbbd7c3d08a111139e`.
+
+## Execução da etapa 3B · Mapa da Bilheteria
+
+O prefab **Divisor de fila** usa os postes e a travessa como obstáculos compartilhados. A passadeira termina antes do novo piso do arquivo. As placas **Guichê 1**, **Guichê 2** e **Arquivo da fila B** são comuns às duas épocas. **Canhoto** e os nomes das gavetas aparecem no Presente. **Mapa da fila B** aparece no Passado.
+
+A comparação em planta encontrou passagens nos dois lados da fila e linhas de mira para o projetor, as pistas, as gavetas e o registro. No jogo, a conclusão continua sendo a leitura do registro de Inês. O [roteiro do mapa da Bilheteria](VALIDACAO_3B_BILHETERIA.md) traz os casos de navegação, leitura e avanço ainda pendentes em Play Mode.
+
+Versionamento local: `[Mapa] Revisadas a fila e a área do arquivo da Bilheteria - v1.56`, tag `v1.56`. Publicação remota pendente.
 
 ## Execução da etapa 3A · Mapa da Cabine
 
@@ -177,7 +185,7 @@ A base e os **247 hashes do inventário** foram reconferidos, sem diferenças. A
 2. **2B.1 e 2B.2:** verificar no jogo trocas livres e recusadas, colisores durante as animações, coleta e leitura das formas em monocromia.
 3. **2C.1:** executar o roteiro de save/reinício na Unity. **2C.2:** confirmar o avanço e o encerramento na Unity. **2C.3:** executar os roteiros pendentes da Cabine, da Bilheteria, da Manutenção, do Depósito, do Corredor de Serviço, da Sala 2, do Saguão, da Administração, do Arquivo Fechado e de A Última Sessão.
 4. **2D:** conferir a importação e o Console. Executar o [roteiro da URP](VALIDACAO_2D.md) nos modos Padrão e Econômica.
-5. **3A:** percorrer a Cabine nas duas épocas conforme o [roteiro do mapa da Cabine](VALIDACAO_3A_CABINE.md). A próxima revisão planejada é 3B, após autorização.
+5. **3A:** percorrer a Cabine nas duas épocas conforme o [roteiro do mapa da Cabine](VALIDACAO_3A_CABINE.md). Confirme a Bilheteria pelo [roteiro do mapa da Bilheteria](VALIDACAO_3B_BILHETERIA.md). A próxima revisão planejada é 3C, após autorização.
 
 ## Documentos e evidências duráveis
 

@@ -28,4 +28,4 @@ Abra **MenuPrincipal** na Unity 6000.6.6f1 e entre na **Cabine**. Use os roteiro
 | Desfecho | Acione **Estrela → Círculo → Lua**, recolha o fragmento e atravesse a **Saída** para vencer. Repita e deixe o tempo acabar para conferir a derrota. Use **Tentar novamente** para confirmar que o mapa preserva o percurso nas duas tentativas. |
 | Qualidade | Repita a checagem de leitura e iluminação em **Padrão** e **Econômica**, com e sem pós-processamento, conforme 2D. |
 
-A próxima revisão prevista é **3B · Bilheteria**, após autorização.
+A [revisão da Bilheteria](VALIDACAO_3B_BILHETERIA.md) foi autorizada e entregue em v1.56. Os casos da Cabine acima permanecem pendentes no Editor.

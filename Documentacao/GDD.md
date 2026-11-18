@@ -94,6 +94,16 @@ A memória revela o próximo passo da investigação e indica a bilheteria. A vi
 
 Lia leva a indicação de Helena à bilheteria. O canhoto ficou no balcão esquerdo do presente, enquanto o mapa estava exposto no guichê direito no passado. O canhoto localiza a sessão, a fila e o assento. O mapa mostra qual gaveta recebia os registros daquele trecho da fila B.
 
+#### Percurso da Bilheteria
+
+| Trecho | Orientação e função |
+|---|---|
+| Fila | Dois divisores demarcam a chegada e deixam espaço para alcançar o projetor e contornar o atendimento pelos dois lados. |
+| Guichês | Os guichês têm números fixos. No Presente, o guichê 1 à esquerda indica o **Canhoto**. No Passado, o guichê 2 à direita indica o **Mapa da fila B**. |
+| Arquivo da fila B | A travessa e o piso marcam a passagem para o arquivo. No Presente, as gavetas recebem os rótulos **Esquerda**, **Central** e **Direita**. Lia ainda precisa associar o assento do canhoto à posição indicada no mapa. |
+
+O registro de Inês revela a retirada da lata às 22h17. Encontrá-lo registra a memória e libera a Manutenção.
+
 **Bilheteria do Cine Aurora**
 
 > A memória de Helena aponta para um canhoto guardado na bilheteria. Preciso descobrir em qual gaveta Inês arquivou o registro daquela noite.

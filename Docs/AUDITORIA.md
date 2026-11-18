@@ -152,7 +152,7 @@ As medidas abaixo são escalas X/Z dos pisos principais serializados, em unidade
 - **Preservar:** dedução entre informações de épocas diferentes e gavetas reutilizadas/animadas.
 - **Risco de design:** espaço compacto e solução curta; falta demonstrar orientação visual, alcance das gavetas e ausência de bloqueio por interagir fora da ordem prevista.
 - **Teste:** tentar as três gavetas antes/depois das pistas; fechar/reabrir J; ler o registro apenas quando disponível; repetir sem duplicar progresso.
-- **Mapa proposto:** distinguir fila de atendimento, lado público do guichê e arquivo interno; tornar a disposição dos registros parte da observação, sem aumentar apenas a distância percorrida.
+- **Revisão 3B:** dois divisores formam a fila. Os guichês numerados ajudam a localizar o canhoto no Presente e o mapa no Passado. A travessa e o piso separam o arquivo, e as posições das gavetas ficam identificadas no Presente. O [roteiro do mapa da Bilheteria](VALIDACAO_3B_BILHETERIA.md) registra as verificações e os casos pendentes em jogo.
 
 ### 4.3 Manutenção
 
@@ -372,3 +372,5 @@ A tarefa **2A** foi autorizada após esta auditoria. O [registro de validação]
 **Acompanhamento 2D · URP — v1.54.** A-005 e A-006 receberam correções nos assets. Os GUIDs dos sete assets gráficos inspecionados resolvem. A configuração das qualidades Padrão e Econômica foi conferida nos arquivos, com validação visual pendente. [roteiro da URP](VALIDACAO_2D.md).
 
 **Acompanhamento 3A · Cabine — v1.55.** A planta preserva a circulação e distingue as áreas por meio de elementos editáveis. A inspeção confirmou a altura do teto, o vão das folhas abertas e a rota nominal do carrinho. [roteiro do mapa da Cabine](VALIDACAO_3A_CABINE.md).
+
+**Acompanhamento 3B · Bilheteria — v1.56.** A fila ganhou dois divisores compartilhados, e o percurso se divide entre guichês e arquivo. As oito placas distinguem as épocas e a posição das gavetas. A inspeção conferiu a passagem e a mira para os objetos de investigação. [roteiro do mapa da Bilheteria](VALIDACAO_3B_BILHETERIA.md).
