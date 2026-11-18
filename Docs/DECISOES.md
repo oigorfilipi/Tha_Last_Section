@@ -1,6 +1,6 @@
 # Registro de decisões
 
-Atualizado em 18/11/2026. O usuário autorizou a revisão gráfica 2D após as entregas das dez fases em 2C.3. O escopo e o estado de execução estão em [STATUS](STATUS.md).
+Atualizado em 18/11/2026. O usuário autorizou a revisão gráfica 2D e a revisão do mapa da Cabine em 3A. O escopo e o estado de execução estão em [STATUS](STATUS.md).
 
 | ID | Data | Decisão | Motivo / consequência |
 |---|---|---|---|
@@ -45,6 +45,7 @@ Atualizado em 18/11/2026. O usuário autorizou a revisão gráfica 2D após as e
 | D-039 | 17/11/2026 | Liberar o rolo B com o evento RevealContents no quadro 35 e bloquear alterações da ordem após a aceitação do leitor. | A abertura libera a mira antes da coleta e o evento reutiliza o componente configurável CompartmentRelease. A seleção pendente continua visível ao retornar ao Passado e indica como cancelar. |
 | D-040 | 17/11/2026 | Selecionar Encerrar campanha ao entrar no epílogo e ligar o botão a Jogar novamente pelas setas horizontais. | Enter fecha a campanha quando Encerrar campanha está em foco. O jogador pode trocar a seleção e a pausa conserva o próprio foco. |
 | D-041 | 18/11/2026 | Remover nove subassets órfãos do perfil global e o bloco obsoleto de APV do Renderer PC. | A lista dos 19 componentes usados permanece idêntica. A URP 17.6.0 obtém os recursos de APV pelas configurações globais, onde as referências resolvem. |
+| D-042 | 18/11/2026 | Cobrir a Cabine no cenário compartilhado, ampliar a profundidade visual da verga técnica e sinalizar o percurso com um prefab. | A cobertura esconde a parte alta das folhas, os volumes de circulação no chão são preservados e os rótulos foram organizados por época. |
 
 ## Propostas que ainda precisam de decisão
 

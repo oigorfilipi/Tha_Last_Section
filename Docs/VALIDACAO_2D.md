@@ -24,4 +24,4 @@ O bloco `probeVolumeResources` de `PC_Renderer.asset` continha os sete GUIDs ant
 4. Confirme a projeção em **Sala 2** e a transição para a câmera de **A Última Sessão**. Reabra o jogo e confirme a qualidade e o pós-processamento salvos.
 5. Registre a cena, o modo gráfico e a mensagem exata para qualquer erro do Console. Junte o resultado à validação em jogo antes de encerrar a etapa 2.
 
-O próximo trabalho previsto no planejamento é **3A · Revisão do mapa da Cabine**, após validação e autorização.
+A [revisão do mapa da Cabine](VALIDACAO_3A_CABINE.md) foi autorizada e entregue em v1.55. Os casos gráficos acima permanecem pendentes no Editor.

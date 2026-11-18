@@ -52,7 +52,7 @@ Objetivo: assegurar que as regras existentes possam ser compreendidas, concluíd
 
 **Situação de 2C.3 · A Última Sessão.** Em v1.53, o epílogo destaca Encerrar campanha e as setas horizontais levam a Jogar novamente. Os ensaios isolados exercitaram montagem, pausas, gravação e retorno ao menu. O [roteiro de A Última Sessão](VALIDACAO_2C3_ULTIMA_SESSAO.md) reúne os casos de Play Mode. As dez fases foram revisadas em código e configuração.
 
-**Situação de 2D · Integridade gráfica da base.** A v1.54 remove referências órfãs do volume padrão e referências legadas no Renderer PC. A inspeção estática confirmou a configuração das duas qualidades e os recursos atualizados da URP. O [roteiro da URP](VALIDACAO_2D.md) registra a conferência de importação, Console e Play Mode ainda pendente. A próxima frente de desenvolvimento prevista é 3A, após validação e autorização.
+**Situação de 2D · Integridade gráfica da base.** A v1.54 remove referências órfãs do volume padrão e referências legadas no Renderer PC. A inspeção estática confirmou a configuração das duas qualidades e os recursos atualizados da URP. O [roteiro da URP](VALIDACAO_2D.md) registra a conferência de importação, Console e Play Mode ainda pendente.
 
 | Entrega pequena | Trabalho proposto | Dependências / aceitação |
 |---|---|---|
@@ -86,6 +86,8 @@ Objetivo: exploração com propósito, orientação espacial e relações tempor
 Cada revisão começa com a cena atual, utiliza prefabs e produz primeiro um percurso funcional. Uma área secundária precisa conter pista, interação, recompensa ou finalidade atmosférica especificada. Não aumentar metros/salas sem finalidade. Passagens devem acomodar cápsula, objetos físicos e câmera; testar as duas épocas, portas e retorno. O acabamento visual completo fica na etapa 4.
 
 **Dependência narrativa:** a justificativa da nova relação emocional das épocas precisa ser decidida antes de alterar fatos e objetos narrativos dos mapas. Antecipar o documento de intenção da etapa 6 é permitido; não antecipa toda a produção de efeitos/cutscenes.
+
+**Situação de 3A · Cabine.** A v1.55 distingue a chegada, a sala de projeção e a área técnica com cobertura, vigas, tapete e seis placas reutilizáveis. O ajuste visual da verga mantém sua colisão original. A circulação foi comparada em quatro estados. O [roteiro do mapa da Cabine](VALIDACAO_3A_CABINE.md) registra a conferência em Play Mode. A próxima entrega planejada é a Bilheteria, após autorização.
 
 ## Etapa 4 — Reformulação visual
 

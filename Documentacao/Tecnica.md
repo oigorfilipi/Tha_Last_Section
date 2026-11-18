@@ -18,7 +18,7 @@ O save atual usa PlayerPrefs para conclusões/memórias e preferências. Continu
 |---|---|
 | Editor | Unity 6000.6.6f1 |
 | Plataforma-alvo | Windows x64 |
-| Configuração da versão | The Last Section 1.54, padrão de 1920 × 1080 em tela cheia sem bordas |
+| Configuração da versão | The Last Section 1.55, padrão de 1920 × 1080 em tela cheia sem bordas |
 | Renderização | URP 17.6.0 |
 | Entrada | Input System 1.20.0 |
 | Interface | Unity UI 2.6.0, Canvas, EventSystem e Input System UI Input Module |
@@ -185,6 +185,12 @@ A cena **Administracao** reutiliza o jogador e o projetor. **Versões da adminis
 | `AdministrationProgress` | Salva a conclusão em `TheLastSection.Administracao.Record`. |
 
 Os botões do quadro passam 0, 1 e 2 a **PlaceFile**, correspondentes à ordem, ao controle da rede e ao relatório. Os textos dos botões são lidos de **CasoAdministracao**. O prefab **Gaveta de protocolo** reutiliza o controlador **GavetaBilheteria** e o clip **AbrirGaveta**. Em **Window → Animation → Animation**, a trilha **Folha → Position.z** tem keyframes nos quadros 0, 12 e 33. O protocolo começa inativo na cena. O Animator mantém o estado quando o Presente é desativado pela troca de época. A navegação vertical da Unity ignora documentos já inseridos e o HUD seleciona um botão disponível se a seleção for perdida.
+
+## Cobertura e sinalização da Cabine
+
+Em `CinemaPrototipo`, o objeto **Teto acústico** pertence a **Estrutura e colisões** e começa a 3,50 m do piso. O BoxCollider fica acima do alcance nominal do salto. O renderer do teto recebe sombras e mantém o preenchimento direcional existente ao ficar com **Cast Shadows** desligado. A **Verga da porta técnica** tem malha com profundidade de 0,50 m. O tamanho local do BoxCollider compensa a escala e conserva profundidade física de 0,29 m.
+
+O prefab **Placa de orientação** usa Canvas em World Space, Image e Text com Liberation Sans. O texto é alterado no filho **Texto**. As placas têm eventos e raycast desativados. Em **Estrutura e colisões** ficam Projeção e Cabine. As outras quatro pertencem à hierarquia do Presente.
 
 ## Arquivo Fechado
 

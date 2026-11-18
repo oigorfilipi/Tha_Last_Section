@@ -4,11 +4,19 @@ Atualizado em **18/11/2026**. Projeto: `I:/1 - Projetos Pessoais/Jogos/ProvaGabr
 
 ## Ponto exato de retomada
 
-- **2D · Referências da URP revisadas em v1.54.** Foram removidos nove subassets órfãos do perfil global e sete referências obsoletas do Renderer PC.
-- A inspeção confirmou os 19 componentes de volume em uso, os recursos globais de APV e a ligação das duas qualidades. Os 93 scripts compilaram nas configurações Player e Editor. A confirmação nativa está pendente no [roteiro da URP](VALIDACAO_2D.md).
-- Base auditada: `098c42d` (`v1.37.1`). Auditoria: `0bd7360` (`v1.38`). Entrega anterior: `80d3392` (`v1.53`). Versão do aplicativo: **1.54**.
-- Próxima frente de desenvolvimento prevista: **3A · Revisão do mapa da Cabine**, depois da validação em jogo e de nova autorização.
+- **3A · Mapa da Cabine revisado em v1.55.** Teto, tapete e seis placas distinguem a chegada, a projeção e a área técnica. A verga técnica passou a cobrir a fechadura durante a subida da porta.
+- Os 93 scripts compilaram. Os quatro estados de circulação e a rota nominal do carrinho passaram na inspeção geométrica. Os ensaios isolados da Cabine e da campanha passaram. Validação em jogo pendente no [roteiro do mapa da Cabine](VALIDACAO_3A_CABINE.md).
+- Base auditada: `098c42d` (`v1.37.1`). Auditoria: `0bd7360` (`v1.38`). Entrega anterior: `7012f7f` (`v1.54`). Versão do aplicativo: **1.55**.
+- Próxima frente prevista: **3B · Revisão do mapa da Bilheteria**, após autorização.
 - Alteração preexistente preservada fora das entregas: `Assets/TheLastSection/Materials/Pele quente.mat`. SHA-256 conferido: `92402ee0b2b01b8fe4081fb00d1d041249aa9737ae7910fbbd7c3d08a111139e`.
+
+## Execução da etapa 3A · Mapa da Cabine
+
+A cobertura e as vigas ficam em **Cenário compartilhado → Estrutura e colisões**. O tapete fica em **Poltronas e corredores**. Cada placa é uma instância de **Placa de orientação**, com texto editável no Inspector. A projeção e a cabine ficam identificadas nas duas épocas. Os rótulos ligados ao acesso técnico, corredor, saída e ficha aparecem no Presente.
+
+A circulação de chão foi comparada com v1.54 numa grade de 5 cm. A folga nominal à direita do carrinho continua em 1,06 m e a trajetória em linha reta até a placa está livre nos limites analisados. A aparência sob o teto, a visibilidade com a câmera em movimento e os contatos físicos dependem do Play Mode. A validação da URP também segue pendente.
+
+Versionamento local: `[Mapa] Revisada a chegada e a área técnica da Cabine - v1.55`, tag `v1.55`. Publicação remota pendente.
 
 ## Execução da etapa 2D · Integridade gráfica da base
 
@@ -169,7 +177,7 @@ A base e os **247 hashes do inventário** foram reconferidos, sem diferenças. A
 2. **2B.1 e 2B.2:** verificar no jogo trocas livres e recusadas, colisores durante as animações, coleta e leitura das formas em monocromia.
 3. **2C.1:** executar o roteiro de save/reinício na Unity. **2C.2:** confirmar o avanço e o encerramento na Unity. **2C.3:** executar os roteiros pendentes da Cabine, da Bilheteria, da Manutenção, do Depósito, do Corredor de Serviço, da Sala 2, do Saguão, da Administração, do Arquivo Fechado e de A Última Sessão.
 4. **2D:** conferir a importação e o Console. Executar o [roteiro da URP](VALIDACAO_2D.md) nos modos Padrão e Econômica.
-5. Só depois: mapas, prova de Toon Shading nas duas qualidades, corpo/animações e demais etapas do ROADMAP.
+5. **3A:** percorrer a Cabine nas duas épocas conforme o [roteiro do mapa da Cabine](VALIDACAO_3A_CABINE.md). A próxima revisão planejada é 3B, após autorização.
 
 ## Documentos e evidências duráveis
 

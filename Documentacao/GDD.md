@@ -57,6 +57,16 @@ A tabela registra o arco da campanha. A cabine está jogável desde a `v1.3`, a 
 
 Na chegada à Cabine, a tela escura revela o cartão e a sala ao fundo em pouco mais de um segundo. **Continuar** ou **Enter** inicia a exploração assim que o jogador quiser.
 
+#### Percurso da Cabine
+
+| Trecho | Orientação e função |
+|---|---|
+| Chegada | O tapete termina diante do projetor. Lia usa o ingresso de Helena como ponto de partida e aprende a alternar a época. |
+| Sala de projeção | A sinalização distingue a tela dos acessos ao fundo. No Passado, **Cabine** leva ao programa, à chave e ao primeiro fragmento. No Presente, **Registros** indica onde procurar a ficha opcional. |
+| Área técnica | No Presente, **Acesso técnico** identifica a porta da chave. A placa do carrinho abre o **Corredor técnico**. Lia reproduz a sequência do programa, recupera o segundo fragmento e segue pela **Saída**. |
+
+A descoberta é a confirmação de que o filme foi trocado deliberadamente. Vencer guarda a memória da sessão e libera a Bilheteria. A ficha opcional complementa a memória. A contagem de três minutos começa na placa.
+
 **Programa da última sessão**
 
 > 1. Abertura · Estrela

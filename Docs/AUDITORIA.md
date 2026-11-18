@@ -68,7 +68,7 @@ As hierarquias agrupam arquitetura, versões temporais, iluminação, investiga�
 | A-006 | P3 · corrigido nos arquivos em v1.54 | Os sete GUIDs antigos estavam no campo obsoleto de APV de `PC_Renderer.asset`. A URP lê os recursos válidos nas configurações globais. O bloco antigo foi removido e a conferência em jogo permanece pendente. |
 | A-007 | P1 · confirmado | Não foi encontrado registro atual de execução completa das dez fases nem suíte própria versionada que a comprove. Os roteiros históricos não substituem resultados observados. Registrar percurso, reinícios, save e bloqueios por cena. Etapas 2A–2C. |
 | A-008 | P1 · risco de recuperação | A Cabine não tem reposição local do carrinho; o Depósito tem reposição das caixas. Um carrinho encurralado pode exigir repetir a fase. Testar paredes, cantos, saída da placa e posições após alternância. Etapa 2A. |
-| A-009 | P2 · inspeção geométrica | Não foi localizada cobertura de teto na Cabine; há paredes/vergas. A trajetória da grade/porta pode ficar exposta. Nas outras nove fases há objetos de teto. Conferir visualmente, depois corrigir na revisão desse mapa. Etapa 3A. |
+| A-009 | P2 · geometria corrigida em v1.55 | Um teto compartilhado cobre a Cabine a 3,50 m. A verga técnica cobre a profundidade da fechadura quando a porta sobe. As duas épocas e o movimento das folhas ainda precisam de conferência visual no Editor. |
 | A-010 | P1 · dependência de design | Na base auditada, o Depósito associava caixas e vagas por cor. Em v1.41, quadrado e círculo foram adicionados às caixas, vagas, mapa e texto de objetivo. Conferir leitura monocromática em [Play Mode](VALIDACAO_2B2.md). |
 | A-011 | P2 · confirmado | Na base auditada, os três mecanismos da Cabine desativavam o bloqueio ao iniciar a animação. Em v1.41 seus BoxColliders passaram para as folhas e a abertura da tampa passou a liberar o fragmento ao fim do movimento. Conferir passagens e coleta em [Play Mode](VALIDACAO_2B2.md). |
 | A-012 | P2 · avaliação de design | Várias soluções são transcrição direta de pistas ou escolhas curtas. Há variedade de regras, porém pouca exploração secundária e consequência espacial prolongada. Aumentar raciocínio e descoberta, preservando soluções legíveis. Etapa 3, uma fase por entrega. |
@@ -143,7 +143,7 @@ As medidas abaixo são escalas X/Z dos pisos principais serializados, em unidade
 - **Preservar:** pista consultável com J, dois usos do prefab de fragmento, interação física com consequência, animações e resultado sonoro.
 - **Riscos:** A-001/002/008/009/011. A placa permanece ativada após receber o carrinho; não exige manter peso. Chave/fragmentos são coletados por contato, outros itens usam E: a apresentação precisa deixar a diferença clara. O carrinho não possui reset local.
 - **Validação específica:** alcançar a placa com caminhada e corrida; pressionar em cantos; alternar épocas antes/depois; coletar o item no compartimento agachado e em pé; ganhar/perder/reiniciar sem pontuar duas vezes; consultar pista sem consumir tempo indevidamente.
-- **Ampliação proposta, não implementada:** separar chegada, área de projeção e manutenção técnica com circulação legível, teto e nicho narrativo. Cada trecho deve ensinar ou reforçar uma parte do ciclo.
+- **Revisão 3A:** chegada marcada pelo tapete, sala de projeção coberta, placas para cabine, acesso técnico, corredor e saída. A placa Registros ajuda a localizar a ficha opcional. Pendências em jogo no [roteiro do mapa da Cabine](VALIDACAO_3A_CABINE.md).
 
 ### 4.2 Bilheteria
 
@@ -370,3 +370,5 @@ A tarefa **2A** foi autorizada após esta auditoria. O [registro de validação]
 **Acompanhamento 2C.3 · A Última Sessão — v1.53.** O epílogo abria sem botão selecionado. Encerrar campanha ganha foco e fica ligado a Jogar novamente pelas setas horizontais. Compilação, lógica isolada e configuração passaram. A campanha completa ainda precisa da execução em Play Mode. Consulte o [roteiro de A Última Sessão](VALIDACAO_2C3_ULTIMA_SESSAO.md).
 
 **Acompanhamento 2D · URP — v1.54.** A-005 e A-006 receberam correções nos assets. Os GUIDs dos sete assets gráficos inspecionados resolvem. A configuração das qualidades Padrão e Econômica foi conferida nos arquivos, com validação visual pendente. [roteiro da URP](VALIDACAO_2D.md).
+
+**Acompanhamento 3A · Cabine — v1.55.** A planta preserva a circulação e distingue as áreas por meio de elementos editáveis. A inspeção confirmou a altura do teto, o vão das folhas abertas e a rota nominal do carrinho. [roteiro do mapa da Cabine](VALIDACAO_3A_CABINE.md).
