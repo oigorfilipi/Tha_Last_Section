@@ -42,7 +42,9 @@ Objetivo: assegurar que as regras existentes possam ser compreendidas, concluíd
 
 **Situação de 2C.3 · Corredor de Serviço:** em v1.48, o objetivo indica a posição da marca e o comando de registro. A lógica de lanterna, sequência, conclusão, repetição e avanço passou nos ensaios isolados. O [roteiro do Corredor](VALIDACAO_2C3_CORREDOR.md) registra os testes pendentes no Editor.
 
-**Situação de 2C.3 · Sala 2:** em v1.49, o registro só é revelado perto do fim do fotograma animado. Os ensaios isolados cobriram as nove combinações, conclusão e avanço. Consulte o [roteiro da Sala 2](VALIDACAO_2C3_SALA2.md) para os testes no Editor. A próxima entrega é o Saguão após autorização.
+**Situação de 2C.3 · Sala 2:** em v1.49, o registro só é revelado perto do fim do fotograma animado. Os ensaios isolados cobriram as nove combinações, conclusão e avanço. Consulte o [roteiro da Sala 2](VALIDACAO_2C3_SALA2.md) para os testes no Editor.
+
+**Situação de 2C.3 · Saguão:** em v1.50, a comparação oferece foco visível, navegação e confirmação pelo teclado. Foram verificados os estados de resposta, a preservação das fontes ao voltar e o avanço isolado. Consulte o [roteiro do Saguão](VALIDACAO_2C3_SAGUAO.md) para executar os casos no Editor. A próxima entrega é a Administração após autorização.
 
 | Entrega pequena | Trabalho proposto | Dependências / aceitação |
 |---|---|---|

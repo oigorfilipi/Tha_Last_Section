@@ -28,4 +28,4 @@ Abra **MenuPrincipal** na Unity 6000.6.6f1. Avance pelo resultado do Corredor de
 | Pausa e época | Pause logo após iniciar a solução correta e retome. Confira que o fotograma termina de aparecer e que o registro fica disponível uma vez. Troque de época antes da leitura e confirme que o fotograma e o registro permanecem disponíveis ao regressar ao Presente. |
 | Registro e avanço | Leia o registro e confirme o fotograma de Helena e Inês no resultado. **Próxima fase** abre o **Saguão**. Confira o item ilustrado em **Memórias** depois de reabrir o jogo. **Jogar novamente** restaura 35 mm, fotograma 12, ficha pendente e registro oculto. |
 
-A próxima fase da revisão é o Saguão.
+A [revisão do Saguão](VALIDACAO_2C3_SAGUAO.md) foi autorizada e concluída em código e configuração. Os casos da Sala 2 ainda aguardam Play Mode.

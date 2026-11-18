@@ -18,7 +18,7 @@ O save atual usa PlayerPrefs para conclusões/memórias e preferências. Continu
 |---|---|
 | Editor | Unity 6000.6.6f1 |
 | Plataforma-alvo | Windows x64 |
-| Configuração da versão | The Last Section 1.49, padrão de 1920 × 1080 em tela cheia sem bordas |
+| Configuração da versão | The Last Section 1.50, padrão de 1920 × 1080 em tela cheia sem bordas |
 | Renderização | URP 17.6.0 |
 | Entrada | Input System 1.20.0 |
 | Interface | Unity UI 2.6.0, Canvas, EventSystem e Input System UI Input Module |
@@ -165,12 +165,12 @@ A cena **Saguao** reutiliza o jogador, o projetor e o fotograma da Sala 2. **Ver
 | `LobbyCase` | Guarda a abertura, as duas fontes e a conclusão no asset CasoSaguao. Referencia CasoSala2 para consultar o fotograma. |
 | `LobbyRun` | Registra as leituras, verifica a época, habilita a comparação e valida a opção escolhida. |
 | `LobbyStation` | Encaminha as ações do mural, de Marta e da mesa. |
-| `LobbyHud` | Exibe o objetivo, a consulta com J, as fontes e as escolhas. |
+| `LobbyHud` | Exibe o objetivo, a consulta com J e as escolhas. Restaura o foco na comparação e no resultado. |
 | `LobbyProgress` | Salva o depoimento em `TheLastSection.Saguao.Record`. |
 
 No prefab **Espectadora Marta**, o Animator **Marta** executa o clip **GestoMarta** em loop. Em **Window → Animation → Animation**, a trilha **Punho → Mao → Position.y** mostra os quadros 0, 78 e 156. A animação move a mão que segura o ingresso.
 
-Os botões de **Comparação de fontes** passam os valores 0, 1 e 2 a **SelectConclusion**. O valor 2 corresponde a **Replacement** em `LobbyConclusion`. O registro da Sala 2 habilita a fase no menu. A conclusão inclui uma página textual em **Memórias**, depois da página ilustrada da Sala 2.
+Os botões de **Comparação de fontes** passam os valores 0, 1 e 2 a **SelectConclusion**. O valor 2 corresponde a **Replacement** em `LobbyConclusion`. A navegação explícita do Inspector conecta as três respostas e Voltar. O HUD referencia o primeiro botão, Próxima fase e Jogar novamente. O menu de pausa recebe o foco enquanto a exploração está suspensa. O registro da Sala 2 habilita a fase no menu. A conclusão inclui uma página textual em **Memórias**, depois da página ilustrada da Sala 2.
 
 ## Administração
 

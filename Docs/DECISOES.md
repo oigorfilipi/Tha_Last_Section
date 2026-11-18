@@ -1,6 +1,6 @@
 # Registro de decisões
 
-Atualizado em 17/11/2026. O usuário autorizou as entregas até 2C.3 na Sala 2. O escopo e o estado de execução estão em [STATUS](STATUS.md).
+Atualizado em 17/11/2026. O usuário autorizou as entregas até 2C.3 no Saguão. O escopo e o estado de execução estão em [STATUS](STATUS.md).
 
 | ID | Data | Decisão | Motivo / consequência |
 |---|---|---|---|
@@ -40,6 +40,7 @@ Atualizado em 17/11/2026. O usuário autorizou as entregas até 2C.3 na Sala 2. 
 | D-034 | 17/11/2026 | Conferir a ocupação da posição final antes de encaixar uma caixa no Depósito. | O encaixe é adiado enquanto houver um obstáculo sólido. A versão do Presente só se move quando a caixa realmente estaciona, e o HUD indica como liberar a vaga. |
 | D-035 | 17/11/2026 | O objetivo do Corredor combina a posição da próxima marca com a ação de apontar e registrar com E. | Ajuda o jogador a distinguir a revelação pelo feixe da confirmação pela interação. Os testes preservam os limites da lanterna e a ordem das marcas. |
 | D-036 | 17/11/2026 | Separar a revelação do fotograma da conclusão da projeção na Sala 2. | O Animator libera o registro perto do último keyframe. O console conserva a combinação durante a revelação e a leitura final continua responsável pelo save. |
+| D-037 | 17/11/2026 | Dar foco inicial à primeira resposta no Saguão e conectar as respostas e a opção Voltar pelas setas. | O jogador compara, responde ou sai usando o teclado. O resultado oferece foco em Próxima fase, com Jogar novamente como alternativa se o avanço estiver bloqueado. |
 
 ## Propostas que ainda precisam de decisão
 

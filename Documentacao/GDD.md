@@ -224,7 +224,7 @@ Na mesa do presente, Lia compara as duas fontes consultadas. O relatório diz qu
 - A sessão terminou quando a projeção parou
 - Outro filme entrou no lugar dos depoimentos
 
-A terceira opção conclui a investigação. Uma escolha incorreta permite reler as fontes e tentar de novo.
+A terceira opção conclui a investigação. Uma escolha incorreta permite reler as fontes e tentar de novo. O jogador escolhe uma resposta ou volta da comparação pelas setas e pelo Enter ou usa o mouse.
 
 **Depoimento de Marta · A troca de filme**
 

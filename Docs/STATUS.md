@@ -4,11 +4,19 @@ Atualizado em **17/11/2026**. Projeto: `I:/1 - Projetos Pessoais/Jogos/ProvaGabr
 
 ## Ponto exato de retomada
 
-- **2C.3 · Sala 2 revisada em v1.49.** A combinação correta inicia a revelação e o registro é ativado pelo evento do clipe no quadro 53. Durante a revelação, o console mostra o aviso de espera.
-- A compilação dos 93 scripts, 57 verificações isoladas e a conferência de 495 objetos da cena passaram. O [roteiro da Sala 2](VALIDACAO_2C3_SALA2.md) registra os casos pendentes no Animator, na pausa, no salvamento nativo e na transição em jogo.
-- Base auditada: `098c42d` (`v1.37.1`). Auditoria: `0bd7360` (`v1.38`). Entrega anterior: `7090df0` (`v1.48`). Versão do aplicativo: **1.49**.
-- Próxima fase da revisão 2C.3: **Saguão**, após autorização.
+- **2C.3 · Saguão revisado em v1.50.** A comparação destaca a primeira resposta e permite navegar pelas respostas e por Voltar com as setas. O resultado destaca Próxima fase quando disponível.
+- A compilação dos 93 scripts, 29 verificações isoladas e a conferência de 509 objetos da cena passaram. O [roteiro do Saguão](VALIDACAO_2C3_SAGUAO.md) registra os testes de teclado, foco, pausa e avanço que ainda dependem de Play Mode.
+- Base auditada: `098c42d` (`v1.37.1`). Auditoria: `0bd7360` (`v1.38`). Entrega anterior: `04d6a57` (`v1.49`). Versão do aplicativo: **1.50**.
+- Próxima fase da revisão 2C.3: **Administração**, após autorização.
 - Alteração preexistente preservada fora das entregas: `Assets/TheLastSection/Materials/Pele quente.mat`. SHA-256 conferido: `92402ee0b2b01b8fe4081fb00d1d041249aa9737ae7910fbbd7c3d08a111139e`.
+
+## Execução da etapa 2C.3 · Saguão
+
+A comparação abria sem um botão selecionado e seus quatro botões tinham navegação desativada. `LobbyHud.cs` dá foco à comparação e ao resultado, preserva a seleção feita pelo jogador e libera o foco ao voltar à exploração. `Saguao.unity` liga as opções pelas setas e destaca a seleção. A pausa continua controlando o próprio foco.
+
+Os ensaios verificaram as fontes por época, as duas respostas erradas, a resposta correta, a volta à exploração, a recuperação de foco, a gravação sem duplicação e o destino Administração. A execução no Editor permanece pendente pelo bloqueio de licenciamento já registrado. Os casos constam no [roteiro](VALIDACAO_2C3_SAGUAO.md).
+
+Versionamento local: `[Correção] Habilitada a navegação por teclado no Saguão - v1.50`, tag `v1.50`. Publicação remota pendente.
 
 ## Execução da etapa 2C.3 · Sala 2
 
@@ -127,7 +135,7 @@ A base e os **247 hashes do inventário** foram reconferidos, sem diferenças. A
 
 1. **2A / A-001 e A-008:** executar os nove casos pendentes na Cabine e no Depósito, incluindo vitória, derrota e reinícios (T-02/03).
 2. **2B.1 e 2B.2:** verificar no jogo trocas livres e recusadas, colisores durante as animações, coleta e leitura das formas em monocromia.
-3. **2C.1:** executar o roteiro de save/reinício na Unity. **2C.2:** confirmar o avanço e o encerramento na Unity. **2C.3:** executar os roteiros pendentes da Cabine, da Bilheteria, da Manutenção, do Depósito, do Corredor de Serviço e da Sala 2.
+3. **2C.1:** executar o roteiro de save/reinício na Unity. **2C.2:** confirmar o avanço e o encerramento na Unity. **2C.3:** executar os roteiros pendentes da Cabine, da Bilheteria, da Manutenção, do Depósito, do Corredor de Serviço, da Sala 2 e do Saguão.
 4. **2D:** conferir o perfil URP com quatro scripts ausentes e sete recursos legados do Renderer; antecipar apenas se bloquearem os testes anteriores.
 5. Só depois: mapas, prova de Toon Shading nas duas qualidades, corpo/animações e demais etapas do ROADMAP.
 

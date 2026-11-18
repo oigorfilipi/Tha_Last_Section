@@ -1,4 +1,5 @@
 using UnityEngine;
+using UnityEngine.EventSystems;
 using UnityEngine.InputSystem;
 using UnityEngine.UI;
 
@@ -23,6 +24,9 @@ namespace TheLastSection
         [SerializeField] private Text feedback;
         [SerializeField] private GameObject closeButton;
         [SerializeField] private GameObject resultButtons;
+        [SerializeField] private Button firstComparisonButton;
+        [SerializeField] private Button nextPhaseButton;
+        [SerializeField] private Button replayButton;
 
         private LobbyDocument shownDocument;
 
@@ -58,6 +62,34 @@ namespace TheLastSection
 
             if (shownDocument == LobbyDocument.Comparison)
                 feedback.enabled = run.IncorrectChoice;
+
+            RestorePanelFocus();
+        }
+
+        private void RestorePanelFocus()
+        {
+            if (PauseMenu.BlocksGameplayInput)
+                return;
+
+            var panel = shownDocument switch
+            {
+                LobbyDocument.Comparison => comparison,
+                LobbyDocument.Record => resultButtons,
+                _ => null
+            };
+            var events = EventSystem.current;
+            if (panel == null || events == null)
+                return;
+
+            var selected = events.currentSelectedGameObject;
+            if (selected != null && selected.activeInHierarchy && selected.transform.IsChildOf(panel.transform))
+                return;
+
+            var button = firstComparisonButton;
+            if (shownDocument == LobbyDocument.Record)
+                button = nextPhaseButton.IsInteractable() ? nextPhaseButton : replayButton;
+
+            events.SetSelectedGameObject(button.gameObject);
         }
 
         private string Objective()
@@ -73,7 +105,13 @@ namespace TheLastSection
         {
             overlay.SetActive(document != LobbyDocument.None);
             if (document == LobbyDocument.None)
+            {
+                var events = EventSystem.current;
+                var selected = events?.currentSelectedGameObject;
+                if (selected != null && selected.transform.IsChildOf(overlay.transform))
+                    events.SetSelectedGameObject(null);
                 return;
+            }
 
             (heading.text, body.text) = document switch
             {

@@ -60,6 +60,10 @@ A quinta entrega de 2C.3 esclareceu como registrar as marcas reveladas pela lant
 
 A sexta entrega de 2C.3 vinculou a disponibilidade do registro ao fim da revelação do fotograma. Os testes isolados cobriram as nove combinações, os bloqueios de leitura e o avanço. O [roteiro da Sala 2](../Docs/VALIDACAO_2C3_SALA2.md) registra os casos pendentes em jogo. O Saguão é a próxima fase da revisão.
 
+## Revisão do Saguão — v1.50, 17/11/2026
+
+A sétima entrega de 2C.3 habilitou a navegação por teclado na comparação das fontes. A compilação, os ensaios isolados de foco e resposta e a inspeção da cena passaram. O [roteiro do Saguão](../Docs/VALIDACAO_2C3_SAGUAO.md) registra a execução pendente no Editor. A Administração é a próxima fase da revisão.
+
 ## Cronograma acadêmico de referência
 
 A tabela abaixo reproduz os marcos do guia, não as datas reais de execução dos commits. O histórico subsequente registra a evolução efetiva. A cópia do guia informa apresentação em **03/12**, divergindo de 05/12 citado inicialmente; confirmar com a disciplina se houve mudança. Build é recomendada, não obrigatória.
