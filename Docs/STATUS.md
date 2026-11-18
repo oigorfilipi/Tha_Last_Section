@@ -4,11 +4,19 @@ Atualizado em **18/11/2026**. Projeto: `I:/1 - Projetos Pessoais/Jogos/ProvaGabr
 
 ## Ponto exato de retomada
 
-- **3G · Mapa do Saguão revisado em v1.61.** A chegada ganhou balcão, a espera ganhou pisos próprios e as faixas orientam o mural e os bancos nas épocas correspondentes.
-- Os 93 scripts compilaram. A inspeção confirmou as rotas fora do balcão, o alcance das interações e as seis placas. Os 29 ensaios isolados do Saguão e a regressão da campanha passaram. A validação em jogo segue pendente no [roteiro do mapa do Saguão](VALIDACAO_3G_SAGUAO.md).
-- Base auditada `098c42d` (`v1.37.1`). Auditoria `0bd7360` (`v1.38`). Entrega anterior `6fb6c80` (`v1.60`). Versão do aplicativo **1.61**.
-- Próxima frente prevista **3H · Administração**, após autorização.
+- **3H · Mapa da Administração revisado em v1.62.** As faixas de consulta separam as fontes por época. O quadro e o armário têm sinalização e a folha do protocolo fica elevada sobre uma pilha.
+- Os 93 scripts compilaram. A inspeção confirmou a circulação fora do balcão e o alcance de cinco estações. Os 26 ensaios isolados da Administração e a regressão da campanha passaram. A validação em jogo segue pendente no [roteiro do mapa da Administração](VALIDACAO_3H_ADMINISTRACAO.md).
+- Base auditada `098c42d` (`v1.37.1`). Auditoria `0bd7360` (`v1.38`). Entrega anterior `99b7167` (`v1.61`). Versão do aplicativo **1.62**.
+- Próxima frente prevista **3I · Arquivo Fechado**, após autorização.
 - Alteração preexistente preservada fora das entregas: `Assets/TheLastSection/Materials/Pele quente.mat`. SHA-256 conferido: `92402ee0b2b01b8fe4081fb00d1d041249aa9737ae7910fbbd7c3d08a111139e`.
+
+## Execução da etapa 3H · Mapa da Administração
+
+A recepção reutiliza o balcão do Saguão. No Passado, a faixa à direita conduz à ordem de recolhimento. No Presente, as duas faixas perto da entrada identificam os outros documentos e o quadro leva ao armário.
+
+O teste geométrico identificou a frente da gaveta na linha de visão da folha. A folha e as linhas foram agrupadas acima de uma pilha de processos, 7 cm mais altas e 6 cm mais para dentro. A faixa de leitura e a pilha acompanham a ativação da cópia ao fim do clipe. O colisor e os keyframes originais foram preservados. A consulta a WMI retornou erro de CIM. As pendências da Unity estão no [roteiro do mapa da Administração](VALIDACAO_3H_ADMINISTRACAO.md).
+
+Commit local `[Mapa] Revisados a consulta e o acesso ao protocolo na Administração - v1.62` e tag `v1.62`. Publicação remota pendente.
 
 ## Execução da etapa 3G · Mapa do Saguão
 
@@ -225,7 +233,7 @@ A base e os **247 hashes do inventário** foram reconferidos, sem diferenças. A
 2. **2B.1 e 2B.2:** verificar no jogo trocas livres e recusadas, colisores durante as animações, coleta e leitura das formas em monocromia.
 3. **2C.1:** executar o roteiro de save/reinício na Unity. **2C.2:** confirmar o avanço e o encerramento na Unity. **2C.3:** executar os roteiros pendentes da Cabine, da Bilheteria, da Manutenção, do Depósito, do Corredor de Serviço, da Sala 2, do Saguão, da Administração, do Arquivo Fechado e de A Última Sessão.
 4. **2D:** conferir a importação e o Console. Executar o [roteiro da URP](VALIDACAO_2D.md) nos modos Padrão e Econômica.
-5. **3A:** percorrer a Cabine nas duas épocas conforme o [roteiro do mapa da Cabine](VALIDACAO_3A_CABINE.md). Confirme a Bilheteria pelo [roteiro do mapa da Bilheteria](VALIDACAO_3B_BILHETERIA.md). Confirme a Manutenção pelo [roteiro do mapa da Manutenção](VALIDACAO_3C_MANUTENCAO.md). Confirme o Depósito pelo [roteiro do mapa do Depósito](VALIDACAO_3D_DEPOSITO.md). Confirme o Corredor de Serviço pelo [roteiro do mapa do Corredor de Serviço](VALIDACAO_3E_CORREDOR.md). Confirme a Sala 2 pelo [roteiro do mapa da Sala 2](VALIDACAO_3F_SALA2.md). Confirme o Saguão pelo [roteiro do mapa do Saguão](VALIDACAO_3G_SAGUAO.md). A próxima revisão planejada é **3H · Administração**, após autorização.
+5. **3A:** percorrer a Cabine nas duas épocas conforme o [roteiro do mapa da Cabine](VALIDACAO_3A_CABINE.md). Confirme a Bilheteria pelo [roteiro do mapa da Bilheteria](VALIDACAO_3B_BILHETERIA.md). Confirme a Manutenção pelo [roteiro do mapa da Manutenção](VALIDACAO_3C_MANUTENCAO.md). Confirme o Depósito pelo [roteiro do mapa do Depósito](VALIDACAO_3D_DEPOSITO.md). Confirme o Corredor de Serviço pelo [roteiro do mapa do Corredor de Serviço](VALIDACAO_3E_CORREDOR.md). Confirme a Sala 2 pelo [roteiro do mapa da Sala 2](VALIDACAO_3F_SALA2.md). Confirme o Saguão pelo [roteiro do mapa do Saguão](VALIDACAO_3G_SAGUAO.md). Confirme a Administração pelo [roteiro do mapa da Administração](VALIDACAO_3H_ADMINISTRACAO.md). A próxima revisão planejada é **3I · Arquivo Fechado**, após autorização.
 
 ## Documentos e evidências duráveis
 

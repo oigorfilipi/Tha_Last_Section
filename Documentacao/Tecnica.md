@@ -18,7 +18,7 @@ O save atual usa PlayerPrefs para conclusões/memórias e preferências. Continu
 |---|---|
 | Editor | Unity 6000.6.6f1 |
 | Plataforma-alvo | Windows x64 |
-| Configuração da versão | The Last Section 1.61, padrão de 1920 × 1080 em tela cheia sem bordas |
+| Configuração da versão | The Last Section 1.62, padrão de 1920 × 1080 em tela cheia sem bordas |
 | Renderização | URP 17.6.0 |
 | Entrada | Input System 1.20.0 |
 | Interface | Unity UI 2.6.0, Canvas, EventSystem e Input System UI Input Module |
@@ -185,6 +185,8 @@ No prefab **Espectadora Marta**, o Animator **Marta** executa o clip **GestoMart
 Os botões de **Comparação de fontes** passam os valores 0, 1 e 2 a **SelectConclusion**. O valor 2 corresponde a **Replacement** em `LobbyConclusion`. A navegação explícita do Inspector conecta as três respostas e Voltar. O HUD referencia o primeiro botão, Próxima fase e Jogar novamente. O menu de pausa recebe o foco enquanto a exploração está suspensa. O registro da Sala 2 habilita a fase no menu. A conclusão inclui uma página textual em **Memórias**, depois da página ilustrada da Sala 2.
 
 ## Administração
+
+Em `Administracao.unity`, **Arquitetura da administração** contém uma instância do **Balcão de recepção**. As faixas se unem à passadeira nos grupos **Passado** e **Presente**. As instâncias de **Placa de orientação** ficam sob as estações que identificam, com a placa da recepção na arquitetura compartilhada. Sob **Cópia do protocolo**, ajuste a faixa de leitura e o grupo **Protocolo sobre a pilha**. O grupo desloca só a folha e suas linhas em relação ao colisor da cópia. A faixa, a pilha e a folha aparecem quando `AdministrationRun` ativa a cópia. O [roteiro do mapa da Administração](../Docs/VALIDACAO_3H_ADMINISTRACAO.md) cobre a validação da gaveta na Unity.
 
 A cena **Administracao** reutiliza o jogador e o projetor. **Versões da administração → Passado** contém a ordem de recolhimento. **Presente** contém os outros dois documentos, o quadro e o armário. Os documentos e estações usam BoxColliders para interação.
 

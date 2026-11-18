@@ -106,7 +106,11 @@ A bancada de Helena ganhou sinalização e os comandos do console receberam rót
 
 ## Revisão do mapa do Saguão — v1.61, 18/11/2026
 
-A chegada recebeu um balcão e o percurso orienta as fontes em cada época. A mesa de comparação ficou no eixo da porta administrativa, que identifica o próximo setor da investigação. A inspeção confirmou o mesmo acesso à mesa e às fontes após instalar o balcão. O [roteiro da entrega](../Docs/VALIDACAO_3G_SAGUAO.md) registra os testes de navegação, comparação e avanço pendentes em jogo. A próxima revisão prevista é a Administração.
+A chegada recebeu um balcão e o percurso orienta as fontes em cada época. A mesa de comparação ficou no eixo da porta administrativa, que identifica o próximo setor da investigação. A inspeção confirmou o mesmo acesso à mesa e às fontes após instalar o balcão. O [roteiro da entrega](../Docs/VALIDACAO_3G_SAGUAO.md) registra os testes de navegação, comparação e avanço pendentes em jogo.
+
+## Revisão do mapa da Administração — v1.62, 18/11/2026
+
+A etapa demarcou recepção e consulta, identificou o quadro e o armário e conectou a revelação da cópia a uma faixa no piso. A frente da gaveta encobria parte da folha nos ângulos avaliados. A pilha elevou a folha e a apoiou mais para dentro. Os testes de planta e mira passaram. O [roteiro da entrega](../Docs/VALIDACAO_3H_ADMINISTRACAO.md) registra a validação da leitura e do avanço que aguarda a Unity. A próxima revisão prevista é o Arquivo Fechado.
 
 ## Cronograma acadêmico de referência
 

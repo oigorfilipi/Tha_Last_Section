@@ -206,7 +206,7 @@ As medidas abaixo são escalas X/Z dos pisos principais serializados, em unidade
 - **Preservar:** cronologia sustentada por dados concretos e confronto de evidências da campanha.
 - **Riscos:** o desafio pode reduzir-se a ordenar horários escritos; contextualizar por que a sequência contradiz o relato. O quadro permite ordenar documentos e voltar à exploração com o teclado desde v1.51.
 - **Teste:** os ensaios isolados cobriram documentos incompletos, consulta com J, ordem errada, saída e retorno ao quadro e o bloqueio de leitura durante a abertura. Confira no Editor se a aproximação e a mira alcançam o registro pela frente do armário.
-- **Mapa proposto:** recepção, sala administrativa e arquivo de protocolo, cada um com documento e função distintos; manter circulação curta após reunir as pistas.
+- **Mapa revisado na v1.62.** O balcão organiza a chegada. As faixas e as placas identificam as três fontes, a cronologia e o armário de protocolos. A folha foi elevada e deslocada 6 cm para dentro da gaveta para ficar visível acima da frente após a abertura. Consulte o [roteiro do mapa da Administração](VALIDACAO_3H_ADMINISTRACAO.md).
 
 ### 4.9 Arquivo Fechado
 
@@ -384,3 +384,5 @@ A tarefa **2A** foi autorizada após esta auditoria. O [registro de validação]
 **Acompanhamento 3F · Sala 2 — v1.60.** A comparação em planta conservou os acessos e os volumes de colisão. A análise de visada conferiu o centro da imagem a partir do console e os quatro cantos a partir da área de observação. A nova orientação à direita pertence ao registro que o clipe revela. Consulte o [roteiro do mapa da Sala 2](VALIDACAO_3F_SALA2.md).
 
 **Acompanhamento 3G · Saguão — v1.61.** Em cada época, os únicos pontos de circulação ocupados são os previstos pelo balcão e pela folga da cápsula. As visadas para projetor, mural, Marta e mesa foram conferidas. O acesso administrativo sinaliza o setor, e a transição permanece no resultado da comparação. Consulte o [roteiro do mapa do Saguão](VALIDACAO_3G_SAGUAO.md).
+
+**Acompanhamento 3H · Administração — v1.62.** A planta preserva a circulação fora do novo balcão e confirma aproximação ao quadro e aos documentos. Cinco pontos de mira na faixa permitem ver a folha sobre a pilha após a abertura. Os keyframes e o colisor da cópia foram conferidos contra a v1.61. Consulte o [roteiro do mapa da Administração](VALIDACAO_3H_ADMINISTRACAO.md).

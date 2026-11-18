@@ -4,6 +4,10 @@ The Last Section é um quebra-cabeça 3D em primeira pessoa. Num cinema abandona
 
 O projeto é desenvolvido para a V2 de Projeto de Jogos Digitais II da UNITRI. O alvo é Windows e a direção visual é low poly.
 
+## Mapa da Administração — v1.62
+
+As faixas indicam o **Controle da rede** à esquerda e o **Encerramento** à direita no Presente. No Passado, outra faixa leva à ordem de **Recolhimento**. Resolva a **Cronologia** e siga a nova faixa quando a gaveta do armário **Protocolos** terminar de abrir. A cópia fica sobre uma pilha dentro da gaveta. Consulte o [roteiro do mapa da Administração](Docs/VALIDACAO_3H_ADMINISTRACAO.md).
+
 ## Mapa do Saguão — v1.61
 
 O balcão marca a **Recepção**. No Presente, a faixa à direita leva ao **Relatório**. No Passado, a faixa à esquerda leva à **Espera**, onde Marta está. A mesa de **Comparação** fica diante da porta da Administração. O avanço ocorre no resultado da investigação. Consulte o [roteiro do mapa do Saguão](Docs/VALIDACAO_3G_SAGUAO.md).
@@ -204,9 +208,9 @@ A direção futura é Low-Poly Stylized com Cel Shading, Presente azul acolhedor
 ## Fase 8 · Administração
 
 1. Com o depoimento de Marta salvo, abra **Administração** no menu.
-2. No presente, leia com **E** o controle da rede à esquerda e o relatório à direita. Use **E** no projetor da entrada para ir ao passado e leia a ordem na mesa do escritório à direita.
-3. Pressione **J** para consultar os documentos encontrados. No presente, use **E** no quadro ao fundo. Selecione os documentos do mais antigo ao mais recente com as setas e **Enter** ou com o mouse.
-4. Espere a gaveta terminar de abrir, mire na cópia do protocolo no armário à direita do quadro e use **E**. O registro fica em **Memórias**. Selecione **Próxima fase** para abrir o Arquivo Fechado.
+2. No Presente, siga as faixas para ler com **E** o **Controle da rede** à esquerda e o relatório de **Encerramento** à direita. Use **E** no projetor da entrada para ir ao Passado e siga a faixa à direita até a ordem de **Recolhimento**.
+3. Pressione **J** para consultar os documentos encontrados. No Presente, use **E** no quadro **Cronologia** ao fundo. Selecione os documentos do mais antigo ao mais recente com as setas e **Enter** ou com o mouse.
+4. Espere a gaveta terminar de abrir, siga a faixa à direita até o armário **Protocolos**, mire na cópia sobre a pilha e use **E**. O registro fica em **Memórias**. Selecione **Próxima fase** para abrir o Arquivo Fechado.
 
 ## Fase 9 · Arquivo Fechado
 
@@ -226,7 +230,7 @@ A direção futura é Low-Poly Stylized com Cel Shading, Presente azul acolhedor
 
 Na Unity, abra **File → Build Profiles**, selecione **Windows** com arquitetura **Intel 64-bit** e confira a ordem `MenuPrincipal`, `CinemaPrototipo`, `Bilheteria`, `Manutencao`, `Deposito`, `CorredorServico`, `Sala2`, `Saguao`, `Administracao`, `ArquivoFechado` e `UltimaSessao`. Use **Build And Run** e escolha `Builds/Windows/TheLastSection.exe` como destino. Ao mover o jogo, leve a pasta de saída inteira.
 
-O executável usa o nome **The Last Section**, versão `1.61` e exibição padrão de **1920 × 1080** em tela cheia sem bordas. A demonstração também pode ser feita no Play Mode do Editor.
+O executável usa o nome **The Last Section**, versão `1.62` e exibição padrão de **1920 × 1080** em tela cheia sem bordas. A demonstração também pode ser feita no Play Mode do Editor.
 
 ## Tecnologias e documentos
 
@@ -240,6 +244,7 @@ Unity 6000.6.6f1, C#, URP 17.6.0, Input System 1.20.0 e Unity UI 2.6.0.
 
 | Versão | Entrega |
 |---|---|
+| `v1.62` | Recepção, documentos e cronologia sinalizados, com a cópia do protocolo elevada na gaveta. |
 | `v1.61` | Recepção, espera, mural e acesso administrativo sinalizados no Saguão. |
 | `v1.60` | Consulta, console e área de observação sinalizados na Sala 2. |
 | `v1.59` | Posto de vigia demarcado, curva e saída lateral sinalizadas no Corredor de Serviço. |

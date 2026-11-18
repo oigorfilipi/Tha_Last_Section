@@ -298,6 +298,14 @@ O depoimento é guardado em **Memórias**. O próximo destino é a Administraç�
 
 O depoimento de Marta leva Lia ao escritório. A ordem assinada antes da sessão fica sobre a mesa no passado. No presente, o controle da rede e o relatório de encerramento contam versões incompatíveis da interrupção. O painel **Documentos consultados** reúne as leituras e pode ser aberto com **J**.
 
+#### Percurso da Administração
+
+| Trecho | Orientação e função |
+|---|---|
+| Recepção | O mesmo modelo de balcão do Saguão identifica a área de chegada. A passadeira mantém o projetor no eixo do escritório. |
+| Escritório | No Passado, a faixa à direita leva à decisão tomada antes da sessão. No Presente, duas faixas separam a prova de que a rede ficou estável e a versão entregue à Administração. |
+| Cronologia e protocolo | No quadro ao fundo, Lia cruza o que foi decidido, o que aconteceu e o que foi relatado. A faixa à direita aparece junto à cópia revelada e orienta a leitura no armário. A nota de Inês indica o Arquivo Fechado. |
+
 **Administração · A ordem de recolhimento**
 
 > Marta viu as entrevistas sumirem da tela. Vou procurar a ordem de recolhimento no escritório do passado e comparar seu horário com os documentos que ficaram no presente.

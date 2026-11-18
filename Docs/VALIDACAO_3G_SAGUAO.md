@@ -30,3 +30,5 @@ Abra `Assets/TheLastSection/Scenes/MenuPrincipal.unity`. Entre no **Saguão** ap
 | Avançar | Conclua que outro filme entrou no lugar dos depoimentos. Confira que **Próxima fase** abre **Administração** e que o depoimento aparece em **Memórias**. |
 
 O [roteiro da v1.50](VALIDACAO_2C3_SAGUAO.md) detalha respostas erradas, recuperação de foco, pausa e reinício.
+
+A revisão seguinte está no [roteiro do mapa da Administração](VALIDACAO_3H_ADMINISTRACAO.md).
