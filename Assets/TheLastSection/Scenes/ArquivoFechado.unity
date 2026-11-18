@@ -1889,7 +1889,7 @@ MonoBehaviour:
     m_NormalColor: {r: 1, g: 1, b: 1, a: 1}
     m_HighlightedColor: {r: 1, g: 0.93, b: 0.78, a: 1}
     m_PressedColor: {r: 0.74, g: 0.7, b: 0.63, a: 1}
-    m_SelectedColor: {r: 1, g: 1, b: 1, a: 1}
+    m_SelectedColor: {r: 1, g: 0.77, b: 0.48, a: 1}
     m_DisabledColor: {r: 0.52, g: 0.52, b: 0.52, a: 1}
     m_ColorMultiplier: 1
     m_FadeDuration: 0.08
@@ -2014,7 +2014,7 @@ MonoBehaviour:
     m_NormalColor: {r: 1, g: 1, b: 1, a: 1}
     m_HighlightedColor: {r: 1, g: 0.93, b: 0.78, a: 1}
     m_PressedColor: {r: 0.74, g: 0.7, b: 0.63, a: 1}
-    m_SelectedColor: {r: 1, g: 1, b: 1, a: 1}
+    m_SelectedColor: {r: 1, g: 0.77, b: 0.48, a: 1}
     m_DisabledColor: {r: 0.52, g: 0.52, b: 0.52, a: 1}
     m_ColorMultiplier: 1
     m_FadeDuration: 0.08
@@ -2102,6 +2102,8 @@ MonoBehaviour:
   body: {fileID: 1413}
   closeButton: {fileID: 1414}
   resultButtons: {fileID: 1423}
+  nextPhaseButton: {fileID: 992430003}
+  replayButton: {fileID: 1429}
 --- !u!114 &1446
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -10217,6 +10219,7 @@ GameObject:
   m_Component:
   - component: {fileID: 2481}
   - component: {fileID: 2482}
+  - component: {fileID: 2527}
   m_Layer: 0
   m_Name: "Compartimento do rolo B"
   m_TagString: Untagged
@@ -10874,8 +10877,7 @@ MonoBehaviour:
   - {fileID: 2442}
   - {fileID: 2453}
   - {fileID: 2464}
-  hatch: {fileID: 2482}
-  recoveredReel: {fileID: 2503}
+  hatch: {fileID: 2527}
 --- !u!114 &2521
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -10972,6 +10974,19 @@ MonoBehaviour:
   action: 3
   slot: 0
   interactionPrompt: "[E] Recolher rolo B"
+--- !u!114 &2527
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2480}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 89ab863cd14c443baa8c8b94a73d924e, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  contents: {fileID: 2503}
 --- !u!1001 &6001
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -11523,6 +11538,14 @@ PrefabInstance:
     - target: {fileID: 1002, guid: d1be14fa46784f069d2fd38e454d6b57, type: 3}
       propertyPath: m_AnchoredPosition.y
       value: -170
+      objectReference: {fileID: 0}
+    - target: {fileID: 1005, guid: d1be14fa46784f069d2fd38e454d6b57, type: 3}
+      propertyPath: m_Colors.m_SelectedColor.g
+      value: 0.77
+      objectReference: {fileID: 0}
+    - target: {fileID: 1005, guid: d1be14fa46784f069d2fd38e454d6b57, type: 3}
+      propertyPath: m_Colors.m_SelectedColor.b
+      value: 0.48
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []

@@ -66,7 +66,11 @@ A sétima entrega de 2C.3 habilitou a navegação por teclado na comparação da
 
 ## Revisão da Administração — v1.51, 17/11/2026
 
-A oitava entrega de 2C.3 corrigiu a navegação no quadro e sincronizou a disponibilidade do protocolo com o fim da animação da gaveta. A compilação, os ensaios isolados de foco, cronologia e avanço, e a inspeção da cena passaram. O [roteiro da Administração](../Docs/VALIDACAO_2C3_ADMINISTRACAO.md) registra os casos pendentes no Editor. A próxima fase da revisão é Arquivo Fechado.
+A oitava entrega de 2C.3 corrigiu a navegação no quadro e sincronizou a disponibilidade do protocolo com o fim da animação da gaveta. A compilação, os ensaios isolados de foco, cronologia e avanço, e a inspeção da cena passaram. O [roteiro da Administração](../Docs/VALIDACAO_2C3_ADMINISTRACAO.md) registra os casos pendentes no Editor.
+
+## Revisão do Arquivo Fechado — v1.52, 17/11/2026
+
+A nona entrega de 2C.3 sincronizou a coleta do rolo B com a subida da tampa, corrigiu a indicação de cancelamento e deu foco às ações de conclusão. As seis disposições, a coleta e o destino A Última Sessão foram exercitados com APIs substitutas. O [roteiro do Arquivo Fechado](../Docs/VALIDACAO_2C3_ARQUIVO.md) registra as verificações em jogo ainda pendentes.
 
 ## Cronograma acadêmico de referência
 

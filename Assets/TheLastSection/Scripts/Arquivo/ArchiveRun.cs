@@ -7,26 +7,26 @@ namespace TheLastSection
 
     public sealed class ArchiveRun : MonoBehaviour
     {
-        private static readonly int OpenState = Animator.StringToHash("Base Layer.Abrir");
-
         [SerializeField] private FirstPersonController playerController;
         [SerializeField] private PlayerInteraction playerInteraction;
         [SerializeField] private CinemaProjector projector;
         [SerializeField] private ArchiveCase caseData;
         [SerializeField] private ArchiveSlotDisplay[] pastSlots;
         [SerializeField] private ArchiveSlotDisplay[] presentSlots;
-        [SerializeField] private Animator hatch;
-        [SerializeField] private GameObject recoveredReel;
+        [SerializeField] private CompartmentRelease hatch;
 
         private readonly ReelMarker[] layout = { ReelMarker.Circle, ReelMarker.Bar, ReelMarker.Triangle };
         private int selection = -1;
+        private bool layoutAccepted;
 
         public ArchiveView View { get; private set; }
         public bool HasChart { get; private set; }
-        public bool IsOpen { get; private set; }
+        public bool IsOpen => hatch.IsOpen;
+        public bool IsOpening => layoutAccepted && !IsOpen;
         public bool ReaderRejected { get; private set; }
         public bool InPast => projector.CurrentEra == CinemaEra.Past;
         public bool HasSelection => selection >= 0;
+        public bool IsSlotSelected(int slot) => selection == slot;
         public ReelMarker MarkerAt(int index) => layout[index];
 
         private void Start()
@@ -46,10 +46,10 @@ namespace TheLastSection
                     HasChart = true;
                     Show(ArchiveView.Chart);
                     break;
-                case ArchiveAction.Slot when InPast && !IsOpen && slot >= 0 && slot < layout.Length:
+                case ArchiveAction.Slot when InPast && !layoutAccepted && slot >= 0 && slot < layout.Length:
                     ChooseSlot(slot);
                     break;
-                case ArchiveAction.Reader when !InPast && HasChart && !IsOpen:
+                case ArchiveAction.Reader when !InPast && HasChart && !layoutAccepted:
                     CheckLayout();
                     break;
                 case ArchiveAction.Record when !InPast && IsOpen:
@@ -100,12 +100,11 @@ namespace TheLastSection
                 return;
             }
 
-            IsOpen = true;
+            layoutAccepted = true;
             ReaderRejected = false;
             selection = -1;
             RefreshSlots();
-            hatch.Play(OpenState, 0, 0f);
-            recoveredReel.SetActive(true);
+            hatch.Open();
         }
 
         private void RefreshSlots()

@@ -18,6 +18,8 @@ namespace TheLastSection
                 {
                     if (run.IsOpen)
                         return "Compartimento aberto";
+                    if (run.IsOpening)
+                        return "Aguarde a abertura do compartimento";
                     if (!run.HasChart)
                         return "Consulte a ficha no passado";
                 }
@@ -25,8 +27,10 @@ namespace TheLastSection
                 if (action == ArchiveAction.Slot)
                 {
                     var marker = ArchiveCase.NameOf(run.MarkerAt(slot));
-                    if (run.IsOpen)
+                    if (run.IsOpen || run.IsOpening)
                         return marker;
+                    if (run.IsSlotSelected(slot))
+                        return "[E] Cancelar seleção · " + marker;
                     return run.HasSelection ? "[E] Escolher destino · " + marker : "[E] Selecionar · " + marker;
                 }
 

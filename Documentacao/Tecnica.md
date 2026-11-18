@@ -18,7 +18,7 @@ O save atual usa PlayerPrefs para conclusões/memórias e preferências. Continu
 |---|---|
 | Editor | Unity 6000.6.6f1 |
 | Plataforma-alvo | Windows x64 |
-| Configuração da versão | The Last Section 1.51, padrão de 1920 × 1080 em tela cheia sem bordas |
+| Configuração da versão | The Last Section 1.52, padrão de 1920 × 1080 em tela cheia sem bordas |
 | Renderização | URP 17.6.0 |
 | Entrada | Input System 1.20.0 |
 | Interface | Unity UI 2.6.0, Canvas, EventSystem e Input System UI Input Module |
@@ -193,14 +193,15 @@ A cena **ArquivoFechado** reutiliza o jogador e o projetor. **Versões do arquiv
 | Componente | Responsabilidade |
 |---|---|
 | `ArchiveCase` | Guarda os textos e a ordem esperada no asset CasoArquivo. |
-| `ArchiveRun` | Aplica as trocas, mantém a disposição nas duas épocas, valida o leitor e libera o rolo B. |
+| `ArchiveRun` | Aplica as trocas, mantém a disposição nas duas épocas, valida o leitor e impede novas trocas depois da aceitação. Quando o compartimento libera o rolo B, permite a coleta no Presente. |
 | `ArchiveSlotDisplay` | Mostra o símbolo e o indicador de seleção no prefab Porta-rolos de arquivo. |
 | `ArchiveStation` | Liga cada BoxCollider à sua ação e ao índice do porta-rolos no Inspector. |
-| `ArchiveHud` e `ArchiveProgress` | Exibem a disposição e a ficha e salvam a coleta em `TheLastSection.Arquivo.Record`. |
+| `ArchiveHud` | Exibe a disposição, a ficha e o progresso da abertura. Restaura o foco dos botões de resultado fora da pausa. |
+| `ArchiveProgress` | Salva a coleta em `TheLastSection.Arquivo.Record`. |
 
 Em **Investigação do arquivo**, as listas **Past Slots** e **Present Slots** seguem a ordem da esquerda para a direita. Ajuste **Required Left**, **Required Middle** e **Required Right** em **CasoArquivo** para mudar a solução. Use cada símbolo uma vez e sincronize a ficha e o GDD.
 
-No objeto **Compartimento do rolo B**, o Animator **Arquivo** aciona o clip **AbrirArquivo**. Na janela **Animation**, a trilha **Folha → Position.y** tem keyframes nos quadros 0, 9 e 36, com alturas locais 0, 0,15 e 0,89. O BoxCollider acompanha a tampa.
+No objeto **Compartimento do rolo B**, o Animator **Arquivo** aciona o clip **AbrirArquivo**. Na janela **Animation**, a trilha **Folha → Position.y** tem keyframes nos quadros 0, 9 e 36, com alturas locais 0, 0,15 e 0,89. O BoxCollider acompanha a tampa. No quadro 35, o evento **RevealContents** do clipe invoca o **CompartmentRelease** no mesmo objeto do Animator. O campo **Contents** aponta para **Rolo B**, inicialmente inativo. O Animator conserva o estado ao desativar o Presente.
 
 ## A Última Sessão
 

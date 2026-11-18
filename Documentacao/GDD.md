@@ -272,7 +272,7 @@ A anotação de Inês leva Lia ao arquivo. No passado, a ficha de Helena ainda e
 
 > Da esquerda para a direita: Triângulo, Círculo, Barra. Selecione dois porta-rolos para trocar suas posições. O leitor do armário confere a mesma disposição no presente.
 
-No passado, Lia seleciona dois porta-rolos para trocá-los de posição. Uma luz verde indica o primeiro escolhido. A disposição fica visível nas duas épocas. No presente, o leitor verifica se a ordem é Triângulo, Círculo e Barra. Com a ordem correta, a tampa sobe e dá acesso ao rolo B.
+No passado, Lia seleciona dois porta-rolos para trocá-los de posição. Uma luz verde indica o primeiro escolhido. A ação exibida na mira permite cancelar pressionando E novamente sobre ele. A disposição fica visível nas duas épocas. No presente, o leitor verifica se a ordem é Triângulo, Círculo e Barra. Com a ordem correta, a tampa sobe. Lia espera a abertura ficar livre antes de recolher o rolo B.
 
 **Rolo B · A outra metade**
 

@@ -46,7 +46,9 @@ Objetivo: assegurar que as regras existentes possam ser compreendidas, concluíd
 
 **Situação de 2C.3 · Saguão:** em v1.50, a comparação oferece foco visível, navegação e confirmação pelo teclado. Foram verificados os estados de resposta, a preservação das fontes ao voltar e o avanço isolado. Consulte o [roteiro do Saguão](VALIDACAO_2C3_SAGUAO.md) para executar os casos no Editor.
 
-**Situação de 2C.3 · Administração:** em v1.51, o teclado navega no quadro e no resultado, e a leitura do protocolo depende do fim da animação. Os ensaios isolados e a inspeção da cena passaram. Confira o [roteiro da Administração](VALIDACAO_2C3_ADMINISTRACAO.md) para a validação pendente no Editor. A próxima entrega é o Arquivo Fechado após autorização.
+**Situação de 2C.3 · Administração:** em v1.51, o teclado navega no quadro e no resultado, e a leitura do protocolo depende do fim da animação. Os ensaios isolados e a inspeção da cena passaram. Confira o [roteiro da Administração](VALIDACAO_2C3_ADMINISTRACAO.md) para a validação pendente no Editor.
+
+**Situação de 2C.3 · Arquivo Fechado:** em v1.52, o leitor aceita somente a disposição prevista, a ordem fica fixa durante a abertura e um evento libera o rolo B com a tampa fora da área de coleta. As seis disposições passaram nos ensaios isolados. Consulte o [roteiro do Arquivo Fechado](VALIDACAO_2C3_ARQUIVO.md) para a validação na Unity. A próxima entrega é A Última Sessão, após autorização.
 
 | Entrega pequena | Trabalho proposto | Dependências / aceitação |
 |---|---|---|

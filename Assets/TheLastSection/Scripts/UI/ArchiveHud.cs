@@ -1,4 +1,5 @@
 using UnityEngine;
+using UnityEngine.EventSystems;
 using UnityEngine.InputSystem;
 using UnityEngine.UI;
 
@@ -19,6 +20,8 @@ namespace TheLastSection
         [SerializeField] private Text body;
         [SerializeField] private GameObject closeButton;
         [SerializeField] private GameObject resultButtons;
+        [SerializeField] private Button nextPhaseButton;
+        [SerializeField] private Button replayButton;
 
         private ArchiveView shownView;
 
@@ -52,6 +55,24 @@ namespace TheLastSection
                 shownView = run.View;
                 ShowView(shownView);
             }
+
+            if (shownView == ArchiveView.Record && !PauseMenu.BlocksGameplayInput)
+                RestoreResultFocus();
+        }
+
+        private void RestoreResultFocus()
+        {
+            var events = EventSystem.current;
+            if (events == null)
+                return;
+
+            var selected = events.currentSelectedGameObject;
+            if (selected != null && selected.activeInHierarchy && selected.transform.IsChildOf(resultButtons.transform) &&
+                selected.GetComponent<Button>()?.IsInteractable() == true)
+                return;
+
+            var button = nextPhaseButton.IsInteractable() ? nextPhaseButton : replayButton;
+            events.SetSelectedGameObject(button.gameObject);
         }
 
         private string NameAt(int index) => ArchiveCase.NameOf(run.MarkerAt(index));
@@ -60,6 +81,8 @@ namespace TheLastSection
         {
             if (run.IsOpen)
                 return run.InPast ? "Volte ao presente para recolher o rolo B" : "Recolha o rolo B no compartimento aberto";
+            if (run.IsOpening)
+                return run.InPast ? "Volte ao presente para conferir o compartimento" : "Aguarde a abertura do compartimento";
             if (run.InPast)
             {
                 if (!run.HasChart)

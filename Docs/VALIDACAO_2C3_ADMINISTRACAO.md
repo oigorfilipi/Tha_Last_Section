@@ -26,4 +26,4 @@ Abra **MenuPrincipal** na Unity 6000.6.6f1. Entre na Administração pelo result
 | Abertura | Escolha **Ordem de recolhimento → Controle da rede → Relatório de encerramento**. O quadro fecha. Aproxime-se do armário à direita e mire na gaveta. O protocolo só deve aparecer no fim da abertura. Confira se o documento pode ser alcançado pela frente do armário. Se possível, pause durante o movimento e retome para conferir que o registro aparece após a animação. |
 | Registro e avanço | Após a abertura, mire na cópia e use **E**. O resultado destaca **Próxima fase** e **Enter** carrega **Arquivo Fechado**. Confira a cópia em **Memórias** depois de reabrir o jogo. **Jogar novamente** inicia uma nova tentativa com contagem zero e gaveta fechada. |
 
-A próxima fase da revisão é o Arquivo Fechado, após autorização.
+A [revisão do Arquivo Fechado](VALIDACAO_2C3_ARQUIVO.md) foi autorizada e concluída em código e configuração. Os casos da Administração ainda aguardam Play Mode.

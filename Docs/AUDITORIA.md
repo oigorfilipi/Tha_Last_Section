@@ -213,8 +213,8 @@ As medidas abaixo são escalas X/Z dos pisos principais serializados, em unidade
 - **História/recompensa:** material foi separado para preservação; recuperar rolo B permite recompor A Última Sessão.
 - **Ciclo:** tabela no Passado → permutar três porta-rolos (inicial Círculo/Barra/Triângulo; alvo Triângulo/Círculo/Barra) → verificar no leitor do Presente → abrir compartimento e recuperar B.
 - **Preservar:** geometria e símbolos compartilhados entre épocas, permuta sem depender exclusivamente de cor, seleção cancelável ao repetir o slot.
-- **Riscos:** destacar seleção e relação posição/época; confirmar que repetição rápida e troca de época não deixam feedback desatualizado.
-- **Teste:** selecionar o mesmo slot, duas permutas, conferir ordem incorreta/correta no leitor, alternar com seleção em andamento, acessar B apenas após solução.
+- **Riscos:** em v1.52, a mira distingue cancelar de escolher o destino e o leitor bloqueia comandos repetidos após aceitar a ordem. Falta conferir em jogo a retomada da abertura com a troca de época.
+- **Teste:** os ensaios isolados cobriram as seis disposições, o cancelamento da seleção, os bloqueios por época, a espera pelo evento e o avanço. O [roteiro do Arquivo Fechado](VALIDACAO_2C3_ARQUIVO.md) inclui os casos de mira, abertura e salvamento na Unity.
 - **Mapa proposto:** catálogo, corredor de estantes e área do mecanismo; registros secundários podem explicar a separação dos rolos e orientar a leitura do catálogo.
 
 ### 4.10 A Última Sessão
@@ -364,3 +364,5 @@ A tarefa **2A** foi autorizada após esta auditoria. O [registro de validação]
 **Acompanhamento 2C.3 · Saguão — v1.50.** A comparação abria sem foco inicial e com navegação desativada. A cena agora liga as três respostas e Voltar, e o HUD seleciona a primeira opção ao abrir. O [roteiro do Saguão](VALIDACAO_2C3_SAGUAO.md) registra os testes de teclado e pausa pendentes no Editor.
 
 **Acompanhamento 2C.3 · Administração — v1.51.** Ensaios isolados reproduziram o quadro sem foco e a leitura durante o início da abertura. A gaveta libera o protocolo ao fim do clipe de 0,55 s. O quadro permite navegar pelas opções disponíveis, e o resultado prioriza o avanço. O [roteiro da Administração](VALIDACAO_2C3_ADMINISTRACAO.md) registra os testes em jogo que aguardam a Unity.
+
+**Acompanhamento 2C.3 · Arquivo Fechado — v1.52.** O teste isolado reproduziu a coleta com a tampa ainda fechada, o comando de seleção incorreto e o resultado sem foco. O rolo é ativado pelo evento no quadro 35 do clipe. A mira distingue cancelar da troca, e o resultado seleciona o avanço. Consulte o [roteiro do Arquivo Fechado](VALIDACAO_2C3_ARQUIVO.md) para os casos de Play Mode.
