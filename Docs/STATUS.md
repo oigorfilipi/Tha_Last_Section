@@ -4,11 +4,19 @@ Atualizado em **17/11/2026**. Projeto: `I:/1 - Projetos Pessoais/Jogos/ProvaGabr
 
 ## Ponto exato de retomada
 
-- **2C.3 · Arquivo Fechado revisado em v1.52.** O porta-rolos selecionado indica como cancelar, e o leitor preserva a ordem aceita enquanto a tampa sobe. O rolo B aparece perto do fim da animação e o resultado destaca Próxima fase.
-- Os 93 scripts compilaram, 33 verificações isoladas do Arquivo Fechado passaram e os 665 objetos serializados da cena foram lidos. O [roteiro do Arquivo Fechado](VALIDACAO_2C3_ARQUIVO.md) registra a execução pendente em Play Mode.
-- Base auditada: `098c42d` (`v1.37.1`). Auditoria: `0bd7360` (`v1.38`). Entrega anterior: `01539ab` (`v1.51`). Versão do aplicativo: **1.52**.
-- Próxima fase da revisão 2C.3: **A Última Sessão**, após autorização.
+- **2C.3 · A Última Sessão revisada em v1.53.** O epílogo destaca Encerrar campanha e as setas horizontais ligam as duas ações finais.
+- Os 93 scripts compilaram, 57 verificações isoladas do final passaram e os 569 objetos serializados da cena foram lidos. As dez fases foram revisadas em código e configuração. A validação em jogo permanece pendente no [roteiro de A Última Sessão](VALIDACAO_2C3_ULTIMA_SESSAO.md) e nos roteiros anteriores.
+- Base auditada: `098c42d` (`v1.37.1`). Auditoria: `0bd7360` (`v1.38`). Entrega anterior: `dd629b4` (`v1.52`). Versão do aplicativo: **1.53**.
+- Próxima frente do plano: **2D · Integridade gráfica da base**, após autorização.
 - Alteração preexistente preservada fora das entregas: `Assets/TheLastSection/Materials/Pele quente.mat`. SHA-256 conferido: `92402ee0b2b01b8fe4081fb00d1d041249aa9737ae7910fbbd7c3d08a111139e`.
+
+## Execução da etapa 2C.3 · A Última Sessão
+
+`FinaleHud.cs` seleciona Encerrar campanha ao mostrar o epílogo e recupera o foco perdido sem tomar a seleção da pausa. `UltimaSessao.unity` destaca o botão selecionado e liga Encerrar campanha a Jogar novamente pelas setas horizontais.
+
+Os ensaios confirmaram os requisitos dos dois rolos, o alinhamento, as pausas nos quatro depoimentos, o save ao fim, a imagem de Helena em Memórias, a volta ao menu e a repetição. A execução nativa continua pendente após o bloqueio de licenciamento observado na tentativa anterior. Consulte o [roteiro de A Última Sessão](VALIDACAO_2C3_ULTIMA_SESSAO.md).
+
+Versionamento local: `[Correção] Habilitada a navegação no epílogo de A Última Sessão - v1.53`, tag `v1.53`. Publicação remota pendente.
 
 ## Execução da etapa 2C.3 · Arquivo Fechado
 
@@ -151,7 +159,7 @@ A base e os **247 hashes do inventário** foram reconferidos, sem diferenças. A
 
 1. **2A / A-001 e A-008:** executar os nove casos pendentes na Cabine e no Depósito, incluindo vitória, derrota e reinícios (T-02/03).
 2. **2B.1 e 2B.2:** verificar no jogo trocas livres e recusadas, colisores durante as animações, coleta e leitura das formas em monocromia.
-3. **2C.1:** executar o roteiro de save/reinício na Unity. **2C.2:** confirmar o avanço e o encerramento na Unity. **2C.3:** executar os roteiros pendentes da Cabine, da Bilheteria, da Manutenção, do Depósito, do Corredor de Serviço, da Sala 2, do Saguão, da Administração e do Arquivo Fechado.
+3. **2C.1:** executar o roteiro de save/reinício na Unity. **2C.2:** confirmar o avanço e o encerramento na Unity. **2C.3:** executar os roteiros pendentes da Cabine, da Bilheteria, da Manutenção, do Depósito, do Corredor de Serviço, da Sala 2, do Saguão, da Administração, do Arquivo Fechado e de A Última Sessão.
 4. **2D:** conferir o perfil URP com quatro scripts ausentes e sete recursos legados do Renderer; antecipar apenas se bloquearem os testes anteriores.
 5. Só depois: mapas, prova de Toon Shading nas duas qualidades, corpo/animações e demais etapas do ROADMAP.
 

@@ -1,4 +1,5 @@
 using UnityEngine;
+using UnityEngine.EventSystems;
 using UnityEngine.InputSystem;
 using UnityEngine.UI;
 
@@ -21,6 +22,7 @@ namespace TheLastSection
         [SerializeField] private Text body;
         [SerializeField] private GameObject closeButton;
         [SerializeField] private GameObject resultButtons;
+        [SerializeField] private Button endCampaignButton;
 
         private FinaleView shownView;
 
@@ -54,6 +56,20 @@ namespace TheLastSection
                 shownView = run.View;
                 ShowView(shownView);
             }
+
+            if (shownView == FinaleView.Ending && !PauseMenu.BlocksGameplayInput)
+                RestoreEndingFocus();
+        }
+
+        private void RestoreEndingFocus()
+        {
+            var events = EventSystem.current;
+            if (events == null)
+                return;
+
+            var selected = events.currentSelectedGameObject;
+            if (selected == null || !selected.activeInHierarchy || !selected.transform.IsChildOf(resultButtons.transform))
+                events.SetSelectedGameObject(endCampaignButton.gameObject);
         }
 
         private string Objective()

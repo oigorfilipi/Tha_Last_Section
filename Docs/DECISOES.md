@@ -1,6 +1,6 @@
 # Registro de decisões
 
-Atualizado em 17/11/2026. O usuário autorizou as entregas até 2C.3 no Arquivo Fechado. O escopo e o estado de execução estão em [STATUS](STATUS.md).
+Atualizado em 17/11/2026. O usuário autorizou as entregas até 2C.3 em A Última Sessão. O escopo e o estado de execução estão em [STATUS](STATUS.md).
 
 | ID | Data | Decisão | Motivo / consequência |
 |---|---|---|---|
@@ -43,6 +43,7 @@ Atualizado em 17/11/2026. O usuário autorizou as entregas até 2C.3 no Arquivo 
 | D-037 | 17/11/2026 | Dar foco inicial à primeira resposta no Saguão e conectar as respostas e a opção Voltar pelas setas. | O jogador compara, responde ou sai usando o teclado. O resultado oferece foco em Próxima fase, com Jogar novamente como alternativa se o avanço estiver bloqueado. |
 | D-038 | 17/11/2026 | Usar navegação vertical no quadro da Administração e liberar o protocolo só quando o estado Abrir da gaveta atingir o fim. | O foco passa para uma escolha disponível quando um documento é usado. O Animator determina o tempo de espera e mantém os keyframes compartilhados com a Bilheteria. |
 | D-039 | 17/11/2026 | Liberar o rolo B com o evento RevealContents no quadro 35 e bloquear alterações da ordem após a aceitação do leitor. | A abertura libera a mira antes da coleta e o evento reutiliza o componente configurável CompartmentRelease. A seleção pendente continua visível ao retornar ao Passado e indica como cancelar. |
+| D-040 | 17/11/2026 | Selecionar Encerrar campanha ao entrar no epílogo e ligar o botão a Jogar novamente pelas setas horizontais. | Enter fecha a campanha quando Encerrar campanha está em foco. O jogador pode trocar a seleção e a pausa conserva o próprio foco. |
 
 ## Propostas que ainda precisam de decisão
 

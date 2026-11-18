@@ -72,6 +72,10 @@ A oitava entrega de 2C.3 corrigiu a navegação no quadro e sincronizou a dispon
 
 A nona entrega de 2C.3 sincronizou a coleta do rolo B com a subida da tampa, corrigiu a indicação de cancelamento e deu foco às ações de conclusão. As seis disposições, a coleta e o destino A Última Sessão foram exercitados com APIs substitutas. O [roteiro do Arquivo Fechado](../Docs/VALIDACAO_2C3_ARQUIVO.md) registra as verificações em jogo ainda pendentes.
 
+## Revisão de A Última Sessão — v1.53, 17/11/2026
+
+A décima entrega de 2C.3 corrigiu o foco inicial do epílogo e a navegação entre o encerramento e a repetição. Os ensaios isolados cobriram a montagem, a pausa nos quatro depoimentos, a gravação da memória final e a volta ao menu. O [roteiro de A Última Sessão](../Docs/VALIDACAO_2C3_ULTIMA_SESSAO.md) registra a conferência em jogo pendente.
+
 ## Cronograma acadêmico de referência
 
 A tabela abaixo reproduz os marcos do guia, não as datas reais de execução dos commits. O histórico subsequente registra a evolução efetiva. A cópia do guia informa apresentação em **03/12**, divergindo de 05/12 citado inicialmente; confirmar com a disciplina se houve mudança. Build é recomendada, não obrigatória.

@@ -18,7 +18,7 @@ O save atual usa PlayerPrefs para conclusões/memórias e preferências. Continu
 |---|---|
 | Editor | Unity 6000.6.6f1 |
 | Plataforma-alvo | Windows x64 |
-| Configuração da versão | The Last Section 1.52, padrão de 1920 × 1080 em tela cheia sem bordas |
+| Configuração da versão | The Last Section 1.53, padrão de 1920 × 1080 em tela cheia sem bordas |
 | Renderização | URP 17.6.0 |
 | Entrada | Input System 1.20.0 |
 | Interface | Unity UI 2.6.0, Canvas, EventSystem e Input System UI Input Module |
@@ -213,7 +213,7 @@ A cena **UltimaSessao** reutiliza os prefabs **Jogador**, **Projetor**, **Projet
 | `FinaleRun` | Controla a coleta do rolo A, o alinhamento, a montagem A → B, a reprodução e o encerramento. |
 | `FinaleStation` | Associa cada BoxCollider a uma ação de investigação. |
 | `FinaleScreening` | Troca para a câmera da tela, aciona o obturador e a entrada do primeiro fotograma e percorre a sequência do asset. |
-| `FinaleHud` | Exibe os objetivos, a anotação e o resultado. Alterna o HUD de investigação com as legendas. |
+| `FinaleHud` | Exibe os objetivos, a anotação e o resultado. Alterna o HUD de investigação com as legendas e recupera o foco do epílogo fora da pausa. |
 | `FinaleProgress` | Salva a memória final em `TheLastSection.UltimaSessao.Record` após a última imagem. |
 
 Em **CasoUltimaSessao**, a lista **Shots** determina a ordem, a textura, a identificação, a legenda e o tempo de cada depoimento. A última textura é usada no arquivo de memórias. Para editar a abertura do obturador, selecione o projetor de fotogramas e abra o clip **AbrirObturador** na janela **Animation**.
@@ -270,7 +270,7 @@ Na cena **MenuPrincipal** e no prefab **Menu de pausa**, `AudioVolumeSettings` r
 
 O botão **Continuar** de **MenuPrincipal** chama `SceneFlow.ContinueCampaign`. `CampaignProgress.FirstIncompletePhase` consulta as dez conclusões na ordem narrativa. `IsPhaseUnlocked` aplica essa ordem aos botões e aos métodos de abertura. A primeira fase pendente e as anteriores ficam acessíveis. Registros posteriores a uma lacuna permanecem armazenados e a campanha precisa completar a lacuna para liberar os acessos seguintes.
 
-Nos resultados das nove primeiras fases, o prefab **Próxima fase** usa Button, Image e Text da Unity. Na cena, arraste seu Button para **Campaign Advance Button**, no `SceneFlow`. O componente usa o índice da cena em execução e exige que a sucessora esteja desbloqueada. O prefab da Cabine também está referenciado em **Next Phase Button**, no `CinemaHud`, para aparecer apenas após vitória. As demais fases exibem o prefab no grupo de resultado. **Jogar novamente** chama `ReplayPhase`, que usa a cena em execução. **Encerrar campanha** chama `OpenMenu` no epílogo existente da Última Sessão. O mesmo componente valida o destino no build e ignora cliques posteriores à primeira solicitação aceita.
+Nos resultados das nove primeiras fases, o prefab **Próxima fase** usa Button, Image e Text da Unity. Na cena, arraste seu Button para **Campaign Advance Button**, no `SceneFlow`. O componente usa o índice da cena em execução e exige que a sucessora esteja desbloqueada. O prefab da Cabine também está referenciado em **Next Phase Button**, no `CinemaHud`, para aparecer apenas após vitória. As demais fases exibem o prefab no grupo de resultado. **Jogar novamente** chama `ReplayPhase`, que usa a cena em execução. **Encerrar campanha** chama `OpenMenu` no epílogo da Última Sessão. No Inspector de `FinaleHud`, o campo **End Campaign Button** indica o foco inicial. A navegação explícita aponta à esquerda para **Jogar novamente** e à direita para **Encerrar campanha**. O mesmo componente valida o destino no build e ignora cliques posteriores à primeira solicitação aceita.
 
 O atalho inicia uma tentativa da fase selecionada. O rótulo mostra o destino e **Do início da fase**. A conclusão das dez fases desativa **Continuar** e mostra **Campanha concluída**. Para acrescentar uma fase, atualize a ordem de conclusões em `CampaignProgress`, os destinos em `NextCampaignPhase`, as referências de **SceneFlow**, o reset e a lista de cenas do perfil de build.
 

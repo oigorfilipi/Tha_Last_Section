@@ -310,7 +310,7 @@ A exibição dura 23 segundos e apresenta quatro fotogramas low poly com legenda
 
 > O Aurora voltou a ouvir quem trabalhava e frequentava o cinema. Helena e Inês separaram o filme para salvá-lo. Lia reuniu as duas partes e exibiu os depoimentos até o fim.
 
-Ao final da projeção, Lia guarda a memória ilustrada em **Memórias**. O depoimento de Helena revela como a cabine manteve a sessão em andamento enquanto Inês retirava o original. A exibição recomposta encerra a história da campanha.
+Ao final da projeção, Lia guarda a memória ilustrada em **Memórias**. O depoimento de Helena revela como a cabine manteve a sessão em andamento enquanto Inês retirava o original. A exibição recomposta encerra a história da campanha. O epílogo oferece retorno ao menu e repetição da fase. O teclado começa com **Encerrar campanha** em foco.
 
 ## Jogabilidade
 

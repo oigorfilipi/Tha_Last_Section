@@ -223,7 +223,7 @@ As medidas abaixo são escalas X/Z dos pisos principais serializados, em unidade
 - **Ciclo:** coletar A e alinhar projetor no Passado → Presente → montar A e B → exibir quatro fotogramas/depoimentos → salvar conclusão. B depende do progresso persistido no Arquivo; abrir esta cena isoladamente sem esse save não representa a entrada normal da campanha.
 - **Preservar:** consequência das fases anteriores, montagem de dois rolos, câmera da exibição e memória final.
 - **Riscos:** montagem simples para uma fase final; encenação atual é sequência de imagens/textos, não cinematográfica com movimentos de câmera ou falas gravadas. Sem skip da exibição; retorno ao menu encerra a progressão. Não confundir o texto narrativo “ouvir” com áudio de voz implementado.
-- **Teste:** entrar pelo fluxo normal, tentar sem cada rolo/alinhamento, repetir interação durante exibição, pausar em cada imagem, concluir uma vez, retornar ao menu/reabrir save e verificar Continuar desativado.
+- **Teste:** os ensaios isolados exercitaram bloqueios de montagem, as quatro pausas, gravação única, epílogo, Memórias e retorno ao menu. O [roteiro de A Última Sessão](VALIDACAO_2C3_ULTIMA_SESSAO.md) mantém os casos de execução no Editor, incluindo teclas, câmera, áudio e retorno após reabrir o jogo.
 - **Mapa proposto:** acesso à sala principal e área de projeção que retomem elementos aprendidos; evitar uma nova lista de tarefas que atrase artificialmente o desfecho.
 
 ## 5. Jogabilidade, persistência e experiência
@@ -366,3 +366,5 @@ A tarefa **2A** foi autorizada após esta auditoria. O [registro de validação]
 **Acompanhamento 2C.3 · Administração — v1.51.** Ensaios isolados reproduziram o quadro sem foco e a leitura durante o início da abertura. A gaveta libera o protocolo ao fim do clipe de 0,55 s. O quadro permite navegar pelas opções disponíveis, e o resultado prioriza o avanço. O [roteiro da Administração](VALIDACAO_2C3_ADMINISTRACAO.md) registra os testes em jogo que aguardam a Unity.
 
 **Acompanhamento 2C.3 · Arquivo Fechado — v1.52.** O teste isolado reproduziu a coleta com a tampa ainda fechada, o comando de seleção incorreto e o resultado sem foco. O rolo é ativado pelo evento no quadro 35 do clipe. A mira distingue cancelar da troca, e o resultado seleciona o avanço. Consulte o [roteiro do Arquivo Fechado](VALIDACAO_2C3_ARQUIVO.md) para os casos de Play Mode.
+
+**Acompanhamento 2C.3 · A Última Sessão — v1.53.** O epílogo abria sem botão selecionado. Encerrar campanha ganha foco e fica ligado a Jogar novamente pelas setas horizontais. Compilação, lógica isolada e configuração passaram. A campanha completa ainda precisa da execução em Play Mode. Consulte o [roteiro de A Última Sessão](VALIDACAO_2C3_ULTIMA_SESSAO.md).

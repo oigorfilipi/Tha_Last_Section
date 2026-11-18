@@ -48,7 +48,9 @@ Objetivo: assegurar que as regras existentes possam ser compreendidas, concluíd
 
 **Situação de 2C.3 · Administração:** em v1.51, o teclado navega no quadro e no resultado, e a leitura do protocolo depende do fim da animação. Os ensaios isolados e a inspeção da cena passaram. Confira o [roteiro da Administração](VALIDACAO_2C3_ADMINISTRACAO.md) para a validação pendente no Editor.
 
-**Situação de 2C.3 · Arquivo Fechado:** em v1.52, o leitor aceita somente a disposição prevista, a ordem fica fixa durante a abertura e um evento libera o rolo B com a tampa fora da área de coleta. As seis disposições passaram nos ensaios isolados. Consulte o [roteiro do Arquivo Fechado](VALIDACAO_2C3_ARQUIVO.md) para a validação na Unity. A próxima entrega é A Última Sessão, após autorização.
+**Situação de 2C.3 · Arquivo Fechado:** em v1.52, o leitor aceita somente a disposição prevista, a ordem fica fixa durante a abertura e um evento libera o rolo B com a tampa fora da área de coleta. As seis disposições passaram nos ensaios isolados. Consulte o [roteiro do Arquivo Fechado](VALIDACAO_2C3_ARQUIVO.md) para a validação na Unity.
+
+**Situação de 2C.3 · A Última Sessão.** Em v1.53, o epílogo destaca Encerrar campanha e as setas horizontais levam a Jogar novamente. Os ensaios isolados exercitaram montagem, pausas, gravação e retorno ao menu. O [roteiro de A Última Sessão](VALIDACAO_2C3_ULTIMA_SESSAO.md) reúne os casos de Play Mode. As dez fases foram revisadas em código e configuração. A próxima frente do plano é 2D, após autorização.
 
 | Entrega pequena | Trabalho proposto | Dependências / aceitação |
 |---|---|---|

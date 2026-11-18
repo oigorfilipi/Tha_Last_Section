@@ -4,6 +4,10 @@ The Last Section é um quebra-cabeça 3D em primeira pessoa. Num cinema abandona
 
 O projeto é desenvolvido para a V2 de Projeto de Jogos Digitais II da UNITRI. O alvo é Windows e a direção visual é low poly.
 
+## Revisão de A Última Sessão — v1.53
+
+Ao terminar a exibição, o epílogo destaca **Encerrar campanha**. Use **Enter** para voltar ao menu ou as setas horizontais para selecionar **Jogar novamente**. Consulte o [roteiro de A Última Sessão](Docs/VALIDACAO_2C3_ULTIMA_SESSAO.md).
+
 ## Revisão do Arquivo Fechado — v1.52
 
 No Arquivo Fechado, a mira mostra quando **E** cancela a seleção de um porta-rolos. Depois de conferir a ordem no leitor, espere a tampa liberar o rolo B. O resultado destaca **Próxima fase** para continuar com **Enter**. Consulte o [roteiro do Arquivo Fechado](Docs/VALIDACAO_2C3_ARQUIVO.md).
@@ -184,13 +188,13 @@ A direção futura é Low-Poly Stylized com Cel Shading, Presente azul acolhedor
 1. Com o rolo B recuperado no Arquivo Fechado, abra **A Última Sessão** no menu.
 2. Use **E** no projetor para ir ao passado. Pegue o rolo A na bancada à direita e alinhe a projeção no painel à esquerda.
 3. Volte ao presente e use **E** no encaixe esquerdo para montar o rolo A. Em seguida, monte o rolo B no encaixe direito. **J** reabre a anotação de Helena.
-4. Use **E** no botão central e acompanhe os quatro depoimentos legendados. Depois do encerramento, volte ao menu e abra **Memórias** para ver o registro final.
+4. Use **E** no botão central e acompanhe os quatro depoimentos legendados. No epílogo, pressione **Enter** em **Encerrar campanha** para voltar ao menu. Abra **Memórias** para ver o registro final.
 
 ## Build para Windows
 
 Na Unity, abra **File → Build Profiles**, selecione **Windows** com arquitetura **Intel 64-bit** e confira a ordem `MenuPrincipal`, `CinemaPrototipo`, `Bilheteria`, `Manutencao`, `Deposito`, `CorredorServico`, `Sala2`, `Saguao`, `Administracao`, `ArquivoFechado` e `UltimaSessao`. Use **Build And Run** e escolha `Builds/Windows/TheLastSection.exe` como destino. Ao mover o jogo, leve a pasta de saída inteira.
 
-O executável usa o nome **The Last Section**, versão `1.52` e exibição padrão de **1920 × 1080** em tela cheia sem bordas. A demonstração também pode ser feita no Play Mode do Editor.
+O executável usa o nome **The Last Section**, versão `1.53` e exibição padrão de **1920 × 1080** em tela cheia sem bordas. A demonstração também pode ser feita no Play Mode do Editor.
 
 ## Tecnologias e documentos
 
@@ -204,6 +208,7 @@ Unity 6000.6.6f1, C#, URP 17.6.0, Input System 1.20.0 e Unity UI 2.6.0.
 
 | Versão | Entrega |
 |---|---|
+| `v1.53` | O epílogo de A Última Sessão recebe foco e permite escolher entre encerrar a campanha e repetir usando teclado. |
 | `v1.52` | O Arquivo Fechado indica como cancelar e libera o rolo B perto do fim da abertura. O resultado oferece foco no teclado. |
 | `v1.51` | O quadro da Administração aceita navegação por teclado e o protocolo aparece no fim da animação da gaveta. |
 | `v1.50` | A comparação do Saguão aceita o teclado e destaca o foco até o resultado. |

@@ -26,4 +26,4 @@ Abra **MenuPrincipal** na Unity 6000.6.6f1. Entre no Arquivo Fechado pelo result
 | Pausa e retomada | Pause durante a abertura se possível e confira que o movimento retoma ao despausar. Para testar a troca durante a subida, aproxime o projetor do leitor em uma cópia de teste da cena e acione os dois em sequência. Ao retornar ao Presente, confira que a animação termina e libera o rolo. |
 | Conclusão | Mire no rolo B e pressione **E**. O resultado deve destacar **Próxima fase**, e **Enter** deve carregar **A Última Sessão**. Confira **Memórias** depois de reabrir o jogo. Em outra tentativa, use **Jogar novamente** e confirme que a ficha e os símbolos voltam ao estado inicial. |
 
-A próxima fase da revisão é A Última Sessão, após autorização.
+A [revisão de A Última Sessão](VALIDACAO_2C3_ULTIMA_SESSAO.md) foi concluída em código e configuração. Os casos do Arquivo Fechado ainda aguardam Play Mode.
