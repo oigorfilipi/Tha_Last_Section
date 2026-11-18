@@ -4,7 +4,7 @@
 
 Esta versão documenta a base de código `098c42d` / aplicativo `1.37.1`. Não altera scripts, cenas, prefabs, shaders, pacotes ou PlayerSettings. A [auditoria](../Docs/AUDITORIA.md) concentra os achados e a matriz de validação; [STATUS](../Docs/STATUS.md) define a retomada.
 
-Inspeção: 91 scripts próprios, 11 cenas, 20 prefabs e demais recursos, com 247 arquivos inventariados e hashes inalterados na retomada. Compilação isolada Roslyn dos scripts passou para Player e `UNITY_EDITOR` com 349 referências, sem executar a Unity. A checagem de 17.511 referências serializadas encontrou quatro scripts não localizados em `Assets/Settings/DefaultVolumeProfile.asset` e sete recursos antigos de depuração em `Assets/Settings/PC_Renderer.asset`; não foram removidos. O perfil padrão está vinculado às configurações globais URP. Impacto no Editor/Console pendente.
+Inspeção: 91 scripts próprios, 11 cenas, 20 prefabs e demais recursos, com 247 arquivos inventariados e hashes inalterados na retomada. Compilação isolada Roslyn dos scripts passou para Player e `UNITY_EDITOR` com 349 referências, sem executar a Unity. A checagem de 17.511 referências serializadas encontrou quatro scripts não localizados no perfil padrão e sete recursos antigos de depuração no Renderer PC. A v1.54 removeu os dados órfãos e preservou as referências usadas pelo pipeline. O [roteiro da URP](../Docs/VALIDACAO_2D.md) detalha a resolução e a conferência pendente no Editor.
 
 Pontos a preservar: controlador e interação existentes, estados de cada puzzle, conteúdo em assets, Animator/keyframes e contratos de progresso. Riscos para a próxima revisão: empurrão precisa de Play Mode; alternância não verifica ocupação do destino; colliders de algumas passagens liberam antes do fim da abertura. Não refazer esses sistemas sem reproduzir o problema.
 
@@ -18,7 +18,7 @@ O save atual usa PlayerPrefs para conclusões/memórias e preferências. Continu
 |---|---|
 | Editor | Unity 6000.6.6f1 |
 | Plataforma-alvo | Windows x64 |
-| Configuração da versão | The Last Section 1.53, padrão de 1920 × 1080 em tela cheia sem bordas |
+| Configuração da versão | The Last Section 1.54, padrão de 1920 × 1080 em tela cheia sem bordas |
 | Renderização | URP 17.6.0 |
 | Entrada | Input System 1.20.0 |
 | Interface | Unity UI 2.6.0, Canvas, EventSystem e Input System UI Input Module |
@@ -249,7 +249,7 @@ As opções disponíveis são 1280 × 720, 1920 × 1080 e 3840 × 2160. Em janel
 
 - [Resolução da tela na Unity](https://docs.unity3d.com/6000.0/Documentation/ScriptReference/Screen.SetResolution.html)
 
-**Qualidade gráfica** alterna os níveis existentes em **Project Settings → Quality**. **Padrão** usa `PC`, com escala de renderização 1, sombras suaves e sombras de luzes adicionais. **Econômica** usa `Mobile`, com escala 0,8, sombras nítidas da luz principal, sem sombras de luzes adicionais ou oclusão de ambiente em espaço de tela do renderer PC. Ambos os níveis estão incluídos no build Standalone e são encontrados pelo nome. A resolução selecionada continua sendo a resolução de saída.
+**Qualidade gráfica** alterna os níveis existentes em **Project Settings → Quality**. **Padrão** usa `PC`, com escala de renderização 1, sombras suaves e sombras de luzes adicionais. **Econômica** usa `Mobile`, com escala 0,8, sombras nítidas da luz principal, sem sombras de luzes adicionais ou oclusão de ambiente em espaço de tela do renderer PC. Ambos os níveis estão incluídos no build Standalone e são encontrados pelo nome. A resolução selecionada continua sendo a resolução de saída. Os dois Render Pipeline Assets usam `SampleSceneProfile.asset` como perfil de qualidade e o perfil `DefaultVolumeProfile.asset` como padrão global. Os recursos de APV ficam nas configurações globais da URP. Os dois níveis selecionam **Legacy Light Probes**.
 
 **Pós-processamento** altera `UniversalAdditionalCameraData.renderPostProcessing` pelo componente `CameraPostProcessingPreference` no prefab **Jogador** e na **Câmera da exibição** de **UltimaSessao**. Desligar a opção retira bloom e vinheta nas duas épocas. A névoa sob `RenderSettings` e o sistema da lanterna continuam ativos. Os dois ajustes podem ser testados em Play Mode.
 

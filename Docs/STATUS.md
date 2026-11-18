@@ -1,14 +1,22 @@
 # Estado para continuidade
 
-Atualizado em **17/11/2026**. Projeto: `I:/1 - Projetos Pessoais/Jogos/ProvaGabriel-V2/My project`.
+Atualizado em **18/11/2026**. Projeto: `I:/1 - Projetos Pessoais/Jogos/ProvaGabriel-V2/My project`.
 
 ## Ponto exato de retomada
 
-- **2C.3 · A Última Sessão revisada em v1.53.** O epílogo destaca Encerrar campanha e as setas horizontais ligam as duas ações finais.
-- Os 93 scripts compilaram, 57 verificações isoladas do final passaram e os 569 objetos serializados da cena foram lidos. As dez fases foram revisadas em código e configuração. A validação em jogo permanece pendente no [roteiro de A Última Sessão](VALIDACAO_2C3_ULTIMA_SESSAO.md) e nos roteiros anteriores.
-- Base auditada: `098c42d` (`v1.37.1`). Auditoria: `0bd7360` (`v1.38`). Entrega anterior: `dd629b4` (`v1.52`). Versão do aplicativo: **1.53**.
-- Próxima frente do plano: **2D · Integridade gráfica da base**, após autorização.
+- **2D · Referências da URP revisadas em v1.54.** Foram removidos nove subassets órfãos do perfil global e sete referências obsoletas do Renderer PC.
+- A inspeção confirmou os 19 componentes de volume em uso, os recursos globais de APV e a ligação das duas qualidades. Os 93 scripts compilaram nas configurações Player e Editor. A confirmação nativa está pendente no [roteiro da URP](VALIDACAO_2D.md).
+- Base auditada: `098c42d` (`v1.37.1`). Auditoria: `0bd7360` (`v1.38`). Entrega anterior: `80d3392` (`v1.53`). Versão do aplicativo: **1.54**.
+- Próxima frente de desenvolvimento prevista: **3A · Revisão do mapa da Cabine**, depois da validação em jogo e de nova autorização.
 - Alteração preexistente preservada fora das entregas: `Assets/TheLastSection/Materials/Pele quente.mat`. SHA-256 conferido: `92402ee0b2b01b8fe4081fb00d1d041249aa9737ae7910fbbd7c3d08a111139e`.
+
+## Execução da etapa 2D · Integridade gráfica da base
+
+O perfil global tinha nove subassets com scripts nulos ou ausentes. A lista de componentes usada pelo VolumeManager aponta para outros 19 subassets, todos preservados com os mesmos valores. O campo de APV de `PC_Renderer.asset` é obsoleto na URP 17.6.0. A depuração e os recursos de execução de APV vêm das configurações globais.
+
+A compilação isolada e a verificação de referências passaram. O [roteiro da URP](VALIDACAO_2D.md) documenta os casos de importação, Console, alternância do pós-processamento e Play Mode nas duas qualidades.
+
+Versionamento local: `[Correção] Removidas referências órfãs da URP - v1.54`, tag `v1.54`. Publicação remota pendente.
 
 ## Execução da etapa 2C.3 · A Última Sessão
 
@@ -160,7 +168,7 @@ A base e os **247 hashes do inventário** foram reconferidos, sem diferenças. A
 1. **2A / A-001 e A-008:** executar os nove casos pendentes na Cabine e no Depósito, incluindo vitória, derrota e reinícios (T-02/03).
 2. **2B.1 e 2B.2:** verificar no jogo trocas livres e recusadas, colisores durante as animações, coleta e leitura das formas em monocromia.
 3. **2C.1:** executar o roteiro de save/reinício na Unity. **2C.2:** confirmar o avanço e o encerramento na Unity. **2C.3:** executar os roteiros pendentes da Cabine, da Bilheteria, da Manutenção, do Depósito, do Corredor de Serviço, da Sala 2, do Saguão, da Administração, do Arquivo Fechado e de A Última Sessão.
-4. **2D:** conferir o perfil URP com quatro scripts ausentes e sete recursos legados do Renderer; antecipar apenas se bloquearem os testes anteriores.
+4. **2D:** conferir a importação e o Console. Executar o [roteiro da URP](VALIDACAO_2D.md) nos modos Padrão e Econômica.
 5. Só depois: mapas, prova de Toon Shading nas duas qualidades, corpo/animações e demais etapas do ROADMAP.
 
 ## Documentos e evidências duráveis

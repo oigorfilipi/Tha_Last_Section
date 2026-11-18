@@ -64,8 +64,8 @@ As hierarquias agrupam arquitetura, versões temporais, iluminação, investiga�
 | A-002 | P1 · risco fundamentado | Na base auditada, `CinemaProjector.SetEra` ativava e desativava grupos sem consultar espaço livre ou apoio do jogador. A inspeção 2B.1 confirmou sobreposições geométricas em cinco cenas e v1.40 adicionou a checagem de colisão. Falta validar em [Play Mode](VALIDACAO_2B1.md). |
 | A-003 | P1 · corrigido em v1.43, Play Mode pendente | Os resultados oferecem repetição/menu; o avanço usa Menu → Continuar. Não há transição direta para a próxima fase. A continuidade narrativa fica fragmentada. Planejar avanço respeitando desbloqueios, depois de estabilizar a campanha. Etapa 2C. |
 | A-004 | P1 · confirmado / contrato | PlayerPrefs registra conclusões e memórias, não posição, inventário e puzzle no meio da fase. Continuar significa primeira fase incompleta. Testar abandono/reabertura e comunicar esse contrato; checkpoints dependem de decisão de escopo. Etapa 2C. |
-| A-005 | P1 · dado confirmado, efeito pendente | Quatro scripts ausentes em `DefaultVolumeProfile.asset`, referenciado nas configurações globais URP. Conferir Missing Script, migração e comportamento no Editor antes de remover/substituir. Etapa 2D. |
-| A-006 | P3 · dado confirmado, efeito pendente | Sete referências antigas de depuração em `PC_Renderer.asset` não se resolvem. Podem ser campos legados sem uso; não concluir que a renderização está quebrada. Verificar importação e dependências junto de A-005. |
+| A-005 | P1 · corrigido nos arquivos em v1.54 | Quatro subassets tinham GUIDs de script ausentes e outros cinco tinham script nulo. Os nove estavam fora da lista de componentes do perfil global e foram removidos. A conferência no Inspector e no Console permanece pendente. |
+| A-006 | P3 · corrigido nos arquivos em v1.54 | Os sete GUIDs antigos estavam no campo obsoleto de APV de `PC_Renderer.asset`. A URP lê os recursos válidos nas configurações globais. O bloco antigo foi removido e a conferência em jogo permanece pendente. |
 | A-007 | P1 · confirmado | Não foi encontrado registro atual de execução completa das dez fases nem suíte própria versionada que a comprove. Os roteiros históricos não substituem resultados observados. Registrar percurso, reinícios, save e bloqueios por cena. Etapas 2A–2C. |
 | A-008 | P1 · risco de recuperação | A Cabine não tem reposição local do carrinho; o Depósito tem reposição das caixas. Um carrinho encurralado pode exigir repetir a fase. Testar paredes, cantos, saída da placa e posições após alternância. Etapa 2A. |
 | A-009 | P2 · inspeção geométrica | Não foi localizada cobertura de teto na Cabine; há paredes/vergas. A trajetória da grade/porta pode ficar exposta. Nas outras nove fases há objetos de teto. Conferir visualmente, depois corrigir na revisão desse mapa. Etapa 3A. |
@@ -94,7 +94,7 @@ As hierarquias agrupam arquitetura, versões temporais, iluminação, investiga�
 
 ### 3.1 Referências externas não resolvidas
 
-Busca realizada em Assets e nos pacotes instalados. Não são onze scripts próprios ausentes.
+Ocorrências na base auditada, com busca em Assets e nos pacotes instalados. A resolução na v1.54 está no [roteiro da URP](VALIDACAO_2D.md).
 
 | Arquivo | Campo/componente | GUID |
 |---|---|---|
@@ -110,7 +110,7 @@ Busca realizada em Assets e nos pacotes instalados. Não são onze scripts próp
 | PC_Renderer.asset | probeSamplingDebugTexture | `24ec0e140fb444a44ab96ee80844e18e` |
 | PC_Renderer.asset | probeVolumeBlendStatesCS | `b9a23f869c4fd45f19c5ada54dd82176` |
 
-O GUID do perfil padrão (`ab09877e2e707104187f6f83e2f62510`) aparece nas configurações globais URP. O código instalado da URP inicializa o VolumeManager com o perfil padrão global. Portanto, ele não deve ser tratado como recurso órfão só por não ser um Volume colocado manualmente na cena.
+O GUID do perfil padrão (`ab09877e2e707104187f6f83e2f62510`) aparece nas configurações globais URP. O código instalado da URP inicializa o VolumeManager com o perfil padrão global. Na v1.54, o perfil continua vinculado e contém os 19 componentes de origem. A revisão removeu somente os nove subassets fora da lista de componentes e o bloco de depuração obsoleto do Renderer PC.
 
 ## 4. Revisão individual das cenas e fases
 
@@ -368,3 +368,5 @@ A tarefa **2A** foi autorizada após esta auditoria. O [registro de validação]
 **Acompanhamento 2C.3 · Arquivo Fechado — v1.52.** O teste isolado reproduziu a coleta com a tampa ainda fechada, o comando de seleção incorreto e o resultado sem foco. O rolo é ativado pelo evento no quadro 35 do clipe. A mira distingue cancelar da troca, e o resultado seleciona o avanço. Consulte o [roteiro do Arquivo Fechado](VALIDACAO_2C3_ARQUIVO.md) para os casos de Play Mode.
 
 **Acompanhamento 2C.3 · A Última Sessão — v1.53.** O epílogo abria sem botão selecionado. Encerrar campanha ganha foco e fica ligado a Jogar novamente pelas setas horizontais. Compilação, lógica isolada e configuração passaram. A campanha completa ainda precisa da execução em Play Mode. Consulte o [roteiro de A Última Sessão](VALIDACAO_2C3_ULTIMA_SESSAO.md).
+
+**Acompanhamento 2D · URP — v1.54.** A-005 e A-006 receberam correções nos assets. Os GUIDs dos sete assets gráficos inspecionados resolvem. A configuração das qualidades Padrão e Econômica foi conferida nos arquivos, com validação visual pendente. [roteiro da URP](VALIDACAO_2D.md).
