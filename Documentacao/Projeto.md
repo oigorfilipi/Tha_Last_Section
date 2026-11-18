@@ -98,7 +98,11 @@ A fase ganhou orientação para o mapa e o comando de reposição, duas fileiras
 
 ## Revisão do mapa do Corredor de Serviço — v1.59, 18/11/2026
 
-O posto de vigia, a curva e a saída lateral agora têm sinalização própria. O trecho principal interditado reforça a informação do registro de Inês. A inspeção preservou o acesso às três marcas e ao registro conforme o estado da grade. O Editor em lote encerrou antes da importação. O [roteiro da entrega](../Docs/VALIDACAO_3E_CORREDOR.md) reúne os testes em jogo. A próxima revisão prevista é a Sala 2.
+O posto de vigia, a curva e a saída lateral agora têm sinalização própria. O trecho principal interditado reforça a informação do registro de Inês. A inspeção preservou o acesso às três marcas e ao registro conforme o estado da grade. O Editor em lote encerrou antes da importação. O [roteiro da entrega](../Docs/VALIDACAO_3E_CORREDOR.md) reúne os testes em jogo.
+
+## Revisão do mapa da Sala 2 — v1.60, 18/11/2026
+
+A bancada de Helena ganhou sinalização e os comandos do console receberam rótulos. A passadeira tem um ponto onde o fotograma cabe inteiro no enquadramento calculado em 16:9. O percurso também aponta para o registro quando a imagem aparece. O [roteiro da entrega](../Docs/VALIDACAO_3F_SALA2.md) reúne os testes em jogo da projeção, do registro e da transição. A revisão seguinte prevista é o Saguão.
 
 ## Cronograma acadêmico de referência
 

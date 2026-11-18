@@ -95,7 +95,9 @@ Cada revisão começa com a cena atual, utiliza prefabs e produz primeiro um per
 
 **Situação de 3D · Depósito.** A v1.58 demarca a triagem e as duas fileiras de manobra. As placas elevadas reforçam quadrado e círculo e sinalizam a passagem que leva à etiqueta no Presente. A verificação estática comparou a navegação nas duas épocas para os quatro estados das vagas. Confira o [roteiro do mapa do Depósito](VALIDACAO_3D_DEPOSITO.md) para o Play Mode pendente.
 
-**Situação de 3E · Corredor de Serviço.** A v1.59 demarca o posto e a curva. As placas distinguem a porta principal interditada, a saída lateral e o registro. A inspeção conferiu a circulação e as linhas de mira das três marcas com a grade fechada. Confira o [roteiro do mapa do Corredor de Serviço](VALIDACAO_3E_CORREDOR.md) para o Play Mode pendente. A próxima revisão planejada é **3F · Sala 2**, após autorização.
+**Situação de 3E · Corredor de Serviço.** A v1.59 demarca o posto e a curva. As placas distinguem a porta principal interditada, a saída lateral e o registro. A inspeção conferiu a circulação e as linhas de mira das três marcas com a grade fechada. Confira o [roteiro do mapa do Corredor de Serviço](VALIDACAO_3E_CORREDOR.md) para o Play Mode pendente.
+
+**Situação de 3F · Sala 2.** A v1.60 identifica a ficha e os comandos, demarca o ponto de observação e orienta o caminho à direita após a revelação. A inspeção em planta verificou a circulação, as cinco interações e o enquadramento na área demarcada. Confira o [roteiro do mapa da Sala 2](VALIDACAO_3F_SALA2.md) para o Play Mode pendente. A próxima revisão planejada é **3G · Saguão**, após autorização.
 
 ## Etapa 4 — Reformulação visual
 

@@ -30,3 +30,5 @@ Abra `Assets/TheLastSection/Scenes/MenuPrincipal.unity` e selecione **Corredor d
 | Repetir com outras configurações | Confira a leitura das placas e a revelação das marcas nas qualidades Padrão e Econômica. Teste **Jogar novamente**. A lanterna volta à bancada, a grade fecha e o contador volta a **0/3**. |
 
 O [roteiro da v1.48](VALIDACAO_2C3_CORREDOR.md) detalha as verificações de obstrução do feixe, alcance e ordem. Observe o Console durante a abertura e o avanço para a Sala 2.
+
+A revisão seguinte está no [roteiro do mapa da Sala 2](VALIDACAO_3F_SALA2.md).

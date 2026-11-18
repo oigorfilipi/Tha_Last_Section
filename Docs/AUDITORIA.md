@@ -188,7 +188,7 @@ As medidas abaixo são escalas X/Z dos pisos principais serializados, em unidade
 - **Preservar:** imagens reais diferentes, puzzle de equipamento, obturador e revelação animada do fotograma.
 - **Riscos:** leitura à distância, fidelidade da pista e relação entre console/tela; possibilidade de resolver por tentativa sistemática, a avaliar por playtest.
 - **Teste:** combinações erradas, solução sem consultar ficha, repetição de projeção, pausa durante revelação, acesso ao registro e memória ilustrada.
-- **Mapa proposto:** distribuir consulta, ajuste e inspeção por espaços próximos com linha de visão útil; adicionar área de evidência da entrega em vez de outro corredor vazio.
+- **Mapa revisado na v1.60.** A consulta e o console têm áreas próprias. A passadeira se alarga num ponto com visão integral do quadro em 16:9 e leva à faixa do registro após a revelação. Consulte o [roteiro do mapa da Sala 2](VALIDACAO_3F_SALA2.md) para a verificação em jogo.
 
 ### 4.7 Saguão
 
@@ -380,3 +380,5 @@ A tarefa **2A** foi autorizada após esta auditoria. O [registro de validação]
 **Acompanhamento 3D · Depósito — v1.58.** A triagem, as fileiras e o corredor recebem orientação própria. A comparação em planta confirmou a mesma circulação nos oito cenários avaliados e o acesso à etiqueta com as duas vagas ocupadas. Consulte o [roteiro do mapa do Depósito](VALIDACAO_3D_DEPOSITO.md) para o Play Mode.
 
 **Acompanhamento 3E · Corredor de Serviço — v1.59.** A circulação foi comparada em planta no Passado e no Presente com a grade fechada e aberta. As três marcas continuam alcançáveis com a lanterna a partir dos pontos de observação avaliados. A tentativa em lote da Unity encerrou na inicialização com erro de WMI. Consulte o [roteiro do mapa do Corredor de Serviço](VALIDACAO_3E_CORREDOR.md).
+
+**Acompanhamento 3F · Sala 2 — v1.60.** A comparação em planta conservou os acessos e os volumes de colisão. A análise de visada conferiu o centro da imagem a partir do console e os quatro cantos a partir da área de observação. A nova orientação à direita pertence ao registro que o clipe revela. Consulte o [roteiro do mapa da Sala 2](VALIDACAO_3F_SALA2.md).

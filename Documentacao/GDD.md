@@ -223,6 +223,14 @@ A leitura salva o registro no arquivo de memórias. Lia passa a procurar a image
 
 Lia chega à sala pela pista deixada na saída lateral. O projetor da entrada alterna as épocas. No passado, Helena deixou na bancada uma ficha com os ajustes usados para conferir o rolo.
 
+#### Percurso da Sala 2
+
+| Trecho | Orientação e função |
+|---|---|
+| Consulta | No Passado, a faixa à direita da entrada leva à mesa de Helena. Lia lê a ficha para descobrir os ajustes do console. |
+| Console | No Presente, três placas nomeiam lente, disparador e fotograma. Lia pode comparar o efeito de cada combinação na tela antes de seguir entre as fileiras. |
+| Inspeção | A área mais larga no corredor central dá um ponto para observar a imagem. Após a revelação correta, a faixa e a placa do registro aparecem à direita. A leitura revela a testemunha que Lia deve procurar no Saguão. |
+
 **Sala 2 · O último rolo**
 
 > Inês entrou aqui com a lata lacrada. O último rolo ainda está no projetor, mas a lente e o fotograma foram trocados. Vou procurar no passado a ficha de ajuste que Helena usava.

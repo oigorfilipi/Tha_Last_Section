@@ -18,7 +18,7 @@ O save atual usa PlayerPrefs para conclusões/memórias e preferências. Continu
 |---|---|
 | Editor | Unity 6000.6.6f1 |
 | Plataforma-alvo | Windows x64 |
-| Configuração da versão | The Last Section 1.59, padrão de 1920 × 1080 em tela cheia sem bordas |
+| Configuração da versão | The Last Section 1.60, padrão de 1920 × 1080 em tela cheia sem bordas |
 | Renderização | URP 17.6.0 |
 | Entrada | Input System 1.20.0 |
 | Interface | Unity UI 2.6.0, Canvas, EventSystem e Input System UI Input Module |
@@ -144,6 +144,8 @@ O prefab **Lanterna** contém o modelo low poly usado na bancada e em mãos. Em 
 A **Grade da saída lateral** reutiliza o Animator **Grade** e o clip **AbrirGrade**. O BoxCollider está na **Folha**, que se move entre os quadros 0, 15 e 51. O bloco acima da passagem esconde a folha aberta. A etiqueta do Depósito habilita a fase no menu, e o registro da saída é lido pelo arquivo **Memórias**.
 
 ## Sala 2
+
+Em `Sala2.unity`, **Arquitetura da Sala 2** agrupa a passadeira, a área de observação e a placa da tela. Em **Passado**, a marca no piso leva à ficha e o cabeçalho e a placa são filhos de **Ficha de Helena**. Em **Presente**, **Console de projeção** contém as três placas dos comandos. **Registro do fotograma** contém a faixa de acesso, o cabeçalho e a placa de registro, habilitados com o objeto original no evento `CompleteReveal`. Edite posição e texto das instâncias de **Placa de orientação** no Inspector. As oito malhas novas são visuais e as placas ficam fora do raycast. O [roteiro do mapa da Sala 2](../Docs/VALIDACAO_3F_SALA2.md) registra os testes de enquadramento e a validação do clipe em jogo.
 
 A cena **Sala2** contém a estrutura da sala, as fileiras de poltronas e o projetor de épocas já usado nas outras fases. **Versões da Sala 2 → Passado** contém a ficha de Helena. **Presente** reúne o console, a tela em Canvas World Space e o registro final.
 

@@ -4,11 +4,19 @@ Atualizado em **18/11/2026**. Projeto: `I:/1 - Projetos Pessoais/Jogos/ProvaGabr
 
 ## Ponto exato de retomada
 
-- **3E · Mapa do Corredor de Serviço revisado em v1.59.** O posto de vigia e a curva têm faixas próprias. As placas distinguem a porta principal interditada da saída lateral.
-- Os 93 scripts compilaram, a navegação em planta passou nos três estados avaliados e os 29 ensaios isolados do Corredor passaram. A tentativa do Editor em lote encerrou durante a inicialização com erro de WMI. O Play Mode segue pendente no [roteiro do mapa do Corredor de Serviço](VALIDACAO_3E_CORREDOR.md).
-- Base auditada `098c42d` (`v1.37.1`). Auditoria `0bd7360` (`v1.38`). Entrega anterior `5502e8c` (`v1.58`). Versão do aplicativo **1.59**.
-- Próxima frente prevista **3F · Sala 2**, após autorização.
+- **3F · Mapa da Sala 2 revisado em v1.60.** A consulta e o console têm sinalização própria. A passadeira se alarga para observar a tela e a faixa até o registro aparece após a revelação.
+- Os 93 scripts compilaram. A inspeção confirmou a mesma circulação em três estados, as cinco interações e o enquadramento completo em 16:9 em três pontos da área de observação. Os 57 ensaios isolados da Sala 2 e a regressão da campanha passaram. O Play Mode permanece pendente no [roteiro do mapa da Sala 2](VALIDACAO_3F_SALA2.md).
+- Base auditada `098c42d` (`v1.37.1`). Auditoria `0bd7360` (`v1.38`). Entrega anterior `422d8cf` (`v1.59`). Versão do aplicativo **1.60**.
+- Próxima frente prevista **3G · Saguão**, após autorização.
 - Alteração preexistente preservada fora das entregas: `Assets/TheLastSection/Materials/Pele quente.mat`. SHA-256 conferido: `92402ee0b2b01b8fe4081fb00d1d041249aa9737ae7910fbbd7c3d08a111139e`.
+
+## Execução da etapa 3F · Mapa da Sala 2
+
+No Passado, o piso da consulta e a placa da ficha levam à bancada de Helena. No Presente, as etiquetas Lente, Projetar e Fotograma identificam os comandos. A passadeira compartilhada se alarga para a observação da tela. A faixa e a placa do registro ficam sob o objeto que o evento do clipe ativa.
+
+A inspeção considerou os colisores das 18 poltronas, os cinco pontos de interação e o clipe de revelação. O acesso a WMI nesta sessão retornou erro de CIM, em linha com a falha registrada na última execução em lote. A leitura das placas, a renderização do fotograma e a transição real seguem no [roteiro do mapa da Sala 2](VALIDACAO_3F_SALA2.md).
+
+Commit local `[Mapa] Revisados o console e a área de observação da Sala 2 - v1.60` e tag `v1.60`. Publicação remota pendente.
 
 ## Execução da etapa 3E · Mapa do Corredor de Serviço
 
@@ -209,7 +217,7 @@ A base e os **247 hashes do inventário** foram reconferidos, sem diferenças. A
 2. **2B.1 e 2B.2:** verificar no jogo trocas livres e recusadas, colisores durante as animações, coleta e leitura das formas em monocromia.
 3. **2C.1:** executar o roteiro de save/reinício na Unity. **2C.2:** confirmar o avanço e o encerramento na Unity. **2C.3:** executar os roteiros pendentes da Cabine, da Bilheteria, da Manutenção, do Depósito, do Corredor de Serviço, da Sala 2, do Saguão, da Administração, do Arquivo Fechado e de A Última Sessão.
 4. **2D:** conferir a importação e o Console. Executar o [roteiro da URP](VALIDACAO_2D.md) nos modos Padrão e Econômica.
-5. **3A:** percorrer a Cabine nas duas épocas conforme o [roteiro do mapa da Cabine](VALIDACAO_3A_CABINE.md). Confirme a Bilheteria pelo [roteiro do mapa da Bilheteria](VALIDACAO_3B_BILHETERIA.md). Confirme a Manutenção pelo [roteiro do mapa da Manutenção](VALIDACAO_3C_MANUTENCAO.md). Confirme o Depósito pelo [roteiro do mapa do Depósito](VALIDACAO_3D_DEPOSITO.md). Confirme o Corredor de Serviço pelo [roteiro do mapa do Corredor de Serviço](VALIDACAO_3E_CORREDOR.md). A próxima revisão planejada é **3F · Sala 2**, após autorização.
+5. **3A:** percorrer a Cabine nas duas épocas conforme o [roteiro do mapa da Cabine](VALIDACAO_3A_CABINE.md). Confirme a Bilheteria pelo [roteiro do mapa da Bilheteria](VALIDACAO_3B_BILHETERIA.md). Confirme a Manutenção pelo [roteiro do mapa da Manutenção](VALIDACAO_3C_MANUTENCAO.md). Confirme o Depósito pelo [roteiro do mapa do Depósito](VALIDACAO_3D_DEPOSITO.md). Confirme o Corredor de Serviço pelo [roteiro do mapa do Corredor de Serviço](VALIDACAO_3E_CORREDOR.md). Confirme a Sala 2 pelo [roteiro do mapa da Sala 2](VALIDACAO_3F_SALA2.md). A próxima revisão planejada é **3G · Saguão**, após autorização.
 
 ## Documentos e evidências duráveis
 
