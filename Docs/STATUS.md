@@ -4,11 +4,19 @@ Atualizado em **18/11/2026**. Projeto: `I:/1 - Projetos Pessoais/Jogos/ProvaGabr
 
 ## Ponto exato de retomada
 
-- **3F · Mapa da Sala 2 revisado em v1.60.** A consulta e o console têm sinalização própria. A passadeira se alarga para observar a tela e a faixa até o registro aparece após a revelação.
-- Os 93 scripts compilaram. A inspeção confirmou a mesma circulação em três estados, as cinco interações e o enquadramento completo em 16:9 em três pontos da área de observação. Os 57 ensaios isolados da Sala 2 e a regressão da campanha passaram. O Play Mode permanece pendente no [roteiro do mapa da Sala 2](VALIDACAO_3F_SALA2.md).
-- Base auditada `098c42d` (`v1.37.1`). Auditoria `0bd7360` (`v1.38`). Entrega anterior `422d8cf` (`v1.59`). Versão do aplicativo **1.60**.
-- Próxima frente prevista **3G · Saguão**, após autorização.
+- **3G · Mapa do Saguão revisado em v1.61.** A chegada ganhou balcão, a espera ganhou pisos próprios e as faixas orientam o mural e os bancos nas épocas correspondentes.
+- Os 93 scripts compilaram. A inspeção confirmou as rotas fora do balcão, o alcance das interações e as seis placas. Os 29 ensaios isolados do Saguão e a regressão da campanha passaram. A validação em jogo segue pendente no [roteiro do mapa do Saguão](VALIDACAO_3G_SAGUAO.md).
+- Base auditada `098c42d` (`v1.37.1`). Auditoria `0bd7360` (`v1.38`). Entrega anterior `6fb6c80` (`v1.60`). Versão do aplicativo **1.61**.
+- Próxima frente prevista **3H · Administração**, após autorização.
 - Alteração preexistente preservada fora das entregas: `Assets/TheLastSection/Materials/Pele quente.mat`. SHA-256 conferido: `92402ee0b2b01b8fe4081fb00d1d041249aa9737ae7910fbbd7c3d08a111139e`.
+
+## Execução da etapa 3G · Mapa do Saguão
+
+A recepção, os dois pisos de espera e a porta administrativa pertencem à arquitetura compartilhada. A faixa junto ao mural e a identificação da mesa pertencem ao Presente. A faixa até a espera pertence ao Passado. O balcão tem um prefab próprio com colliders no corpo e no tampo.
+
+A comparação geométrica confirmou que a cápsula perde apenas a área ocupada pelo novo balcão e sua folga. A tentativa de consultar WMI nesta sessão retornou o mesmo erro de CIM do teste anterior. Leitura em movimento, animação, interação e avanço na Unity seguem no [roteiro do mapa do Saguão](VALIDACAO_3G_SAGUAO.md).
+
+Commit local `[Mapa] Revisados a recepção e o percurso das pistas no Saguão - v1.61` e tag `v1.61`. Publicação remota pendente.
 
 ## Execução da etapa 3F · Mapa da Sala 2
 
@@ -217,7 +225,7 @@ A base e os **247 hashes do inventário** foram reconferidos, sem diferenças. A
 2. **2B.1 e 2B.2:** verificar no jogo trocas livres e recusadas, colisores durante as animações, coleta e leitura das formas em monocromia.
 3. **2C.1:** executar o roteiro de save/reinício na Unity. **2C.2:** confirmar o avanço e o encerramento na Unity. **2C.3:** executar os roteiros pendentes da Cabine, da Bilheteria, da Manutenção, do Depósito, do Corredor de Serviço, da Sala 2, do Saguão, da Administração, do Arquivo Fechado e de A Última Sessão.
 4. **2D:** conferir a importação e o Console. Executar o [roteiro da URP](VALIDACAO_2D.md) nos modos Padrão e Econômica.
-5. **3A:** percorrer a Cabine nas duas épocas conforme o [roteiro do mapa da Cabine](VALIDACAO_3A_CABINE.md). Confirme a Bilheteria pelo [roteiro do mapa da Bilheteria](VALIDACAO_3B_BILHETERIA.md). Confirme a Manutenção pelo [roteiro do mapa da Manutenção](VALIDACAO_3C_MANUTENCAO.md). Confirme o Depósito pelo [roteiro do mapa do Depósito](VALIDACAO_3D_DEPOSITO.md). Confirme o Corredor de Serviço pelo [roteiro do mapa do Corredor de Serviço](VALIDACAO_3E_CORREDOR.md). Confirme a Sala 2 pelo [roteiro do mapa da Sala 2](VALIDACAO_3F_SALA2.md). A próxima revisão planejada é **3G · Saguão**, após autorização.
+5. **3A:** percorrer a Cabine nas duas épocas conforme o [roteiro do mapa da Cabine](VALIDACAO_3A_CABINE.md). Confirme a Bilheteria pelo [roteiro do mapa da Bilheteria](VALIDACAO_3B_BILHETERIA.md). Confirme a Manutenção pelo [roteiro do mapa da Manutenção](VALIDACAO_3C_MANUTENCAO.md). Confirme o Depósito pelo [roteiro do mapa do Depósito](VALIDACAO_3D_DEPOSITO.md). Confirme o Corredor de Serviço pelo [roteiro do mapa do Corredor de Serviço](VALIDACAO_3E_CORREDOR.md). Confirme a Sala 2 pelo [roteiro do mapa da Sala 2](VALIDACAO_3F_SALA2.md). Confirme o Saguão pelo [roteiro do mapa do Saguão](VALIDACAO_3G_SAGUAO.md). A próxima revisão planejada é **3H · Administração**, após autorização.
 
 ## Documentos e evidências duráveis
 

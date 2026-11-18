@@ -97,7 +97,9 @@ Cada revisão começa com a cena atual, utiliza prefabs e produz primeiro um per
 
 **Situação de 3E · Corredor de Serviço.** A v1.59 demarca o posto e a curva. As placas distinguem a porta principal interditada, a saída lateral e o registro. A inspeção conferiu a circulação e as linhas de mira das três marcas com a grade fechada. Confira o [roteiro do mapa do Corredor de Serviço](VALIDACAO_3E_CORREDOR.md) para o Play Mode pendente.
 
-**Situação de 3F · Sala 2.** A v1.60 identifica a ficha e os comandos, demarca o ponto de observação e orienta o caminho à direita após a revelação. A inspeção em planta verificou a circulação, as cinco interações e o enquadramento na área demarcada. Confira o [roteiro do mapa da Sala 2](VALIDACAO_3F_SALA2.md) para o Play Mode pendente. A próxima revisão planejada é **3G · Saguão**, após autorização.
+**Situação de 3F · Sala 2.** A v1.60 identifica a ficha e os comandos, demarca o ponto de observação e orienta o caminho à direita após a revelação. A inspeção em planta verificou a circulação, as cinco interações e o enquadramento na área demarcada. Confira o [roteiro do mapa da Sala 2](VALIDACAO_3F_SALA2.md) para o Play Mode pendente.
+
+**Situação de 3G · Saguão.** A v1.61 compõe a recepção com um balcão reutilizável, demarca a espera e sinaliza o mural e a mesa. A porta administrativa identifica o setor que Lia visita depois de comparar as fontes. A inspeção em planta confirmou os acessos em ambas as épocas. Confira o [roteiro do mapa do Saguão](VALIDACAO_3G_SAGUAO.md) para o Play Mode pendente. A próxima revisão planejada é **3H · Administração**, após autorização.
 
 ## Etapa 4 — Reformulação visual
 

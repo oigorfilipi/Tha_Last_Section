@@ -18,7 +18,7 @@ O save atual usa PlayerPrefs para conclusões/memórias e preferências. Continu
 |---|---|
 | Editor | Unity 6000.6.6f1 |
 | Plataforma-alvo | Windows x64 |
-| Configuração da versão | The Last Section 1.60, padrão de 1920 × 1080 em tela cheia sem bordas |
+| Configuração da versão | The Last Section 1.61, padrão de 1920 × 1080 em tela cheia sem bordas |
 | Renderização | URP 17.6.0 |
 | Entrada | Input System 1.20.0 |
 | Interface | Unity UI 2.6.0, Canvas, EventSystem e Input System UI Input Module |
@@ -167,6 +167,8 @@ No objeto **Fotograma projetado**, selecione **Window → Animation → Animatio
 - [Curvas e keyframes na janela Animation](https://docs.unity3d.com/6000.0/Documentation/Manual/animeditor-AnimationCurves.html)
 
 ## Saguão
+
+Em `Saguao.unity`, **Arquitetura do saguão** contém o prefab **Balcão de recepção**, os pisos das duas áreas de espera e o grupo **Acesso administrativo**. Edite os materiais e os Box Colliders do corpo e do tampo no prefab. As seis placas são instâncias de **Placa de orientação**. No **Presente**, o cabeçalho e a placa do mural pertencem a **Mural do relatório**, e o painel e a placa da mesa pertencem a **Mesa de comparação**. No **Passado**, a faixa à esquerda se une ao piso da espera. O fundo administrativo usa a parede existente. A troca para a cena seguinte usa **Próxima fase** no resultado. Consulte o [roteiro do mapa do Saguão](../Docs/VALIDACAO_3G_SAGUAO.md).
 
 A cena **Saguao** reutiliza o jogador, o projetor e o fotograma da Sala 2. **Versões do saguão → Passado** contém Marta. **Presente** contém o relatório e a mesa. Os BoxColliders das três estações recebem as interações com **E**.
 

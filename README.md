@@ -4,6 +4,10 @@ The Last Section é um quebra-cabeça 3D em primeira pessoa. Num cinema abandona
 
 O projeto é desenvolvido para a V2 de Projeto de Jogos Digitais II da UNITRI. O alvo é Windows e a direção visual é low poly.
 
+## Mapa do Saguão — v1.61
+
+O balcão marca a **Recepção**. No Presente, a faixa à direita leva ao **Relatório**. No Passado, a faixa à esquerda leva à **Espera**, onde Marta está. A mesa de **Comparação** fica diante da porta da Administração. O avanço ocorre no resultado da investigação. Consulte o [roteiro do mapa do Saguão](Docs/VALIDACAO_3G_SAGUAO.md).
+
 ## Mapa da Sala 2 — v1.60
 
 No Passado, a placa **Ficha de Helena** aponta para a bancada. No Presente, **Lente**, **Projetar** e **Fotograma** identificam os comandos do console. Siga entre as fileiras até a área de observação. Após a revelação correta, a faixa leva ao **Registro** à direita da tela. Consulte o [roteiro do mapa da Sala 2](Docs/VALIDACAO_3F_SALA2.md).
@@ -193,9 +197,9 @@ A direção futura é Low-Poly Stylized com Cel Shading, Presente azul acolhedor
 ## Fase 7 · Saguão
 
 1. Com a memória da Sala 2 salva, abra **Saguão** no menu. Use **J** para consultar o fotograma.
-2. No presente, use **E** no relatório exposto no mural à direita. Troque de época no projetor da entrada.
-3. No passado, encontre Marta, a espectadora de casaco claro, e use **E** para conversar.
-4. Volte ao presente e use **E** na mesa ao fundo. Compare o relatório com o depoimento. Escolha uma conclusão com as setas e **Enter** ou clique nela. A conclusão correta salva o depoimento em **Memórias**. Selecione **Próxima fase** para abrir a Administração.
+2. No Presente, siga a faixa à direita até o mural sinalizado **Relatório** e leia com **E**. Troque de época no projetor da entrada.
+3. No Passado, siga a faixa à esquerda até os bancos de **Espera**. Encontre Marta, a espectadora de casaco claro, e use **E** para conversar.
+4. Volte ao Presente e use **E** na mesa de **Comparação** ao fundo. Compare o relatório com o depoimento. Escolha uma conclusão com as setas e **Enter** ou clique nela. A conclusão correta salva o depoimento em **Memórias**. Selecione **Próxima fase** para abrir a Administração.
 
 ## Fase 8 · Administração
 
@@ -222,7 +226,7 @@ A direção futura é Low-Poly Stylized com Cel Shading, Presente azul acolhedor
 
 Na Unity, abra **File → Build Profiles**, selecione **Windows** com arquitetura **Intel 64-bit** e confira a ordem `MenuPrincipal`, `CinemaPrototipo`, `Bilheteria`, `Manutencao`, `Deposito`, `CorredorServico`, `Sala2`, `Saguao`, `Administracao`, `ArquivoFechado` e `UltimaSessao`. Use **Build And Run** e escolha `Builds/Windows/TheLastSection.exe` como destino. Ao mover o jogo, leve a pasta de saída inteira.
 
-O executável usa o nome **The Last Section**, versão `1.60` e exibição padrão de **1920 × 1080** em tela cheia sem bordas. A demonstração também pode ser feita no Play Mode do Editor.
+O executável usa o nome **The Last Section**, versão `1.61` e exibição padrão de **1920 × 1080** em tela cheia sem bordas. A demonstração também pode ser feita no Play Mode do Editor.
 
 ## Tecnologias e documentos
 
@@ -236,6 +240,7 @@ Unity 6000.6.6f1, C#, URP 17.6.0, Input System 1.20.0 e Unity UI 2.6.0.
 
 | Versão | Entrega |
 |---|---|
+| `v1.61` | Recepção, espera, mural e acesso administrativo sinalizados no Saguão. |
 | `v1.60` | Consulta, console e área de observação sinalizados na Sala 2. |
 | `v1.59` | Posto de vigia demarcado, curva e saída lateral sinalizadas no Corredor de Serviço. |
 | `v1.58` | Triagem, fileiras de manobra e passagem de serviço sinalizadas no Depósito. |

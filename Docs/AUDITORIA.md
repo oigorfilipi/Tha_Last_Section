@@ -197,7 +197,7 @@ As medidas abaixo são escalas X/Z dos pisos principais serializados, em unidade
 - **Preservar:** testemunha temporal, comparação de fontes e gesto de Marta. A interface possui ação de voltar; não foi identificado painel inevitavelmente sem saída.
 - **Riscos:** interação muito dependente de leitura e escolha de resposta; clareza das opções precisa ser testada. Não há comportamento autônomo amplo do NPC.
 - **Teste:** mesa sem pistas, respostas incorretas, voltar da comparação, revisitar testemunha e memória, pausa/cursor em leitura.
-- **Mapa proposto:** balcão, espera, mural e passagem administrativa; objetos e reações de Marta devem reforçar a contradição sem apenas duplicar o texto.
+- **Mapa revisado na v1.61.** O balcão marca a chegada. Os bancos têm áreas próprias e as faixas saem da passadeira em direção ao mural no Presente e à espera no Passado. A mesa sinalizada fica diante do acesso restrito. O [roteiro do mapa do Saguão](VALIDACAO_3G_SAGUAO.md) reúne os casos de navegação e resultado pendentes em jogo.
 
 ### 4.8 Administração
 
@@ -382,3 +382,5 @@ A tarefa **2A** foi autorizada após esta auditoria. O [registro de validação]
 **Acompanhamento 3E · Corredor de Serviço — v1.59.** A circulação foi comparada em planta no Passado e no Presente com a grade fechada e aberta. As três marcas continuam alcançáveis com a lanterna a partir dos pontos de observação avaliados. A tentativa em lote da Unity encerrou na inicialização com erro de WMI. Consulte o [roteiro do mapa do Corredor de Serviço](VALIDACAO_3E_CORREDOR.md).
 
 **Acompanhamento 3F · Sala 2 — v1.60.** A comparação em planta conservou os acessos e os volumes de colisão. A análise de visada conferiu o centro da imagem a partir do console e os quatro cantos a partir da área de observação. A nova orientação à direita pertence ao registro que o clipe revela. Consulte o [roteiro do mapa da Sala 2](VALIDACAO_3F_SALA2.md).
+
+**Acompanhamento 3G · Saguão — v1.61.** Em cada época, os únicos pontos de circulação ocupados são os previstos pelo balcão e pela folga da cápsula. As visadas para projetor, mural, Marta e mesa foram conferidas. O acesso administrativo sinaliza o setor, e a transição permanece no resultado da comparação. Consulte o [roteiro do mapa do Saguão](VALIDACAO_3G_SAGUAO.md).

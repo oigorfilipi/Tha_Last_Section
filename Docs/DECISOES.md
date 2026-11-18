@@ -1,6 +1,6 @@
 # Registro de decisões
 
-Atualizado em 18/11/2026. O usuário autorizou a revisão gráfica 2D e as revisões de mapa da Cabine, da Bilheteria, da Manutenção, do Depósito, do Corredor de Serviço e da Sala 2 em 3A a 3F. O escopo e o estado de execução estão em [STATUS](STATUS.md).
+Atualizado em 18/11/2026. O usuário autorizou a revisão gráfica 2D e as revisões de mapa da Cabine, da Bilheteria, da Manutenção, do Depósito, do Corredor de Serviço, da Sala 2 e do Saguão em 3A a 3G. O escopo e o estado de execução estão em [STATUS](STATUS.md).
 
 | ID | Data | Decisão | Motivo / consequência |
 |---|---|---|---|
@@ -51,6 +51,7 @@ Atualizado em 18/11/2026. O usuário autorizou a revisão gráfica 2D e as revis
 | D-045 | 18/11/2026 | Organizar o Depósito em triagem, manobra e passagem reaproveitando as zonas do mapa. | As faixas e as placas acompanham as fileiras e reforçam os símbolos. A verga fica sobre a passagem de 2 m. A circulação e o encaixe continuam usando os volumes existentes. |
 | D-046 | 18/11/2026 | Sinalizar o posto de vigia e a curva do Corredor de Serviço, com distinção entre a porta interditada e a saída lateral. | A faixa indica o caminho até a grade. Lanterna e objetivo guiam a procura nos rodapés. Placas e faixas são visuais e ficam nos grupos de época correspondentes. |
 | D-047 | 18/11/2026 | Organizar a Sala 2 em consulta, operação do console e observação da tela. | Os rótulos identificam os comandos. A faixa até o registro e sua placa são filhas do objeto que o evento do fotograma revela. O ponto de observação é compartilhado pelas duas épocas. |
+| D-048 | 18/11/2026 | Destacar a recepção e a espera e orientar cada fonte do Saguão pelo cenário. | A sinalização da Administração marca a continuidade narrativa atrás da mesa. O resultado da comparação abre a próxima fase. Os colliders novos se limitam ao balcão. |
 
 ## Propostas que ainda precisam de decisão
 

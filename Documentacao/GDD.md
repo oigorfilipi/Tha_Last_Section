@@ -256,6 +256,14 @@ A imagem e a leitura são guardadas juntas em **Memórias**. A espectadora vista
 
 Lia segue a pista da Sala 2 até o saguão. O relatório exposto no presente registra a versão comunicada ao público. No passado, Marta, a espectadora de casaco claro, está perto dos bancos. O fotograma pode ser consultado com **J**.
 
+#### Percurso do Saguão
+
+| Trecho | Orientação e função |
+|---|---|
+| Recepção | O balcão à esquerda marca a chegada ao saguão. A passadeira central liga o projetor às áreas de consulta. |
+| Mural e espera | No Presente, uma faixa sai para o mural, do lado direito. No Passado, a faixa à esquerda leva aos bancos e a Marta. A foto ainda permite reconhecer o casaco claro. |
+| Comparação e Administração | A mesa fica no eixo central, diante do acesso reservado. A porta identifica o setor. Depois de arquivar a contradição entre as fontes, Lia avança para lá pelo resultado. |
+
 **Saguão · Duas versões**
 
 > No fotograma da Sala 2, uma mulher de casaco claro olha pela janela. Vou procurar o relatório exposto no saguão e conversar com ela para descobrir o que voltou à tela.

@@ -102,7 +102,11 @@ O posto de vigia, a curva e a saída lateral agora têm sinalização própria. 
 
 ## Revisão do mapa da Sala 2 — v1.60, 18/11/2026
 
-A bancada de Helena ganhou sinalização e os comandos do console receberam rótulos. A passadeira tem um ponto onde o fotograma cabe inteiro no enquadramento calculado em 16:9. O percurso também aponta para o registro quando a imagem aparece. O [roteiro da entrega](../Docs/VALIDACAO_3F_SALA2.md) reúne os testes em jogo da projeção, do registro e da transição. A revisão seguinte prevista é o Saguão.
+A bancada de Helena ganhou sinalização e os comandos do console receberam rótulos. A passadeira tem um ponto onde o fotograma cabe inteiro no enquadramento calculado em 16:9. O percurso também aponta para o registro quando a imagem aparece. O [roteiro da entrega](../Docs/VALIDACAO_3F_SALA2.md) reúne os testes em jogo da projeção, do registro e da transição.
+
+## Revisão do mapa do Saguão — v1.61, 18/11/2026
+
+A chegada recebeu um balcão e o percurso orienta as fontes em cada época. A mesa de comparação ficou no eixo da porta administrativa, que identifica o próximo setor da investigação. A inspeção confirmou o mesmo acesso à mesa e às fontes após instalar o balcão. O [roteiro da entrega](../Docs/VALIDACAO_3G_SAGUAO.md) registra os testes de navegação, comparação e avanço pendentes em jogo. A próxima revisão prevista é a Administração.
 
 ## Cronograma acadêmico de referência
 
