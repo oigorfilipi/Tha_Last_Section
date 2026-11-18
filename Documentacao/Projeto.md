@@ -118,7 +118,11 @@ A etapa distinguiu o catálogo, as estantes e os dois lados do mecanismo. As pos
 
 ## Revisão do mapa de A Última Sessão — v1.64, 18/11/2026
 
-O pórtico e os comandos sinalizados dão continuidade ao percurso dos rolos. O letreiro identifica o Cine Aurora no enquadramento final. A análise geométrica identificou a folga insuficiente ao lado das colunas no Presente. O ajuste das poltronas das pontas liberou os dois corredores. A verificação também confirmou o acesso às cinco estações e a imagem inteira na câmera original. O [roteiro da entrega](../Docs/VALIDACAO_3J_ULTIMA_SESSAO.md) registra os testes de exibição e conclusão pendentes em jogo. A entrega encerra a revisão dos dez mapas. A próxima frente é a prova visual na Cabine.
+O pórtico e os comandos sinalizados dão continuidade ao percurso dos rolos. O letreiro identifica o Cine Aurora no enquadramento final. A análise geométrica identificou a folga insuficiente ao lado das colunas no Presente. O ajuste das poltronas das pontas liberou os dois corredores. A verificação também confirmou o acesso às cinco estações e a imagem inteira na câmera original. O [roteiro da entrega](../Docs/VALIDACAO_3J_ULTIMA_SESSAO.md) registra os testes de exibição e conclusão pendentes em jogo. A entrega encerra a revisão dos dez mapas.
+
+## Prova visual na Cabine — v1.65, 18/11/2026
+
+A primeira fase recebeu a paleta azulada do Presente, o Passado em cinza e iluminação Toon em três faixas. A máscara de cor é aplicada após os efeitos opcionais e funciona pela câmera da Cabine. A revisão confirmou os vínculos e compilou variantes dos dois renderers no compilador Direct3D. O [roteiro da entrega](../Docs/VALIDACAO_4A_CABINE.md) reúne a verificação em jogo e a medição pendentes antes da aprovação visual.
 
 ## Cronograma acadêmico de referência
 

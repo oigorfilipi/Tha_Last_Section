@@ -107,7 +107,7 @@ Cada revisão começa com a cena atual, utiliza prefabs e produz primeiro um per
 
 **Situação de 3J · A Última Sessão.** A v1.64 marca a entrada para a sala principal. As poltronas das pontas dão mais espaço para contornar a mesa no Presente. As faixas conduzem às ações de cada época e o letreiro faz parte do enquadramento final. A inspeção verificou a circulação, a mira e a visão dos quatro cantos do fotograma. Confira o [roteiro do mapa de A Última Sessão](VALIDACAO_3J_ULTIMA_SESSAO.md).
 
-**Situação da etapa 3.** As dez cenas tiveram seus mapas revisados. Os roteiros de 3A a 3J registram os testes em jogo pendentes. A próxima frente planejada é **4A · Prova visual na Cabine**, após autorização.
+**Situação da etapa 3.** As dez cenas tiveram seus mapas revisados. Os roteiros de 3A a 3J registram os testes em jogo pendentes.
 
 ## Etapa 4 — Reformulação visual
 
@@ -116,6 +116,8 @@ Cada revisão começa com a cena atual, utiliza prefabs e produz primeiro um per
 | 4A · Prova visual em uma fase | Paletas, materiais Toon com faixas, hard shadows e resposta à luz. Provar primeiro em Cabine, incluindo objetos representativos da lanterna. | Forward+ e Forward, efeitos on/off, Presente azul acolhedor e Passado P&B legível. Nenhum puzzle perde informação. Medir custo no hardware-alvo. Aprovação visual antes de replicar. |
 | 4B · Kit Low-Poly Stylized | Arquitetura, móveis, máquinas e decoração com silhuetas próprias, pivôs/escala corretos, materiais compartilhados e prefabs/variants quando úteis. | Selecionáveis/editáveis, colisores simples coerentes e identidade uniforme. Fontes e licenças registradas. Sem substituição de toda a cena por gerador em runtime. |
 | 4C · Propagação por fase | Aplicar kit/paleta/iluminação a uma fase de cada vez, priorizando orientação do jogador. | Percurso e renderização aprovados novamente nessa fase; evitar luzes/contornos que escondam pistas. |
+
+**Situação de 4A · Cabine.** A v1.65 aplica o Toon à geometria da Cabine e registra o preto e branco nos dois renderers. A compilação HLSL e a inspeção confirmaram os vínculos em Forward e Forward+. A captura, o percurso e a medição em jogo seguem pendentes no [roteiro da prova visual](VALIDACAO_4A_CABINE.md). A próxima frente prevista é **4B · Kit Low-Poly Stylized**, após validação visual e nova autorização.
 
 P&B e leitura de luz são identidade essencial, não uma opção pesada que desaparece ao desligar pós-processamento. Contornos, bloom e névoa devem complementar as faixas; contornos são condicionais à estética e desempenho. Névoa volumétrica real não é requisito de implementação imediato: avaliar alternativas estilizadas leves.
 

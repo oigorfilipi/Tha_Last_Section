@@ -4,6 +4,10 @@ The Last Section é um quebra-cabeça 3D em primeira pessoa. Num cinema abandona
 
 O projeto é desenvolvido para a V2 de Projeto de Jogos Digitais II da UNITRI. O alvo é Windows e a direção visual é low poly.
 
+## Prova visual na Cabine — v1.65
+
+A Cabine usa **cel shading** em três faixas de luz. O Presente recebe uma paleta azulada. No Passado, a câmera converte a imagem 3D em preto e branco, inclusive com o pós-processamento opcional desligado. Consulte o [roteiro da prova visual](Docs/VALIDACAO_4A_CABINE.md) para comparar os dois níveis de qualidade e conferir a leitura das pistas no Unity Editor.
+
 ## Mapa de A Última Sessão — v1.64
 
 O pórtico marca a entrada da **Sala principal**. As poltronas das pontas dão mais espaço para passar pelos corredores laterais. No Passado, siga as faixas para **Alinhamento** e **Rolo A**. No Presente, a mesa identifica os encaixes **Rolo A** e **Rolo B** e o comando **Exibir**. O letreiro do **Cine Aurora** fica acima da tela durante a exibição. Consulte o [roteiro do mapa de A Última Sessão](Docs/VALIDACAO_3J_ULTIMA_SESSAO.md).
@@ -238,7 +242,7 @@ A direção futura é Low-Poly Stylized com Cel Shading, Presente azul acolhedor
 
 Na Unity, abra **File → Build Profiles**, selecione **Windows** com arquitetura **Intel 64-bit** e confira a ordem `MenuPrincipal`, `CinemaPrototipo`, `Bilheteria`, `Manutencao`, `Deposito`, `CorredorServico`, `Sala2`, `Saguao`, `Administracao`, `ArquivoFechado` e `UltimaSessao`. Use **Build And Run** e escolha `Builds/Windows/TheLastSection.exe` como destino. Ao mover o jogo, leve a pasta de saída inteira.
 
-O executável usa o nome **The Last Section**, versão `1.64` e exibição padrão de **1920 × 1080** em tela cheia sem bordas. A demonstração também pode ser feita no Play Mode do Editor.
+O executável usa o nome **The Last Section**, versão `1.65` e exibição padrão de **1920 × 1080** em tela cheia sem bordas. A demonstração também pode ser feita no Play Mode do Editor.
 
 ## Tecnologias e documentos
 
@@ -252,6 +256,7 @@ Unity 6000.6.6f1, C#, URP 17.6.0, Input System 1.20.0 e Unity UI 2.6.0.
 
 | Versão | Entrega |
 |---|---|
+| `v1.65` | Prova de cel shading na Cabine com Presente azulado e Passado em preto e branco. |
 | `v1.64` | Entrada, corredores laterais, preparação e montagem revistos em A Última Sessão. |
 | `v1.63` | Catálogo, posições dos porta-rolos e recolha do rolo B sinalizados no Arquivo Fechado. |
 | `v1.62` | Recepção, documentos e cronologia sinalizados, com a cópia do protocolo elevada na gaveta. |

@@ -18,7 +18,7 @@ O save atual usa PlayerPrefs para conclusões/memórias e preferências. Continu
 |---|---|
 | Editor | Unity 6000.6.6f1 |
 | Plataforma-alvo | Windows x64 |
-| Configuração da versão | The Last Section 1.64, padrão de 1920 × 1080 em tela cheia sem bordas |
+| Configuração da versão | The Last Section 1.65, padrão de 1920 × 1080 em tela cheia sem bordas |
 | Renderização | URP 17.6.0 |
 | Entrada | Input System 1.20.0 |
 | Interface | Unity UI 2.6.0, Canvas, EventSystem e Input System UI Input Module |
@@ -372,6 +372,12 @@ O `CinemaRun` emite `Finished` após atualizar o estado, desabilitar o controle 
 O prefab **Transição de época** fica sob o Canvas das dez fases, atrás das interfaces de leitura e resultado. **EraTransition** recebe o evento **EraChanged** de **CinemaProjector** após a troca dos objetos da cena. Cada instância referencia o projetor e o componente **PlayerInteraction** da fase. O aviso some quando a interação do jogador é desativada.
 
 No Inspector do prefab, ajuste **Past Color**, **Present Color**, **Past Background**, **Present Background** e a curva **Opacity**. A curva usa tempo normalizado entre 0 e 1. Em **Window → Animation → Animation**, selecione o clip **ExibirEpoca** para editar a escala do cartão nos quadros 0, 12, 20, 63 e 87 a 60 FPS. A duração do clip define o tempo do aviso. O **CanvasGroup** deixa os cliques passarem pela interface.
+
+## Prova visual na Cabine
+
+O shader `CinemaToon.shader` expõe cor base, emissão, preenchimento e dois limiares que separam três faixas de luz. O passe direto percorre luzes da URP nos renderers Forward e Forward+. Os passes ShadowCaster, DepthOnly e DepthNormals participam de sombras, profundidade e normais. Na cena `CinemaPrototipo`, ajuste os materiais na pasta `Materials/Cabine`. As instâncias na cena usam overrides. O foco do Passado usa Spot Light com ângulo de 66° para observar o mesmo tipo de feixe usado pela lanterna. Padrão mantém sombra de luz adicional e Econômica mantém a sombra da luz principal, conforme os dois assets da URP do projeto.
+
+A câmera do jogador nessa cena tem `CabinEraCamera` com a referência ao projetor. `CabinMonochromeFeature` reutiliza o Full Screen Pass da URP nos assets `PC_Renderer` e `Mobile_Renderer`. O passe é inserido após o pós-processamento da câmera quando a época é Passado. Ele converte a imagem de câmera para tons de cinza e usa o contraste do material `Cabine - Preto e branco`. O HUD Screen Space Overlay permanece separado. O cartão de troca do Passado tem override próprio em cinza. O [roteiro da prova visual](../Docs/VALIDACAO_4A_CABINE.md) descreve as verificações e o custo a medir no Profiler.
 
 ## Iluminação das épocas
 

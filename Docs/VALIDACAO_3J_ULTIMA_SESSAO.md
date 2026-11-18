@@ -30,3 +30,5 @@ Abra `Assets/TheLastSection/Scenes/MenuPrincipal.unity` e entre em **A Última S
 | Encerrar | Confirme o foco em **Encerrar campanha**, use **Enter** e confira a conclusão no menu e a memória final. Teste **Jogar novamente** para verificar o reinício do alinhamento e da montagem. |
 
 O [roteiro da v1.53](VALIDACAO_2C3_ULTIMA_SESSAO.md) detalha a exibição, a pausa, a navegação no epílogo e a persistência.
+
+A etapa de mapas é seguida pelo [roteiro da prova visual](VALIDACAO_4A_CABINE.md).
