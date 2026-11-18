@@ -27,4 +27,4 @@ Abra **Bilheteria** pelo menu ou pela conclusão da Cabine. Teste a partir de um
 | Conclusão | Tente uma gaveta lateral. Ela deve continuar fechada. Abra a gaveta central, leia o registro de retirada e use **Próxima fase**. A tela deve levar à **Manutenção**. |
 | Legibilidade | Confira os rótulos em **Padrão** e **Econômica**, de frente e ao passar pelos guichês. Observe contraste, recorte da fonte e possíveis obstáculos perto da fila. |
 
-A próxima revisão prevista é **3C · Manutenção**, após autorização.
+A [revisão da Manutenção](VALIDACAO_3C_MANUTENCAO.md) foi autorizada e entregue em v1.57. Os casos da Bilheteria acima continuam pendentes no Editor.

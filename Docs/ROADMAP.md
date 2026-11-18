@@ -89,7 +89,9 @@ Cada revisão começa com a cena atual, utiliza prefabs e produz primeiro um per
 
 **Situação de 3A · Cabine.** A v1.55 distingue a chegada, a sala de projeção e a área técnica com cobertura, vigas, tapete e seis placas reutilizáveis. O ajuste visual da verga mantém sua colisão original. A circulação foi comparada em quatro estados. O [roteiro do mapa da Cabine](VALIDACAO_3A_CABINE.md) registra a conferência em Play Mode.
 
-**Situação de 3B · Bilheteria.** A v1.56 organiza a fila, os dois guichês e o arquivo da fila B. As placas de época orientam as pistas, e as gavetas são identificadas por posição. A inspeção em planta confirmou a circulação e os acessos de interação. Consulte o [roteiro do mapa da Bilheteria](VALIDACAO_3B_BILHETERIA.md) para o Play Mode pendente. A próxima revisão planejada é a Manutenção, após autorização.
+**Situação de 3B · Bilheteria.** A v1.56 organiza a fila, os dois guichês e o arquivo da fila B. As placas de época orientam as pistas, e as gavetas são identificadas por posição. A inspeção em planta confirmou a circulação e os acessos de interação. Consulte o [roteiro do mapa da Bilheteria](VALIDACAO_3B_BILHETERIA.md) para o Play Mode pendente.
+
+**Situação de 3C · Manutenção.** A v1.57 demarca bancada e consulta, identifica os comandos e liga o quadro ao registro por um conduíte. A indicação Linha ativa acompanha a energização. A circulação e os sete pontos de interação foram conferidos em planta. Confira o [roteiro do mapa da Manutenção](VALIDACAO_3C_MANUTENCAO.md) para o Play Mode pendente. A próxima revisão planejada é o Depósito, após autorização.
 
 ## Etapa 4 — Reformulação visual
 

@@ -88,6 +88,10 @@ A etapa 3A marcou três trechos do percurso, fechou a cobertura e ocultou a subi
 
 A etapa 3B organizou o acesso aos guichês e distinguiu as áreas de atendimento e arquivo. A inspeção geométrica confirmou a circulação e os pontos de mira. Os testes isolados confirmaram as duas ordens de pistas, o registro e a transição para Manutenção. A execução na Unity está no [roteiro do mapa da Bilheteria](../Docs/VALIDACAO_3B_BILHETERIA.md).
 
+## Revisão do mapa da Manutenção — v1.57, 18/11/2026
+
+A etapa 3C organizou a bancada e a área de consulta e marcou a ligação entre o quadro e o compartimento. A inspeção geométrica conferiu a circulação e o alcance das interações. Os ensaios isolados confirmaram o uso do módulo, a ligação correta, a leitura e a transição ao Depósito. A confirmação na Unity está no [roteiro do mapa da Manutenção](../Docs/VALIDACAO_3C_MANUTENCAO.md).
+
 ## Cronograma acadêmico de referência
 
 A tabela abaixo reproduz os marcos do guia, não as datas reais de execução dos commits. O histórico subsequente registra a evolução efetiva. A cópia do guia informa apresentação em **03/12**, divergindo de 05/12 citado inicialmente; confirmar com a disciplina se houve mudança. Build é recomendada, não obrigatória.

@@ -161,7 +161,7 @@ As medidas abaixo são escalas X/Z dos pisos principais serializados, em unidade
 - **Preservar:** ferramenta com função, peça visível em mãos e causalidade temporal compreensível.
 - **Risco:** reconhecimento dos seletores e feedback de tentativa errada precisam de teste real. A Manutenção liberava o registro no início da animação. A v1.46 adia a disponibilidade até a tampa liberar a abertura.
 - **Teste:** testar sem peça, sem pista e com seletores errados; alternar carregando o módulo; instalar uma vez; concluir/reiniciar e conferir módulo/quadros restaurados.
-- **Mapa proposto:** bancada, sala elétrica e acesso de serviço ligados por cabos/sinalização; uma área secundária deve contribuir com evidência da ausência de pane.
+- **Revisão 3C:** as faixas levam à bancada e à leitura do diagrama. As placas identificam o quadro e o registro. O conduíte liga os dois objetos, e Linha ativa confirma a energização sem depender apenas da luz verde. O [roteiro do mapa da Manutenção](VALIDACAO_3C_MANUTENCAO.md) registra a validação em jogo.
 
 ### 4.4 Depósito
 
@@ -374,3 +374,5 @@ A tarefa **2A** foi autorizada após esta auditoria. O [registro de validação]
 **Acompanhamento 3A · Cabine — v1.55.** A planta preserva a circulação e distingue as áreas por meio de elementos editáveis. A inspeção confirmou a altura do teto, o vão das folhas abertas e a rota nominal do carrinho. [roteiro do mapa da Cabine](VALIDACAO_3A_CABINE.md).
 
 **Acompanhamento 3B · Bilheteria — v1.56.** A fila ganhou dois divisores compartilhados, e o percurso se divide entre guichês e arquivo. As oito placas distinguem as épocas e a posição das gavetas. A inspeção conferiu a passagem e a mira para os objetos de investigação. [roteiro do mapa da Bilheteria](VALIDACAO_3B_BILHETERIA.md).
+
+**Acompanhamento 3C · Manutenção — v1.57.** A cena ganhou áreas de trabalho demarcadas, oito placas e uma ligação visual entre o quadro e o compartimento. A inspeção confirmou os mesmos volumes de colisão e linhas de mira para as sete interações. [roteiro do mapa da Manutenção](VALIDACAO_3C_MANUTENCAO.md).

@@ -4,11 +4,19 @@ Atualizado em **18/11/2026**. Projeto: `I:/1 - Projetos Pessoais/Jogos/ProvaGabr
 
 ## Ponto exato de retomada
 
-- **3B · Mapa da Bilheteria revisado em v1.56.** A fila ganhou dois divisores. O piso e a travessa distinguem o arquivo da área dos guichês. Oito placas identificam os locais e as gavetas.
-- Os 93 scripts compilaram. Os testes em planta verificaram a circulação e o alcance da mira. Os 44 ensaios isolados da Bilheteria e a regressão da campanha passaram. Validação em jogo pendente no [roteiro do mapa da Bilheteria](VALIDACAO_3B_BILHETERIA.md).
-- Base auditada: `098c42d` (`v1.37.1`). Auditoria: `0bd7360` (`v1.38`). Entrega anterior: `8f78943` (`v1.55`). Versão do aplicativo: **1.56**.
-- Próxima frente prevista: **3C · Revisão do mapa da Manutenção**, após autorização.
+- **3C · Mapa da Manutenção revisado em v1.57.** Ramificações no piso destacam a bancada e o diagrama. Um conduíte liga o quadro ao registro. Oito placas orientam as ações, incluindo Linha ativa após a energização.
+- Os 93 scripts compilaram. A inspeção encontrou a mesma circulação e verificou as sete interações. Os 28 ensaios isolados da Manutenção e a regressão da campanha passaram. Validação em jogo pendente no [roteiro do mapa da Manutenção](VALIDACAO_3C_MANUTENCAO.md).
+- Base auditada: `098c42d` (`v1.37.1`). Auditoria: `0bd7360` (`v1.38`). Entrega anterior: `6f86753` (`v1.56`). Versão do aplicativo: **1.57**.
+- Próxima frente prevista: **3D · Revisão do mapa do Depósito**, após autorização.
 - Alteração preexistente preservada fora das entregas: `Assets/TheLastSection/Materials/Pele quente.mat`. SHA-256 conferido: `92402ee0b2b01b8fe4081fb00d1d041249aa9737ae7910fbbd7c3d08a111139e`.
+
+## Execução da etapa 3C · Mapa da Manutenção
+
+As marcas da bancada e do diagrama pertencem à estrutura compartilhada. As placas das pistas ficam no Passado. Os rótulos do painel e do registro e o grupo **Ligação de serviço** ficam no Presente. A placa **Linha ativa** acompanha o objeto que exibe o estado de energia.
+
+A inspeção comparou a circulação por época com a v1.56 e conferiu o alcance da mira, o encaixe das placas e a folga acima da tampa aberta. O [roteiro do mapa da Manutenção](VALIDACAO_3C_MANUTENCAO.md) reúne os casos de leitura, animação e conclusão ainda pendentes em Play Mode.
+
+Versionamento local: `[Mapa] Revisada a ligação de serviço da Manutenção - v1.57`, tag `v1.57`. Publicação remota pendente.
 
 ## Execução da etapa 3B · Mapa da Bilheteria
 
@@ -185,7 +193,7 @@ A base e os **247 hashes do inventário** foram reconferidos, sem diferenças. A
 2. **2B.1 e 2B.2:** verificar no jogo trocas livres e recusadas, colisores durante as animações, coleta e leitura das formas em monocromia.
 3. **2C.1:** executar o roteiro de save/reinício na Unity. **2C.2:** confirmar o avanço e o encerramento na Unity. **2C.3:** executar os roteiros pendentes da Cabine, da Bilheteria, da Manutenção, do Depósito, do Corredor de Serviço, da Sala 2, do Saguão, da Administração, do Arquivo Fechado e de A Última Sessão.
 4. **2D:** conferir a importação e o Console. Executar o [roteiro da URP](VALIDACAO_2D.md) nos modos Padrão e Econômica.
-5. **3A:** percorrer a Cabine nas duas épocas conforme o [roteiro do mapa da Cabine](VALIDACAO_3A_CABINE.md). Confirme a Bilheteria pelo [roteiro do mapa da Bilheteria](VALIDACAO_3B_BILHETERIA.md). A próxima revisão planejada é 3C, após autorização.
+5. **3A:** percorrer a Cabine nas duas épocas conforme o [roteiro do mapa da Cabine](VALIDACAO_3A_CABINE.md). Confirme a Bilheteria pelo [roteiro do mapa da Bilheteria](VALIDACAO_3B_BILHETERIA.md). Confirme a Manutenção pelo [roteiro do mapa da Manutenção](VALIDACAO_3C_MANUTENCAO.md). A próxima revisão planejada é 3D, após autorização.
 
 ## Documentos e evidências duráveis
 

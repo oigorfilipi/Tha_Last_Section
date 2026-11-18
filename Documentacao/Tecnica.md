@@ -18,7 +18,7 @@ O save atual usa PlayerPrefs para conclusões/memórias e preferências. Continu
 |---|---|
 | Editor | Unity 6000.6.6f1 |
 | Plataforma-alvo | Windows x64 |
-| Configuração da versão | The Last Section 1.56, padrão de 1920 × 1080 em tela cheia sem bordas |
+| Configuração da versão | The Last Section 1.57, padrão de 1920 × 1080 em tela cheia sem bordas |
 | Renderização | URP 17.6.0 |
 | Entrada | Input System 1.20.0 |
 | Interface | Unity UI 2.6.0, Canvas, EventSystem e Input System UI Input Module |
@@ -91,6 +91,8 @@ A cena **Bilheteria** usa os prefabs **Jogador**, **Projetor** e três instânci
 No menu, `SceneFlow` usa a memória já salva da cabine para habilitar a bilheteria. A leitura do registro salva a descoberta da Fase 2, e o menu **Memórias** passa a exibi-la. Para alterar a solução, edite **CasoBilheteria** e sincronize o texto do mapa com o GDD.
 
 ## Manutenção
+
+As ramificações da faixa de serviço e as marcas de aproximação ficam em **Estrutura da manutenção**. No **Presente**, o grupo **Ligação de serviço** tem dois trechos verticais, o trecho horizontal e o cabeçalho do registro. São malhas editáveis na cena. Cada rótulo usa o prefab **Placa de orientação**. **Linha ativa** é filha de **Indicador energizado** e acompanha a ativação feita pelo quadro. O cabeçalho do registro está acima da folha aberta.
 
 A cena **Manutencao** usa o jogador e o projetor existentes. O prefab **Módulo de manutenção** aparece na bancada, em mãos e no quadro. **MaintenanceRun** move a representação em mãos para a câmera e alterna as três representações conforme o estado da peça.
 

@@ -135,6 +135,16 @@ A descoberta direciona Lia para a manutenção. A investigação da bilheteria a
 
 Lia vai à manutenção para verificar o horário indicado no registro de Inês. A bancada do passado guarda um módulo reserva e o diagrama do circuito de serviço. O módulo viaja com Lia ao presente. Ela o instala no quadro, liga a origem **Cabine** ao destino **Corredor** e testa a continuidade. O resultado abre o compartimento. O HUD pede que Lia aguarde a tampa subir e orienta a ler o registro depois que ele for revelado.
 
+#### Percurso da Manutenção
+
+| Trecho | Orientação e função |
+|---|---|
+| Entrada e passagem de serviço | As faixas no piso levam do projetor às duas áreas de trabalho. O corredor central fica disponível nas duas épocas. |
+| Bancada e consulta | No Passado, os rótulos identificam o **Módulo reserva** à esquerda e o **Diagrama** à direita. Lia pode consultar a pista antes ou depois de pegar o módulo. |
+| Quadro e registro | No Presente, **Encaixe**, **Origem**, **Destino** e **Teste** identificam os comandos. O conduíte liga visualmente o quadro ao compartimento. Após o teste correto, **Linha ativa** confirma a energização. |
+
+O registro de 22h17 confirma que a linha de serviço recebeu o comando da cabine. Lia guarda a confirmação e segue para o Depósito.
+
 **Quadro da manutenção**
 
 > O registro de Inês marca 22h17. Vou recuperar um módulo no passado, alimentar o quadro do presente e conferir o que a cabine comandou naquele horário.
