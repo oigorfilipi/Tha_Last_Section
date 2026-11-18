@@ -36,7 +36,9 @@ Objetivo: assegurar que as regras existentes possam ser compreendidas, concluíd
 
 **Situação de 2C.3 · Bilheteria:** em v1.45, a mira acompanha as duas pistas e a gaveta realmente aberta. Testes isolados de conclusão, repetição e avanço passaram. Consulte o [roteiro da Bilheteria](VALIDACAO_2C3_BILHETERIA.md) para confirmar a fase em jogo.
 
-**Situação de 2C.3 · Manutenção:** em v1.46, o objetivo acompanha o item que falta e o registro só é liberado após a tampa subir. Os testes isolados de conclusão, repetição e avanço passaram. A execução em jogo está no [roteiro da Manutenção](VALIDACAO_2C3_MANUTENCAO.md). A próxima entrega é a revisão do Depósito após autorização.
+**Situação de 2C.3 · Manutenção:** em v1.46, o objetivo acompanha o item que falta e o registro só é liberado após a tampa subir. Os testes isolados de conclusão, repetição e avanço passaram. A execução em jogo está no [roteiro da Manutenção](VALIDACAO_2C3_MANUTENCAO.md).
+
+**Situação de 2C.3 · Depósito:** em v1.47, a posição final precisa estar livre e o HUD indica como desobstruir a vaga. Os ensaios isolados de reposição, conclusão e avanço passaram. A física deve ser confirmada no [roteiro do Depósito](VALIDACAO_2C3_DEPOSITO.md). A próxima entrega é a revisão do Corredor de Serviço após autorização.
 
 | Entrega pequena | Trabalho proposto | Dependências / aceitação |
 |---|---|---|

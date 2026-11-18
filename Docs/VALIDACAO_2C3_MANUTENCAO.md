@@ -28,4 +28,4 @@ Abra **MenuPrincipal** na versão 6000.6.6f1. Avance da Bilheteria ou selecione 
 | Registro e época | Observe a tampa à direita. O registro aparece só após a abertura liberar espaço. Antes da leitura, troque para o Passado e volte. Confira que a tampa e o registro permanecem disponíveis no Presente. |
 | Conclusão e reinício | Leia o registro das 22h17. **Próxima fase** deve abrir **Depósito**. Depois de fechar e reabrir o jogo, confirme a descoberta em **Memórias**. Em outra conclusão, **Jogar novamente** reabre com o módulo na bancada e o quadro desligado. |
 
-Os casos pendentes anteriores estão nos roteiros da [Cabine](VALIDACAO_2C3_CABINE.md) e da [Bilheteria](VALIDACAO_2C3_BILHETERIA.md). A próxima fase da revisão é o Depósito.
+Os casos pendentes anteriores estão nos roteiros da [Cabine](VALIDACAO_2C3_CABINE.md) e da [Bilheteria](VALIDACAO_2C3_BILHETERIA.md). A [revisão do Depósito](VALIDACAO_2C3_DEPOSITO.md) foi autorizada e concluída em código e configuração. Os casos da Manutenção ainda aguardam Play Mode.

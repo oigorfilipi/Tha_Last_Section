@@ -15,7 +15,10 @@ namespace TheLastSection
 
         public bool HasDiagram { get; private set; }
         public bool IsComplete { get; private set; }
-        public int ParkedCount => (leftBay.IsParked ? 1 : 0) + (rightBay.IsParked ? 1 : 0);
+        public bool IsLeftBayParked => leftBay.IsParked;
+        public bool IsRightBayParked => rightBay.IsParked;
+        public bool HasBlockedBay => leftBay.IsBlocked || rightBay.IsBlocked;
+        public int ParkedCount => (IsLeftBayParked ? 1 : 0) + (IsRightBayParked ? 1 : 0);
         public bool IsRouteOpen => ParkedCount == 2;
         public DepotDocument Document { get; private set; }
 

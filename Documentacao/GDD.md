@@ -136,7 +136,7 @@ A leitura confirma a descoberta e salva o registro no arquivo de memórias. O te
 
 ### Fase 4 · Depósito e etiqueta de transferência na v1.6
 
-O registro da manutenção leva Lia ao depósito. No presente, duas caixas bloqueiam a passagem de serviço. No passado, a sala ainda tem espaço para manobrar e o mapa indica onde guardar cada caixa. Lia combina o quadrado com a vaga à esquerda da própria fileira e o círculo com a vaga à direita. O HUD conta as duas vagas, que ficam verdes ao receber a caixa correta.
+O registro da manutenção leva Lia ao depósito. No presente, duas caixas bloqueiam a passagem de serviço. No passado, a sala ainda tem espaço para manobrar e o mapa indica onde guardar cada caixa. Lia combina o quadrado com a vaga à esquerda da própria fileira e o círculo com a vaga à direita. O HUD conta as duas vagas, que ficam verdes ao receber a caixa correta. Ele aponta o símbolo restante a partir do primeiro encaixe. Uma vaga obstruída pede espaço livre ou a reposição das caixas.
 
 **Depósito do Cine Aurora**
 

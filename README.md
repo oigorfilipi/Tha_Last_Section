@@ -4,6 +4,10 @@ The Last Section é um quebra-cabeça 3D em primeira pessoa. Num cinema abandona
 
 O projeto é desenvolvido para a V2 de Projeto de Jogos Digitais II da UNITRI. O alvo é Windows e a direção visual é low poly.
 
+## Revisão do Depósito — v1.47
+
+As caixas encaixam quando a posição final está livre. Se houver uma obstrução, o HUD orienta a liberar a vaga ou repor as caixas na entrada. Com uma caixa já estacionada, o objetivo indica o símbolo que falta. Consulte o [roteiro do Depósito](Docs/VALIDACAO_2C3_DEPOSITO.md).
+
 ## Revisão da Manutenção — v1.46
 
 O objetivo indica se falta o módulo ou o diagrama. Ao acertar o circuito, o quadro acende e a tampa sobe. Leia o registro quando ele for revelado e use **Próxima fase** para ir ao Depósito. Os testes estão no [roteiro da Manutenção](Docs/VALIDACAO_2C3_MANUTENCAO.md).
@@ -117,8 +121,8 @@ A direção futura é Low-Poly Stylized com Cel Shading, Presente azul acolhedor
 
 1. Com o registro da Manutenção salvo, abra **Depósito** no menu e leia a abertura.
 2. No passado, consulte o mapa à esquerda da entrada com **E**. Depois da leitura, **J** reabre o mapa.
-3. Empurre a caixa com **quadrado** para a vaga à esquerda da sua fileira e a caixa com **círculo** para a vaga à direita. As marcas ficam no tampo, na frente das caixas e no chão junto às vagas. O comando de reposição, à esquerda da entrada no passado, devolve as duas caixas ao início.
-4. Com `2/2` no HUD, volte ao projetor e troque para o presente. Atravesse a passagem, leia a etiqueta de Inês com **E** e encontre a nova página em **Memórias**.
+3. Empurre a caixa com **quadrado** para a vaga à esquerda da sua fileira e a caixa com **círculo** para a vaga à direita. As marcas ficam no tampo, na frente das caixas e no chão junto às vagas. Se a caixa não tiver espaço para encaixar, libere a vaga ou use o comando de reposição à esquerda da entrada no passado.
+4. Com `2/2` no HUD, volte ao projetor e troque para o presente. Atravesse a passagem e leia a etiqueta de Inês com **E**. Use **Próxima fase** para abrir o Corredor de Serviço ou consulte a etiqueta em **Memórias**.
 
 ## Fase 5 · Corredor de Serviço
 
@@ -166,7 +170,7 @@ A direção futura é Low-Poly Stylized com Cel Shading, Presente azul acolhedor
 
 Na Unity, abra **File → Build Profiles**, selecione **Windows** com arquitetura **Intel 64-bit** e confira a ordem `MenuPrincipal`, `CinemaPrototipo`, `Bilheteria`, `Manutencao`, `Deposito`, `CorredorServico`, `Sala2`, `Saguao`, `Administracao`, `ArquivoFechado` e `UltimaSessao`. Use **Build And Run** e escolha `Builds/Windows/TheLastSection.exe` como destino. Ao mover o jogo, leve a pasta de saída inteira.
 
-O executável usa o nome **The Last Section**, versão `1.46` e exibição padrão de **1920 × 1080** em tela cheia sem bordas. A demonstração também pode ser feita no Play Mode do Editor.
+O executável usa o nome **The Last Section**, versão `1.47` e exibição padrão de **1920 × 1080** em tela cheia sem bordas. A demonstração também pode ser feita no Play Mode do Editor.
 
 ## Tecnologias e documentos
 
@@ -180,6 +184,7 @@ Unity 6000.6.6f1, C#, URP 17.6.0, Input System 1.20.0 e Unity UI 2.6.0.
 
 | Versão | Entrega |
 |---|---|
+| `v1.47` | Encaixe do Depósito verifica espaço e o objetivo indica a caixa que falta. |
 | `v1.46` | Objetivos da Manutenção acompanham a descoberta. O registro é revelado após a abertura da tampa. |
 | `v1.45` | Avisos das gavetas da Bilheteria acompanham as pistas e a posição aberta. |
 | `v1.44` | Objetivos da Cabine acompanham o item restante e orientam a coleta por contato. |

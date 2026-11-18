@@ -89,6 +89,15 @@ namespace TheLastSection
             if (!inPast)
                 return "Troque para o passado e libere a passagem";
 
+            if (run.HasBlockedBay)
+                return "Desobstrua a vaga ou reponha as caixas na entrada";
+
+            if (run.IsLeftBayParked)
+                return "Empurre a caixa com círculo para a vaga direita";
+
+            if (run.IsRightBayParked)
+                return "Empurre a caixa com quadrado para a vaga esquerda";
+
             return run.HasDiagram
                 ? "Empurre cada caixa para a vaga com o mesmo símbolo"
                 : "Leia o mapa ou combine os símbolos das caixas e vagas";

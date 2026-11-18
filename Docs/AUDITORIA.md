@@ -166,9 +166,9 @@ As medidas abaixo são escalas X/Z dos pisos principais serializados, em unidade
 ### 4.4 Depósito
 
 - **História/recompensa:** a posição das caixas revela a rota usada por Inês; a etiqueta libera Corredor de Serviço.
-- **Ciclo:** mapa no Passado → empurrar azul à vaga esquerda e âmbar à direita → as versões do Presente mudam de lugar → atravessar e ler etiqueta. Comando de reposição devolve as duas caixas.
+- **Ciclo:** mapa no Passado → empurrar quadrado à vaga esquerda e círculo à direita → as versões do Presente mudam de lugar → atravessar e ler etiqueta. Comando de reposição devolve as duas caixas.
 - **Preservar:** consequência espacial direta entre épocas e recuperação explícita de puzzle.
-- **Riscos:** empurrão compartilhado com a Cabine; dependência de cor; colisões durante troca. `DepotCrateBay.OnTriggerStay` aceita a caixa configurada quando o centro está dentro da vaga, zera velocidade, torna-a cinemática e ajusta posição/rotação: investigar se encaixa antes do esperado ou deixa obstáculo.
+- **Riscos:** empurrão compartilhado com a Cabine e colisões durante a troca aguardam Play Mode. A v1.41 diferenciou as vagas por símbolo. Na v1.47, o encaixe preserva a exigência de entrada do centro da caixa e verifica a ocupação na posição final.
 - **Teste:** caixa errada, aproximação lateral, duas caixas juntas, reset após encaixar uma/duas, alternância com caixa em movimento e travessia final. Confirmar que reset recompõe as duas épocas.
 - **Mapa proposto:** corredor de transporte, área de triagem e estoque com rotas de manobra; não estreitar passagem sem testar raio/cápsula e dimensões das caixas.
 
@@ -354,3 +354,5 @@ A tarefa **2A** foi autorizada após esta auditoria. O [registro de validação]
 **Acompanhamento 2C.3 · Bilheteria — v1.45.** As três gavetas anunciavam a abertura antes das pistas e compartilhavam o aviso de registro após a escolha correta. A mira agora indica as duas pistas necessárias e identifica a gaveta aberta. O teste isolado completou o fluxo até solicitar Manutenção. O [roteiro da Bilheteria](VALIDACAO_2C3_BILHETERIA.md) registra a execução pendente na Unity.
 
 **Acompanhamento 2C.3 · Manutenção — v1.46.** A leitura antecipada do registro foi reproduzida. O Animator passa a liberá-lo no quadro 35, com a tampa nominalmente acima do collider da leitura. As instruções também distinguem o módulo do diagrama. Consulte o [roteiro da Manutenção](VALIDACAO_2C3_MANUTENCAO.md) para a execução em jogo.
+
+**Acompanhamento 2C.3 · Depósito — v1.47.** O encaixe podia sobrepor a caixa correta à outra. A consulta de colisores sólidos impede a mudança enquanto houver um obstáculo e mantém a contraparte no lugar. Consulte o [roteiro do Depósito](VALIDACAO_2C3_DEPOSITO.md) para confirmar a física e a passagem em jogo.

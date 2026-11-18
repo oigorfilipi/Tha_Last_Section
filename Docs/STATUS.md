@@ -4,11 +4,19 @@ Atualizado em **17/11/2026**. Projeto: `I:/1 - Projetos Pessoais/Jogos/ProvaGabr
 
 ## Ponto exato de retomada
 
-- **2C.3 · Manutenção revisada em v1.46.** O HUD indica se falta ler o diagrama ou pegar o módulo. O teste correto energiza o quadro e inicia a tampa. O registro fica disponível pelo evento do clipe no quadro 35.
-- A compilação dos 93 scripts, 28 verificações isoladas e a inspeção de 440 objetos da cena passaram. O [roteiro da Manutenção](VALIDACAO_2C3_MANUTENCAO.md) registra o Play Mode pendente e mantém referência aos testes anteriores.
-- Base auditada: `098c42d` (`v1.37.1`). Auditoria: `0bd7360` (`v1.38`). Entrega anterior: `e0aaeac` (`v1.45`). Versão do aplicativo: **1.46**.
-- Próxima fase da revisão 2C.3: **Depósito**, após autorização.
+- **2C.3 · Depósito revisado em v1.47.** O encaixe aguarda espaço para a caixa na posição final. O HUD indica a caixa restante e orienta a desobstruir a vaga ou usar a reposição.
+- A compilação dos 93 scripts, 28 verificações isoladas e a conferência de 499 objetos da cena passaram. O [roteiro do Depósito](VALIDACAO_2C3_DEPOSITO.md) registra os testes de física, alternância e progresso nativo pendentes no Play Mode.
+- Base auditada: `098c42d` (`v1.37.1`). Auditoria: `0bd7360` (`v1.38`). Entrega anterior: `27014ff` (`v1.46`). Versão do aplicativo: **1.47**.
+- Próxima fase da revisão 2C.3: **Corredor de Serviço**, após autorização.
 - Alteração preexistente preservada fora das entregas: `Assets/TheLastSection/Materials/Pele quente.mat`. SHA-256 conferido: `92402ee0b2b01b8fe4081fb00d1d041249aa9737ae7910fbbd7c3d08a111139e`.
+
+## Execução da etapa 2C.3 · Depósito
+
+O teste reproduziu o encaixe sobre outra caixa com as dimensões da cena. `DepotCrateBay.cs` verifica os colisores sólidos na posição final antes de estacionar e de mover a contraparte no Presente. `DepotRun.cs` expõe os estados das vagas e `DepotHud.cs` indica o símbolo restante ou o comando de reposição.
+
+Foram verificados a caixa errada, o conflito de espaço, a recuperação e o reset com zero, um e dois encaixes. Os testes também cobriram a leitura da etiqueta no Presente, o salvamento sem duplicação e o destino Corredor de Serviço. O licenciamento bloqueou as tentativas anteriores de Play Mode. Os casos pendentes constam no [roteiro](VALIDACAO_2C3_DEPOSITO.md).
+
+Versionamento local: `[Correção] Protegido o encaixe das caixas do Depósito - v1.47`, tag `v1.47`. Publicação remota pendente.
 
 ## Execução da etapa 2C.3 · Manutenção
 
@@ -103,7 +111,7 @@ A base e os **247 hashes do inventário** foram reconferidos, sem diferenças. A
 
 1. **2A / A-001 e A-008:** executar os nove casos pendentes na Cabine e no Depósito, incluindo vitória, derrota e reinícios (T-02/03).
 2. **2B.1 e 2B.2:** verificar no jogo trocas livres e recusadas, colisores durante as animações, coleta e leitura das formas em monocromia.
-3. **2C.1:** executar o roteiro de save/reinício na Unity. **2C.2:** confirmar o avanço e o encerramento na Unity. **2C.3:** executar os roteiros pendentes da Cabine, da Bilheteria e da Manutenção.
+3. **2C.1:** executar o roteiro de save/reinício na Unity. **2C.2:** confirmar o avanço e o encerramento na Unity. **2C.3:** executar os roteiros pendentes da Cabine, da Bilheteria, da Manutenção e do Depósito.
 4. **2D:** conferir o perfil URP com quatro scripts ausentes e sete recursos legados do Renderer; antecipar apenas se bloquearem os testes anteriores.
 5. Só depois: mapas, prova de Toon Shading nas duas qualidades, corpo/animações e demais etapas do ROADMAP.
 

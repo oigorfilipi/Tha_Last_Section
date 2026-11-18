@@ -1,6 +1,6 @@
 # Registro de decisões
 
-Atualizado em 17/11/2026. O usuário autorizou as entregas até 2C.3 na Manutenção. O escopo e o estado de execução estão em [STATUS](STATUS.md).
+Atualizado em 17/11/2026. O usuário autorizou as entregas até 2C.3 no Depósito. O escopo e o estado de execução estão em [STATUS](STATUS.md).
 
 | ID | Data | Decisão | Motivo / consequência |
 |---|---|---|---|
@@ -37,6 +37,7 @@ Atualizado em 17/11/2026. O usuário autorizou as entregas até 2C.3 na Manuten�
 | D-031 | 17/11/2026 | O objetivo da Cabine orienta a coleta por contato e acompanha a chave e o fragmento separadamente. | O jogador pode pegar os dois em qualquer ordem. O HUD distingue a coleta automática das ações na mira com E. |
 | D-032 | 17/11/2026 | As gavetas da Bilheteria anunciam a ação de abrir depois das duas pistas. A disponibilidade do registro aparece na gaveta aberta. | O estado apresentado na mira corresponde à ação aceita. Uma escolha errada mantém a gaveta fechada e orienta a consultar as pistas. |
 | D-033 | 17/11/2026 | Reutilizar o componente CompartmentRelease na Manutenção. O evento do clipe revela o registro depois que a tampa libera a abertura. | A descoberta só fica disponível após o movimento visual. O evento da Cabine continua compatível e a duração permanece editável no Animator. |
+| D-034 | 17/11/2026 | Conferir a ocupação da posição final antes de encaixar uma caixa no Depósito. | O encaixe é adiado enquanto houver um obstáculo sólido. A versão do Presente só se move quando a caixa realmente estaciona, e o HUD indica como liberar a vaga. |
 
 ## Propostas que ainda precisam de decisão
 

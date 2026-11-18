@@ -48,6 +48,10 @@ A segunda entrega de 2C.3 corrigiu os avisos das gavetas e verificou em testes i
 
 A terceira entrega de 2C.3 alinhou a leitura do registro à abertura animada e corrigiu os objetivos durante a coleta. Foram aprovadas a compilação, a regressão de lógica e a conferência das referências da cena. O [roteiro da Manutenção](../Docs/VALIDACAO_2C3_MANUTENCAO.md) registra o que depende de Play Mode. O Depósito é a próxima fase da revisão.
 
+## Revisão do Depósito — v1.47, 17/11/2026
+
+A quarta entrega de 2C.3 verificou o espaço de encaixe e refinou os objetivos do Depósito. Passaram os testes isolados de posição obstruída, reposição, conclusão e avanço. O [roteiro do Depósito](../Docs/VALIDACAO_2C3_DEPOSITO.md) registra as verificações em jogo ainda pendentes. O Corredor de Serviço é a próxima fase da revisão.
+
 ## Cronograma acadêmico de referência
 
 A tabela abaixo reproduz os marcos do guia, não as datas reais de execução dos commits. O histórico subsequente registra a evolução efetiva. A cópia do guia informa apresentação em **03/12**, divergindo de 05/12 citado inicialmente; confirmar com a disciplina se houve mudança. Build é recomendada, não obrigatória.

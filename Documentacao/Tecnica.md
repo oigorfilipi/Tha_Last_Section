@@ -18,7 +18,7 @@ O save atual usa PlayerPrefs para conclusões/memórias e preferências. Continu
 |---|---|
 | Editor | Unity 6000.6.6f1 |
 | Plataforma-alvo | Windows x64 |
-| Configuração da versão | The Last Section 1.46, padrão de 1920 × 1080 em tela cheia sem bordas |
+| Configuração da versão | The Last Section 1.47, padrão de 1920 × 1080 em tela cheia sem bordas |
 | Renderização | URP 17.6.0 |
 | Entrada | Input System 1.20.0 |
 | Interface | Unity UI 2.6.0, Canvas, EventSystem e Input System UI Input Module |
@@ -111,13 +111,13 @@ O prefab **Marcador de carga** contém uma placa escura e o símbolo claro. A ma
 | Componente | Responsabilidade |
 |---|---|
 | `DepotCase` | Guarda a abertura, o mapa e a etiqueta no asset CasoDeposito. |
-| `DepotCrateBay` | Aceita o Rigidbody vinculado quando o centro da caixa entra no BoxCollider da vaga. Encaixa a caixa, move a correspondente do presente e acende a marca verde. |
+| `DepotCrateBay` | Aceita o Rigidbody vinculado com o centro na vaga e espaço para seu BoxCollider na posição final. Encaixa a caixa, move a correspondente do presente e acende a marca verde. |
 | `DepotRun` | Conta vagas, controla as leituras e libera a conclusão no presente quando as duas caixas estão estacionadas. |
 | `DepotStation` | Associa mapa, reposição e etiqueta aos colliders de interação. |
 | `DepotHud` | Exibe objetivo, época, progresso, ações e consulta do mapa com J. |
 | `DepotProgress` | Salva a descoberta em `TheLastSection.Deposito.Record`. |
 
-O prefab **Caixa de arquivo** contém o modelo low poly. As instâncias são filhas dos objetos com BoxCollider. No passado, esses objetos têm Rigidbody e respondem ao `PushRigidbody` do jogador. Para alterar uma vaga, selecione-a no passado e confira o BoxCollider, **Crate**, **Present Crate** e **Parked Indicator**. O comando de reposição restaura as posições iniciais das duas épocas. `SceneFlow` usa o registro salvo da Manutenção para habilitar o Depósito, e `MemoryArchive` apresenta a etiqueta quando salva.
+O prefab **Caixa de arquivo** contém o modelo low poly. As instâncias são filhas dos objetos com BoxCollider. No passado, esses objetos têm Rigidbody e respondem ao `PushRigidbody` do jogador. Para alterar uma vaga, selecione-a no passado e confira o BoxCollider, **Crate**, **Present Crate** e **Parked Indicator**. A consulta de espaço usa o BoxCollider no mesmo objeto do Rigidbody. Ela ignora o trigger da vaga, a própria caixa e colisões desativadas pela configuração de física. O comando de reposição restaura as posições iniciais das duas épocas e limpa o aviso de obstrução. `SceneFlow` usa o registro salvo da Manutenção para habilitar o Depósito, e `MemoryArchive` apresenta a etiqueta quando salva.
 
 ## Corredor de Serviço
 
