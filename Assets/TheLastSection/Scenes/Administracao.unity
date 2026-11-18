@@ -1890,7 +1890,7 @@ MonoBehaviour:
     m_NormalColor: {r: 1, g: 1, b: 1, a: 1}
     m_HighlightedColor: {r: 1, g: 0.93, b: 0.78, a: 1}
     m_PressedColor: {r: 0.74, g: 0.7, b: 0.63, a: 1}
-    m_SelectedColor: {r: 1, g: 1, b: 1, a: 1}
+    m_SelectedColor: {r: 1, g: 0.77, b: 0.48, a: 1}
     m_DisabledColor: {r: 0.52, g: 0.52, b: 0.52, a: 1}
     m_ColorMultiplier: 1
     m_FadeDuration: 0.08
@@ -2015,7 +2015,7 @@ MonoBehaviour:
     m_NormalColor: {r: 1, g: 1, b: 1, a: 1}
     m_HighlightedColor: {r: 1, g: 0.93, b: 0.78, a: 1}
     m_PressedColor: {r: 0.74, g: 0.7, b: 0.63, a: 1}
-    m_SelectedColor: {r: 1, g: 1, b: 1, a: 1}
+    m_SelectedColor: {r: 1, g: 0.77, b: 0.48, a: 1}
     m_DisabledColor: {r: 0.52, g: 0.52, b: 0.52, a: 1}
     m_ColorMultiplier: 1
     m_FadeDuration: 0.08
@@ -2110,6 +2110,8 @@ MonoBehaviour:
   reportTitle: {fileID: 2501}
   closeButton: {fileID: 1414}
   resultButtons: {fileID: 1423}
+  nextPhaseButton: {fileID: 992430003}
+  replayButton: {fileID: 1429}
 --- !u!114 &1446
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -10376,7 +10378,7 @@ MonoBehaviour:
   m_Name:
   m_EditorClassIdentifier:
   m_Navigation:
-    m_Mode: 0
+    m_Mode: 2
     m_WrapAround: 0
     m_SelectOnUp: {fileID: 0}
     m_SelectOnDown: {fileID: 0}
@@ -10387,7 +10389,7 @@ MonoBehaviour:
     m_NormalColor: {r: 1, g: 1, b: 1, a: 1}
     m_HighlightedColor: {r: 1, g: 0.93, b: 0.78, a: 1}
     m_PressedColor: {r: 0.74, g: 0.7, b: 0.63, a: 1}
-    m_SelectedColor: {r: 1, g: 1, b: 1, a: 1}
+    m_SelectedColor: {r: 1, g: 0.77, b: 0.48, a: 1}
     m_DisabledColor: {r: 0.52, g: 0.52, b: 0.52, a: 1}
     m_ColorMultiplier: 1
     m_FadeDuration: 0.08
@@ -10577,7 +10579,7 @@ MonoBehaviour:
   m_Name:
   m_EditorClassIdentifier:
   m_Navigation:
-    m_Mode: 0
+    m_Mode: 2
     m_WrapAround: 0
     m_SelectOnUp: {fileID: 0}
     m_SelectOnDown: {fileID: 0}
@@ -10588,7 +10590,7 @@ MonoBehaviour:
     m_NormalColor: {r: 1, g: 1, b: 1, a: 1}
     m_HighlightedColor: {r: 1, g: 0.93, b: 0.78, a: 1}
     m_PressedColor: {r: 0.74, g: 0.7, b: 0.63, a: 1}
-    m_SelectedColor: {r: 1, g: 1, b: 1, a: 1}
+    m_SelectedColor: {r: 1, g: 0.77, b: 0.48, a: 1}
     m_DisabledColor: {r: 0.52, g: 0.52, b: 0.52, a: 1}
     m_ColorMultiplier: 1
     m_FadeDuration: 0.08
@@ -10778,7 +10780,7 @@ MonoBehaviour:
   m_Name:
   m_EditorClassIdentifier:
   m_Navigation:
-    m_Mode: 0
+    m_Mode: 2
     m_WrapAround: 0
     m_SelectOnUp: {fileID: 0}
     m_SelectOnDown: {fileID: 0}
@@ -10789,7 +10791,7 @@ MonoBehaviour:
     m_NormalColor: {r: 1, g: 1, b: 1, a: 1}
     m_HighlightedColor: {r: 1, g: 0.93, b: 0.78, a: 1}
     m_PressedColor: {r: 0.74, g: 0.7, b: 0.63, a: 1}
-    m_SelectedColor: {r: 1, g: 1, b: 1, a: 1}
+    m_SelectedColor: {r: 1, g: 0.77, b: 0.48, a: 1}
     m_DisabledColor: {r: 0.52, g: 0.52, b: 0.52, a: 1}
     m_ColorMultiplier: 1
     m_FadeDuration: 0.08
@@ -10979,7 +10981,7 @@ MonoBehaviour:
   m_Name:
   m_EditorClassIdentifier:
   m_Navigation:
-    m_Mode: 0
+    m_Mode: 2
     m_WrapAround: 0
     m_SelectOnUp: {fileID: 0}
     m_SelectOnDown: {fileID: 0}
@@ -10990,7 +10992,7 @@ MonoBehaviour:
     m_NormalColor: {r: 1, g: 1, b: 1, a: 1}
     m_HighlightedColor: {r: 1, g: 0.93, b: 0.78, a: 1}
     m_PressedColor: {r: 0.74, g: 0.7, b: 0.63, a: 1}
-    m_SelectedColor: {r: 1, g: 1, b: 1, a: 1}
+    m_SelectedColor: {r: 1, g: 0.77, b: 0.48, a: 1}
     m_DisabledColor: {r: 0.52, g: 0.52, b: 0.52, a: 1}
     m_ColorMultiplier: 1
     m_FadeDuration: 0.08
@@ -11641,6 +11643,14 @@ PrefabInstance:
     - target: {fileID: 1002, guid: d1be14fa46784f069d2fd38e454d6b57, type: 3}
       propertyPath: m_AnchoredPosition.y
       value: -228
+      objectReference: {fileID: 0}
+    - target: {fileID: 1005, guid: d1be14fa46784f069d2fd38e454d6b57, type: 3}
+      propertyPath: m_Colors.m_SelectedColor.g
+      value: 0.77
+      objectReference: {fileID: 0}
+    - target: {fileID: 1005, guid: d1be14fa46784f069d2fd38e454d6b57, type: 3}
+      propertyPath: m_Colors.m_SelectedColor.b
+      value: 0.48
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []

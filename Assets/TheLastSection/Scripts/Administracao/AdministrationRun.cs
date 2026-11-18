@@ -25,11 +25,22 @@ namespace TheLastSection
         public bool IncorrectOrder { get; private set; }
         public bool InPast => projector.CurrentEra == CinemaEra.Past;
         public bool HasAllFiles => files == AllFiles;
-        public bool IsDrawerOpen => PlacedCount == 3;
+        public bool IsDrawerOpen => archiveNote.activeSelf;
+        public bool IsOpeningDrawer => PlacedCount == 3 && !IsDrawerOpen;
 
         private void Start()
         {
             Show(AdministrationView.Opening);
+        }
+
+        private void Update()
+        {
+            if (InPast || !IsOpeningDrawer)
+                return;
+
+            var state = drawer.GetCurrentAnimatorStateInfo(0);
+            if (state.fullPathHash == OpenState && state.normalizedTime >= 1f)
+                archiveNote.SetActive(true);
         }
 
         public bool HasFile(AdministrationFile file) => (files & (1 << (int)file)) != 0;
@@ -50,7 +61,7 @@ namespace TheLastSection
                 case AdministrationAction.Report when !InPast:
                     ReadFile(AdministrationFile.Report);
                     break;
-                case AdministrationAction.Board when !InPast && HasAllFiles && !IsDrawerOpen:
+                case AdministrationAction.Board when !InPast && HasAllFiles && PlacedCount < 3:
                     Show(AdministrationView.Board);
                     break;
                 case AdministrationAction.Record when !InPast && IsDrawerOpen:
@@ -74,11 +85,10 @@ namespace TheLastSection
             }
 
             PlacedCount++;
-            if (!IsDrawerOpen)
+            if (PlacedCount < 3)
                 return;
 
             drawer.Play(OpenState, 0, 0f);
-            archiveNote.SetActive(true);
             CloseDocument();
         }
 

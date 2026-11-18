@@ -204,8 +204,8 @@ As medidas abaixo são escalas X/Z dos pisos principais serializados, em unidade
 - **História/recompensa:** ordem das 21h40, continuidade elétrica 22h17–22h19 e relatório das 22h26 revelam encobrimento; protocolo libera Arquivo Fechado.
 - **Ciclo:** encontrar documentos nas duas épocas → ordenar três evidências (índices 0/1/2) no quadro → abrir gaveta → ler protocolo.
 - **Preservar:** cronologia sustentada por dados concretos e confronto de evidências da campanha.
-- **Riscos:** o desafio pode reduzir-se a ordenar horários escritos; contextualizar por que a sequência contradiz o relato. A interface do quadro tem botão de voltar.
-- **Teste:** documentos incompletos, sequências erradas, sair/reabrir quadro, consulta J e ordem correta; registrar se a gaveta/registro são acessíveis sem atravessar móveis.
+- **Riscos:** o desafio pode reduzir-se a ordenar horários escritos; contextualizar por que a sequência contradiz o relato. O quadro permite ordenar documentos e voltar à exploração com o teclado desde v1.51.
+- **Teste:** os ensaios isolados cobriram documentos incompletos, consulta com J, ordem errada, saída e retorno ao quadro e o bloqueio de leitura durante a abertura. Confira no Editor se a aproximação e a mira alcançam o registro pela frente do armário.
 - **Mapa proposto:** recepção, sala administrativa e arquivo de protocolo, cada um com documento e função distintos; manter circulação curta após reunir as pistas.
 
 ### 4.9 Arquivo Fechado
@@ -362,3 +362,5 @@ A tarefa **2A** foi autorizada após esta auditoria. O [registro de validação]
 **Acompanhamento 2C.3 · Sala 2 — v1.49.** O teste isolado reproduziu a leitura permitida com a projeção ainda transparente. O registro passou a ser ativado no quadro 53 do clipe. O [roteiro da Sala 2](VALIDACAO_2C3_SALA2.md) cobre as nove combinações, a pausa, a troca de época e o avanço para o Saguão.
 
 **Acompanhamento 2C.3 · Saguão — v1.50.** A comparação abria sem foco inicial e com navegação desativada. A cena agora liga as três respostas e Voltar, e o HUD seleciona a primeira opção ao abrir. O [roteiro do Saguão](VALIDACAO_2C3_SAGUAO.md) registra os testes de teclado e pausa pendentes no Editor.
+
+**Acompanhamento 2C.3 · Administração — v1.51.** Ensaios isolados reproduziram o quadro sem foco e a leitura durante o início da abertura. A gaveta libera o protocolo ao fim do clipe de 0,55 s. O quadro permite navegar pelas opções disponíveis, e o resultado prioriza o avanço. O [roteiro da Administração](VALIDACAO_2C3_ADMINISTRACAO.md) registra os testes em jogo que aguardam a Unity.

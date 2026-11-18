@@ -1,5 +1,6 @@
 using System.Text;
 using UnityEngine;
+using UnityEngine.EventSystems;
 using UnityEngine.InputSystem;
 using UnityEngine.UI;
 
@@ -27,6 +28,8 @@ namespace TheLastSection
         [SerializeField] private Text reportTitle;
         [SerializeField] private GameObject closeButton;
         [SerializeField] private GameObject resultButtons;
+        [SerializeField] private Button nextPhaseButton;
+        [SerializeField] private Button replayButton;
 
         private AdministrationView shownView;
 
@@ -69,6 +72,35 @@ namespace TheLastSection
 
             if (shownView == AdministrationView.Board)
                 UpdateBoard();
+
+            RestorePanelFocus();
+        }
+
+        private void RestorePanelFocus()
+        {
+            if (PauseMenu.BlocksGameplayInput)
+                return;
+
+            var panel = shownView switch
+            {
+                AdministrationView.Board => board,
+                AdministrationView.Record => resultButtons,
+                _ => null
+            };
+            var events = EventSystem.current;
+            if (panel == null || events == null)
+                return;
+
+            var selected = events.currentSelectedGameObject;
+            if (selected != null && selected.activeInHierarchy && selected.transform.IsChildOf(panel.transform) &&
+                selected.GetComponent<Button>()?.IsInteractable() == true)
+                return;
+
+            var button = reportButton;
+            if (shownView == AdministrationView.Record)
+                button = nextPhaseButton.IsInteractable() ? nextPhaseButton : replayButton;
+
+            events.SetSelectedGameObject(button.gameObject);
         }
 
         private string Objective()
@@ -79,6 +111,8 @@ namespace TheLastSection
                 return "Leia o controle da rede e o relatório de encerramento";
             if (!run.HasFile(AdministrationFile.Directive))
                 return "Troque para o passado e procure a ordem de recolhimento";
+            if (run.IsOpeningDrawer)
+                return "Aguarde a abertura da gaveta";
             return run.IsDrawerOpen ? "Leia a cópia do protocolo na gaveta" : "Ordene os documentos no quadro ao fundo";
         }
 
@@ -86,7 +120,13 @@ namespace TheLastSection
         {
             overlay.SetActive(view != AdministrationView.None);
             if (view == AdministrationView.None)
+            {
+                var events = EventSystem.current;
+                var selected = events?.currentSelectedGameObject;
+                if (selected != null && selected.transform.IsChildOf(overlay.transform))
+                    events.SetSelectedGameObject(null);
                 return;
+            }
 
             (heading.text, body.text) = view switch
             {

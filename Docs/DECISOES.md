@@ -1,6 +1,6 @@
 # Registro de decisões
 
-Atualizado em 17/11/2026. O usuário autorizou as entregas até 2C.3 no Saguão. O escopo e o estado de execução estão em [STATUS](STATUS.md).
+Atualizado em 17/11/2026. O usuário autorizou as entregas até 2C.3 na Administração. O escopo e o estado de execução estão em [STATUS](STATUS.md).
 
 | ID | Data | Decisão | Motivo / consequência |
 |---|---|---|---|
@@ -41,6 +41,7 @@ Atualizado em 17/11/2026. O usuário autorizou as entregas até 2C.3 no Saguão.
 | D-035 | 17/11/2026 | O objetivo do Corredor combina a posição da próxima marca com a ação de apontar e registrar com E. | Ajuda o jogador a distinguir a revelação pelo feixe da confirmação pela interação. Os testes preservam os limites da lanterna e a ordem das marcas. |
 | D-036 | 17/11/2026 | Separar a revelação do fotograma da conclusão da projeção na Sala 2. | O Animator libera o registro perto do último keyframe. O console conserva a combinação durante a revelação e a leitura final continua responsável pelo save. |
 | D-037 | 17/11/2026 | Dar foco inicial à primeira resposta no Saguão e conectar as respostas e a opção Voltar pelas setas. | O jogador compara, responde ou sai usando o teclado. O resultado oferece foco em Próxima fase, com Jogar novamente como alternativa se o avanço estiver bloqueado. |
+| D-038 | 17/11/2026 | Usar navegação vertical no quadro da Administração e liberar o protocolo só quando o estado Abrir da gaveta atingir o fim. | O foco passa para uma escolha disponível quando um documento é usado. O Animator determina o tempo de espera e mantém os keyframes compartilhados com a Bilheteria. |
 
 ## Propostas que ainda precisam de decisão
 

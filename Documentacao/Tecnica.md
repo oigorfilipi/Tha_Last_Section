@@ -18,7 +18,7 @@ O save atual usa PlayerPrefs para conclusões/memórias e preferências. Continu
 |---|---|
 | Editor | Unity 6000.6.6f1 |
 | Plataforma-alvo | Windows x64 |
-| Configuração da versão | The Last Section 1.50, padrão de 1920 × 1080 em tela cheia sem bordas |
+| Configuração da versão | The Last Section 1.51, padrão de 1920 × 1080 em tela cheia sem bordas |
 | Renderização | URP 17.6.0 |
 | Entrada | Input System 1.20.0 |
 | Interface | Unity UI 2.6.0, Canvas, EventSystem e Input System UI Input Module |
@@ -179,12 +179,12 @@ A cena **Administracao** reutiliza o jogador e o projetor. **Versões da adminis
 | Componente | Responsabilidade |
 |---|---|
 | `AdministrationCase` | Armazena os documentos, a abertura e o protocolo no asset CasoAdministracao. |
-| `AdministrationRun` | Registra as leituras por época, valida a cronologia, abre a gaveta e habilita a leitura do protocolo. |
+| `AdministrationRun` | Registra as leituras por época, valida a cronologia e ativa o protocolo ao fim do estado `Base Layer.Abrir` do Animator. |
 | `AdministrationStation` | Liga cada collider à ação configurada no Inspector. |
-| `AdministrationHud` | Mostra a contagem, a consulta com J e as escolhas do quadro. |
+| `AdministrationHud` | Mostra a contagem, a consulta com J e as escolhas do quadro. Controla o foco do quadro e do resultado fora da pausa. |
 | `AdministrationProgress` | Salva a conclusão em `TheLastSection.Administracao.Record`. |
 
-Os botões do quadro passam 0, 1 e 2 a **PlaceFile**, correspondentes à ordem, ao controle da rede e ao relatório. Os textos dos botões são lidos de **CasoAdministracao**. O prefab **Gaveta de protocolo** reutiliza o controlador **GavetaBilheteria** e o clip **AbrirGaveta**. Em **Window → Animation → Animation**, a trilha **Folha → Position.z** tem keyframes nos quadros 0, 12 e 33.
+Os botões do quadro passam 0, 1 e 2 a **PlaceFile**, correspondentes à ordem, ao controle da rede e ao relatório. Os textos dos botões são lidos de **CasoAdministracao**. O prefab **Gaveta de protocolo** reutiliza o controlador **GavetaBilheteria** e o clip **AbrirGaveta**. Em **Window → Animation → Animation**, a trilha **Folha → Position.z** tem keyframes nos quadros 0, 12 e 33. O protocolo começa inativo na cena. O Animator mantém o estado quando o Presente é desativado pela troca de época. A navegação vertical da Unity ignora documentos já inseridos e o HUD seleciona um botão disponível se a seleção for perdida.
 
 ## Arquivo Fechado
 

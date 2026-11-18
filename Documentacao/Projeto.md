@@ -62,7 +62,11 @@ A sexta entrega de 2C.3 vinculou a disponibilidade do registro ao fim da revela�
 
 ## Revisão do Saguão — v1.50, 17/11/2026
 
-A sétima entrega de 2C.3 habilitou a navegação por teclado na comparação das fontes. A compilação, os ensaios isolados de foco e resposta e a inspeção da cena passaram. O [roteiro do Saguão](../Docs/VALIDACAO_2C3_SAGUAO.md) registra a execução pendente no Editor. A Administração é a próxima fase da revisão.
+A sétima entrega de 2C.3 habilitou a navegação por teclado na comparação das fontes. A compilação, os ensaios isolados de foco e resposta e a inspeção da cena passaram. O [roteiro do Saguão](../Docs/VALIDACAO_2C3_SAGUAO.md) registra a execução pendente no Editor. A revisão da Administração está registrada a seguir.
+
+## Revisão da Administração — v1.51, 17/11/2026
+
+A oitava entrega de 2C.3 corrigiu a navegação no quadro e sincronizou a disponibilidade do protocolo com o fim da animação da gaveta. A compilação, os ensaios isolados de foco, cronologia e avanço, e a inspeção da cena passaram. O [roteiro da Administração](../Docs/VALIDACAO_2C3_ADMINISTRACAO.md) registra os casos pendentes no Editor. A próxima fase da revisão é Arquivo Fechado.
 
 ## Cronograma acadêmico de referência
 

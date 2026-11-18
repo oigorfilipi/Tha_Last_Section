@@ -17,6 +17,8 @@ namespace TheLastSection
                     return interactionPrompt;
                 if (run.IsDrawerOpen)
                     return "Leia o protocolo na gaveta";
+                if (run.IsOpeningDrawer)
+                    return "Aguarde a abertura da gaveta";
                 return run.HasAllFiles ? interactionPrompt : "Reúna os três documentos para ordenar";
             }
         }

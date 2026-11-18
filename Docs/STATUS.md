@@ -4,11 +4,19 @@ Atualizado em **17/11/2026**. Projeto: `I:/1 - Projetos Pessoais/Jogos/ProvaGabr
 
 ## Ponto exato de retomada
 
-- **2C.3 · Saguão revisado em v1.50.** A comparação destaca a primeira resposta e permite navegar pelas respostas e por Voltar com as setas. O resultado destaca Próxima fase quando disponível.
-- A compilação dos 93 scripts, 29 verificações isoladas e a conferência de 509 objetos da cena passaram. O [roteiro do Saguão](VALIDACAO_2C3_SAGUAO.md) registra os testes de teclado, foco, pausa e avanço que ainda dependem de Play Mode.
-- Base auditada: `098c42d` (`v1.37.1`). Auditoria: `0bd7360` (`v1.38`). Entrega anterior: `04d6a57` (`v1.49`). Versão do aplicativo: **1.50**.
-- Próxima fase da revisão 2C.3: **Administração**, após autorização.
+- **2C.3 · Administração revisada em v1.51.** O quadro aceita navegação vertical e o protocolo aparece quando a animação da gaveta termina. O resultado destaca Próxima fase quando disponível.
+- Os 93 scripts compilaram, 26 verificações isoladas da Administração passaram e os 666 objetos serializados da cena foram lidos. O editor voltou a falhar na conexão com o serviço de licença. O [roteiro da Administração](VALIDACAO_2C3_ADMINISTRACAO.md) registra a execução pendente em Play Mode.
+- Base auditada: `098c42d` (`v1.37.1`). Auditoria: `0bd7360` (`v1.38`). Entrega anterior: `4af83cc` (`v1.50`). Versão do aplicativo: **1.51**.
+- Próxima fase da revisão 2C.3: **Arquivo Fechado**, após autorização.
 - Alteração preexistente preservada fora das entregas: `Assets/TheLastSection/Materials/Pele quente.mat`. SHA-256 conferido: `92402ee0b2b01b8fe4081fb00d1d041249aa9737ae7910fbbd7c3d08a111139e`.
+
+## Execução da etapa 2C.3 · Administração
+
+`AdministrationHud.cs` dá foco ao quadro e ao resultado e recupera a seleção após um documento ser colocado. `Administracao.unity` ativa a navegação vertical do quadro e destaca os botões selecionados. `AdministrationRun.cs` consulta o progresso do Animator, e `AdministrationStation.cs` indica que a gaveta está abrindo.
+
+Os ensaios cobriram pistas por época, consulta, ordem incorreta e correta, pausa, retorno ao quadro, leitura bloqueada durante a animação, gravação única, reinício e avanço para Arquivo Fechado. A mira e o teclado reais, o Animator e a persistência em jogo seguem no [roteiro da Administração](VALIDACAO_2C3_ADMINISTRACAO.md).
+
+Versionamento local: `[Correção] Ajustados o quadro e a gaveta da Administração - v1.51`, tag `v1.51`. Publicação remota pendente.
 
 ## Execução da etapa 2C.3 · Saguão
 
@@ -135,7 +143,7 @@ A base e os **247 hashes do inventário** foram reconferidos, sem diferenças. A
 
 1. **2A / A-001 e A-008:** executar os nove casos pendentes na Cabine e no Depósito, incluindo vitória, derrota e reinícios (T-02/03).
 2. **2B.1 e 2B.2:** verificar no jogo trocas livres e recusadas, colisores durante as animações, coleta e leitura das formas em monocromia.
-3. **2C.1:** executar o roteiro de save/reinício na Unity. **2C.2:** confirmar o avanço e o encerramento na Unity. **2C.3:** executar os roteiros pendentes da Cabine, da Bilheteria, da Manutenção, do Depósito, do Corredor de Serviço, da Sala 2 e do Saguão.
+3. **2C.1:** executar o roteiro de save/reinício na Unity. **2C.2:** confirmar o avanço e o encerramento na Unity. **2C.3:** executar os roteiros pendentes da Cabine, da Bilheteria, da Manutenção, do Depósito, do Corredor de Serviço, da Sala 2, do Saguão e da Administração.
 4. **2D:** conferir o perfil URP com quatro scripts ausentes e sete recursos legados do Renderer; antecipar apenas se bloquearem os testes anteriores.
 5. Só depois: mapas, prova de Toon Shading nas duas qualidades, corpo/animações e demais etapas do ROADMAP.
 

@@ -4,6 +4,10 @@ The Last Section é um quebra-cabeça 3D em primeira pessoa. Num cinema abandona
 
 O projeto é desenvolvido para a V2 de Projeto de Jogos Digitais II da UNITRI. O alvo é Windows e a direção visual é low poly.
 
+## Revisão da Administração — v1.51
+
+No quadro da Administração, use **↑** e **↓** para percorrer os documentos e **Enter** para confirmar. Ao concluir a sequência, aguarde o fim da abertura da gaveta para ler o protocolo. Consulte o [roteiro da Administração](Docs/VALIDACAO_2C3_ADMINISTRACAO.md).
+
 ## Revisão do Saguão — v1.50
 
 Na comparação das fontes, use **↑** e **↓** para escolher uma resposta ou **Voltar**, e **Enter** para confirmar. Os botões continuam disponíveis pelo mouse. Consulte o [roteiro do Saguão](Docs/VALIDACAO_2C3_SAGUAO.md).
@@ -161,8 +165,8 @@ A direção futura é Low-Poly Stylized com Cel Shading, Presente azul acolhedor
 
 1. Com o depoimento de Marta salvo, abra **Administração** no menu.
 2. No presente, leia com **E** o controle da rede à esquerda e o relatório à direita. Use **E** no projetor da entrada para ir ao passado e leia a ordem na mesa do escritório à direita.
-3. Pressione **J** para consultar os documentos encontrados. No presente, use **E** no quadro ao fundo e selecione os documentos do mais antigo ao mais recente.
-4. Quando a gaveta abrir, leia a cópia do protocolo no armário à direita do quadro. O registro fica em **Memórias**.
+3. Pressione **J** para consultar os documentos encontrados. No presente, use **E** no quadro ao fundo. Selecione os documentos do mais antigo ao mais recente com as setas e **Enter** ou com o mouse.
+4. Espere a gaveta terminar de abrir, mire na cópia do protocolo no armário à direita do quadro e use **E**. O registro fica em **Memórias**. Selecione **Próxima fase** para abrir o Arquivo Fechado.
 
 ## Fase 9 · Arquivo Fechado
 
@@ -182,7 +186,7 @@ A direção futura é Low-Poly Stylized com Cel Shading, Presente azul acolhedor
 
 Na Unity, abra **File → Build Profiles**, selecione **Windows** com arquitetura **Intel 64-bit** e confira a ordem `MenuPrincipal`, `CinemaPrototipo`, `Bilheteria`, `Manutencao`, `Deposito`, `CorredorServico`, `Sala2`, `Saguao`, `Administracao`, `ArquivoFechado` e `UltimaSessao`. Use **Build And Run** e escolha `Builds/Windows/TheLastSection.exe` como destino. Ao mover o jogo, leve a pasta de saída inteira.
 
-O executável usa o nome **The Last Section**, versão `1.50` e exibição padrão de **1920 × 1080** em tela cheia sem bordas. A demonstração também pode ser feita no Play Mode do Editor.
+O executável usa o nome **The Last Section**, versão `1.51` e exibição padrão de **1920 × 1080** em tela cheia sem bordas. A demonstração também pode ser feita no Play Mode do Editor.
 
 ## Tecnologias e documentos
 
@@ -196,6 +200,7 @@ Unity 6000.6.6f1, C#, URP 17.6.0, Input System 1.20.0 e Unity UI 2.6.0.
 
 | Versão | Entrega |
 |---|---|
+| `v1.51` | O quadro da Administração aceita navegação por teclado e o protocolo aparece no fim da animação da gaveta. |
 | `v1.50` | A comparação do Saguão aceita o teclado e destaca o foco até o resultado. |
 | `v1.49` | A leitura na Sala 2 é liberada pelo clipe de revelação e o console orienta a espera. |
 | `v1.48` | O objetivo do Corredor indica onde procurar cada marca e como registrá-la. |

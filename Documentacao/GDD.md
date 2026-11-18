@@ -252,7 +252,7 @@ O depoimento de Marta leva Lia ao escritório. A ordem assinada antes da sessão
 
 > A interrupção das 22h18 foi atribuída a uma falha elétrica. O relatório enviado à Administração afirma que a mesma projeção voltou após o reparo.
 
-No quadro **O que aconteceu primeiro?**, Lia escolhe os três documentos na sequência em que foram registrados. A ordem é 21h40 → 22h17–22h19 → 22h26. Uma escolha fora da sequência reinicia a ordenação. Com os três documentos ordenados, a gaveta do protocolo abre.
+No quadro **O que aconteceu primeiro?**, Lia escolhe os três documentos na sequência em que foram registrados. A ordem é 21h40 → 22h17–22h19 → 22h26. Uma escolha fora da sequência reinicia a ordenação. O quadro aceita as setas e Enter, além do mouse, e deixa disponíveis os documentos que ainda podem ser ordenados. Quando Lia conclui a sequência, a gaveta começa a abrir. O protocolo aparece após o movimento terminar.
 
 **Cópia do protocolo · Arquivo fechado**
 

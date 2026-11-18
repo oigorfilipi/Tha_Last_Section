@@ -30,4 +30,4 @@ Abra **MenuPrincipal** na Unity 6000.6.6f1. Entre no **Saguão** pelo resultado 
 | Resposta e avanço | Selecione **Outro filme entrou no lugar dos depoimentos**. O resultado mostra o depoimento e destaca **Próxima fase**. Enter deve abrir **Administração**. Em outra tentativa, use ← ou → para acessar Repetir ou Voltar ao menu. Confirme a memória após reabrir o jogo. |
 | Mouse | Reabra a comparação e confirme que as três respostas e **Voltar** aceitam clique. |
 
-A próxima fase da revisão é a Administração.
+A [revisão da Administração](VALIDACAO_2C3_ADMINISTRACAO.md) foi autorizada e concluída em código e configuração. Os casos do Saguão ainda aguardam Play Mode.
