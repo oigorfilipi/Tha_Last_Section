@@ -103,7 +103,11 @@ Cada revisão começa com a cena atual, utiliza prefabs e produz primeiro um per
 
 **Situação de 3H · Administração.** A v1.62 organiza recepção, consulta, cronologia e armário. A folha do protocolo fica apoiada dentro da gaveta e a faixa de aproximação aparece com a revelação. A análise conferiu circulação nas duas épocas, as cinco estações e a visada após a abertura. Confira o [roteiro do mapa da Administração](VALIDACAO_3H_ADMINISTRACAO.md) para o Play Mode pendente.
 
-**Situação de 3I · Arquivo Fechado.** A v1.63 distingue catálogo, estantes e mecanismo. As placas de posição se alinham entre épocas. A faixa do rolo B e sua placa são ativadas com o conteúdo do compartimento. A análise conferiu o percurso e as linhas de mira até o rolo. Confira o [roteiro do mapa do Arquivo Fechado](VALIDACAO_3I_ARQUIVO.md) para o Play Mode pendente. A próxima revisão planejada é **3J · A Última Sessão**, após autorização.
+**Situação de 3I · Arquivo Fechado.** A v1.63 distingue catálogo, estantes e mecanismo. As placas de posição se alinham entre épocas. A faixa do rolo B e sua placa são ativadas com o conteúdo do compartimento. A análise conferiu o percurso e as linhas de mira até o rolo. Confira o [roteiro do mapa do Arquivo Fechado](VALIDACAO_3I_ARQUIVO.md) para o Play Mode pendente.
+
+**Situação de 3J · A Última Sessão.** A v1.64 marca a entrada para a sala principal. As poltronas das pontas dão mais espaço para contornar a mesa no Presente. As faixas conduzem às ações de cada época e o letreiro faz parte do enquadramento final. A inspeção verificou a circulação, a mira e a visão dos quatro cantos do fotograma. Confira o [roteiro do mapa de A Última Sessão](VALIDACAO_3J_ULTIMA_SESSAO.md).
+
+**Situação da etapa 3.** As dez cenas tiveram seus mapas revisados. Os roteiros de 3A a 3J registram os testes em jogo pendentes. A próxima frente planejada é **4A · Prova visual na Cabine**, após autorização.
 
 ## Etapa 4 — Reformulação visual
 

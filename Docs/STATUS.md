@@ -4,11 +4,19 @@ Atualizado em **18/11/2026**. Projeto: `I:/1 - Projetos Pessoais/Jogos/ProvaGabr
 
 ## Ponto exato de retomada
 
-- **3I · Mapa do Arquivo Fechado revisado em v1.63.** A faixa do catálogo identifica a bancada no Passado. As estantes e as três posições do armário têm placas. No Presente, a faixa para o rolo B aparece com a lata.
-- Os 93 scripts compilaram. A inspeção em planta conferiu a circulação, as seis estações e a visada no quadro de revelação e no fim do clipe. Passaram 33 ensaios isolados do Arquivo Fechado e a regressão da campanha. A validação em jogo segue pendente no [roteiro do mapa do Arquivo Fechado](VALIDACAO_3I_ARQUIVO.md).
-- Base auditada `098c42d` (`v1.37.1`). Auditoria `0bd7360` (`v1.38`). Entrega anterior `667fb45` (`v1.62`). Versão do aplicativo **1.63**.
-- Próxima frente prevista **3J · A Última Sessão**, após autorização.
+- **3J · Mapa de A Última Sessão revisado em v1.64.** O pórtico marca a sala principal. Faixas e placas indicam preparação, montagem e exibição. A revisão de mapa das dez fases foi entregue e os testes no Editor seguem pendentes.
+- Os 93 scripts compilaram. A inspeção confirmou os acessos, o vão do pórtico e o enquadramento do fotograma e do letreiro em 16:9. Passaram 57 ensaios isolados da fase e a regressão da campanha. O Play Mode está no [roteiro do mapa de A Última Sessão](VALIDACAO_3J_ULTIMA_SESSAO.md).
+- Base auditada `098c42d` (`v1.37.1`). Auditoria `0bd7360` (`v1.38`). Entrega anterior `7951e2b` (`v1.63`). Versão do aplicativo **1.64**.
+- Próxima frente prevista **4A · Prova visual na Cabine**, após autorização.
 - Alteração preexistente preservada fora das entregas: `Assets/TheLastSection/Materials/Pele quente.mat`. SHA-256 conferido: `92402ee0b2b01b8fe4081fb00d1d041249aa9737ae7910fbbd7c3d08a111139e`.
+
+## Execução da etapa 3J · Mapa de A Última Sessão
+
+O pórtico e a identificação do Cine Aurora pertencem à arquitetura compartilhada. No Passado, a faixa esquerda leva ao alinhamento e a direita leva ao rolo A. No Presente, a mesa distingue os encaixes e o comando Exibir. A câmera da exibição ainda usa o mesmo posicionamento e enquadra a imagem inteira e o letreiro.
+
+A inspeção comparou quatro estados e verificou a passagem ao lado das colunas. As poltronas das pontas foram deslocadas 15 cm em direção ao centro para liberar os corredores laterais. A comparação preservou o acesso às cinco estações. A consulta a WMI retornou erro de CIM. A importação, a exibição e o retorno ao menu na Unity estão no [roteiro do mapa de A Última Sessão](VALIDACAO_3J_ULTIMA_SESSAO.md).
+
+Commit local `[Mapa] Revisadas a entrada e a projeção de A Última Sessão - v1.64` e tag `v1.64`. Publicação remota pendente.
 
 ## Execução da etapa 3I · Mapa do Arquivo Fechado
 
@@ -241,7 +249,7 @@ A base e os **247 hashes do inventário** foram reconferidos, sem diferenças. A
 2. **2B.1 e 2B.2:** verificar no jogo trocas livres e recusadas, colisores durante as animações, coleta e leitura das formas em monocromia.
 3. **2C.1:** executar o roteiro de save/reinício na Unity. **2C.2:** confirmar o avanço e o encerramento na Unity. **2C.3:** executar os roteiros pendentes da Cabine, da Bilheteria, da Manutenção, do Depósito, do Corredor de Serviço, da Sala 2, do Saguão, da Administração, do Arquivo Fechado e de A Última Sessão.
 4. **2D:** conferir a importação e o Console. Executar o [roteiro da URP](VALIDACAO_2D.md) nos modos Padrão e Econômica.
-5. **3A:** percorrer a Cabine nas duas épocas conforme o [roteiro do mapa da Cabine](VALIDACAO_3A_CABINE.md). Confirme a Bilheteria pelo [roteiro do mapa da Bilheteria](VALIDACAO_3B_BILHETERIA.md). Confirme a Manutenção pelo [roteiro do mapa da Manutenção](VALIDACAO_3C_MANUTENCAO.md). Confirme o Depósito pelo [roteiro do mapa do Depósito](VALIDACAO_3D_DEPOSITO.md). Confirme o Corredor de Serviço pelo [roteiro do mapa do Corredor de Serviço](VALIDACAO_3E_CORREDOR.md). Confirme a Sala 2 pelo [roteiro do mapa da Sala 2](VALIDACAO_3F_SALA2.md). Confirme o Saguão pelo [roteiro do mapa do Saguão](VALIDACAO_3G_SAGUAO.md). Confirme a Administração pelo [roteiro do mapa da Administração](VALIDACAO_3H_ADMINISTRACAO.md). Confirme o Arquivo Fechado pelo [roteiro do mapa do Arquivo Fechado](VALIDACAO_3I_ARQUIVO.md). A próxima revisão planejada é **3J · A Última Sessão**, após autorização.
+5. **3A:** percorrer a Cabine nas duas épocas conforme o [roteiro do mapa da Cabine](VALIDACAO_3A_CABINE.md). Confirme a Bilheteria pelo [roteiro do mapa da Bilheteria](VALIDACAO_3B_BILHETERIA.md). Confirme a Manutenção pelo [roteiro do mapa da Manutenção](VALIDACAO_3C_MANUTENCAO.md). Confirme o Depósito pelo [roteiro do mapa do Depósito](VALIDACAO_3D_DEPOSITO.md). Confirme o Corredor de Serviço pelo [roteiro do mapa do Corredor de Serviço](VALIDACAO_3E_CORREDOR.md). Confirme a Sala 2 pelo [roteiro do mapa da Sala 2](VALIDACAO_3F_SALA2.md). Confirme o Saguão pelo [roteiro do mapa do Saguão](VALIDACAO_3G_SAGUAO.md). Confirme a Administração pelo [roteiro do mapa da Administração](VALIDACAO_3H_ADMINISTRACAO.md). Confirme o Arquivo Fechado pelo [roteiro do mapa do Arquivo Fechado](VALIDACAO_3I_ARQUIVO.md). Confirme A Última Sessão pelo [roteiro do mapa de A Última Sessão](VALIDACAO_3J_ULTIMA_SESSAO.md). A próxima frente planejada é **4A · Prova visual na Cabine**, após autorização.
 
 ## Documentos e evidências duráveis
 

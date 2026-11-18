@@ -31,3 +31,5 @@ Abra `Assets/TheLastSection/Scenes/MenuPrincipal.unity` e selecione **Arquivo Fe
 | Avançar e repetir | Confira a nota de Helena em **Memórias**. **Próxima fase** abre **A Última Sessão**. **Jogar novamente** restaura a ficha pendente, a ordem inicial e a sinalização oculta do compartimento. |
 
 O [roteiro da v1.52](VALIDACAO_2C3_ARQUIVO.md) detalha o cancelamento, a pausa e a troca de época durante a abertura.
+
+A revisão seguinte está no [roteiro do mapa de A Última Sessão](VALIDACAO_3J_ULTIMA_SESSAO.md).

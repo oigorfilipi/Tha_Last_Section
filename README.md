@@ -4,6 +4,10 @@ The Last Section é um quebra-cabeça 3D em primeira pessoa. Num cinema abandona
 
 O projeto é desenvolvido para a V2 de Projeto de Jogos Digitais II da UNITRI. O alvo é Windows e a direção visual é low poly.
 
+## Mapa de A Última Sessão — v1.64
+
+O pórtico marca a entrada da **Sala principal**. As poltronas das pontas dão mais espaço para passar pelos corredores laterais. No Passado, siga as faixas para **Alinhamento** e **Rolo A**. No Presente, a mesa identifica os encaixes **Rolo A** e **Rolo B** e o comando **Exibir**. O letreiro do **Cine Aurora** fica acima da tela durante a exibição. Consulte o [roteiro do mapa de A Última Sessão](Docs/VALIDACAO_3J_ULTIMA_SESSAO.md).
+
 ## Mapa do Arquivo Fechado — v1.63
 
 No Passado, a faixa à esquerda leva ao **Catálogo**. As posições do armário são numeradas nas duas épocas. No Presente, a faixa à esquerda indica o **Leitor**. Quando o compartimento abre, a faixa à direita e a placa **Rolo B** indicam onde recolher a lata. Consulte o [roteiro do mapa do Arquivo Fechado](Docs/VALIDACAO_3I_ARQUIVO.md).
@@ -226,15 +230,15 @@ A direção futura é Low-Poly Stylized com Cel Shading, Presente azul acolhedor
 ## Fase 10 · A Última Sessão
 
 1. Com o rolo B recuperado no Arquivo Fechado, abra **A Última Sessão** no menu.
-2. Use **E** no projetor para ir ao passado. Pegue o rolo A na bancada à direita e alinhe a projeção no painel à esquerda.
-3. Volte ao presente e use **E** no encaixe esquerdo para montar o rolo A. Em seguida, monte o rolo B no encaixe direito. **J** reabre a anotação de Helena.
-4. Use **E** no botão central e acompanhe os quatro depoimentos legendados. No epílogo, pressione **Enter** em **Encerrar campanha** para voltar ao menu. Abra **Memórias** para ver o registro final.
+2. Use **E** no projetor para ir ao Passado. Atravesse o pórtico, recolha o **Rolo A** à direita e use **E** no **Alinhamento** à esquerda.
+3. Volte ao Presente. Na mesa, use **E** no encaixe **Rolo A** à esquerda e depois no encaixe **Rolo B** à direita. **J** reabre a anotação de Helena.
+4. Use **E** no botão central **Exibir** e acompanhe os quatro depoimentos legendados. No epílogo, pressione **Enter** em **Encerrar campanha** para voltar ao menu. Abra **Memórias** para ver o registro final.
 
 ## Build para Windows
 
 Na Unity, abra **File → Build Profiles**, selecione **Windows** com arquitetura **Intel 64-bit** e confira a ordem `MenuPrincipal`, `CinemaPrototipo`, `Bilheteria`, `Manutencao`, `Deposito`, `CorredorServico`, `Sala2`, `Saguao`, `Administracao`, `ArquivoFechado` e `UltimaSessao`. Use **Build And Run** e escolha `Builds/Windows/TheLastSection.exe` como destino. Ao mover o jogo, leve a pasta de saída inteira.
 
-O executável usa o nome **The Last Section**, versão `1.63` e exibição padrão de **1920 × 1080** em tela cheia sem bordas. A demonstração também pode ser feita no Play Mode do Editor.
+O executável usa o nome **The Last Section**, versão `1.64` e exibição padrão de **1920 × 1080** em tela cheia sem bordas. A demonstração também pode ser feita no Play Mode do Editor.
 
 ## Tecnologias e documentos
 
@@ -248,6 +252,7 @@ Unity 6000.6.6f1, C#, URP 17.6.0, Input System 1.20.0 e Unity UI 2.6.0.
 
 | Versão | Entrega |
 |---|---|
+| `v1.64` | Entrada, corredores laterais, preparação e montagem revistos em A Última Sessão. |
 | `v1.63` | Catálogo, posições dos porta-rolos e recolha do rolo B sinalizados no Arquivo Fechado. |
 | `v1.62` | Recepção, documentos e cronologia sinalizados, com a cópia do protocolo elevada na gaveta. |
 | `v1.61` | Recepção, espera, mural e acesso administrativo sinalizados no Saguão. |

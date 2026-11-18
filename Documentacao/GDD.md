@@ -362,6 +362,14 @@ A coleta registra o rolo B e a anotação de Helena em **Memórias**. A ordem do
 
 A última fase começa na sala principal do Aurora. Lia já tem o rolo B guardado no Arquivo Fechado. A anotação de Helena, consultável com **J**, indica que o rolo A deve ser exibido primeiro. No passado, Lia recolhe o rolo A na bancada e usa o painel à esquerda para direcionar a luz para a tela. No presente, instala os dois rolos e inicia a projeção.
 
+#### Percurso de A Última Sessão
+
+| Trecho | Orientação e função |
+|---|---|
+| Entrada da sala principal | O pórtico marca a passagem do projetor temporal para a área de preparação. A passadeira segue até a tela do Cine Aurora. Os corredores laterais permitem contornar a mesa e chegar à frente da sala. |
+| Preparação no Passado | As faixas levam ao painel de alinhamento à esquerda e à bancada do rolo A à direita. Lia recupera o início do filme e deixa o feixe pronto para a exibição. |
+| Montagem no Presente | A mesa identifica as duas posições e o comando de exibição. A anotação de Helena dá a ordem A e B. O letreiro acima da tela identifica o cinema durante a exibição dos depoimentos recuperados. |
+
 **A Última Sessão · Cine Aurora**
 
 > O rolo B está comigo. Vou buscar no passado o começo que Helena guardou na cabine e direcionar a luz para a tela. No presente, posso montar a projeção na ordem que ela deixou.

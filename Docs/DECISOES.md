@@ -1,6 +1,6 @@
 # Registro de decisões
 
-Atualizado em 18/11/2026. O usuário autorizou a revisão gráfica 2D e as revisões de mapa da Cabine, da Bilheteria, da Manutenção, do Depósito, do Corredor de Serviço, da Sala 2, do Saguão, da Administração e do Arquivo Fechado em 3A a 3I. O escopo e o estado de execução estão em [STATUS](STATUS.md).
+Atualizado em 18/11/2026. O usuário autorizou a revisão gráfica 2D e as revisões de mapa da Cabine, da Bilheteria, da Manutenção, do Depósito, do Corredor de Serviço, da Sala 2, do Saguão, da Administração, do Arquivo Fechado e de A Última Sessão em 3A a 3J. O escopo e o estado de execução estão em [STATUS](STATUS.md).
 
 | ID | Data | Decisão | Motivo / consequência |
 |---|---|---|---|
@@ -54,6 +54,7 @@ Atualizado em 18/11/2026. O usuário autorizou a revisão gráfica 2D e as revis
 | D-048 | 18/11/2026 | Destacar a recepção e a espera e orientar cada fonte do Saguão pelo cenário. | A sinalização da Administração marca a continuidade narrativa atrás da mesa. O resultado da comparação abre a próxima fase. Os colliders novos se limitam ao balcão. |
 | D-049 | 18/11/2026 | Sinalizar a cronologia e apoiar a cópia do protocolo em uma pilha dentro da gaveta. | A aba podia ocultar a folha em visão normal. A pilha reposiciona os elementos visuais e o colisor da cópia permanece na posição original. A faixa de leitura acompanha a revelação. |
 | D-050 | 18/11/2026 | Numerar as posições do armário nas duas épocas e sinalizar catálogo, leitor e recolha. | Os números representam posições fixas, enquanto os símbolos mudam com o puzzle. A placa Rolo B e a faixa ficam sob o objeto que o evento da tampa ativa. |
+| D-051 | 18/11/2026 | Marcar a entrada da sala principal, os comandos de preparação e o Cine Aurora. | A câmera original enquadra o letreiro e o fotograma. As faixas indicam as tarefas existentes. As oito poltronas das pontas se aproximam do centro para ampliar as passagens ao lado das colunas. |
 
 ## Propostas que ainda precisam de decisão
 

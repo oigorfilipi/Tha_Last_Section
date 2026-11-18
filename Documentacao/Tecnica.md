@@ -18,7 +18,7 @@ O save atual usa PlayerPrefs para conclusões/memórias e preferências. Continu
 |---|---|
 | Editor | Unity 6000.6.6f1 |
 | Plataforma-alvo | Windows x64 |
-| Configuração da versão | The Last Section 1.63, padrão de 1920 × 1080 em tela cheia sem bordas |
+| Configuração da versão | The Last Section 1.64, padrão de 1920 × 1080 em tela cheia sem bordas |
 | Renderização | URP 17.6.0 |
 | Entrada | Input System 1.20.0 |
 | Interface | Unity UI 2.6.0, Canvas, EventSystem e Input System UI Input Module |
@@ -226,6 +226,8 @@ Em **Investigação do arquivo**, as listas **Past Slots** e **Present Slots** s
 No objeto **Compartimento do rolo B**, o Animator **Arquivo** aciona o clip **AbrirArquivo**. Na janela **Animation**, a trilha **Folha → Position.y** tem keyframes nos quadros 0, 9 e 36, com alturas locais 0, 0,15 e 0,89. O BoxCollider acompanha a tampa. No quadro 35, o evento **RevealContents** do clipe invoca o **CompartmentRelease** no mesmo objeto do Animator. O campo **Contents** aponta para **Rolo B**, inicialmente inativo. O Animator conserva o estado ao desativar o Presente.
 
 ## A Última Sessão
+
+Em `UltimaSessao.unity`, **Sala principal do Cine Aurora** agrupa o pórtico, o painel do letreiro e o friso do estrado. O pórtico usa Box Colliders nos dois pés e na verga, com vão livre de 3,34 m por 3,01 m. As instâncias de **Poltrona** nas pontas das quatro fileiras foram deslocadas de x ±4,70 m para ±4,55 m. A passagem junto às colunas passou de cerca de 0,70 m para 0,85 m. Em **Passado**, as faixas levam à bancada e ao painel. Em **Presente**, a mesa contém as placas dos encaixes e do comando Exibir. Edite as instâncias de **Placa de orientação** e as malhas na Hierarchy. O letreiro fica acima da imagem na **Câmera da exibição** original. O [roteiro do mapa de A Última Sessão](../Docs/VALIDACAO_3J_ULTIMA_SESSAO.md) descreve o enquadramento conferido e o Play Mode pendente.
 
 A cena **UltimaSessao** reutiliza os prefabs **Jogador**, **Projetor**, **Projetor de fotogramas** e **Poltrona**. **Versões da sala principal → Passado** contém o rolo A e o comando de alinhamento. **Presente** contém os encaixes, o interruptor e a tela em Canvas World Space.
 

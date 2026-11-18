@@ -114,7 +114,11 @@ A etapa demarcou recepção e consulta, identificou o quadro e o armário e cone
 
 ## Revisão do mapa do Arquivo Fechado — v1.63, 18/11/2026
 
-A etapa distinguiu o catálogo, as estantes e os dois lados do mecanismo. As posições numeradas mantêm a correspondência entre os armários do Passado e do Presente. A sinalização da coleta aparece com o rolo B. Os testes de planta, mira e navegação isolaram os estados da tampa. O [roteiro da entrega](../Docs/VALIDACAO_3I_ARQUIVO.md) registra a validação em jogo pendente. A próxima revisão prevista é A Última Sessão.
+A etapa distinguiu o catálogo, as estantes e os dois lados do mecanismo. As posições numeradas mantêm a correspondência entre os armários do Passado e do Presente. A sinalização da coleta aparece com o rolo B. Os testes de planta, mira e navegação isolaram os estados da tampa. O [roteiro da entrega](../Docs/VALIDACAO_3I_ARQUIVO.md) registra a validação em jogo pendente.
+
+## Revisão do mapa de A Última Sessão — v1.64, 18/11/2026
+
+O pórtico e os comandos sinalizados dão continuidade ao percurso dos rolos. O letreiro identifica o Cine Aurora no enquadramento final. A análise geométrica identificou a folga insuficiente ao lado das colunas no Presente. O ajuste das poltronas das pontas liberou os dois corredores. A verificação também confirmou o acesso às cinco estações e a imagem inteira na câmera original. O [roteiro da entrega](../Docs/VALIDACAO_3J_ULTIMA_SESSAO.md) registra os testes de exibição e conclusão pendentes em jogo. A entrega encerra a revisão dos dez mapas. A próxima frente é a prova visual na Cabine.
 
 ## Cronograma acadêmico de referência
 

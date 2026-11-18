@@ -224,7 +224,7 @@ As medidas abaixo são escalas X/Z dos pisos principais serializados, em unidade
 - **Preservar:** consequência das fases anteriores, montagem de dois rolos, câmera da exibição e memória final.
 - **Riscos:** montagem simples para uma fase final; encenação atual é sequência de imagens/textos, não cinematográfica com movimentos de câmera ou falas gravadas. Sem skip da exibição; retorno ao menu encerra a progressão. Não confundir o texto narrativo “ouvir” com áudio de voz implementado.
 - **Teste:** os ensaios isolados exercitaram bloqueios de montagem, as quatro pausas, gravação única, epílogo, Memórias e retorno ao menu. O [roteiro de A Última Sessão](VALIDACAO_2C3_ULTIMA_SESSAO.md) mantém os casos de execução no Editor, incluindo teclas, câmera, áudio e retorno após reabrir o jogo.
-- **Mapa proposto:** acesso à sala principal e área de projeção que retomem elementos aprendidos; evitar uma nova lista de tarefas que atrase artificialmente o desfecho.
+- **Mapa revisado na v1.64.** O pórtico marca a sala principal. As faixas distinguem a preparação no Passado e os rótulos localizam os encaixes e o botão de exibição no Presente. O letreiro do Cine Aurora fica acima do fotograma. O ajuste das poltronas das pontas ampliou de cerca de 0,70 m para 0,85 m o vão junto às colunas. Consulte o [roteiro do mapa de A Última Sessão](VALIDACAO_3J_ULTIMA_SESSAO.md).
 
 ## 5. Jogabilidade, persistência e experiência
 
@@ -388,3 +388,5 @@ A tarefa **2A** foi autorizada após esta auditoria. O [registro de validação]
 **Acompanhamento 3H · Administração — v1.62.** A planta preserva a circulação fora do novo balcão e confirma aproximação ao quadro e aos documentos. Cinco pontos de mira na faixa permitem ver a folha sobre a pilha após a abertura. Os keyframes e o colisor da cópia foram conferidos contra a v1.61. Consulte o [roteiro do mapa da Administração](VALIDACAO_3H_ADMINISTRACAO.md).
 
 **Acompanhamento 3I · Arquivo Fechado — v1.63.** A inspeção confirmou a circulação, as seis estações e a correspondência das posições do armário nas duas épocas. A nova sinalização do rolo acompanha o evento da tampa. Consulte o [roteiro do mapa do Arquivo Fechado](VALIDACAO_3I_ARQUIVO.md) para repetir a abertura e a transição na Unity.
+
+**Acompanhamento 3J · A Última Sessão — v1.64.** A inspeção conferiu as rotas por época, as cinco estações, a passagem sob o pórtico e o enquadramento 16:9. No Presente, a nova folga nas laterais permite contornar a mesa e alcançar a frente da sala na análise em planta. Os dez mapas da etapa 3 foram revisados. As validações em jogo continuam nos roteiros de cada fase, incluindo o [roteiro do mapa de A Última Sessão](VALIDACAO_3J_ULTIMA_SESSAO.md).
