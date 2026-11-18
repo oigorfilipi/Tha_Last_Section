@@ -4,6 +4,10 @@ The Last Section é um quebra-cabeça 3D em primeira pessoa. Num cinema abandona
 
 O projeto é desenvolvido para a V2 de Projeto de Jogos Digitais II da UNITRI. O alvo é Windows e a direção visual é low poly.
 
+## Mapa do Corredor de Serviço — v1.59
+
+No **Posto de vigia**, a placa **Lanterna** indica a bancada no Passado. No Presente, a faixa faz a curva até a **Saída lateral**. Examine as três marcas com a lanterna para abrir a grade e chegar ao **Registro**. Consulte o [roteiro do mapa do Corredor de Serviço](Docs/VALIDACAO_3E_CORREDOR.md).
+
 ## Mapa do Depósito — v1.58
 
 Na **Triagem**, o mapa e o comando de reposição ficam à esquerda. No Passado, as faixas e as placas de quadrado e círculo indicam para onde empurrar cada caixa. No Presente, siga a **Passagem** até a etiqueta de transferência. Consulte o [roteiro do mapa do Depósito](Docs/VALIDACAO_3D_DEPOSITO.md).
@@ -171,9 +175,9 @@ A direção futura é Low-Poly Stylized com Cel Shading, Presente azul acolhedor
 ## Fase 5 · Corredor de Serviço
 
 1. Com a etiqueta do Depósito salva, abra **Corredor de Serviço** no menu e leia a abertura.
-2. Troque para o passado com **E** no projetor. Pegue a lanterna com **E** na bancada do posto de vigia, à esquerda. Use **F** para ligar ou desligar a luz.
-3. Volte ao presente. Ilumine o rodapé e use **E** em cada par de faixas na ordem do objetivo. Procure primeiro à esquerda, depois à direita antes da curva e, por fim, à esquerda no corredor lateral.
-4. Com três marcas registradas, veja a grade subir. Atravesse e leia o registro com **E**. Use **Próxima fase** para abrir a Sala 2 ou consulte a descoberta em **Memórias**.
+2. Troque para o Passado com **E** no projetor. Procure a placa **Lanterna** no posto de vigia à esquerda e pegue o equipamento com **E**. Use **F** para ligar ou desligar a luz.
+3. Volte ao Presente. Ilumine o rodapé e use **E** em cada par de marcas na ordem do objetivo. Procure primeiro à esquerda, depois à direita antes da curva e, por fim, à esquerda no corredor lateral. A faixa do piso indica onde virar.
+4. Com três marcas registradas, aguarde a grade da **Saída lateral** subir. Atravesse e leia o **Registro** com **E**. Use **Próxima fase** para abrir a Sala 2 ou consulte a descoberta em **Memórias**.
 
 ## Fase 6 · Sala 2
 
@@ -214,7 +218,7 @@ A direção futura é Low-Poly Stylized com Cel Shading, Presente azul acolhedor
 
 Na Unity, abra **File → Build Profiles**, selecione **Windows** com arquitetura **Intel 64-bit** e confira a ordem `MenuPrincipal`, `CinemaPrototipo`, `Bilheteria`, `Manutencao`, `Deposito`, `CorredorServico`, `Sala2`, `Saguao`, `Administracao`, `ArquivoFechado` e `UltimaSessao`. Use **Build And Run** e escolha `Builds/Windows/TheLastSection.exe` como destino. Ao mover o jogo, leve a pasta de saída inteira.
 
-O executável usa o nome **The Last Section**, versão `1.58` e exibição padrão de **1920 × 1080** em tela cheia sem bordas. A demonstração também pode ser feita no Play Mode do Editor.
+O executável usa o nome **The Last Section**, versão `1.59` e exibição padrão de **1920 × 1080** em tela cheia sem bordas. A demonstração também pode ser feita no Play Mode do Editor.
 
 ## Tecnologias e documentos
 
@@ -228,6 +232,7 @@ Unity 6000.6.6f1, C#, URP 17.6.0, Input System 1.20.0 e Unity UI 2.6.0.
 
 | Versão | Entrega |
 |---|---|
+| `v1.59` | Posto de vigia demarcado, curva e saída lateral sinalizadas no Corredor de Serviço. |
 | `v1.58` | Triagem, fileiras de manobra e passagem de serviço sinalizadas no Depósito. |
 | `v1.57` | Áreas de trabalho demarcadas, quadro sinalizado e ligação de serviço até o registro na Manutenção. |
 | `v1.56` | Fila com divisores, guichês numerados e arquivo identificado na Bilheteria. |

@@ -199,6 +199,14 @@ As caixas estacionadas no passado assumem as mesmas posições no presente. Quan
 
 A etiqueta do Depósito leva Lia ao corredor. No passado, o posto de vigia ainda guarda uma lanterna, e a porta do corredor está fechada. Lia pega a lanterna na bancada e retorna ao presente com ela.
 
+#### Percurso do Corredor de Serviço
+
+| Trecho | Orientação e função |
+|---|---|
+| Posto de vigia | Um piso distinto marca a bancada à esquerda da chegada. A placa Lanterna aparece no Passado, junto ao equipamento que Lia leva para o Presente. |
+| Curva de serviço | No Presente, a faixa no piso faz a curva à direita. As placas identificam a curva e a saída principal interditada. Para localizar as marcas de Inês, Lia segue o objetivo e aponta a lanterna para os rodapés. |
+| Saída lateral | A grade abre após registrar as três marcas. Atrás dela, Lia encontra o registro que indica a porta de serviço da Sala 2. |
+
 **Corredor de Serviço**
 
 > A etiqueta de Inês menciona duas faixas no rodapé. No presente, a luz do corredor quase não alcança o chão. Vou procurar a lanterna no antigo posto de vigia e seguir as marcas até a saída lateral.

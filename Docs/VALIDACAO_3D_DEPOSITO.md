@@ -31,3 +31,5 @@ Abra `Assets/TheLastSection/Scenes/MenuPrincipal.unity`. Pressione Play e seleci
 | Concluir e avançar | Siga as duas marcas de Inês até a etiqueta das **22h17** e leia com **E**. A etiqueta entra em **Memórias** e **Próxima fase** abre o **Corredor de Serviço**. |
 
 Se uma caixa travar ou a troca impedir o avanço, anote a época, a ordem de encaixe e o estado do HUD. Confira o Console e use o [roteiro de encaixe e reposição](VALIDACAO_2C3_DEPOSITO.md) para os casos de vaga obstruída. O Play Mode, a renderização, o comportamento físico durante a manobra e o avanço via menu permanecem pendentes.
+
+A revisão seguinte está no [roteiro do mapa do Corredor de Serviço](VALIDACAO_3E_CORREDOR.md).

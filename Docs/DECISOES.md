@@ -1,6 +1,6 @@
 # Registro de decisões
 
-Atualizado em 18/11/2026. O usuário autorizou a revisão gráfica 2D e as revisões de mapa da Cabine, da Bilheteria, da Manutenção e do Depósito em 3A a 3D. O escopo e o estado de execução estão em [STATUS](STATUS.md).
+Atualizado em 18/11/2026. O usuário autorizou a revisão gráfica 2D e as revisões de mapa da Cabine, da Bilheteria, da Manutenção, do Depósito e do Corredor de Serviço em 3A a 3E. O escopo e o estado de execução estão em [STATUS](STATUS.md).
 
 | ID | Data | Decisão | Motivo / consequência |
 |---|---|---|---|
@@ -49,6 +49,7 @@ Atualizado em 18/11/2026. O usuário autorizou a revisão gráfica 2D e as revis
 | D-043 | 18/11/2026 | Demarcar a fila com dois divisores, separar o arquivo com uma travessa e usar placas nos guichês e gavetas. | A mesma circulação serve às duas épocas. Os rótulos mostram a posição de cada gaveta. O mapa e o canhoto continuam necessários para descobrir a correspondência do assento. |
 | D-044 | 18/11/2026 | Estender as faixas da Manutenção às áreas de trabalho e ligar visualmente o quadro ao registro. | As placas localizam pistas e comandos. Linha ativa herda o estado do indicador de energia, e a ligação termina atrás do compartimento, fora do trajeto da tampa. |
 | D-045 | 18/11/2026 | Organizar o Depósito em triagem, manobra e passagem reaproveitando as zonas do mapa. | As faixas e as placas acompanham as fileiras e reforçam os símbolos. A verga fica sobre a passagem de 2 m. A circulação e o encaixe continuam usando os volumes existentes. |
+| D-046 | 18/11/2026 | Sinalizar o posto de vigia e a curva do Corredor de Serviço, com distinção entre a porta interditada e a saída lateral. | A faixa indica o caminho até a grade. Lanterna e objetivo guiam a procura nos rodapés. Placas e faixas são visuais e ficam nos grupos de época correspondentes. |
 
 ## Propostas que ainda precisam de decisão
 

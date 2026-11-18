@@ -18,7 +18,7 @@ O save atual usa PlayerPrefs para conclusões/memórias e preferências. Continu
 |---|---|
 | Editor | Unity 6000.6.6f1 |
 | Plataforma-alvo | Windows x64 |
-| Configuração da versão | The Last Section 1.58, padrão de 1920 × 1080 em tela cheia sem bordas |
+| Configuração da versão | The Last Section 1.59, padrão de 1920 × 1080 em tela cheia sem bordas |
 | Renderização | URP 17.6.0 |
 | Entrada | Input System 1.20.0 |
 | Interface | Unity UI 2.6.0, Canvas, EventSystem e Input System UI Input Module |
@@ -126,6 +126,8 @@ O prefab **Marcador de carga** contém uma placa escura e o símbolo claro. A ma
 O prefab **Caixa de arquivo** contém o modelo low poly. As instâncias são filhas dos objetos com BoxCollider. No passado, esses objetos têm Rigidbody e respondem ao `PushRigidbody` do jogador. Para alterar uma vaga, selecione-a no passado e confira o BoxCollider, **Crate**, **Present Crate** e **Parked Indicator**. A consulta de espaço usa o BoxCollider no mesmo objeto do Rigidbody. Ela ignora o trigger da vaga, a própria caixa e colisões desativadas pela configuração de física. O comando de reposição restaura as posições iniciais das duas épocas e limpa o aviso de obstrução. `SceneFlow` usa o registro salvo da Manutenção para habilitar o Depósito, e `MemoryArchive` apresenta a etiqueta quando salva.
 
 ## Corredor de Serviço
+
+Em `CorredorServico.unity`, os objetos **Piso do posto de vigia** e **Placa · POSTO DE VIGIA** ficam em **Estrutura do corredor**. A placa **LANTERNA** fica no **Passado**. No **Presente**, três malhas compõem as faixas antes, durante e após a curva até o registro. As outras quatro placas identificam a curva, a porta interditada, a saída lateral e o registro. Edite as instâncias de **Placa de orientação** pelo Rect Transform e pelo conteúdo do Text. As quatro malhas são visuais e o texto tem Raycast Target desmarcado. Confira o [roteiro do mapa do Corredor de Serviço](../Docs/VALIDACAO_3E_CORREDOR.md) para verificar feixe, grade e avanço na Unity.
 
 A cena **CorredorServico** tem um posto de vigia, um corredor principal e a saída lateral. **Versões do corredor → Passado** contém a lanterna da bancada e a porta fechada. **Presente** contém as três marcas, a luz de emergência e o registro. A grade integra a estrutura compartilhada.
 

@@ -4,11 +4,19 @@ Atualizado em **18/11/2026**. Projeto: `I:/1 - Projetos Pessoais/Jogos/ProvaGabr
 
 ## Ponto exato de retomada
 
-- **3D · Mapa do Depósito revisado em v1.58.** A triagem está marcada no piso, as duas fileiras ligam as caixas às vagas e a passagem de serviço leva à etiqueta no Presente.
-- Os 93 scripts compilaram. A inspeção confirmou os volumes e as rotas da v1.57 em oito cenários. Os 28 ensaios isolados do Depósito e a regressão da campanha passaram. A validação em jogo está pendente no [roteiro do mapa do Depósito](VALIDACAO_3D_DEPOSITO.md).
-- Base auditada: `098c42d` (`v1.37.1`). Auditoria: `0bd7360` (`v1.38`). Entrega anterior: `d4e7fd1` (`v1.57`). Versão do aplicativo **1.58**.
-- Próxima frente prevista **3E · Corredor de Serviço**, após autorização.
+- **3E · Mapa do Corredor de Serviço revisado em v1.59.** O posto de vigia e a curva têm faixas próprias. As placas distinguem a porta principal interditada da saída lateral.
+- Os 93 scripts compilaram, a navegação em planta passou nos três estados avaliados e os 29 ensaios isolados do Corredor passaram. A tentativa do Editor em lote encerrou durante a inicialização com erro de WMI. O Play Mode segue pendente no [roteiro do mapa do Corredor de Serviço](VALIDACAO_3E_CORREDOR.md).
+- Base auditada `098c42d` (`v1.37.1`). Auditoria `0bd7360` (`v1.38`). Entrega anterior `5502e8c` (`v1.58`). Versão do aplicativo **1.59**.
+- Próxima frente prevista **3F · Sala 2**, após autorização.
 - Alteração preexistente preservada fora das entregas: `Assets/TheLastSection/Materials/Pele quente.mat`. SHA-256 conferido: `92402ee0b2b01b8fe4081fb00d1d041249aa9737ae7910fbbd7c3d08a111139e`.
+
+## Execução da etapa 3E · Mapa do Corredor de Serviço
+
+O piso e a placa do posto fazem parte da estrutura compartilhada. A placa da lanterna pertence ao Passado. No Presente, a faixa segue a curva à direita, há uma pausa na grade e o piso destaca o trecho do registro.
+
+Foram conferidos os valores dos componentes originais, o acesso ao projetor e à lanterna, os pontos de mira das três marcas e a chegada ao registro após a abertura. Os 29 ensaios isolados do Corredor e a regressão da campanha passaram. A Unity não chegou a importar a cena na tentativa em lote. Siga o [roteiro do mapa do Corredor de Serviço](VALIDACAO_3E_CORREDOR.md) no Editor.
+
+Commit local `[Mapa] Revisados o posto de vigia e a saída lateral do Corredor de Serviço - v1.59` e tag `v1.59`. Publicação remota pendente.
 
 ## Execução da etapa 3D · Mapa do Depósito
 
@@ -201,7 +209,7 @@ A base e os **247 hashes do inventário** foram reconferidos, sem diferenças. A
 2. **2B.1 e 2B.2:** verificar no jogo trocas livres e recusadas, colisores durante as animações, coleta e leitura das formas em monocromia.
 3. **2C.1:** executar o roteiro de save/reinício na Unity. **2C.2:** confirmar o avanço e o encerramento na Unity. **2C.3:** executar os roteiros pendentes da Cabine, da Bilheteria, da Manutenção, do Depósito, do Corredor de Serviço, da Sala 2, do Saguão, da Administração, do Arquivo Fechado e de A Última Sessão.
 4. **2D:** conferir a importação e o Console. Executar o [roteiro da URP](VALIDACAO_2D.md) nos modos Padrão e Econômica.
-5. **3A:** percorrer a Cabine nas duas épocas conforme o [roteiro do mapa da Cabine](VALIDACAO_3A_CABINE.md). Confirme a Bilheteria pelo [roteiro do mapa da Bilheteria](VALIDACAO_3B_BILHETERIA.md). Confirme a Manutenção pelo [roteiro do mapa da Manutenção](VALIDACAO_3C_MANUTENCAO.md). Confirme o Depósito pelo [roteiro do mapa do Depósito](VALIDACAO_3D_DEPOSITO.md). A próxima revisão planejada é **3E · Corredor de Serviço**, após autorização.
+5. **3A:** percorrer a Cabine nas duas épocas conforme o [roteiro do mapa da Cabine](VALIDACAO_3A_CABINE.md). Confirme a Bilheteria pelo [roteiro do mapa da Bilheteria](VALIDACAO_3B_BILHETERIA.md). Confirme a Manutenção pelo [roteiro do mapa da Manutenção](VALIDACAO_3C_MANUTENCAO.md). Confirme o Depósito pelo [roteiro do mapa do Depósito](VALIDACAO_3D_DEPOSITO.md). Confirme o Corredor de Serviço pelo [roteiro do mapa do Corredor de Serviço](VALIDACAO_3E_CORREDOR.md). A próxima revisão planejada é **3F · Sala 2**, após autorização.
 
 ## Documentos e evidências duráveis
 

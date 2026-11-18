@@ -94,7 +94,11 @@ A etapa 3C organizou a bancada e a área de consulta e marcou a ligação entre 
 
 ## Revisão do mapa do Depósito — v1.58, 18/11/2026
 
-A fase ganhou orientação para o mapa e o comando de reposição, duas fileiras de manobra com placas acima das vagas e uma passagem sinalizada até a etiqueta de Inês. A inspeção preservou a circulação nas duas épocas para zero, uma ou duas vagas ocupadas. O [roteiro da entrega](../Docs/VALIDACAO_3D_DEPOSITO.md) mantém a verificação em jogo das duas ordens, da reposição e da recompensa. A próxima revisão prevista é o Corredor de Serviço.
+A fase ganhou orientação para o mapa e o comando de reposição, duas fileiras de manobra com placas acima das vagas e uma passagem sinalizada até a etiqueta de Inês. A inspeção preservou a circulação nas duas épocas para zero, uma ou duas vagas ocupadas. O [roteiro da entrega](../Docs/VALIDACAO_3D_DEPOSITO.md) mantém a verificação em jogo das duas ordens, da reposição e da recompensa. A revisão seguinte está descrita abaixo.
+
+## Revisão do mapa do Corredor de Serviço — v1.59, 18/11/2026
+
+O posto de vigia, a curva e a saída lateral agora têm sinalização própria. O trecho principal interditado reforça a informação do registro de Inês. A inspeção preservou o acesso às três marcas e ao registro conforme o estado da grade. O Editor em lote encerrou antes da importação. O [roteiro da entrega](../Docs/VALIDACAO_3E_CORREDOR.md) reúne os testes em jogo. A próxima revisão prevista é a Sala 2.
 
 ## Cronograma acadêmico de referência
 

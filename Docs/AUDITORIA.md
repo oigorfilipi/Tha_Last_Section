@@ -179,7 +179,7 @@ As medidas abaixo são escalas X/Z dos pisos principais serializados, em unidade
 - **Preservar:** ferramenta que condiciona a investigação. A validação considera alcance, cone e obstrução por raycast, não apenas lanterna ligada.
 - **Riscos:** a luz precisa continuar legível nos dois níveis de qualidade e no futuro Toon Shader. O raycast até o centro do alvo pode falhar se outro collider o encobrir; ainda não reproduzido. Confirmar alcance das marcas baixas e guia visual da curva.
 - **Teste:** F desligado, iluminar fora do cone, obstáculo entre luz e marca, ordem errada, retorno após abrir grade; comparar Padrão/Econômico e efeitos desligados.
-- **Mapa proposto:** posto de vigia, curva de serviço e saída lateral com pontos de orientação; ruídos/vestígios secundários devem apoiar a rota, não distrair da marca necessária.
+- **Mapa revisado na v1.59.** O piso do posto leva à bancada. No Presente, a faixa muda de direção na curva, a porta principal é identificada como interditada e a sinalização da saída lateral marca o caminho ao registro. A análise manteve as linhas de mira das três marcas. Consulte o [roteiro do mapa do Corredor de Serviço](VALIDACAO_3E_CORREDOR.md) para o Play Mode.
 
 ### 4.6 Sala 2
 
@@ -378,3 +378,5 @@ A tarefa **2A** foi autorizada após esta auditoria. O [registro de validação]
 **Acompanhamento 3C · Manutenção — v1.57.** A cena ganhou áreas de trabalho demarcadas, oito placas e uma ligação visual entre o quadro e o compartimento. A inspeção confirmou os mesmos volumes de colisão e linhas de mira para as sete interações. [roteiro do mapa da Manutenção](VALIDACAO_3C_MANUTENCAO.md).
 
 **Acompanhamento 3D · Depósito — v1.58.** A triagem, as fileiras e o corredor recebem orientação própria. A comparação em planta confirmou a mesma circulação nos oito cenários avaliados e o acesso à etiqueta com as duas vagas ocupadas. Consulte o [roteiro do mapa do Depósito](VALIDACAO_3D_DEPOSITO.md) para o Play Mode.
+
+**Acompanhamento 3E · Corredor de Serviço — v1.59.** A circulação foi comparada em planta no Passado e no Presente com a grade fechada e aberta. As três marcas continuam alcançáveis com a lanterna a partir dos pontos de observação avaliados. A tentativa em lote da Unity encerrou na inicialização com erro de WMI. Consulte o [roteiro do mapa do Corredor de Serviço](VALIDACAO_3E_CORREDOR.md).
