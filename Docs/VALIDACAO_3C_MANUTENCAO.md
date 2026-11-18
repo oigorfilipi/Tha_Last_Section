@@ -27,4 +27,4 @@ Abra **Manutenção** pelo menu ou pela conclusão da Bilheteria. Os estados do 
 | Conclusão | Leia o registro após a abertura. **Próxima fase** deve carregar o **Depósito**. Em outra tentativa, reinicie para verificar o retorno do módulo e o indicador apagado. |
 | Legibilidade | Confira os rótulos em **Padrão** e **Econômica**, de frente e ao passar pelo quadro. |
 
-A próxima revisão prevista é **3D · Depósito**, após autorização.
+A revisão seguinte foi registrada no [roteiro do mapa do Depósito](VALIDACAO_3D_DEPOSITO.md).

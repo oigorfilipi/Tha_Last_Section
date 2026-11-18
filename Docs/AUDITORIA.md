@@ -170,7 +170,7 @@ As medidas abaixo são escalas X/Z dos pisos principais serializados, em unidade
 - **Preservar:** consequência espacial direta entre épocas e recuperação explícita de puzzle.
 - **Riscos:** empurrão compartilhado com a Cabine e colisões durante a troca aguardam Play Mode. A v1.41 diferenciou as vagas por símbolo. Na v1.47, o encaixe preserva a exigência de entrada do centro da caixa e verifica a ocupação na posição final.
 - **Teste:** caixa errada, aproximação lateral, duas caixas juntas, reset após encaixar uma/duas, alternância com caixa em movimento e travessia final. Confirmar que reset recompõe as duas épocas.
-- **Mapa proposto:** corredor de transporte, área de triagem e estoque com rotas de manobra; não estreitar passagem sem testar raio/cápsula e dimensões das caixas.
+- **Mapa revisado na v1.58.** O piso destaca a triagem, as duas fileiras acompanham as vagas e a verga identifica a passagem no Presente. A geometria estática foi conferida nos quatro estados de encaixe em cada época. A validação física permanece pendente. Consulte o [roteiro do mapa do Depósito](VALIDACAO_3D_DEPOSITO.md).
 
 ### 4.5 Corredor de Serviço
 
@@ -376,3 +376,5 @@ A tarefa **2A** foi autorizada após esta auditoria. O [registro de validação]
 **Acompanhamento 3B · Bilheteria — v1.56.** A fila ganhou dois divisores compartilhados, e o percurso se divide entre guichês e arquivo. As oito placas distinguem as épocas e a posição das gavetas. A inspeção conferiu a passagem e a mira para os objetos de investigação. [roteiro do mapa da Bilheteria](VALIDACAO_3B_BILHETERIA.md).
 
 **Acompanhamento 3C · Manutenção — v1.57.** A cena ganhou áreas de trabalho demarcadas, oito placas e uma ligação visual entre o quadro e o compartimento. A inspeção confirmou os mesmos volumes de colisão e linhas de mira para as sete interações. [roteiro do mapa da Manutenção](VALIDACAO_3C_MANUTENCAO.md).
+
+**Acompanhamento 3D · Depósito — v1.58.** A triagem, as fileiras e o corredor recebem orientação própria. A comparação em planta confirmou a mesma circulação nos oito cenários avaliados e o acesso à etiqueta com as duas vagas ocupadas. Consulte o [roteiro do mapa do Depósito](VALIDACAO_3D_DEPOSITO.md) para o Play Mode.

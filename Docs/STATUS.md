@@ -4,11 +4,19 @@ Atualizado em **18/11/2026**. Projeto: `I:/1 - Projetos Pessoais/Jogos/ProvaGabr
 
 ## Ponto exato de retomada
 
-- **3C · Mapa da Manutenção revisado em v1.57.** Ramificações no piso destacam a bancada e o diagrama. Um conduíte liga o quadro ao registro. Oito placas orientam as ações, incluindo Linha ativa após a energização.
-- Os 93 scripts compilaram. A inspeção encontrou a mesma circulação e verificou as sete interações. Os 28 ensaios isolados da Manutenção e a regressão da campanha passaram. Validação em jogo pendente no [roteiro do mapa da Manutenção](VALIDACAO_3C_MANUTENCAO.md).
-- Base auditada: `098c42d` (`v1.37.1`). Auditoria: `0bd7360` (`v1.38`). Entrega anterior: `6f86753` (`v1.56`). Versão do aplicativo: **1.57**.
-- Próxima frente prevista: **3D · Revisão do mapa do Depósito**, após autorização.
+- **3D · Mapa do Depósito revisado em v1.58.** A triagem está marcada no piso, as duas fileiras ligam as caixas às vagas e a passagem de serviço leva à etiqueta no Presente.
+- Os 93 scripts compilaram. A inspeção confirmou os volumes e as rotas da v1.57 em oito cenários. Os 28 ensaios isolados do Depósito e a regressão da campanha passaram. A validação em jogo está pendente no [roteiro do mapa do Depósito](VALIDACAO_3D_DEPOSITO.md).
+- Base auditada: `098c42d` (`v1.37.1`). Auditoria: `0bd7360` (`v1.38`). Entrega anterior: `d4e7fd1` (`v1.57`). Versão do aplicativo **1.58**.
+- Próxima frente prevista **3E · Corredor de Serviço**, após autorização.
 - Alteração preexistente preservada fora das entregas: `Assets/TheLastSection/Materials/Pele quente.mat`. SHA-256 conferido: `92402ee0b2b01b8fe4081fb00d1d041249aa9737ae7910fbbd7c3d08a111139e`.
+
+## Execução da etapa 3D · Mapa do Depósito
+
+A triagem pertence à estrutura compartilhada. Mapa, reposição, faixas de manobra e placas das vagas ficam no Passado. No Presente, a verga marca a entrada do corredor e a placa Transferência assinala o fim do percurso, junto à etiqueta.
+
+A comparação em planta verificou os volumes de navegação nos oito estados, a aproximação lateral das caixas e as linhas de mira para projetor, mapa, reposição e etiqueta. O [roteiro do mapa do Depósito](VALIDACAO_3D_DEPOSITO.md) descreve os testes de física, leitura e progressão pendentes em jogo.
+
+Commit local `[Mapa] Revisadas as áreas de manobra e a passagem do Depósito - v1.58` e tag `v1.58`. Publicação remota pendente.
 
 ## Execução da etapa 3C · Mapa da Manutenção
 
@@ -193,7 +201,7 @@ A base e os **247 hashes do inventário** foram reconferidos, sem diferenças. A
 2. **2B.1 e 2B.2:** verificar no jogo trocas livres e recusadas, colisores durante as animações, coleta e leitura das formas em monocromia.
 3. **2C.1:** executar o roteiro de save/reinício na Unity. **2C.2:** confirmar o avanço e o encerramento na Unity. **2C.3:** executar os roteiros pendentes da Cabine, da Bilheteria, da Manutenção, do Depósito, do Corredor de Serviço, da Sala 2, do Saguão, da Administração, do Arquivo Fechado e de A Última Sessão.
 4. **2D:** conferir a importação e o Console. Executar o [roteiro da URP](VALIDACAO_2D.md) nos modos Padrão e Econômica.
-5. **3A:** percorrer a Cabine nas duas épocas conforme o [roteiro do mapa da Cabine](VALIDACAO_3A_CABINE.md). Confirme a Bilheteria pelo [roteiro do mapa da Bilheteria](VALIDACAO_3B_BILHETERIA.md). Confirme a Manutenção pelo [roteiro do mapa da Manutenção](VALIDACAO_3C_MANUTENCAO.md). A próxima revisão planejada é 3D, após autorização.
+5. **3A:** percorrer a Cabine nas duas épocas conforme o [roteiro do mapa da Cabine](VALIDACAO_3A_CABINE.md). Confirme a Bilheteria pelo [roteiro do mapa da Bilheteria](VALIDACAO_3B_BILHETERIA.md). Confirme a Manutenção pelo [roteiro do mapa da Manutenção](VALIDACAO_3C_MANUTENCAO.md). Confirme o Depósito pelo [roteiro do mapa do Depósito](VALIDACAO_3D_DEPOSITO.md). A próxima revisão planejada é **3E · Corredor de Serviço**, após autorização.
 
 ## Documentos e evidências duráveis
 

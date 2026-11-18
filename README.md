@@ -4,6 +4,10 @@ The Last Section é um quebra-cabeça 3D em primeira pessoa. Num cinema abandona
 
 O projeto é desenvolvido para a V2 de Projeto de Jogos Digitais II da UNITRI. O alvo é Windows e a direção visual é low poly.
 
+## Mapa do Depósito — v1.58
+
+Na **Triagem**, o mapa e o comando de reposição ficam à esquerda. No Passado, as faixas e as placas de quadrado e círculo indicam para onde empurrar cada caixa. No Presente, siga a **Passagem** até a etiqueta de transferência. Consulte o [roteiro do mapa do Depósito](Docs/VALIDACAO_3D_DEPOSITO.md).
+
 ## Mapa da Manutenção — v1.57
 
 As faixas guiam até o **Módulo reserva** e o **Diagrama** no Passado. No Presente, os quatro comandos têm rótulos e um conduíte liga o quadro ao compartimento. **Linha ativa** aparece após o teste correto. Consulte o [roteiro do mapa da Manutenção](Docs/VALIDACAO_3C_MANUTENCAO.md).
@@ -160,9 +164,9 @@ A direção futura é Low-Poly Stylized com Cel Shading, Presente azul acolhedor
 ## Fase 4 · Depósito
 
 1. Com o registro da Manutenção salvo, abra **Depósito** no menu e leia a abertura.
-2. No passado, consulte o mapa à esquerda da entrada com **E**. Depois da leitura, **J** reabre o mapa.
-3. Empurre a caixa com **quadrado** para a vaga à esquerda da sua fileira e a caixa com **círculo** para a vaga à direita. As marcas ficam no tampo, na frente das caixas e no chão junto às vagas. Se a caixa não tiver espaço para encaixar, libere a vaga ou use o comando de reposição à esquerda da entrada no passado.
-4. Com `2/2` no HUD, volte ao projetor e troque para o presente. Atravesse a passagem e leia a etiqueta de Inês com **E**. Use **Próxima fase** para abrir o Corredor de Serviço ou consulte a etiqueta em **Memórias**.
+2. No Passado, vá à **Triagem** à esquerda da entrada e consulte o **Mapa de carga** com **E**. Depois da leitura, **J** reabre o mapa.
+3. Empurre a caixa com **quadrado** para a vaga à esquerda da sua fileira e a caixa com **círculo** para a vaga à direita. Siga as faixas das fileiras e as placas acima das vagas, que repetem os símbolos das caixas. Se a caixa não tiver espaço para encaixar, libere a vaga ou use o comando de reposição à esquerda da entrada no passado.
+4. Com `2/2` no HUD, volte ao projetor e troque para o Presente. Atravesse a **Passagem**, siga as marcas de Inês e leia a etiqueta de **Transferência** com **E**. Use **Próxima fase** para abrir o Corredor de Serviço ou consulte a etiqueta em **Memórias**.
 
 ## Fase 5 · Corredor de Serviço
 
@@ -210,7 +214,7 @@ A direção futura é Low-Poly Stylized com Cel Shading, Presente azul acolhedor
 
 Na Unity, abra **File → Build Profiles**, selecione **Windows** com arquitetura **Intel 64-bit** e confira a ordem `MenuPrincipal`, `CinemaPrototipo`, `Bilheteria`, `Manutencao`, `Deposito`, `CorredorServico`, `Sala2`, `Saguao`, `Administracao`, `ArquivoFechado` e `UltimaSessao`. Use **Build And Run** e escolha `Builds/Windows/TheLastSection.exe` como destino. Ao mover o jogo, leve a pasta de saída inteira.
 
-O executável usa o nome **The Last Section**, versão `1.57` e exibição padrão de **1920 × 1080** em tela cheia sem bordas. A demonstração também pode ser feita no Play Mode do Editor.
+O executável usa o nome **The Last Section**, versão `1.58` e exibição padrão de **1920 × 1080** em tela cheia sem bordas. A demonstração também pode ser feita no Play Mode do Editor.
 
 ## Tecnologias e documentos
 
@@ -224,6 +228,7 @@ Unity 6000.6.6f1, C#, URP 17.6.0, Input System 1.20.0 e Unity UI 2.6.0.
 
 | Versão | Entrega |
 |---|---|
+| `v1.58` | Triagem, fileiras de manobra e passagem de serviço sinalizadas no Depósito. |
 | `v1.57` | Áreas de trabalho demarcadas, quadro sinalizado e ligação de serviço até o registro na Manutenção. |
 | `v1.56` | Fila com divisores, guichês numerados e arquivo identificado na Bilheteria. |
 | `v1.55` | Cobertura e sinalização da Cabine com percurso demarcado desde a chegada. |

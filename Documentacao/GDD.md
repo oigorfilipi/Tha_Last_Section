@@ -168,6 +168,14 @@ A leitura confirma a descoberta e salva o registro no arquivo de memórias. O te
 
 O registro da manutenção leva Lia ao depósito. No presente, duas caixas bloqueiam a passagem de serviço. No passado, a sala ainda tem espaço para manobrar e o mapa indica onde guardar cada caixa. Lia combina o quadrado com a vaga à esquerda da própria fileira e o círculo com a vaga à direita. O HUD conta as duas vagas, que ficam verdes ao receber a caixa correta. Ele aponta o símbolo restante a partir do primeiro encaixe. Uma vaga obstruída pede espaço livre ou a reposição das caixas.
 
+#### Percurso do Depósito
+
+| Trecho | Orientação e função |
+|---|---|
+| Triagem | Ao lado da chegada, o piso marca a área do mapa e da reposição. As duas estações ficam disponíveis no Passado. |
+| Manobra e estoque | As faixas transversais marcam as duas fileiras. Lia observa os símbolos nas caixas e nas vagas, com rótulos elevados junto às estantes. |
+| Passagem de serviço | No Presente, a entrada leva às duas marcas de Inês e à etiqueta. As caixas bloqueiam o percurso até Lia estacionar as duas no Passado. |
+
 **Depósito do Cine Aurora**
 
 > O quadro da manutenção indica que a cabine liberou o acesso ao depósito às 22h17. Vou seguir a rota de Inês e procurar a marca que ela deixou junto das caixas.

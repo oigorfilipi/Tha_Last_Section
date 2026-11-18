@@ -91,7 +91,9 @@ Cada revisão começa com a cena atual, utiliza prefabs e produz primeiro um per
 
 **Situação de 3B · Bilheteria.** A v1.56 organiza a fila, os dois guichês e o arquivo da fila B. As placas de época orientam as pistas, e as gavetas são identificadas por posição. A inspeção em planta confirmou a circulação e os acessos de interação. Consulte o [roteiro do mapa da Bilheteria](VALIDACAO_3B_BILHETERIA.md) para o Play Mode pendente.
 
-**Situação de 3C · Manutenção.** A v1.57 demarca bancada e consulta, identifica os comandos e liga o quadro ao registro por um conduíte. A indicação Linha ativa acompanha a energização. A circulação e os sete pontos de interação foram conferidos em planta. Confira o [roteiro do mapa da Manutenção](VALIDACAO_3C_MANUTENCAO.md) para o Play Mode pendente. A próxima revisão planejada é o Depósito, após autorização.
+**Situação de 3C · Manutenção.** A v1.57 demarca bancada e consulta, identifica os comandos e liga o quadro ao registro por um conduíte. A indicação Linha ativa acompanha a energização. A circulação e os sete pontos de interação foram conferidos em planta. Confira o [roteiro do mapa da Manutenção](VALIDACAO_3C_MANUTENCAO.md) para o Play Mode pendente.
+
+**Situação de 3D · Depósito.** A v1.58 demarca a triagem e as duas fileiras de manobra. As placas elevadas reforçam quadrado e círculo e sinalizam a passagem que leva à etiqueta no Presente. A verificação estática comparou a navegação nas duas épocas para os quatro estados das vagas. Confira o [roteiro do mapa do Depósito](VALIDACAO_3D_DEPOSITO.md) para o Play Mode pendente. A próxima revisão planejada é **3E · Corredor de Serviço**, após autorização.
 
 ## Etapa 4 — Reformulação visual
 
