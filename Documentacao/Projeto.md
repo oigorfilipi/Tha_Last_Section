@@ -44,6 +44,10 @@ A primeira entrega de 2C.3 reproduziu e corrigiu a instrução de coleta que per
 
 A segunda entrega de 2C.3 corrigiu os avisos das gavetas e verificou em testes isolados as duas ordens de leitura, a tentativa incorreta, a abertura, o registro e o avanço. O [roteiro da Bilheteria](../Docs/VALIDACAO_2C3_BILHETERIA.md) mantém os critérios de execução em jogo. A revisão continua pela Manutenção após autorização.
 
+## Revisão da Manutenção — v1.46, 17/11/2026
+
+A terceira entrega de 2C.3 alinhou a leitura do registro à abertura animada e corrigiu os objetivos durante a coleta. Foram aprovadas a compilação, a regressão de lógica e a conferência das referências da cena. O [roteiro da Manutenção](../Docs/VALIDACAO_2C3_MANUTENCAO.md) registra o que depende de Play Mode. O Depósito é a próxima fase da revisão.
+
 ## Cronograma acadêmico de referência
 
 A tabela abaixo reproduz os marcos do guia, não as datas reais de execução dos commits. O histórico subsequente registra a evolução efetiva. A cópia do guia informa apresentação em **03/12**, divergindo de 05/12 citado inicialmente; confirmar com a disciplina se houve mudança. Build é recomendada, não obrigatória.

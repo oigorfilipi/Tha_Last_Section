@@ -159,7 +159,7 @@ As medidas abaixo são escalas X/Z dos pisos principais serializados, em unidade
 - **História/recompensa:** diagrama e registro demonstram que a falha elétrica oficial não explica os eventos; a rota de serviço leva ao Depósito.
 - **Ciclo:** obter módulo e diagrama no Passado → transportar módulo entre épocas → instalar no quadro no Presente → selecionar Cabine/Corredor → testar continuidade → ler registro.
 - **Preservar:** ferramenta com função, peça visível em mãos e causalidade temporal compreensível.
-- **Risco:** reconhecimento dos seletores e feedback de tentativa errada precisam de teste real; a remoção antecipada de colisão do painel segue A-011.
+- **Risco:** reconhecimento dos seletores e feedback de tentativa errada precisam de teste real. A Manutenção liberava o registro no início da animação. A v1.46 adia a disponibilidade até a tampa liberar a abertura.
 - **Teste:** testar sem peça, sem pista e com seletores errados; alternar carregando o módulo; instalar uma vez; concluir/reiniciar e conferir módulo/quadros restaurados.
 - **Mapa proposto:** bancada, sala elétrica e acesso de serviço ligados por cabos/sinalização; uma área secundária deve contribuir com evidência da ausência de pane.
 
@@ -352,3 +352,5 @@ A tarefa **2A** foi autorizada após esta auditoria. O [registro de validação]
 **Acompanhamento 2C.3 · Cabine — v1.44.** O objetivo pedia ambos os itens mesmo após a primeira coleta. A correção mostra o item que falta e orienta o contato. A leitura da cena e a lógica da tentativa passaram. Os casos que dependem de colisões, cursor, renderização, Animator e save nativo estão no [roteiro da Cabine](VALIDACAO_2C3_CABINE.md).
 
 **Acompanhamento 2C.3 · Bilheteria — v1.45.** As três gavetas anunciavam a abertura antes das pistas e compartilhavam o aviso de registro após a escolha correta. A mira agora indica as duas pistas necessárias e identifica a gaveta aberta. O teste isolado completou o fluxo até solicitar Manutenção. O [roteiro da Bilheteria](VALIDACAO_2C3_BILHETERIA.md) registra a execução pendente na Unity.
+
+**Acompanhamento 2C.3 · Manutenção — v1.46.** A leitura antecipada do registro foi reproduzida. O Animator passa a liberá-lo no quadro 35, com a tampa nominalmente acima do collider da leitura. As instruções também distinguem o módulo do diagrama. Consulte o [roteiro da Manutenção](VALIDACAO_2C3_MANUTENCAO.md) para a execução em jogo.

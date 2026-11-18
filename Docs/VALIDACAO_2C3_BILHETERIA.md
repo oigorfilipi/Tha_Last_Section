@@ -26,4 +26,4 @@ Abra **MenuPrincipal** no Unity 6000.6.6f1. Para usar uma campanha vazia sem sub
 | Abertura e leitura | Abra a gaveta central. Confira a animação. Apenas a central indica o registro. Mire no registro em frente à gaveta e pressione E. A tela mostra a anotação das 22h17 e os botões de resultado. |
 | Avanço, memória e repetição | **Próxima fase** abre a Manutenção. Confirme o registro em **Memórias** após fechar e reabrir. Em outra conclusão, use **Jogar novamente**. A fase reabre com as duas pistas pendentes, as gavetas fechadas e a memória anterior disponível no menu. |
 
-A próxima fase de revisão é a Manutenção.
+A [revisão da Manutenção](VALIDACAO_2C3_MANUTENCAO.md) foi autorizada e concluída em código e configuração. Os casos da Bilheteria ainda aguardam Play Mode.

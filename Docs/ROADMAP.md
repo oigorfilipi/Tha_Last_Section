@@ -34,7 +34,9 @@ Objetivo: assegurar que as regras existentes possam ser compreendidas, concluíd
 
 **Situação de 2C.3 · Cabine:** em v1.44, o HUD explica a coleta por contato e indica o item que falta. A compilação, os testes de lógica e a conferência dos recursos passaram. O licenciamento manteve a rota em jogo pendente. Os [casos da Cabine](VALIDACAO_2C3_CABINE.md) aguardam execução.
 
-**Situação de 2C.3 · Bilheteria:** em v1.45, a mira acompanha as duas pistas e a gaveta realmente aberta. Testes isolados de conclusão, repetição e avanço passaram. Consulte o [roteiro da Bilheteria](VALIDACAO_2C3_BILHETERIA.md) para confirmar a fase em jogo. A próxima entrega autorizável é a revisão da Manutenção.
+**Situação de 2C.3 · Bilheteria:** em v1.45, a mira acompanha as duas pistas e a gaveta realmente aberta. Testes isolados de conclusão, repetição e avanço passaram. Consulte o [roteiro da Bilheteria](VALIDACAO_2C3_BILHETERIA.md) para confirmar a fase em jogo.
+
+**Situação de 2C.3 · Manutenção:** em v1.46, o objetivo acompanha o item que falta e o registro só é liberado após a tampa subir. Os testes isolados de conclusão, repetição e avanço passaram. A execução em jogo está no [roteiro da Manutenção](VALIDACAO_2C3_MANUTENCAO.md). A próxima entrega é a revisão do Depósito após autorização.
 
 | Entrega pequena | Trabalho proposto | Dependências / aceitação |
 |---|---|---|

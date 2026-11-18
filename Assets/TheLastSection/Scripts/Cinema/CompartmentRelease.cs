@@ -18,9 +18,12 @@ namespace TheLastSection
         }
 
         // Called by the opening clip once the moving cover clears the compartment.
-        public void RevealFragment()
+        public void RevealContents()
         {
             contents.SetActive(true);
         }
+
+        // Keep the event name used by the Cabin clip.
+        public void RevealFragment() => RevealContents();
     }
 }

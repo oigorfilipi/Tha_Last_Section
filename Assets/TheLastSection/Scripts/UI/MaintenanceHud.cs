@@ -85,8 +85,14 @@ namespace TheLastSection
 
         private string Objective(bool inPast)
         {
-            if (!run.HasDiagram || !run.HasModule)
+            if (!run.HasDiagram && !run.HasModule)
                 return inPast ? "Leia o diagrama e recolha o módulo da bancada" : "Vá ao passado buscar o diagrama e o módulo";
+
+            if (!run.HasDiagram)
+                return inPast ? "Leia o diagrama à direita" : "Volte ao passado para ler o diagrama";
+
+            if (!run.HasModule)
+                return inPast ? "Recolha o módulo na bancada" : "Volte ao passado para buscar o módulo";
 
             if (inPast)
                 return "Volte ao presente para acessar o quadro";
@@ -95,10 +101,12 @@ namespace TheLastSection
                 return "Instale o módulo no encaixe do quadro";
 
             if (run.IsPowered)
-                return "Leia o registro revelado à direita do quadro";
+                return run.IsRecordAvailable
+                    ? "Leia o registro revelado à direita do quadro"
+                    : "Aguarde a abertura do compartimento";
 
             if (run.TestFailed)
-                return "Circuito incompleto. Confira o diagrama e ajuste os seletores.";
+                return "Circuito incompleto. Consulte o diagrama com [J].";
 
             return "Ajuste os seletores e teste o circuito";
         }

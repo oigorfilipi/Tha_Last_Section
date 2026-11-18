@@ -18,7 +18,7 @@ O save atual usa PlayerPrefs para conclusões/memórias e preferências. Continu
 |---|---|
 | Editor | Unity 6000.6.6f1 |
 | Plataforma-alvo | Windows x64 |
-| Configuração da versão | The Last Section 1.45, padrão de 1920 × 1080 em tela cheia sem bordas |
+| Configuração da versão | The Last Section 1.46, padrão de 1920 × 1080 em tela cheia sem bordas |
 | Renderização | URP 17.6.0 |
 | Entrada | Input System 1.20.0 |
 | Interface | Unity UI 2.6.0, Canvas, EventSystem e Input System UI Input Module |
@@ -95,7 +95,7 @@ A cena **Manutencao** usa o jogador e o projetor existentes. O prefab **Módulo 
 | Componente | Responsabilidade |
 |---|---|
 | `MaintenanceCase` | Define os textos e a origem e o destino corretos no asset CasoManutencao. |
-| `MaintenanceRun` | Controla transporte, instalação, seletores, teste, abertura do compartimento e conclusão. |
+| `MaintenanceRun` | Controla a peça, os seletores e o teste. Ao energizar o quadro, abre o compartimento. A conclusão exige que `CompartmentRelease` tenha revelado o registro. |
 | `MaintenanceStation` | Vincula cada collider interativo à ação configurada no Inspector. |
 | `MaintenanceHud` | Exibe o objetivo, os seletores e a leitura do diagrama com J. |
 | `MaintenanceProgress` | Salva a descoberta uma vez na chave `TheLastSection.Manutencao.Record`. |
@@ -399,7 +399,7 @@ Selecione **Porta técnica**, **Grade do corredor técnico** ou **Compartimento 
 
 Na Bilheteria, selecione uma gaveta e abra o clip **AbrirGaveta** na janela Animation. A trilha **Folha → Position.z** tem os quadros 0, 12 e 33, com deslocamento de 0 até −0,46.
 
-Na Manutenção, selecione **Compartimento do registro** e abra **AbrirPainelManutencao**. A trilha **Folha → Position.y** tem os quadros 0, 9 e 36, com altura local de 1,16 até 2,59.
+Na Manutenção, selecione **Compartimento do registro** e abra **AbrirPainelManutencao**. A trilha **Folha → Position.y** tem os quadros 0, 9 e 36, com altura local de 1,16 até 2,59. O evento `RevealContents` no quadro 35 encontra `CompartmentRelease` no mesmo GameObject do Animator e ativa o registro associado no Inspector. O Animator conserva seu estado ao desativar o grupo Presente. Ao editar os keyframes, confira que a tampa libera a abertura antes do evento.
 
 O Animator aciona o estado **Abrir** após o evento de jogabilidade. A posição inicial do objeto **Folha** corresponde ao primeiro keyframe.
 

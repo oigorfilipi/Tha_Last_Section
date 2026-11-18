@@ -4,6 +4,10 @@ The Last Section é um quebra-cabeça 3D em primeira pessoa. Num cinema abandona
 
 O projeto é desenvolvido para a V2 de Projeto de Jogos Digitais II da UNITRI. O alvo é Windows e a direção visual é low poly.
 
+## Revisão da Manutenção — v1.46
+
+O objetivo indica se falta o módulo ou o diagrama. Ao acertar o circuito, o quadro acende e a tampa sobe. Leia o registro quando ele for revelado e use **Próxima fase** para ir ao Depósito. Os testes estão no [roteiro da Manutenção](Docs/VALIDACAO_2C3_MANUTENCAO.md).
+
 ## Revisão da Bilheteria — v1.45
 
 A mira informa quando ainda faltam pistas para abrir as gavetas. Após a escolha correta, só a gaveta aberta indica o registro. Se a escolha falhar, o objetivo lembra de consultar o canhoto e o mapa com **J**. Use o [roteiro da Bilheteria](Docs/VALIDACAO_2C3_BILHETERIA.md) para testar o avanço à Manutenção.
@@ -107,7 +111,7 @@ A direção futura é Low-Poly Stylized com Cel Shading, Presente azul acolhedor
 1. Com o registro da Bilheteria salvo, abra **Manutenção** no menu.
 2. No passado, leia o diagrama à direita e pegue o módulo na bancada à esquerda com **E**. A peça aparece em mãos e acompanha a troca de época.
 3. No presente, instale o módulo no encaixe do quadro e use **E** nos dois seletores. Consulte o diagrama com **J** e execute o teste de continuidade.
-4. Leia o registro revelado à direita do quadro para concluir. Volte ao menu e use **Próxima** em **Memórias** para localizar a nova página.
+4. Aguarde a tampa do compartimento subir e leia o registro à direita do quadro. Use **Próxima fase** para abrir o Depósito ou consulte a nova página em **Memórias** no menu.
 
 ## Fase 4 · Depósito
 
@@ -162,7 +166,7 @@ A direção futura é Low-Poly Stylized com Cel Shading, Presente azul acolhedor
 
 Na Unity, abra **File → Build Profiles**, selecione **Windows** com arquitetura **Intel 64-bit** e confira a ordem `MenuPrincipal`, `CinemaPrototipo`, `Bilheteria`, `Manutencao`, `Deposito`, `CorredorServico`, `Sala2`, `Saguao`, `Administracao`, `ArquivoFechado` e `UltimaSessao`. Use **Build And Run** e escolha `Builds/Windows/TheLastSection.exe` como destino. Ao mover o jogo, leve a pasta de saída inteira.
 
-O executável usa o nome **The Last Section**, versão `1.45` e exibição padrão de **1920 × 1080** em tela cheia sem bordas. A demonstração também pode ser feita no Play Mode do Editor.
+O executável usa o nome **The Last Section**, versão `1.46` e exibição padrão de **1920 × 1080** em tela cheia sem bordas. A demonstração também pode ser feita no Play Mode do Editor.
 
 ## Tecnologias e documentos
 
@@ -176,6 +180,7 @@ Unity 6000.6.6f1, C#, URP 17.6.0, Input System 1.20.0 e Unity UI 2.6.0.
 
 | Versão | Entrega |
 |---|---|
+| `v1.46` | Objetivos da Manutenção acompanham a descoberta. O registro é revelado após a abertura da tampa. |
 | `v1.45` | Avisos das gavetas da Bilheteria acompanham as pistas e a posição aberta. |
 | `v1.44` | Objetivos da Cabine acompanham o item restante e orientam a coleta por contato. |
 | `v1.43` | Avanço direto no resultado, repetição da fase atual e retorno ao menu pelo encerramento do epílogo. |

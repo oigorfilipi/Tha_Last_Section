@@ -4,11 +4,19 @@ Atualizado em **17/11/2026**. Projeto: `I:/1 - Projetos Pessoais/Jogos/ProvaGabr
 
 ## Ponto exato de retomada
 
-- **2C.3 · Bilheteria revisada em v1.45.** A mira informa quando faltam pistas, oferece a ação de abrir depois das duas leituras e indica o registro apenas na gaveta aberta. Uma escolha errada orienta a consultar as pistas com J.
-- A compilação dos 93 scripts, 44 verificações de lógica e a conferência de 476 objetos da cena passaram. As verificações em jogo da [Cabine](VALIDACAO_2C3_CABINE.md) e da [Bilheteria](VALIDACAO_2C3_BILHETERIA.md) permanecem pendentes devido ao bloqueio de licenciamento.
-- Base auditada: `098c42d` (`v1.37.1`). Auditoria: `0bd7360` (`v1.38`). Entrega anterior: `aec06d8` (`v1.44`). Versão do aplicativo: **1.45**.
-- Próxima fase da revisão 2C.3: **Manutenção**, após autorização.
+- **2C.3 · Manutenção revisada em v1.46.** O HUD indica se falta ler o diagrama ou pegar o módulo. O teste correto energiza o quadro e inicia a tampa. O registro fica disponível pelo evento do clipe no quadro 35.
+- A compilação dos 93 scripts, 28 verificações isoladas e a inspeção de 440 objetos da cena passaram. O [roteiro da Manutenção](VALIDACAO_2C3_MANUTENCAO.md) registra o Play Mode pendente e mantém referência aos testes anteriores.
+- Base auditada: `098c42d` (`v1.37.1`). Auditoria: `0bd7360` (`v1.38`). Entrega anterior: `e0aaeac` (`v1.45`). Versão do aplicativo: **1.46**.
+- Próxima fase da revisão 2C.3: **Depósito**, após autorização.
 - Alteração preexistente preservada fora das entregas: `Assets/TheLastSection/Materials/Pele quente.mat`. SHA-256 conferido: `92402ee0b2b01b8fe4081fb00d1d041249aa9737ae7910fbbd7c3d08a111139e`.
+
+## Execução da etapa 2C.3 · Manutenção
+
+O teste reproduziu a instrução repetida após pegar o módulo e a conclusão antes do fim da abertura. `MaintenanceHud.cs` indica a pista ou a peça restante. `MaintenanceRun.cs` só aceita a leitura após `CompartmentRelease.cs` ativar o registro. `Manutencao.unity` liga o componente ao Animator e `AbrirPainelManutencao.anim` chama o evento no quadro 35. O evento anterior da Cabine manteve a ligação e passou no teste isolado.
+
+A conferência da Manutenção incluiu as duas ordens de descoberta, a instalação, os seletores, a rejeição do circuito errado, a abertura, a leitura, o reinício, o save de teste e o destino Depósito. A [validação em jogo](VALIDACAO_2C3_MANUTENCAO.md) registra o bloqueio no licenciamento e os casos que dependem do Animator real. A Cabine e a Bilheteria também continuam com Play Mode pendente.
+
+Versionamento local: `[Correção] Sincronizado o registro da Manutenção com a abertura da tampa - v1.46`, tag `v1.46`. Publicação remota pendente.
 
 ## Execução da etapa 2C.3 · Bilheteria
 
@@ -95,7 +103,7 @@ A base e os **247 hashes do inventário** foram reconferidos, sem diferenças. A
 
 1. **2A / A-001 e A-008:** executar os nove casos pendentes na Cabine e no Depósito, incluindo vitória, derrota e reinícios (T-02/03).
 2. **2B.1 e 2B.2:** verificar no jogo trocas livres e recusadas, colisores durante as animações, coleta e leitura das formas em monocromia.
-3. **2C.1:** executar o roteiro de save/reinício na Unity. **2C.2:** confirmar o avanço e o encerramento na Unity. **2C.3:** executar os roteiros pendentes da Cabine e da Bilheteria.
+3. **2C.1:** executar o roteiro de save/reinício na Unity. **2C.2:** confirmar o avanço e o encerramento na Unity. **2C.3:** executar os roteiros pendentes da Cabine, da Bilheteria e da Manutenção.
 4. **2D:** conferir o perfil URP com quatro scripts ausentes e sete recursos legados do Renderer; antecipar apenas se bloquearem os testes anteriores.
 5. Só depois: mapas, prova de Toon Shading nas duas qualidades, corpo/animações e demais etapas do ROADMAP.
 

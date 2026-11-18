@@ -10,7 +10,6 @@ namespace TheLastSection
     public sealed class MaintenanceRun : MonoBehaviour
     {
         private enum ModuleState { AtBench, Carried, Installed }
-        private static readonly int OpenState = Animator.StringToHash("Base Layer.Abrir");
 
         [SerializeField] private MaintenanceCase caseData;
         [SerializeField] private FirstPersonController playerController;
@@ -19,8 +18,7 @@ namespace TheLastSection
         [SerializeField] private GameObject heldModule;
         [SerializeField] private GameObject installedModule;
         [SerializeField] private GameObject powerIndicator;
-        [SerializeField] private GameObject record;
-        [SerializeField] private Animator recordHatch;
+        [SerializeField] private CompartmentRelease recordHatch;
 
         private ModuleState module;
 
@@ -28,6 +26,7 @@ namespace TheLastSection
         public bool HasModule => module != ModuleState.AtBench;
         public bool IsModuleInstalled => module == ModuleState.Installed;
         public bool IsPowered { get; private set; }
+        public bool IsRecordAvailable => IsPowered && recordHatch.IsOpen;
         public bool TestFailed { get; private set; }
         public bool IsComplete { get; private set; }
         public CircuitSource Source { get; private set; }
@@ -73,7 +72,7 @@ namespace TheLastSection
                 case MaintenanceAction.Test when IsModuleInstalled && HasDiagram && !IsPowered:
                     TestCircuit();
                     break;
-                case MaintenanceAction.Record when IsPowered:
+                case MaintenanceAction.Record when IsRecordAvailable:
                     IsComplete = true;
                     MaintenanceProgress.RecordDiscovery();
                     Present(MaintenanceDocument.Record);
@@ -101,8 +100,7 @@ namespace TheLastSection
 
             IsPowered = true;
             powerIndicator.SetActive(true);
-            recordHatch.Play(OpenState, 0, 0f);
-            record.SetActive(true);
+            recordHatch.Open();
         }
 
         private void Present(MaintenanceDocument document)
