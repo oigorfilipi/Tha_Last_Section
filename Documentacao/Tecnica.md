@@ -18,7 +18,7 @@ O save atual usa PlayerPrefs para conclusões/memórias e preferências. Continu
 |---|---|
 | Editor | Unity 6000.6.6f1 |
 | Plataforma-alvo | Windows x64 |
-| Configuração da versão | The Last Section 1.47, padrão de 1920 × 1080 em tela cheia sem bordas |
+| Configuração da versão | The Last Section 1.48, padrão de 1920 × 1080 em tela cheia sem bordas |
 | Renderização | URP 17.6.0 |
 | Entrada | Input System 1.20.0 |
 | Interface | Unity UI 2.6.0, Canvas, EventSystem e Input System UI Input Module |
@@ -131,7 +131,7 @@ A cena **CorredorServico** tem um posto de vigia, um corredor principal e a saí
 | `CorridorStation` | Associa os colliders da bancada e do registro final às ações de interação. |
 | `CorridorCase`, `CorridorHud` e `CorridorProgress` | Fornecem os textos de CasoCorredor, mostram o objetivo e salvam o registro em `TheLastSection.Corredor.Record`. |
 
-O prefab **Lanterna** contém o modelo low poly usado na bancada e em mãos. Em **Equipamento da lanterna → Feixe da lanterna**, ajuste alcance, intensidade e abertura do componente **Light**. Em **Investigação do corredor**, ajuste a ordem na lista **Route**. Cada marca tem o próprio collider, a instrução **Search Hint** e dois grupos de faixas editáveis.
+O prefab **Lanterna** contém o modelo low poly usado na bancada e em mãos. Em **Equipamento da lanterna → Feixe da lanterna**, ajuste alcance, intensidade e abertura do componente **Light**. Em **Investigação do corredor**, ajuste a ordem na lista **Route**. Cada marca tem o próprio collider, a localização **Search Hint** e dois grupos de faixas editáveis. Com a lanterna ligada no Presente, `CorridorHud` combina a localização atual com o comando E.
 
 A **Grade da saída lateral** reutiliza o Animator **Grade** e o clip **AbrirGrade**. O BoxCollider está na **Folha**, que se move entre os quadros 0, 15 e 51. O bloco acima da passagem esconde a folha aberta. A etiqueta do Depósito habilita a fase no menu, e o registro da saída é lido pelo arquivo **Memórias**.
 

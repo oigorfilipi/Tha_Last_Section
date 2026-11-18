@@ -26,4 +26,4 @@ Abra **MenuPrincipal** na Unity 6000.6.6f1. Entre no **Depósito** pelo resultad
 | Passagem nas duas épocas | Com uma caixa encaixada, volte ao Presente e confira que a passagem continua bloqueada. Com 2/2, troque perto do projetor e confirme que as duas contrapartes liberaram o corredor. |
 | Etiqueta e avanço | No Presente, leia a etiqueta das 22h17. **Próxima fase** deve abrir o **Corredor de Serviço**. Ao repetir pelo resultado, as caixas devem voltar às posições iniciais. Confira a etiqueta em **Memórias** após fechar e reabrir. |
 
-A próxima fase da revisão é o Corredor de Serviço.
+A [revisão do Corredor de Serviço](VALIDACAO_2C3_CORREDOR.md) foi autorizada e concluída em código e configuração. Os casos do Depósito ainda aguardam Play Mode.

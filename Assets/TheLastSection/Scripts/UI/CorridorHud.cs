@@ -80,7 +80,9 @@ namespace TheLastSection
                 return "Volte ao presente com a lanterna";
             if (run.IsRouteOpen)
                 return "Atravesse a grade e leia o registro da saída lateral";
-            return flashlight.IsOn ? run.NextMarkHint : "Ligue a lanterna com F e ilumine o rodapé";
+            return flashlight.IsOn
+                ? $"{run.NextMarkHint} · Mire e use [E]"
+                : "Ligue a lanterna com F e ilumine o rodapé";
         }
     }
 }

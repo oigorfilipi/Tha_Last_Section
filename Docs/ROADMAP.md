@@ -38,7 +38,9 @@ Objetivo: assegurar que as regras existentes possam ser compreendidas, concluíd
 
 **Situação de 2C.3 · Manutenção:** em v1.46, o objetivo acompanha o item que falta e o registro só é liberado após a tampa subir. Os testes isolados de conclusão, repetição e avanço passaram. A execução em jogo está no [roteiro da Manutenção](VALIDACAO_2C3_MANUTENCAO.md).
 
-**Situação de 2C.3 · Depósito:** em v1.47, a posição final precisa estar livre e o HUD indica como desobstruir a vaga. Os ensaios isolados de reposição, conclusão e avanço passaram. A física deve ser confirmada no [roteiro do Depósito](VALIDACAO_2C3_DEPOSITO.md). A próxima entrega é a revisão do Corredor de Serviço após autorização.
+**Situação de 2C.3 · Depósito:** em v1.47, a posição final precisa estar livre e o HUD indica como desobstruir a vaga. Os ensaios isolados de reposição, conclusão e avanço passaram. A física deve ser confirmada no [roteiro do Depósito](VALIDACAO_2C3_DEPOSITO.md).
+
+**Situação de 2C.3 · Corredor de Serviço:** em v1.48, o objetivo indica a posição da marca e o comando de registro. A lógica de lanterna, sequência, conclusão, repetição e avanço passou nos ensaios isolados. O [roteiro do Corredor](VALIDACAO_2C3_CORREDOR.md) registra os testes pendentes no Editor. A próxima entrega é a Sala 2 após autorização.
 
 | Entrega pequena | Trabalho proposto | Dependências / aceitação |
 |---|---|---|

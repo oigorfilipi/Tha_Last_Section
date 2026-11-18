@@ -7613,7 +7613,7 @@ MonoBehaviour:
   flashlight: {fileID: 2214}
   revealedPaint: {fileID: 2294}
   confirmedPaint: {fileID: 2296}
-  searchHint: "Ilumine o rodapé esquerdo logo após o posto"
+  searchHint: "Rodapé esquerdo após o posto"
 --- !u!1 &2315
 GameObject:
   m_ObjectHideFlags: 0
@@ -8053,7 +8053,7 @@ MonoBehaviour:
   flashlight: {fileID: 2214}
   revealedPaint: {fileID: 2322}
   confirmedPaint: {fileID: 2324}
-  searchHint: "Procure a segunda marca à direita, antes da curva"
+  searchHint: "Rodapé direito antes da curva"
 --- !u!1 &2343
 GameObject:
   m_ObjectHideFlags: 0
@@ -8493,7 +8493,7 @@ MonoBehaviour:
   flashlight: {fileID: 2214}
   revealedPaint: {fileID: 2350}
   confirmedPaint: {fileID: 2352}
-  searchHint: "Vire à direita e ilumine o rodapé à esquerda antes da grade"
+  searchHint: "Após a curva, rodapé esquerdo antes da grade"
 --- !u!114 &2371
 MonoBehaviour:
   m_ObjectHideFlags: 0

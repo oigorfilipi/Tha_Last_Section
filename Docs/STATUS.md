@@ -4,11 +4,19 @@ Atualizado em **17/11/2026**. Projeto: `I:/1 - Projetos Pessoais/Jogos/ProvaGabr
 
 ## Ponto exato de retomada
 
-- **2C.3 · Depósito revisado em v1.47.** O encaixe aguarda espaço para a caixa na posição final. O HUD indica a caixa restante e orienta a desobstruir a vaga ou usar a reposição.
-- A compilação dos 93 scripts, 28 verificações isoladas e a conferência de 499 objetos da cena passaram. O [roteiro do Depósito](VALIDACAO_2C3_DEPOSITO.md) registra os testes de física, alternância e progresso nativo pendentes no Play Mode.
-- Base auditada: `098c42d` (`v1.37.1`). Auditoria: `0bd7360` (`v1.38`). Entrega anterior: `27014ff` (`v1.46`). Versão do aplicativo: **1.47**.
-- Próxima fase da revisão 2C.3: **Corredor de Serviço**, após autorização.
+- **2C.3 · Corredor de Serviço revisado em v1.48.** Com a lanterna ligada, o objetivo mostra onde está a próxima marca e orienta a mirar e pressionar E.
+- A compilação dos 93 scripts, 29 verificações isoladas e a conferência de 524 objetos da cena passaram. O [roteiro do Corredor](VALIDACAO_2C3_CORREDOR.md) registra a iluminação, as interações e a transição que seguem pendentes em Play Mode.
+- Base auditada: `098c42d` (`v1.37.1`). Auditoria: `0bd7360` (`v1.38`). Entrega anterior: `db914ff` (`v1.47`). Versão do aplicativo: **1.48**.
+- Próxima fase da revisão 2C.3: **Sala 2**, após autorização.
 - Alteração preexistente preservada fora das entregas: `Assets/TheLastSection/Materials/Pele quente.mat`. SHA-256 conferido: `92402ee0b2b01b8fe4081fb00d1d041249aa9737ae7910fbbd7c3d08a111139e`.
+
+## Execução da etapa 2C.3 · Corredor de Serviço
+
+O objetivo de busca indicava onde iluminar, mas a ação E só aparecia na mira sobre a marca iluminada. `CorridorHud.cs` combina localização e ação no objetivo. Os três textos de busca em `CorredorServico.unity` foram encurtados para o rótulo existente.
+
+Foram verificados a lanterna, a rejeição fora de cone, alcance, ordem ou linha de visão, os indicadores das marcas, a abertura solicitada da grade, o registro, o destino Sala 2 e o reinício. A inspeção geométrica encontrou uma linha de visão livre e dentro do alcance de interação para cada marca. O Play Mode permanece pendente pelo bloqueio de licenciamento já registrado. Os casos estão no [roteiro do Corredor](VALIDACAO_2C3_CORREDOR.md).
+
+Versionamento local: `[Correção] Esclarecido o registro das marcas no Corredor de Serviço - v1.48`, tag `v1.48`. Publicação remota pendente.
 
 ## Execução da etapa 2C.3 · Depósito
 
@@ -111,7 +119,7 @@ A base e os **247 hashes do inventário** foram reconferidos, sem diferenças. A
 
 1. **2A / A-001 e A-008:** executar os nove casos pendentes na Cabine e no Depósito, incluindo vitória, derrota e reinícios (T-02/03).
 2. **2B.1 e 2B.2:** verificar no jogo trocas livres e recusadas, colisores durante as animações, coleta e leitura das formas em monocromia.
-3. **2C.1:** executar o roteiro de save/reinício na Unity. **2C.2:** confirmar o avanço e o encerramento na Unity. **2C.3:** executar os roteiros pendentes da Cabine, da Bilheteria, da Manutenção e do Depósito.
+3. **2C.1:** executar o roteiro de save/reinício na Unity. **2C.2:** confirmar o avanço e o encerramento na Unity. **2C.3:** executar os roteiros pendentes da Cabine, da Bilheteria, da Manutenção, do Depósito e do Corredor de Serviço.
 4. **2D:** conferir o perfil URP com quatro scripts ausentes e sete recursos legados do Renderer; antecipar apenas se bloquearem os testes anteriores.
 5. Só depois: mapas, prova de Toon Shading nas duas qualidades, corpo/animações e demais etapas do ROADMAP.
 

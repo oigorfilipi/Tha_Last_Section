@@ -52,6 +52,10 @@ A terceira entrega de 2C.3 alinhou a leitura do registro à abertura animada e c
 
 A quarta entrega de 2C.3 verificou o espaço de encaixe e refinou os objetivos do Depósito. Passaram os testes isolados de posição obstruída, reposição, conclusão e avanço. O [roteiro do Depósito](../Docs/VALIDACAO_2C3_DEPOSITO.md) registra as verificações em jogo ainda pendentes. O Corredor de Serviço é a próxima fase da revisão.
 
+## Revisão do Corredor de Serviço — v1.48, 17/11/2026
+
+A quinta entrega de 2C.3 esclareceu como registrar as marcas reveladas pela lanterna. Os ensaios isolados verificaram a sequência, as restrições de iluminação e a progressão até a Sala 2. O [roteiro do Corredor](../Docs/VALIDACAO_2C3_CORREDOR.md) registra o que ainda depende de Play Mode.
+
 ## Cronograma acadêmico de referência
 
 A tabela abaixo reproduz os marcos do guia, não as datas reais de execução dos commits. O histórico subsequente registra a evolução efetiva. A cópia do guia informa apresentação em **03/12**, divergindo de 05/12 citado inicialmente; confirmar com a disciplina se houve mudança. Build é recomendada, não obrigatória.

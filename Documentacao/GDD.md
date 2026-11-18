@@ -165,7 +165,7 @@ A etiqueta do Depósito leva Lia ao corredor. No passado, o posto de vigia ainda
 
 > A etiqueta de Inês menciona duas faixas no rodapé. No presente, a luz do corredor quase não alcança o chão. Vou procurar a lanterna no antigo posto de vigia e seguir as marcas até a saída lateral.
 
-Lia ilumina as marcas duplas de Inês e registra o caminho na ordem em que foi percorrido. A primeira marca fica no rodapé esquerdo após o posto, a segunda no lado direito antes da curva e a terceira no rodapé esquerdo da saída lateral. A luz revela as faixas douradas. As marcas registradas ficam verdes. A terceira marca abre a grade.
+Lia ilumina as marcas duplas de Inês, mira nelas e usa **E** para registrar o caminho na ordem em que foi percorrido. O objetivo indica a localização da marca atual e o comando de registro. A primeira marca fica no rodapé esquerdo após o posto, a segunda no lado direito antes da curva e a terceira no rodapé esquerdo da saída lateral. A luz revela as faixas douradas. As marcas registradas ficam verdes. A terceira marca abre a grade.
 
 **Registro da saída lateral · 22h19**
 
