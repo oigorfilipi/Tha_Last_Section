@@ -31,3 +31,5 @@ Abra `Assets/TheLastSection/Scenes/MenuPrincipal.unity`. Selecione **Administra�
 | Avançar e repetir | Confirme que a cópia entra em **Memórias** e que **Próxima fase** abre **Arquivo Fechado**. Teste **Jogar novamente** para conferir o reset da gaveta e da faixa. |
 
 O [roteiro da v1.51](VALIDACAO_2C3_ADMINISTRACAO.md) cobre o foco no quadro, a pausa durante a abertura e a persistência do protocolo.
+
+A revisão seguinte está no [roteiro do mapa do Arquivo Fechado](VALIDACAO_3I_ARQUIVO.md).

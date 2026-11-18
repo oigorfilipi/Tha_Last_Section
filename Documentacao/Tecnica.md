@@ -18,7 +18,7 @@ O save atual usa PlayerPrefs para conclusões/memórias e preferências. Continu
 |---|---|
 | Editor | Unity 6000.6.6f1 |
 | Plataforma-alvo | Windows x64 |
-| Configuração da versão | The Last Section 1.62, padrão de 1920 × 1080 em tela cheia sem bordas |
+| Configuração da versão | The Last Section 1.63, padrão de 1920 × 1080 em tela cheia sem bordas |
 | Renderização | URP 17.6.0 |
 | Entrada | Input System 1.20.0 |
 | Interface | Unity UI 2.6.0, Canvas, EventSystem e Input System UI Input Module |
@@ -207,6 +207,8 @@ Em `CinemaPrototipo`, o objeto **Teto acústico** pertence a **Estrutura e colis
 O prefab **Placa de orientação** usa Canvas em World Space, Image e Text com Liberation Sans. O texto é alterado no filho **Texto**. As placas têm eventos e raycast desativados. Em **Estrutura e colisões** ficam Projeção e Cabine. As outras quatro pertencem à hierarquia do Presente.
 
 ## Arquivo Fechado
+
+Em `ArquivoFechado.unity`, as duas **Estantes laterais** contêm os coroamentos e as placas de matrizes e cópias. Em **Passado**, a faixa aponta para **Ficha de Helena**, que contém o cabeçalho do catálogo. **Armário antigo** e **Armário fechado** têm as mesmas posições numeradas. Os porta-rolos continuam usando seus prefabs de símbolos. Em **Presente**, o leitor tem faixa e cabeçalho próprios. A faixa e a placa de coleta são filhas de **Rolo B** e aparecem quando o evento `RevealContents` ativa o objeto. Edite as instâncias de **Placa de orientação** e as malhas pelo Inspector. Consulte o [roteiro do mapa do Arquivo Fechado](../Docs/VALIDACAO_3I_ARQUIVO.md) para os estados da tampa e da coleta.
 
 A cena **ArquivoFechado** reutiliza o jogador e o projetor. **Versões do arquivo → Passado** contém a ficha e os porta-rolos interativos. **Presente** contém o armário espelhado, o leitor e o compartimento.
 

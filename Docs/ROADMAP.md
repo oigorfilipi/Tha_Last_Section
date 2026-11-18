@@ -101,7 +101,9 @@ Cada revisão começa com a cena atual, utiliza prefabs e produz primeiro um per
 
 **Situação de 3G · Saguão.** A v1.61 compõe a recepção com um balcão reutilizável, demarca a espera e sinaliza o mural e a mesa. A porta administrativa identifica o setor que Lia visita depois de comparar as fontes. A inspeção em planta confirmou os acessos em ambas as épocas. Confira o [roteiro do mapa do Saguão](VALIDACAO_3G_SAGUAO.md) para o Play Mode pendente.
 
-**Situação de 3H · Administração.** A v1.62 organiza recepção, consulta, cronologia e armário. A folha do protocolo fica apoiada dentro da gaveta e a faixa de aproximação aparece com a revelação. A análise conferiu circulação nas duas épocas, as cinco estações e a visada após a abertura. Confira o [roteiro do mapa da Administração](VALIDACAO_3H_ADMINISTRACAO.md) para o Play Mode pendente. A próxima revisão planejada é **3I · Arquivo Fechado**, após autorização.
+**Situação de 3H · Administração.** A v1.62 organiza recepção, consulta, cronologia e armário. A folha do protocolo fica apoiada dentro da gaveta e a faixa de aproximação aparece com a revelação. A análise conferiu circulação nas duas épocas, as cinco estações e a visada após a abertura. Confira o [roteiro do mapa da Administração](VALIDACAO_3H_ADMINISTRACAO.md) para o Play Mode pendente.
+
+**Situação de 3I · Arquivo Fechado.** A v1.63 distingue catálogo, estantes e mecanismo. As placas de posição se alinham entre épocas. A faixa do rolo B e sua placa são ativadas com o conteúdo do compartimento. A análise conferiu o percurso e as linhas de mira até o rolo. Confira o [roteiro do mapa do Arquivo Fechado](VALIDACAO_3I_ARQUIVO.md) para o Play Mode pendente. A próxima revisão planejada é **3J · A Última Sessão**, após autorização.
 
 ## Etapa 4 — Reformulação visual
 

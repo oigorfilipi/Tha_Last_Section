@@ -110,7 +110,11 @@ A chegada recebeu um balcão e o percurso orienta as fontes em cada época. A me
 
 ## Revisão do mapa da Administração — v1.62, 18/11/2026
 
-A etapa demarcou recepção e consulta, identificou o quadro e o armário e conectou a revelação da cópia a uma faixa no piso. A frente da gaveta encobria parte da folha nos ângulos avaliados. A pilha elevou a folha e a apoiou mais para dentro. Os testes de planta e mira passaram. O [roteiro da entrega](../Docs/VALIDACAO_3H_ADMINISTRACAO.md) registra a validação da leitura e do avanço que aguarda a Unity. A próxima revisão prevista é o Arquivo Fechado.
+A etapa demarcou recepção e consulta, identificou o quadro e o armário e conectou a revelação da cópia a uma faixa no piso. A frente da gaveta encobria parte da folha nos ângulos avaliados. A pilha elevou a folha e a apoiou mais para dentro. Os testes de planta e mira passaram. O [roteiro da entrega](../Docs/VALIDACAO_3H_ADMINISTRACAO.md) registra a validação da leitura e do avanço que aguarda a Unity.
+
+## Revisão do mapa do Arquivo Fechado — v1.63, 18/11/2026
+
+A etapa distinguiu o catálogo, as estantes e os dois lados do mecanismo. As posições numeradas mantêm a correspondência entre os armários do Passado e do Presente. A sinalização da coleta aparece com o rolo B. Os testes de planta, mira e navegação isolaram os estados da tampa. O [roteiro da entrega](../Docs/VALIDACAO_3I_ARQUIVO.md) registra a validação em jogo pendente. A próxima revisão prevista é A Última Sessão.
 
 ## Cronograma acadêmico de referência
 

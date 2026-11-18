@@ -215,7 +215,7 @@ As medidas abaixo são escalas X/Z dos pisos principais serializados, em unidade
 - **Preservar:** geometria e símbolos compartilhados entre épocas, permuta sem depender exclusivamente de cor, seleção cancelável ao repetir o slot.
 - **Riscos:** em v1.52, a mira distingue cancelar de escolher o destino e o leitor bloqueia comandos repetidos após aceitar a ordem. Falta conferir em jogo a retomada da abertura com a troca de época.
 - **Teste:** os ensaios isolados cobriram as seis disposições, o cancelamento da seleção, os bloqueios por época, a espera pelo evento e o avanço. O [roteiro do Arquivo Fechado](VALIDACAO_2C3_ARQUIVO.md) inclui os casos de mira, abertura e salvamento na Unity.
-- **Mapa proposto:** catálogo, corredor de estantes e área do mecanismo; registros secundários podem explicar a separação dos rolos e orientar a leitura do catálogo.
+- **Mapa revisado na v1.63.** A faixa do catálogo indica a bancada no Passado. As estantes identificam matrizes e cópias. As três posições do armário foram numeradas nas duas épocas. No Presente, a faixa do leitor fica à esquerda e a do rolo B aparece à direita com a revelação. Consulte o [roteiro do mapa do Arquivo Fechado](VALIDACAO_3I_ARQUIVO.md).
 
 ### 4.10 A Última Sessão
 
@@ -386,3 +386,5 @@ A tarefa **2A** foi autorizada após esta auditoria. O [registro de validação]
 **Acompanhamento 3G · Saguão — v1.61.** Em cada época, os únicos pontos de circulação ocupados são os previstos pelo balcão e pela folga da cápsula. As visadas para projetor, mural, Marta e mesa foram conferidas. O acesso administrativo sinaliza o setor, e a transição permanece no resultado da comparação. Consulte o [roteiro do mapa do Saguão](VALIDACAO_3G_SAGUAO.md).
 
 **Acompanhamento 3H · Administração — v1.62.** A planta preserva a circulação fora do novo balcão e confirma aproximação ao quadro e aos documentos. Cinco pontos de mira na faixa permitem ver a folha sobre a pilha após a abertura. Os keyframes e o colisor da cópia foram conferidos contra a v1.61. Consulte o [roteiro do mapa da Administração](VALIDACAO_3H_ADMINISTRACAO.md).
+
+**Acompanhamento 3I · Arquivo Fechado — v1.63.** A inspeção confirmou a circulação, as seis estações e a correspondência das posições do armário nas duas épocas. A nova sinalização do rolo acompanha o evento da tampa. Consulte o [roteiro do mapa do Arquivo Fechado](VALIDACAO_3I_ARQUIVO.md) para repetir a abertura e a transição na Unity.

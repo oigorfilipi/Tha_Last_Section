@@ -334,6 +334,14 @@ O protocolo fica em **Memórias**. A anotação de Inês direciona Lia ao Arquiv
 
 A anotação de Inês leva Lia ao arquivo. No passado, a ficha de Helena ainda está na bancada à esquerda. Ela explica a disposição dos porta-rolos, identificados por três símbolos.
 
+#### Percurso do Arquivo Fechado
+
+| Trecho | Orientação e função |
+|---|---|
+| Catálogo | No Passado, uma faixa sai da passadeira à esquerda e termina na bancada com a ficha de Helena. |
+| Corredor de estantes | As estantes distinguem matrizes e cópias. No armário, os números identificam as posições que Lia compara entre as épocas. Os símbolos mudam de posição quando ela troca dois porta-rolos. |
+| Leitor e compartimento | No Presente, a faixa à esquerda leva ao leitor. Quando a tampa libera o rolo, a faixa à direita e a placa Rolo B aparecem juntas. A lata guarda a segunda parte do filme, que segue para a projeção final. |
+
 **Arquivo Fechado · A metade guardada**
 
 > Inês deixou a outra parte do filme no Arquivo Fechado. As etiquetas do armário se soltaram com o tempo. Vou procurar no passado a ficha que Helena usava para identificar os porta-rolos.
