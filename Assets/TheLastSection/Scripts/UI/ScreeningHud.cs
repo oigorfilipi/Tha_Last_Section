@@ -61,6 +61,8 @@ namespace TheLastSection
         {
             if (run.InPast && run.HasImage)
                 return "Volte ao presente e leia o registro do fotograma";
+            if (run.InPast && run.IsRevealing)
+                return "Volte ao presente para ver o fotograma";
             if (run.InPast)
                 return run.HasCue ? "Volte ao presente e ajuste o projetor de fotogramas" : "Leia a ficha de Helena na bancada à direita";
             if (!run.HasCue)
@@ -70,6 +72,7 @@ namespace TheLastSection
             {
                 ScreeningResult.WrongFrame => "A tela mostra o corredor vazio. Confira o fotograma.",
                 ScreeningResult.OutOfFocus => "O fotograma está desfocado. Confira a lente.",
+                ScreeningResult.Revealing => "Aguarde a imagem aparecer na tela",
                 ScreeningResult.Recovered => "Veja a imagem e leia o registro à direita da tela",
                 _ => "Ajuste a lente e o fotograma. Use o botão central para projetar."
             };

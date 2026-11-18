@@ -16,6 +16,7 @@ namespace TheLastSection
         public bool HasCue { get; private set; }
         public bool InPast => projector.CurrentEra == CinemaEra.Past;
         public bool HasImage => projection.Result == ScreeningResult.Recovered;
+        public bool IsRevealing => projection.Result == ScreeningResult.Revealing;
 
         private void Start()
         {
@@ -36,6 +37,9 @@ namespace TheLastSection
                 }
                 return;
             }
+
+            if (IsRevealing)
+                return;
 
             if (HasImage)
             {

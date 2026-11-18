@@ -15,8 +15,13 @@ namespace TheLastSection
             {
                 if (action == ScreeningAction.Project && !run.HasCue)
                     return "Leia a ficha de projeção no passado";
-                if (run.HasImage && action != ScreeningAction.Record && action != ScreeningAction.Cue)
-                    return "Fotograma recuperado";
+                if (action != ScreeningAction.Record && action != ScreeningAction.Cue)
+                {
+                    if (run.IsRevealing)
+                        return "Aguarde a revelação do fotograma";
+                    if (run.HasImage)
+                        return "Fotograma recuperado";
+                }
                 return interactionPrompt;
             }
         }

@@ -190,7 +190,7 @@ Lia chega à sala pela pista deixada na saída lateral. O projetor da entrada al
 >
 > Confira o quadro antes de recolher a lata.
 
-No presente, Lia usa o console para escolher a lente e o fotograma. Um fotograma incorreto mostra o corredor vazio. A lente incorreta deixa o fotograma da entrega desfocado. O obturador abre ao projetar. Com a combinação da ficha, a imagem aparece aos poucos na tela. O fotograma mostra Helena passando a lata a Inês, com o relógio marcado às 22h17. Pela janela da porta, uma espectadora de casaco claro olha na direção da cabine.
+No presente, Lia usa o console para escolher a lente e o fotograma. Um fotograma incorreto mostra o corredor vazio. A lente incorreta deixa o fotograma da entrega desfocado. O obturador abre ao projetar. Com a combinação da ficha, a imagem aparece aos poucos na tela. O objetivo pede que Lia aguarde. Na conclusão da revelação, o registro fica disponível à direita da tela. O fotograma mostra Helena passando a lata a Inês, com o relógio marcado às 22h17. Pela janela da porta, uma espectadora de casaco claro olha na direção da cabine.
 
 **Fotograma 17 · 22h17**
 

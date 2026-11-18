@@ -40,7 +40,9 @@ Objetivo: assegurar que as regras existentes possam ser compreendidas, concluíd
 
 **Situação de 2C.3 · Depósito:** em v1.47, a posição final precisa estar livre e o HUD indica como desobstruir a vaga. Os ensaios isolados de reposição, conclusão e avanço passaram. A física deve ser confirmada no [roteiro do Depósito](VALIDACAO_2C3_DEPOSITO.md).
 
-**Situação de 2C.3 · Corredor de Serviço:** em v1.48, o objetivo indica a posição da marca e o comando de registro. A lógica de lanterna, sequência, conclusão, repetição e avanço passou nos ensaios isolados. O [roteiro do Corredor](VALIDACAO_2C3_CORREDOR.md) registra os testes pendentes no Editor. A próxima entrega é a Sala 2 após autorização.
+**Situação de 2C.3 · Corredor de Serviço:** em v1.48, o objetivo indica a posição da marca e o comando de registro. A lógica de lanterna, sequência, conclusão, repetição e avanço passou nos ensaios isolados. O [roteiro do Corredor](VALIDACAO_2C3_CORREDOR.md) registra os testes pendentes no Editor.
+
+**Situação de 2C.3 · Sala 2:** em v1.49, o registro só é revelado perto do fim do fotograma animado. Os ensaios isolados cobriram as nove combinações, conclusão e avanço. Consulte o [roteiro da Sala 2](VALIDACAO_2C3_SALA2.md) para os testes no Editor. A próxima entrega é o Saguão após autorização.
 
 | Entrega pequena | Trabalho proposto | Dependências / aceitação |
 |---|---|---|

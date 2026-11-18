@@ -18,7 +18,7 @@ O save atual usa PlayerPrefs para conclusões/memórias e preferências. Continu
 |---|---|
 | Editor | Unity 6000.6.6f1 |
 | Plataforma-alvo | Windows x64 |
-| Configuração da versão | The Last Section 1.48, padrão de 1920 × 1080 em tela cheia sem bordas |
+| Configuração da versão | The Last Section 1.49, padrão de 1920 × 1080 em tela cheia sem bordas |
 | Renderização | URP 17.6.0 |
 | Entrada | Input System 1.20.0 |
 | Interface | Unity UI 2.6.0, Canvas, EventSystem e Input System UI Input Module |
@@ -142,7 +142,7 @@ A cena **Sala2** contém a estrutura da sala, as fileiras de poltronas e o proje
 | Componente | Responsabilidade |
 |---|---|
 | `ScreeningCase` | Armazena textos, lente correta, fotograma correto e as três texturas no asset CasoSala2. |
-| `ScreeningProjection` | Controla os seletores, escolhe a textura da projeção e aciona os Animators do obturador e da tela. |
+| `ScreeningProjection` | Controla os seletores e escolhe a textura. Aciona os Animators e disponibiliza o registro pelo evento do clipe. |
 | `ScreeningRun` | Coordena leituras, consulta com J, restrições de época e conclusão. |
 | `ScreeningStation` | Liga o BoxCollider da ficha, de cada controle ou do registro à ação correspondente. |
 | `ScreeningHud` | Exibe ajustes, objetivo e resultado com a imagem recuperada. |
@@ -152,7 +152,7 @@ Para mudar a solução, ajuste **Required Lens** e **Required Frame** no Inspect
 
 No prefab **Projetor de fotogramas**, abra **Window → Animation → Animation** e selecione **AbrirObturador**. A trilha **Folha → Position.y** tem os quadros 0, 15 e 51, com posições locais 0,22, 0,31 e 0,56. O controlador **Obturador** recebe o estado **Abrir** a cada projeção.
 
-No objeto **Fotograma projetado**, selecione **Window → Animation → Animation → RevelarFotogramaSala2**. O Animator usa o controller `ProjecaoSala2`. O estado **Revelar** anima **Canvas Group → Alpha** nos quadros 0, 9, 21, 36 e 54, a 60 FPS. A imagem fica transparente no início e chega à opacidade total em 0,9 s. O Animator conserva o estado quando o grupo Presente é desativado pela troca de época. Nas tentativas com ajustes incorretos, o estado **Visivel** mostra a textura de diagnóstico imediatamente. A ativação do registro continua ligada à solução do puzzle.
+No objeto **Fotograma projetado**, selecione **Window → Animation → Animation → RevelarFotogramaSala2**. O Animator usa o controller `ProjecaoSala2`. O estado **Revelar** anima **Canvas Group → Alpha** nos quadros 0, 9, 21, 36 e 54, a 60 FPS. A imagem fica transparente no início e chega à opacidade total em 0,9 s. O Animator conserva o estado quando o grupo Presente é desativado pela troca de época. Nas tentativas com ajustes incorretos, o estado **Visivel** mostra a textura de diagnóstico imediatamente. O evento `CompleteReveal` no quadro 53 ativa o registro. O componente `ScreeningProjection` fica no mesmo objeto do Animator para receber o evento. O console bloqueia novas tentativas durante a revelação da combinação correta.
 
 - [Curvas e keyframes na janela Animation](https://docs.unity3d.com/6000.0/Documentation/Manual/animeditor-AnimationCurves.html)
 

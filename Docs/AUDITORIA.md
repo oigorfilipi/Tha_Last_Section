@@ -358,3 +358,5 @@ A tarefa **2A** foi autorizada após esta auditoria. O [registro de validação]
 **Acompanhamento 2C.3 · Depósito — v1.47.** O encaixe podia sobrepor a caixa correta à outra. A consulta de colisores sólidos impede a mudança enquanto houver um obstáculo e mantém a contraparte no lugar. Consulte o [roteiro do Depósito](VALIDACAO_2C3_DEPOSITO.md) para confirmar a física e a passagem em jogo.
 
 **Acompanhamento 2C.3 · Corredor de Serviço — v1.48.** Com a lanterna ligada, o objetivo indica a próxima localização e lembra de mirar e pressionar E. A inspeção encontrou uma linha de visão livre para o centro de cada marca dentro do alcance de interação. O [roteiro do Corredor](VALIDACAO_2C3_CORREDOR.md) mantém os testes de obstrução real, passagem e renderização pendentes em Play Mode.
+
+**Acompanhamento 2C.3 · Sala 2 — v1.49.** O teste isolado reproduziu a leitura permitida com a projeção ainda transparente. O registro passou a ser ativado no quadro 53 do clipe. O [roteiro da Sala 2](VALIDACAO_2C3_SALA2.md) cobre as nove combinações, a pausa, a troca de época e o avanço para o Saguão.

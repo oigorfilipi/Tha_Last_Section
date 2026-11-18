@@ -4,6 +4,10 @@ The Last Section é um quebra-cabeça 3D em primeira pessoa. Num cinema abandona
 
 O projeto é desenvolvido para a V2 de Projeto de Jogos Digitais II da UNITRI. O alvo é Windows e a direção visual é low poly.
 
+## Revisão da Sala 2 — v1.49
+
+O console preserva o ajuste correto enquanto o fotograma aparece. Aguarde a imagem e então leia o registro à direita da tela. Consulte o [roteiro da Sala 2](Docs/VALIDACAO_2C3_SALA2.md) para conferir os ajustes e o avanço ao Saguão.
+
 ## Revisão do Corredor de Serviço — v1.48
 
 Com a lanterna ligada no Presente, o objetivo indica o rodapé a procurar. Mire na marca iluminada e pressione **E** para registrá-la. Consulte o [roteiro do Corredor](Docs/VALIDACAO_2C3_CORREDOR.md) para conferir a grade e o avanço para a Sala 2.
@@ -140,7 +144,7 @@ A direção futura é Low-Poly Stylized com Cel Shading, Presente azul acolhedor
 1. Com o registro da saída lateral salvo, abra **Sala 2** no menu.
 2. Use **E** no projetor da entrada para ir ao passado. Leia a ficha de Helena na bancada à direita. **J** reabre a ficha.
 3. No presente, use **E** nos seletores do console para ajustar a lente e o fotograma. O botão central projeta a combinação na tela e o HUD indica o que precisa ser ajustado.
-4. Ao recuperar a imagem da entrega, leia o registro à direita da tela. O fotograma e o registro ficam disponíveis em **Memórias**.
+4. Aguarde a imagem da entrega aparecer e leia o registro à direita da tela. Use **Próxima fase** para abrir o Saguão. O fotograma e o registro ficam disponíveis em **Memórias**.
 
 ## Fase 7 · Saguão
 
@@ -174,7 +178,7 @@ A direção futura é Low-Poly Stylized com Cel Shading, Presente azul acolhedor
 
 Na Unity, abra **File → Build Profiles**, selecione **Windows** com arquitetura **Intel 64-bit** e confira a ordem `MenuPrincipal`, `CinemaPrototipo`, `Bilheteria`, `Manutencao`, `Deposito`, `CorredorServico`, `Sala2`, `Saguao`, `Administracao`, `ArquivoFechado` e `UltimaSessao`. Use **Build And Run** e escolha `Builds/Windows/TheLastSection.exe` como destino. Ao mover o jogo, leve a pasta de saída inteira.
 
-O executável usa o nome **The Last Section**, versão `1.48` e exibição padrão de **1920 × 1080** em tela cheia sem bordas. A demonstração também pode ser feita no Play Mode do Editor.
+O executável usa o nome **The Last Section**, versão `1.49` e exibição padrão de **1920 × 1080** em tela cheia sem bordas. A demonstração também pode ser feita no Play Mode do Editor.
 
 ## Tecnologias e documentos
 
@@ -188,6 +192,7 @@ Unity 6000.6.6f1, C#, URP 17.6.0, Input System 1.20.0 e Unity UI 2.6.0.
 
 | Versão | Entrega |
 |---|---|
+| `v1.49` | A leitura na Sala 2 é liberada pelo clipe de revelação e o console orienta a espera. |
 | `v1.48` | O objetivo do Corredor indica onde procurar cada marca e como registrá-la. |
 | `v1.47` | Encaixe do Depósito verifica espaço e o objetivo indica a caixa que falta. |
 | `v1.46` | Objetivos da Manutenção acompanham a descoberta. O registro é revelado após a abertura da tampa. |

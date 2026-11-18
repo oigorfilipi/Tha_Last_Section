@@ -25,4 +25,4 @@ Abra **MenuPrincipal** na Unity 6000.6.6f1. Avance do Depósito ou selecione o *
 | Grade e registro | Com 3/3, aguarde a grade subir. Atravesse e leia o registro das 22h19. **Próxima fase** deve abrir a **Sala 2**. **Jogar novamente** deve restaurar a lanterna à bancada, o contador a 0/3 e a grade fechada. Confira o registro em **Memórias** após reabrir o jogo. |
 | Qualidade visual | Repita a revelação das marcas nos modos Padrão e Econômico, com efeitos ativados e desativados. Confira a leitura das faixas baixas e do objetivo. |
 
-A próxima fase da revisão é a Sala 2.
+A [revisão da Sala 2](VALIDACAO_2C3_SALA2.md) foi autorizada e concluída em código e configuração. Os casos do Corredor de Serviço ainda aguardam Play Mode.

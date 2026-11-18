@@ -56,6 +56,10 @@ A quarta entrega de 2C.3 verificou o espaço de encaixe e refinou os objetivos d
 
 A quinta entrega de 2C.3 esclareceu como registrar as marcas reveladas pela lanterna. Os ensaios isolados verificaram a sequência, as restrições de iluminação e a progressão até a Sala 2. O [roteiro do Corredor](../Docs/VALIDACAO_2C3_CORREDOR.md) registra o que ainda depende de Play Mode.
 
+## Revisão da Sala 2 — v1.49, 17/11/2026
+
+A sexta entrega de 2C.3 vinculou a disponibilidade do registro ao fim da revelação do fotograma. Os testes isolados cobriram as nove combinações, os bloqueios de leitura e o avanço. O [roteiro da Sala 2](../Docs/VALIDACAO_2C3_SALA2.md) registra os casos pendentes em jogo. O Saguão é a próxima fase da revisão.
+
 ## Cronograma acadêmico de referência
 
 A tabela abaixo reproduz os marcos do guia, não as datas reais de execução dos commits. O histórico subsequente registra a evolução efetiva. A cópia do guia informa apresentação em **03/12**, divergindo de 05/12 citado inicialmente; confirmar com a disciplina se houve mudança. Build é recomendada, não obrigatória.

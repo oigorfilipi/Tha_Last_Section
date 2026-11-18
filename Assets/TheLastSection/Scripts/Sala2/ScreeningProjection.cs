@@ -3,7 +3,7 @@ using UnityEngine.UI;
 
 namespace TheLastSection
 {
-    public enum ScreeningResult { None, WrongFrame, OutOfFocus, Recovered }
+    public enum ScreeningResult { None, WrongFrame, OutOfFocus, Recovered, Revealing }
 
     public sealed class ScreeningProjection : MonoBehaviour
     {
@@ -57,16 +57,25 @@ namespace TheLastSection
             }
             else
             {
-                Result = ScreeningResult.Recovered;
+                Result = ScreeningResult.Revealing;
                 screen.texture = caseData.DeliveryImage;
-                record.SetActive(true);
             }
 
-            bool recovered = Result == ScreeningResult.Recovered;
-            screenOpacity.alpha = recovered ? 0f : 1f;
-            screenAnimator.Play(recovered ? RevealState : VisibleState, 0, 0f);
+            var revealing = Result == ScreeningResult.Revealing;
+            screenOpacity.alpha = revealing ? 0f : 1f;
+            screenAnimator.Play(revealing ? RevealState : VisibleState, 0, 0f);
             screen.enabled = true;
             shutter.Play("Abrir", 0, 0f);
+        }
+
+        // Called by RevelarFotogramaSala2 near the end of the reveal.
+        public void CompleteReveal()
+        {
+            if (Result != ScreeningResult.Revealing)
+                return;
+
+            Result = ScreeningResult.Recovered;
+            record.SetActive(true);
         }
 
         private void ClearScreen()

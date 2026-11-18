@@ -4,11 +4,19 @@ Atualizado em **17/11/2026**. Projeto: `I:/1 - Projetos Pessoais/Jogos/ProvaGabr
 
 ## Ponto exato de retomada
 
-- **2C.3 · Corredor de Serviço revisado em v1.48.** Com a lanterna ligada, o objetivo mostra onde está a próxima marca e orienta a mirar e pressionar E.
-- A compilação dos 93 scripts, 29 verificações isoladas e a conferência de 524 objetos da cena passaram. O [roteiro do Corredor](VALIDACAO_2C3_CORREDOR.md) registra a iluminação, as interações e a transição que seguem pendentes em Play Mode.
-- Base auditada: `098c42d` (`v1.37.1`). Auditoria: `0bd7360` (`v1.38`). Entrega anterior: `db914ff` (`v1.47`). Versão do aplicativo: **1.48**.
-- Próxima fase da revisão 2C.3: **Sala 2**, após autorização.
+- **2C.3 · Sala 2 revisada em v1.49.** A combinação correta inicia a revelação e o registro é ativado pelo evento do clipe no quadro 53. Durante a revelação, o console mostra o aviso de espera.
+- A compilação dos 93 scripts, 57 verificações isoladas e a conferência de 495 objetos da cena passaram. O [roteiro da Sala 2](VALIDACAO_2C3_SALA2.md) registra os casos pendentes no Animator, na pausa, no salvamento nativo e na transição em jogo.
+- Base auditada: `098c42d` (`v1.37.1`). Auditoria: `0bd7360` (`v1.38`). Entrega anterior: `7090df0` (`v1.48`). Versão do aplicativo: **1.49**.
+- Próxima fase da revisão 2C.3: **Saguão**, após autorização.
 - Alteração preexistente preservada fora das entregas: `Assets/TheLastSection/Materials/Pele quente.mat`. SHA-256 conferido: `92402ee0b2b01b8fe4081fb00d1d041249aa9737ae7910fbbd7c3d08a111139e`.
+
+## Execução da etapa 2C.3 · Sala 2
+
+A leitura do registro era aceita quando o fotograma ainda estava transparente. `ScreeningProjection.cs` separa a revelação do resultado recuperado. A cena `Sala2.unity` mantém esse script no objeto do Animator. O clipe `RevelarFotogramaSala2.anim` libera a leitura pelo evento `CompleteReveal`. `ScreeningRun.cs` preserva o ajuste durante a animação, e `ScreeningStation.cs` e `ScreeningHud.cs` orientam o jogador enquanto a imagem aparece.
+
+Os testes verificaram a ficha obrigatória, as nove combinações, os três tipos de imagem, a repetição, o save sem duplicação e o destino Saguão. O [roteiro da Sala 2](VALIDACAO_2C3_SALA2.md) mantém pendente a validação em Play Mode.
+
+Versionamento local: `[Correção] Sincronizada a leitura do fotograma na Sala 2 - v1.49`, tag `v1.49`. Publicação remota pendente.
 
 ## Execução da etapa 2C.3 · Corredor de Serviço
 
@@ -119,7 +127,7 @@ A base e os **247 hashes do inventário** foram reconferidos, sem diferenças. A
 
 1. **2A / A-001 e A-008:** executar os nove casos pendentes na Cabine e no Depósito, incluindo vitória, derrota e reinícios (T-02/03).
 2. **2B.1 e 2B.2:** verificar no jogo trocas livres e recusadas, colisores durante as animações, coleta e leitura das formas em monocromia.
-3. **2C.1:** executar o roteiro de save/reinício na Unity. **2C.2:** confirmar o avanço e o encerramento na Unity. **2C.3:** executar os roteiros pendentes da Cabine, da Bilheteria, da Manutenção, do Depósito e do Corredor de Serviço.
+3. **2C.1:** executar o roteiro de save/reinício na Unity. **2C.2:** confirmar o avanço e o encerramento na Unity. **2C.3:** executar os roteiros pendentes da Cabine, da Bilheteria, da Manutenção, do Depósito, do Corredor de Serviço e da Sala 2.
 4. **2D:** conferir o perfil URP com quatro scripts ausentes e sete recursos legados do Renderer; antecipar apenas se bloquearem os testes anteriores.
 5. Só depois: mapas, prova de Toon Shading nas duas qualidades, corpo/animações e demais etapas do ROADMAP.
 

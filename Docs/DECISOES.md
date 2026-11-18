@@ -1,6 +1,6 @@
 # Registro de decisões
 
-Atualizado em 17/11/2026. O usuário autorizou as entregas até 2C.3 no Corredor de Serviço. O escopo e o estado de execução estão em [STATUS](STATUS.md).
+Atualizado em 17/11/2026. O usuário autorizou as entregas até 2C.3 na Sala 2. O escopo e o estado de execução estão em [STATUS](STATUS.md).
 
 | ID | Data | Decisão | Motivo / consequência |
 |---|---|---|---|
@@ -39,6 +39,7 @@ Atualizado em 17/11/2026. O usuário autorizou as entregas até 2C.3 no Corredor
 | D-033 | 17/11/2026 | Reutilizar o componente CompartmentRelease na Manutenção. O evento do clipe revela o registro depois que a tampa libera a abertura. | A descoberta só fica disponível após o movimento visual. O evento da Cabine continua compatível e a duração permanece editável no Animator. |
 | D-034 | 17/11/2026 | Conferir a ocupação da posição final antes de encaixar uma caixa no Depósito. | O encaixe é adiado enquanto houver um obstáculo sólido. A versão do Presente só se move quando a caixa realmente estaciona, e o HUD indica como liberar a vaga. |
 | D-035 | 17/11/2026 | O objetivo do Corredor combina a posição da próxima marca com a ação de apontar e registrar com E. | Ajuda o jogador a distinguir a revelação pelo feixe da confirmação pela interação. Os testes preservam os limites da lanterna e a ordem das marcas. |
+| D-036 | 17/11/2026 | Separar a revelação do fotograma da conclusão da projeção na Sala 2. | O Animator libera o registro perto do último keyframe. O console conserva a combinação durante a revelação e a leitura final continua responsável pelo save. |
 
 ## Propostas que ainda precisam de decisão
 
