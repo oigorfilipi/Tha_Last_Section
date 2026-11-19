@@ -4,6 +4,7 @@ Atualizado em **19/11/2026**. Projeto: `I:/1 - Projetos Pessoais/Jogos/ProvaGabr
 
 ## Ponto exato de retomada
 
+- **4C · Kit integrado na Administração em v1.74.** Circulação, visada das fontes e alcance da cópia após a abertura conferidos em simulação. [Roteiro da Administração](VALIDACAO_4C_ADMINISTRACAO.md)
 - **4C · Kit integrado no Saguão em v1.73.** Circulação, alcance das fontes e visada das placas conferidos em simulação. A renderização e o Play Mode seguem pendentes. [Roteiro do Saguão](VALIDACAO_4C_SAGUAO.md)
 - **4C · Kit integrado na Sala 2 em v1.72.** Geometria, circulação e enquadramento do fotograma conferidos por simulação. A renderização e o Play Mode seguem pendentes. [Roteiro da Sala 2](VALIDACAO_4C_SALA2.md)
 - **4C · Kit integrado no Corredor de Serviço em v1.71.** Geometria, circulação, feixe e abertura da grade conferidos por simulação. A renderização e o Play Mode seguem pendentes. [Roteiro do Corredor](VALIDACAO_4C_CORREDOR.md)
@@ -12,9 +13,15 @@ Atualizado em **19/11/2026**. Projeto: `I:/1 - Projetos Pessoais/Jogos/ProvaGabr
 - **4C · Kit e contraste temporal integrados na Bilheteria em v1.68.** Geometria, circulação e mira passaram na inspeção. A renderização e o percurso em Play Mode seguem pendentes. [Roteiro da Bilheteria](VALIDACAO_4C_BILHETERIA.md)
 - **4C · Kit integrado na Cabine em v1.67.** Doze poltronas, pórtico no Passado, rebobinadeira no Presente e cartaz compartilhado. [Roteiro da Cabine](VALIDACAO_4C_CABINE.md)
 - Na 4A, os 95 scripts e 20 estágios HLSL compilaram. Passaram a inspeção da cena e dos dois renderers, 36 ensaios isolados da Cabine e a regressão da campanha. O [roteiro da prova visual](VALIDACAO_4A_CABINE.md) reúne os testes em jogo, a medição de desempenho e o aceite visual pendentes.
-- Base auditada `098c42d` (`v1.37.1`). Auditoria `0bd7360` (`v1.38`). Entrega anterior `7598990` (`v1.72`). Versão do aplicativo **1.73**.
-- A próxima integração prevista é a Administração, após a verificação do Saguão no Editor e nova autorização.
+- Base auditada `098c42d` (`v1.37.1`). Auditoria `0bd7360` (`v1.38`). Entrega anterior `8428907` (`v1.73`). Versão do aplicativo **1.74**.
+- A próxima integração prevista é o Arquivo Fechado, após nova autorização.
 - Alterações preexistentes preservadas fora da entrega em `Assets/Settings/Mobile_Renderer.asset`, `Assets/Settings/PC_Renderer.asset` e `Assets/TheLastSection/Materials/Pele quente.mat`.
+
+## Execução da etapa 4C · Administração
+
+O pórtico enquadra o quadro da cronologia no Presente, e a rebobinadeira ocupa a mesa do escritório no Passado. O cartaz e a poltrona são compartilhados. A simulação de 5 cm confirmou as rotas nas duas épocas e cinco linhas de mira ao protocolo revelado. Os 95 scripts compilaram. Passaram 26 ensaios da Administração, 29 do Saguão e a regressão da campanha com APIs substitutas. O Editor em modo de lote registrou um erro de licenciamento em uma cópia do projeto. A revisão automática bloqueou a continuação pelo risco de envio de identificadores da máquina, do projeto ou da licença a um serviço externo. A aparência, os controles, a animação e o avanço em jogo seguem para conferência no Editor. [Roteiro da Administração](VALIDACAO_4C_ADMINISTRACAO.md)
+
+Commit local `[Visual] Integrado o kit low-poly à Administração - v1.74` e tag `v1.74`. Publicação remota pendente.
 
 ## Execução da etapa 4C · Saguão
 

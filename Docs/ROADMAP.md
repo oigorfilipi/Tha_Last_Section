@@ -135,7 +135,9 @@ Cada revisão começa com a cena atual, utiliza prefabs e produz primeiro um per
 
 **Situação de 4C · Saguão.** A v1.73 integra o pórtico, o cartaz, a rebobinadeira e duas poltronas na espera direita. A simulação confirmou os acessos ao mural, à testemunha e à mesa de comparação. A inspeção em jogo segue no [roteiro do Saguão](VALIDACAO_4C_SAGUAO.md).
 
-**Próxima integração · 4C na Administração.** A etapa segue fase por fase, após a verificação do Saguão e nova autorização.
+**Situação de 4C · Administração.** A v1.74 integra o pórtico da cronologia, a rebobinadeira do escritório, o cartaz e a poltrona. A simulação confirmou a circulação e o acesso ao protocolo. [Roteiro da Administração](VALIDACAO_4C_ADMINISTRACAO.md)
+
+**Próxima integração · 4C no Arquivo Fechado.** Revisar o catálogo, o leitor e o acesso ao rolo B ao aplicar o kit. A entrega depende de nova autorização.
 
 P&B e leitura de luz são identidade essencial, não uma opção pesada que desaparece ao desligar pós-processamento. Contornos, bloom e névoa devem complementar as faixas; contornos são condicionais à estética e desempenho. Névoa volumétrica real não é requisito de implementação imediato: avaliar alternativas estilizadas leves.
 
