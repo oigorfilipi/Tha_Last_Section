@@ -1,0 +1,24 @@
+# Viewport materials for the original kit. Unity uses the Toon materials.
+newmtl Carvao
+Kd 0.13 0.2 0.28
+
+newmtl Metal
+Kd 0.34 0.46 0.59
+
+newmtl Madeira
+Kd 0.35 0.29 0.28
+
+newmtl Ouro
+Kd 0.97 0.78 0.42
+
+newmtl Vinho
+Kd 0.29 0.37 0.54
+
+newmtl Ciano
+Kd 0.25 0.76 0.85
+
+newmtl Tela_Quente
+Kd 0.9 0.86 0.75
+
+newmtl Tela_Fria
+Kd 0.46 0.65 0.78

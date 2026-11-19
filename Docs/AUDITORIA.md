@@ -391,4 +391,6 @@ A tarefa **2A** foi autorizada após esta auditoria. O [registro de validação]
 
 **Acompanhamento 3J · A Última Sessão — v1.64.** A inspeção conferiu as rotas por época, as cinco estações, a passagem sob o pórtico e o enquadramento 16:9. No Presente, a nova folga nas laterais permite contornar a mesa e alcançar a frente da sala na análise em planta. Os dez mapas da etapa 3 foram revisados. As validações em jogo continuam nos roteiros de cada fase, incluindo o [roteiro do mapa de A Última Sessão](VALIDACAO_3J_ULTIMA_SESSAO.md).
 
+**Acompanhamento 4B · Kit Low-Poly — v1.66.** Em relação a A-013, o pórtico, a poltrona, a rebobinadeira e a moldura receberam malhas próprias, materiais Toon compartilhados e prefabs editáveis. As fontes OBJ e a cena de amostra estão no [roteiro do kit](VALIDACAO_4B_KIT.md). A aplicação nos mapas fica para 4C.
+
 **Acompanhamento 4A · Cabine — v1.65.** Em relação a A-014, a Cabine recebeu materiais com três faixas de luz e sombras duras configuradas nas luzes principais. Em relação a A-016, o preto e branco do Passado é um passe da câmera registrado nos dois renderers, independente da opção de efeitos. As variantes HLSL e as referências serializadas passaram. Legibilidade e desempenho em execução continuam pendentes, conforme A-015 e A-026. Consulte o [roteiro da prova visual](VALIDACAO_4A_CABINE.md).

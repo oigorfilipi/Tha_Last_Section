@@ -117,7 +117,11 @@ Cada revisão começa com a cena atual, utiliza prefabs e produz primeiro um per
 | 4B · Kit Low-Poly Stylized | Arquitetura, móveis, máquinas e decoração com silhuetas próprias, pivôs/escala corretos, materiais compartilhados e prefabs/variants quando úteis. | Selecionáveis/editáveis, colisores simples coerentes e identidade uniforme. Fontes e licenças registradas. Sem substituição de toda a cena por gerador em runtime. |
 | 4C · Propagação por fase | Aplicar kit/paleta/iluminação a uma fase de cada vez, priorizando orientação do jogador. | Percurso e renderização aprovados novamente nessa fase; evitar luzes/contornos que escondam pistas. |
 
-**Situação de 4A · Cabine.** A v1.65 aplica o Toon à geometria da Cabine e registra o preto e branco nos dois renderers. A compilação HLSL e a inspeção confirmaram os vínculos em Forward e Forward+. A captura, o percurso e a medição em jogo seguem pendentes no [roteiro da prova visual](VALIDACAO_4A_CABINE.md). A próxima frente prevista é **4B · Kit Low-Poly Stylized**, após validação visual e nova autorização.
+**Situação de 4A · Cabine.** A v1.65 aplica o Toon à geometria da Cabine e registra o preto e branco nos dois renderers. A compilação HLSL e a inspeção confirmaram os vínculos em Forward e Forward+. A captura, o percurso e a medição em jogo seguem pendentes no [roteiro da prova visual](VALIDACAO_4A_CABINE.md).
+
+**Situação de 4B · Kit Low-Poly Stylized.** A v1.66 entrega quatro prefabs com malhas próprias, materiais compartilhados e uma cena para inspeção. Escala, pivôs, colisores e fontes estão registrados no [roteiro do kit](VALIDACAO_4B_KIT.md).
+
+**Próxima entrega · 4C.** Aplicar o kit primeiro na Cabine após a aprovação do visual e nova autorização. Verificar os vãos, o acesso às interações e a leitura de pistas nas duas épocas, nas duas qualidades. Avançar para as demais fases uma por vez.
 
 P&B e leitura de luz são identidade essencial, não uma opção pesada que desaparece ao desligar pós-processamento. Contornos, bloom e névoa devem complementar as faixas; contornos são condicionais à estética e desempenho. Névoa volumétrica real não é requisito de implementação imediato: avaliar alternativas estilizadas leves.
 

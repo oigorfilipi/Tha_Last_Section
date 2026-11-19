@@ -11,6 +11,8 @@ namespace TheLastSection
             if (camera.cameraType == CameraType.Game &&
                 camera.TryGetComponent(out CabinEraCamera cabinCamera) && cabinCamera.IsPast)
             {
+                // The monochrome shader samples the active color buffer.
+                fetchColorBuffer = true;
                 base.AddRenderPasses(renderer, ref renderingData);
             }
         }

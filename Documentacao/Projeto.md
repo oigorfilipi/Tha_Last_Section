@@ -124,6 +124,10 @@ O pórtico e os comandos sinalizados dão continuidade ao percurso dos rolos. O 
 
 A primeira fase recebeu a paleta azulada do Presente, o Passado em cinza e iluminação Toon em três faixas. A máscara de cor é aplicada após os efeitos opcionais e funciona pela câmera da Cabine. A revisão confirmou os vínculos e compilou variantes dos dois renderers no compilador Direct3D. O [roteiro da entrega](../Docs/VALIDACAO_4A_CABINE.md) reúne a verificação em jogo e a medição pendentes antes da aprovação visual.
 
+## Kit Low-Poly do Cine Aurora — v1.66, 18/11/2026
+
+A entrega preparou a arquitetura, o mobiliário, a máquina e a decoração representativos do Cine Aurora como quatro prefabs reutilizáveis. A cena de inspeção reúne as peças. Também foi corrigida uma dependência de cópia da imagem na URP após a migração do passe da Cabine. O [roteiro do kit](../Docs/VALIDACAO_4B_KIT.md) registra a inspeção e os testes pendentes no Editor.
+
 ## Cronograma acadêmico de referência
 
 A tabela abaixo reproduz os marcos do guia, não as datas reais de execução dos commits. O histórico subsequente registra a evolução efetiva. A cópia do guia informa apresentação em **03/12**, divergindo de 05/12 citado inicialmente; confirmar com a disciplina se houve mudança. Build é recomendada, não obrigatória.

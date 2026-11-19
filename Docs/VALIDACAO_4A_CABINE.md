@@ -34,7 +34,7 @@ Em cada configuração, confira se a chave e o fragmento continuam distinguívei
 
 Compare as quatro configurações no mesmo ângulo da câmera e na mesma resolução. Use o **Frame Debugger** para localizar o passe **Preto e branco da Cabine** no Passado e conferir o retorno à renderização colorida no Presente. Use o **Profiler** para registrar os tempos de CPU e GPU. Para comparar o custo total da entrega, use o mesmo percurso na v1.64 e na v1.65. Registre o equipamento, a resolução, a qualidade e o estado dos efeitos em cada captura.
 
-O aceite da prova depende da revisão do visual e da legibilidade no Editor. A etapa 4B aguarda esse aceite e nova autorização.
+A v1.66 faz o passe solicitar a cópia da cor da câmera do Passado. Isso cobre o caso em que a migração do Full Screen Pass desliga `fetchColorBuffer` nos assets. Repita a verificação das quatro combinações com a v1.66. A etapa 4C depende do aceite visual e de nova autorização.
 
 ## Referências técnicas
 

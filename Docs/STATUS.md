@@ -4,11 +4,19 @@ Atualizado em **18/11/2026**. Projeto: `I:/1 - Projetos Pessoais/Jogos/ProvaGabr
 
 ## Ponto exato de retomada
 
-- **4A · Prova visual da Cabine implementada em v1.65.** Materiais Toon, luzes de sombra dura, Presente azulado e Passado monocromático pela câmera da fase.
-- Os 95 scripts e 20 estágios HLSL compilaram. Passaram a inspeção da cena e dos dois renderers, 36 ensaios isolados da Cabine e a regressão da campanha. O [roteiro da prova visual](VALIDACAO_4A_CABINE.md) reúne os testes em jogo, a medição de desempenho e o aceite visual pendentes.
-- Base auditada `098c42d` (`v1.37.1`). Auditoria `0bd7360` (`v1.38`). Entrega anterior `778087e` (`v1.64`). Versão do aplicativo **1.65**.
-- A próxima frente prevista é **4B · Kit Low-Poly Stylized**, após validação visual e nova autorização.
-- Alteração preexistente preservada fora das entregas: `Assets/TheLastSection/Materials/Pele quente.mat`. SHA-256 conferido: `92402ee0b2b01b8fe4081fb00d1d041249aa9737ae7910fbbd7c3d08a111139e`.
+- **4B · Kit Low-Poly Stylized implementado em v1.66.** Pórtico, poltrona, rebobinadeira e moldura são prefabs editáveis. O [roteiro do kit](VALIDACAO_4B_KIT.md) indica como inspecionar as peças.
+- Na 4A, os 95 scripts e 20 estágios HLSL compilaram. Passaram a inspeção da cena e dos dois renderers, 36 ensaios isolados da Cabine e a regressão da campanha. O [roteiro da prova visual](VALIDACAO_4A_CABINE.md) reúne os testes em jogo, a medição de desempenho e o aceite visual pendentes.
+- Base auditada `098c42d` (`v1.37.1`). Auditoria `0bd7360` (`v1.38`). Entrega anterior `298103f` (`v1.65`). Versão do aplicativo **1.66**.
+- A próxima frente é **4C · Propagação por fase**, começando pela Cabine após validação visual e nova autorização.
+- Alterações preexistentes preservadas fora da entrega em `Assets/Settings/Mobile_Renderer.asset`, `Assets/Settings/PC_Renderer.asset` e `Assets/TheLastSection/Materials/Pele quente.mat`.
+
+## Execução da etapa 4B · Kit Low-Poly do Cine Aurora
+
+O kit usa quatro assets de malha, com 13 malhas e 4.788 triângulos somados. Os prefabs têm materiais compartilhados e seis BoxColliders editáveis ao todo. A cena `KitCinema` reúne as quatro peças para inspeção no Editor. O passe da Cabine solicita a cópia da cor ao renderizar o Passado, inclusive quando a migração da URP desliga essa opção no asset.
+
+A revisão estática verificou malhas, submalhas, índices, normais, materiais, referências da cena e ausência da amostra nas cenas do build. Os 95 scripts compilaram nas configurações Editor e Player. O teste de importação pelo Editor em modo de lote esbarrou na comunicação com o Unity Licensing Client. A importação, a confirmação visual, o Play Mode e as medições seguem pendentes nos roteiros de 4A e 4B.
+
+Commit local `[Visual] Criado o kit low-poly do Cine Aurora - v1.66` e tag `v1.66`. Publicação remota pendente.
 
 ## Execução da etapa 4A · Prova visual na Cabine
 
@@ -257,7 +265,7 @@ A base e os **247 hashes do inventário** foram reconferidos, sem diferenças. A
 2. **2B.1 e 2B.2:** verificar no jogo trocas livres e recusadas, colisores durante as animações, coleta e leitura das formas em monocromia.
 3. **2C.1:** executar o roteiro de save/reinício na Unity. **2C.2:** confirmar o avanço e o encerramento na Unity. **2C.3:** executar os roteiros pendentes da Cabine, da Bilheteria, da Manutenção, do Depósito, do Corredor de Serviço, da Sala 2, do Saguão, da Administração, do Arquivo Fechado e de A Última Sessão.
 4. **2D:** conferir a importação e o Console. Executar o [roteiro da URP](VALIDACAO_2D.md) nos modos Padrão e Econômica.
-5. **3A:** percorrer a Cabine nas duas épocas conforme o [roteiro do mapa da Cabine](VALIDACAO_3A_CABINE.md). Confirme a Bilheteria pelo [roteiro do mapa da Bilheteria](VALIDACAO_3B_BILHETERIA.md). Confirme a Manutenção pelo [roteiro do mapa da Manutenção](VALIDACAO_3C_MANUTENCAO.md). Confirme o Depósito pelo [roteiro do mapa do Depósito](VALIDACAO_3D_DEPOSITO.md). Confirme o Corredor de Serviço pelo [roteiro do mapa do Corredor de Serviço](VALIDACAO_3E_CORREDOR.md). Confirme a Sala 2 pelo [roteiro do mapa da Sala 2](VALIDACAO_3F_SALA2.md). Confirme o Saguão pelo [roteiro do mapa do Saguão](VALIDACAO_3G_SAGUAO.md). Confirme a Administração pelo [roteiro do mapa da Administração](VALIDACAO_3H_ADMINISTRACAO.md). Confirme o Arquivo Fechado pelo [roteiro do mapa do Arquivo Fechado](VALIDACAO_3I_ARQUIVO.md). Confirme A Última Sessão pelo [roteiro do mapa de A Última Sessão](VALIDACAO_3J_ULTIMA_SESSAO.md). Confira em seguida o [roteiro da prova visual](VALIDACAO_4A_CABINE.md). A próxima frente prevista é **4B · Kit Low-Poly Stylized**, após validação visual e nova autorização.
+5. **3A:** percorrer a Cabine nas duas épocas conforme o [roteiro do mapa da Cabine](VALIDACAO_3A_CABINE.md). Confirme a Bilheteria pelo [roteiro do mapa da Bilheteria](VALIDACAO_3B_BILHETERIA.md). Confirme a Manutenção pelo [roteiro do mapa da Manutenção](VALIDACAO_3C_MANUTENCAO.md). Confirme o Depósito pelo [roteiro do mapa do Depósito](VALIDACAO_3D_DEPOSITO.md). Confirme o Corredor de Serviço pelo [roteiro do mapa do Corredor de Serviço](VALIDACAO_3E_CORREDOR.md). Confirme a Sala 2 pelo [roteiro do mapa da Sala 2](VALIDACAO_3F_SALA2.md). Confirme o Saguão pelo [roteiro do mapa do Saguão](VALIDACAO_3G_SAGUAO.md). Confirme a Administração pelo [roteiro do mapa da Administração](VALIDACAO_3H_ADMINISTRACAO.md). Confirme o Arquivo Fechado pelo [roteiro do mapa do Arquivo Fechado](VALIDACAO_3I_ARQUIVO.md). Confirme A Última Sessão pelo [roteiro do mapa de A Última Sessão](VALIDACAO_3J_ULTIMA_SESSAO.md). Confira em seguida o [roteiro da prova visual](VALIDACAO_4A_CABINE.md). A próxima frente é **4C · Propagação por fase**, começando pela Cabine após validação visual e nova autorização.
 
 ## Documentos e evidências duráveis
 
