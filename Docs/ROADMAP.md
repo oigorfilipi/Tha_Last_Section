@@ -129,7 +129,9 @@ Cada revisão começa com a cena atual, utiliza prefabs e produz primeiro um per
 
 **Situação de 4C · Depósito.** A v1.70 integra o pórtico da Passagem, a rebobinadeira na estante antiga, o cartaz da entrada e o contraste temporal. A geometria e a simulação preservaram o vão, os símbolos e a condição de travessia com as duas caixas encaixadas. A inspeção em jogo segue no [roteiro do Depósito](VALIDACAO_4C_DEPOSITO.md).
 
-**Próxima integração · 4C no Corredor de Serviço.** A etapa segue fase por fase, após a verificação do Depósito e nova autorização.
+**Situação de 4C · Corredor de Serviço.** A v1.71 integra o pórtico da saída lateral, a rebobinadeira da bancada do vigia, o cartaz e o contraste temporal. O modelo de navegação manteve o acesso às marcas e o vão da grade. A inspeção em jogo segue no [roteiro do Corredor](VALIDACAO_4C_CORREDOR.md).
+
+**Próxima integração · 4C na Sala 2.** A etapa segue fase por fase, após a verificação do Corredor e nova autorização.
 
 P&B e leitura de luz são identidade essencial, não uma opção pesada que desaparece ao desligar pós-processamento. Contornos, bloom e névoa devem complementar as faixas; contornos são condicionais à estética e desempenho. Névoa volumétrica real não é requisito de implementação imediato: avaliar alternativas estilizadas leves.
 

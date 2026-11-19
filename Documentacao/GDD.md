@@ -437,6 +437,8 @@ Na Manutenção, o pórtico e as faixas no piso levam à bifurcação entre a ba
 
 No Depósito, o cartaz marca a entrada e a rebobinadeira sobre a estante esquerda reforça o uso antigo do espaço para guardar rolos. No Passado em preto e branco, quadrado e círculo orientam a manobra. No Presente, o pórtico marca o começo da passagem para a etiqueta de transferência.
 
+No Corredor de Serviço, o cartaz marca a entrada e a rebobinadeira situa a bancada do vigia no Passado. No Presente, as luzes frias acompanham a curva e o pórtico enquadra a saída lateral. As marcas junto ao piso continuam reveladas pela lanterna.
+
 Ao trocar o rolo, **PASSADO** aparece em cinza na Cabine e em âmbar nas demais fases. **PRESENTE** aparece em azul sobre fundo frio. O título ocupa o centro da tela por cerca de 1,45 segundo e desaparece com uma redução gradual de opacidade. O HUD mantém a indicação da época durante a exploração. Pistas, resultados e a exibição final ficam livres do aviso.
 
 Low poly com silhuetas geométricas, materiais de cor sólida e pouca textura. Nas fases que ainda usam a direção original, o Passado tem preenchimento âmbar e focos nas áreas em uso. O Presente usa focos frios e localizados para destacar os pontos de investigação. As sombras dos focos ajudam a distinguir o relevo dos objetos. Na Cabine, a tela muda com a época, e o projetor dourado e o carrinho ciano indicam onde interagir. No Corredor de Serviço, o foco frio ilumina a saída lateral, enquanto as marcas baixas dependem do feixe da lanterna.

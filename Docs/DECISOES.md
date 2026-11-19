@@ -1,6 +1,6 @@
 # Registro de decisões
 
-Atualizado em 19/11/2026. O usuário autorizou a revisão gráfica 2D e as revisões de mapa da Cabine, da Bilheteria, da Manutenção, do Depósito, do Corredor de Serviço, da Sala 2, do Saguão, da Administração, do Arquivo Fechado e de A Última Sessão em 3A a 3J. A prova visual 4A, o kit 4B e as integrações 4C na Cabine, na Bilheteria, na Manutenção e no Depósito foram autorizados. O escopo e o estado de execução estão em [STATUS](STATUS.md).
+Atualizado em 19/11/2026. O usuário autorizou a revisão gráfica 2D e as revisões de mapa da Cabine, da Bilheteria, da Manutenção, do Depósito, do Corredor de Serviço, da Sala 2, do Saguão, da Administração, do Arquivo Fechado e de A Última Sessão em 3A a 3J. A prova visual 4A, o kit 4B e as integrações 4C na Cabine, na Bilheteria, na Manutenção, no Depósito e no Corredor de Serviço foram autorizados. O escopo e o estado de execução estão em [STATUS](STATUS.md).
 
 | ID | Data | Decisão | Motivo / consequência |
 |---|---|---|---|
@@ -61,6 +61,7 @@ Atualizado em 19/11/2026. O usuário autorizou a revisão gráfica 2D e as revis
 | D-055 | 19/11/2026 | Levar o Toon e o passe monocromático existente à Bilheteria. | Configurar a câmera, as luzes e os materiais na cena da Bilheteria. Usar as poltronas na área de espera e o pórtico para orientar o acesso ao arquivo. |
 | D-056 | 19/11/2026 | Usar o pórtico antes da bifurcação da Manutenção e a rebobinadeira na bancada do Passado. | Os batentes ficam fora das faixas centrais e mantêm a passagem lateral. A rebobinadeira fica separada do módulo reserva. A câmera reutiliza o passe monocromático do kit. |
 | D-057 | 19/11/2026 | Enquadrar a Passagem do Depósito com o pórtico e destacar as peças por época. | Manter a largura de 2 m, as formas das cargas e as duas trajetórias de manobra. A rebobinadeira fica elevada sobre a estante do Passado. |
+| D-058 | 19/11/2026 | Enquadrar a saída lateral e preservar o feixe da lanterna. | O pórtico fica depois da folha da grade. O preenchimento direcional do Presente mantém a lanterna entre as luzes adicionais da cena. |
 
 ## Propostas que ainda precisam de decisão
 

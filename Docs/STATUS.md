@@ -4,14 +4,21 @@ Atualizado em **19/11/2026**. Projeto: `I:/1 - Projetos Pessoais/Jogos/ProvaGabr
 
 ## Ponto exato de retomada
 
+- **4C · Kit integrado no Corredor de Serviço em v1.71.** Geometria, circulação, feixe e abertura da grade conferidos por simulação. A renderização e o Play Mode seguem pendentes. [Roteiro do Corredor](VALIDACAO_4C_CORREDOR.md)
 - **4C · Kit integrado no Depósito em v1.70.** Geometria, circulação, símbolos e deslocamento das caixas passaram na inspeção. A renderização e a física em Play Mode seguem pendentes. [Roteiro do Depósito](VALIDACAO_4C_DEPOSITO.md)
 - **4C · Kit integrado na Manutenção em v1.69.** Geometria, circulação e mira passaram na inspeção. A renderização e o percurso em Play Mode seguem pendentes. [Roteiro da Manutenção](VALIDACAO_4C_MANUTENCAO.md)
 - **4C · Kit e contraste temporal integrados na Bilheteria em v1.68.** Geometria, circulação e mira passaram na inspeção. A renderização e o percurso em Play Mode seguem pendentes. [Roteiro da Bilheteria](VALIDACAO_4C_BILHETERIA.md)
 - **4C · Kit integrado na Cabine em v1.67.** Doze poltronas, pórtico no Passado, rebobinadeira no Presente e cartaz compartilhado. [Roteiro da Cabine](VALIDACAO_4C_CABINE.md)
 - Na 4A, os 95 scripts e 20 estágios HLSL compilaram. Passaram a inspeção da cena e dos dois renderers, 36 ensaios isolados da Cabine e a regressão da campanha. O [roteiro da prova visual](VALIDACAO_4A_CABINE.md) reúne os testes em jogo, a medição de desempenho e o aceite visual pendentes.
-- Base auditada `098c42d` (`v1.37.1`). Auditoria `0bd7360` (`v1.38`). Entrega anterior `c9f7637` (`v1.69`). Versão do aplicativo **1.70**.
-- A próxima integração prevista é o Corredor de Serviço, após a verificação do Depósito no Editor e nova autorização.
+- Base auditada `098c42d` (`v1.37.1`). Auditoria `0bd7360` (`v1.38`). Entrega anterior `7383ea8` (`v1.70`). Versão do aplicativo **1.71**.
+- A próxima integração prevista é a Sala 2, após a verificação do Corredor no Editor e nova autorização.
 - Alterações preexistentes preservadas fora da entrega em `Assets/Settings/Mobile_Renderer.asset`, `Assets/Settings/PC_Renderer.asset` e `Assets/TheLastSection/Materials/Pele quente.mat`.
+
+## Execução da etapa 4C · Corredor de Serviço
+
+O pórtico está depois da grade, a rebobinadeira fica na bancada do vigia no Passado e o cartaz marca a chegada. O Presente usa preenchimento direcional frio e o Passado usa o passe monocromático. A grade de 5 cm preservou os percursos no Passado e no Presente com a grade fechada e aberta. A mira da lanterna e as seis placas passaram na simulação. Os 95 scripts compilaram e passaram os 29 ensaios isolados do Corredor. [Roteiro do Corredor](VALIDACAO_4C_CORREDOR.md)
+
+Commit local `[Visual] Integrado o kit low-poly ao Corredor de Serviço - v1.71` e tag `v1.71`. Publicação remota pendente.
 
 ## Execução da etapa 4C · Depósito
 

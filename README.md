@@ -4,6 +4,10 @@ The Last Section é um quebra-cabeça 3D em primeira pessoa. Num cinema abandona
 
 O projeto é desenvolvido para a V2 de Projeto de Jogos Digitais II da UNITRI. O alvo é Windows e a direção visual é low poly.
 
+## Kit Low-Poly no Corredor de Serviço — v1.71
+
+O pórtico enquadra a **Saída lateral**. O cartaz marca a entrada, e a rebobinadeira divide a bancada com a lanterna no Passado. A fase usa materiais Toon, Presente azulado e Passado em preto e branco. [Roteiro do Corredor](Docs/VALIDACAO_4C_CORREDOR.md)
+
 ## Kit Low-Poly no Depósito — v1.70
 
 O pórtico identifica a **Passagem** no Presente. O cartaz marca a entrada, e a rebobinadeira fica sobre a estante antiga no Passado. Os símbolos de quadrado e círculo continuam indicando as vagas das caixas com a imagem em preto e branco. [Roteiro do Depósito](Docs/VALIDACAO_4C_DEPOSITO.md)
@@ -262,7 +266,7 @@ A direção futura é Low-Poly Stylized com Cel Shading, Presente azul acolhedor
 
 Na Unity, abra **File → Build Profiles**, selecione **Windows** com arquitetura **Intel 64-bit** e confira a ordem `MenuPrincipal`, `CinemaPrototipo`, `Bilheteria`, `Manutencao`, `Deposito`, `CorredorServico`, `Sala2`, `Saguao`, `Administracao`, `ArquivoFechado` e `UltimaSessao`. Use **Build And Run** e escolha `Builds/Windows/TheLastSection.exe` como destino. Ao mover o jogo, leve a pasta de saída inteira.
 
-O executável usa o nome **The Last Section**, versão `1.70` e exibição padrão de **1920 × 1080** em tela cheia sem bordas. A demonstração também pode ser feita no Play Mode do Editor.
+O executável usa o nome **The Last Section**, versão `1.71` e exibição padrão de **1920 × 1080** em tela cheia sem bordas. A demonstração também pode ser feita no Play Mode do Editor.
 
 ## Tecnologias e documentos
 
@@ -276,6 +280,7 @@ Unity 6000.6.6f1, C#, URP 17.6.0, Input System 1.20.0 e Unity UI 2.6.0.
 
 | Versão | Entrega |
 |---|---|
+| `v1.71` | Kit low-poly no Corredor de Serviço, com o alcance das marcas e a passagem pela grade conferidos por simulação. |
 | `v1.70` | Kit low-poly e contraste temporal no Depósito, com as rotas das caixas e o acesso à Passagem conferidos por simulação. |
 | `v1.69` | Kit low-poly e contraste temporal na Manutenção, com a passagem de serviço e as interações conferidas por simulação. |
 | `v1.68` | Kit low-poly, materiais Toon e contraste do Presente azulado com o Passado em preto e branco na Bilheteria. |
