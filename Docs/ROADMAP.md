@@ -137,7 +137,9 @@ Cada revisão começa com a cena atual, utiliza prefabs e produz primeiro um per
 
 **Situação de 4C · Administração.** A v1.74 integra o pórtico da cronologia, a rebobinadeira do escritório, o cartaz e a poltrona. A simulação confirmou a circulação e o acesso ao protocolo. [Roteiro da Administração](VALIDACAO_4C_ADMINISTRACAO.md)
 
-**Próxima integração · 4C no Arquivo Fechado.** Revisar o catálogo, o leitor e o acesso ao rolo B ao aplicar o kit. A entrega depende de nova autorização.
+**Situação de 4C · Arquivo Fechado.** A v1.75 integra o kit na entrada e no catálogo. A simulação passou nas duas épocas, com a tampa fechada e nos dois pontos de abertura. [Roteiro do Arquivo Fechado](VALIDACAO_4C_ARQUIVO.md)
+
+**Próxima integração · 4C em A Última Sessão.** Aplicar o kit e o contraste temporal à sala final, com atenção à mesa de montagem, à projeção e ao epílogo. A entrega depende de nova autorização.
 
 P&B e leitura de luz são identidade essencial, não uma opção pesada que desaparece ao desligar pós-processamento. Contornos, bloom e névoa devem complementar as faixas; contornos são condicionais à estética e desempenho. Névoa volumétrica real não é requisito de implementação imediato: avaliar alternativas estilizadas leves.
 

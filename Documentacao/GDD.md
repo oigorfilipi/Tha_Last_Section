@@ -445,6 +445,8 @@ No Saguão, o pórtico anuncia a entrada, e o cartaz e as poltronas da direita s
 
 Na Administração, o pórtico marca o ponto em que o jogador reúne as três fontes da cronologia. No escritório do Passado, a rebobinadeira aproxima o trabalho burocrático da rotina de recolhimento de filmes. A gaveta no Presente encerra a investigação com a cópia do protocolo, que conduz ao Arquivo Fechado.
 
+No Arquivo Fechado, o pórtico dá entrada às estantes de matrizes e cópias. A rebobinadeira na bancada situa a ficha de Helena entre os instrumentos usados para preservar os filmes. Triângulo, Círculo e Barra continuam sendo as referências para montar a ordem em preto e branco. O foco azulado do nicho destaca a lata quando a tampa abre no Presente.
+
 Ao trocar o rolo, **PASSADO** aparece em cinza na Cabine e em âmbar nas demais fases. **PRESENTE** aparece em azul sobre fundo frio. O título ocupa o centro da tela por cerca de 1,45 segundo e desaparece com uma redução gradual de opacidade. O HUD mantém a indicação da época durante a exploração. Pistas, resultados e a exibição final ficam livres do aviso.
 
 Low poly com silhuetas geométricas, materiais de cor sólida e pouca textura. Nas fases que ainda usam a direção original, o Passado tem preenchimento âmbar e focos nas áreas em uso. O Presente usa focos frios e localizados para destacar os pontos de investigação. As sombras dos focos ajudam a distinguir o relevo dos objetos. Na Cabine, a tela muda com a época, e o projetor dourado e o carrinho ciano indicam onde interagir. No Corredor de Serviço, o foco frio ilumina a saída lateral, enquanto as marcas baixas dependem do feixe da lanterna.

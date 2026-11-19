@@ -4,6 +4,7 @@ Atualizado em **19/11/2026**. Projeto: `I:/1 - Projetos Pessoais/Jogos/ProvaGabr
 
 ## Ponto exato de retomada
 
+- **4C · Kit integrado no Arquivo Fechado em v1.75.** Percurso, leitura das placas e mira ao rolo B conferidos em simulação. [Roteiro do Arquivo Fechado](VALIDACAO_4C_ARQUIVO.md)
 - **4C · Kit integrado na Administração em v1.74.** Circulação, visada das fontes e alcance da cópia após a abertura conferidos em simulação. [Roteiro da Administração](VALIDACAO_4C_ADMINISTRACAO.md)
 - **4C · Kit integrado no Saguão em v1.73.** Circulação, alcance das fontes e visada das placas conferidos em simulação. A renderização e o Play Mode seguem pendentes. [Roteiro do Saguão](VALIDACAO_4C_SAGUAO.md)
 - **4C · Kit integrado na Sala 2 em v1.72.** Geometria, circulação e enquadramento do fotograma conferidos por simulação. A renderização e o Play Mode seguem pendentes. [Roteiro da Sala 2](VALIDACAO_4C_SALA2.md)
@@ -13,9 +14,15 @@ Atualizado em **19/11/2026**. Projeto: `I:/1 - Projetos Pessoais/Jogos/ProvaGabr
 - **4C · Kit e contraste temporal integrados na Bilheteria em v1.68.** Geometria, circulação e mira passaram na inspeção. A renderização e o percurso em Play Mode seguem pendentes. [Roteiro da Bilheteria](VALIDACAO_4C_BILHETERIA.md)
 - **4C · Kit integrado na Cabine em v1.67.** Doze poltronas, pórtico no Passado, rebobinadeira no Presente e cartaz compartilhado. [Roteiro da Cabine](VALIDACAO_4C_CABINE.md)
 - Na 4A, os 95 scripts e 20 estágios HLSL compilaram. Passaram a inspeção da cena e dos dois renderers, 36 ensaios isolados da Cabine e a regressão da campanha. O [roteiro da prova visual](VALIDACAO_4A_CABINE.md) reúne os testes em jogo, a medição de desempenho e o aceite visual pendentes.
-- Base auditada `098c42d` (`v1.37.1`). Auditoria `0bd7360` (`v1.38`). Entrega anterior `8428907` (`v1.73`). Versão do aplicativo **1.74**.
-- A próxima integração prevista é o Arquivo Fechado, após nova autorização.
+- Base auditada `098c42d` (`v1.37.1`). Auditoria `0bd7360` (`v1.38`). Entrega anterior `01f73ac` (`v1.74`). Versão do aplicativo **1.75**.
+- A próxima integração prevista é A Última Sessão, após nova autorização.
 - Alterações preexistentes preservadas fora da entrega em `Assets/Settings/Mobile_Renderer.asset`, `Assets/Settings/PC_Renderer.asset` e `Assets/TheLastSection/Materials/Pele quente.mat`.
+
+## Execução da etapa 4C · Arquivo Fechado
+
+O pórtico, o cartaz e a poltrona marcam a entrada. A rebobinadeira fica sobre a bancada do catálogo no Passado. A simulação em grade de 5 cm e a inspeção das linhas de mira cobriram as duas épocas e as posições da tampa ao revelar o rolo e ao terminar a abertura. Os 95 scripts compilaram. Passaram os 33 ensaios isolados do Arquivo Fechado, 26 da Administração e a regressão da campanha. O Play Mode segue pendente. A sessão anterior registrou erro de licenciamento e a revisão automática bloqueou a continuação do Unity em lote pelo risco de envio de identificadores a um serviço externo. [Roteiro do Arquivo Fechado](VALIDACAO_4C_ARQUIVO.md)
+
+Commit local `[Visual] Integrado o kit low-poly ao Arquivo Fechado - v1.75` e tag `v1.75`. Publicação remota pendente.
 
 ## Execução da etapa 4C · Administração
 

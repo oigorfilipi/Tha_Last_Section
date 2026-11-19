@@ -18,7 +18,7 @@ O save atual usa PlayerPrefs para conclusões/memórias e preferências. Continu
 |---|---|
 | Editor | Unity 6000.6.6f1 |
 | Plataforma-alvo | Windows x64 |
-| Configuração da versão | The Last Section 1.74, padrão de 1920 × 1080 em tela cheia sem bordas |
+| Configuração da versão | The Last Section 1.75, padrão de 1920 × 1080 em tela cheia sem bordas |
 | Renderização | URP 17.6.0 |
 | Entrada | Input System 1.20.0 |
 | Interface | Unity UI 2.6.0, Canvas, EventSystem e Input System UI Input Module |
@@ -400,6 +400,8 @@ Na Sala 2, as instâncias de `Poltrona Aurora` usam os mesmos volumes de colisã
 No Saguão, o pórtico e as duas poltronas usam os BoxColliders dos prefabs. A rebobinadeira fica no grupo **Passado**, no tampo do balcão. Os overrides Toon usam a paleta comum e mantêm as referências próprias do casaco e da pele de Marta. A câmera usa `CabinEraCamera` com o projetor local. [Roteiro do Saguão](../Docs/VALIDACAO_4C_SAGUAO.md)
 
 Na Administração, `CabinEraCamera` acompanha o projetor da cena. A paleta compartilhada fornece materiais Toon para 112 MeshRenderers e 28 slots de prefabs. O pórtico pertence ao grupo **Presente**, com os três BoxColliders do prefab. A rebobinadeira fica no grupo **Passado**, com os dois BoxColliders desativados no Inspector dessa instância. O cartaz e a poltrona ficam no grupo comum. A gaveta preserva o Animator, os keyframes e o vínculo de revelação da cópia. [Roteiro da Administração](../Docs/VALIDACAO_4C_ADMINISTRACAO.md)
+
+No Arquivo Fechado, `CabinEraCamera` acompanha o projetor local. O pórtico, a moldura e a poltrona ficam no grupo comum, e a rebobinadeira fica no Passado com os dois BoxColliders desativados nessa instância. Os 106 MeshRenderers da cena e 83 slots de prefabs usam a paleta Toon. Os porta-rolos mantêm os símbolos geométricos e o clipe `AbrirArquivo` mantém os keyframes e o evento `RevealContents`. [Roteiro do Arquivo Fechado](../Docs/VALIDACAO_4C_ARQUIVO.md)
 
 ## Iluminação das épocas
 
