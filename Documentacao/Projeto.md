@@ -128,6 +128,10 @@ A primeira fase recebeu a paleta azulada do Presente, o Passado em cinza e ilumi
 
 A entrega preparou a arquitetura, o mobiliário, a máquina e a decoração representativos do Cine Aurora como quatro prefabs reutilizáveis. A cena de inspeção reúne as peças. Também foi corrigida uma dependência de cópia da imagem na URP após a migração do passe da Cabine. O [roteiro do kit](../Docs/VALIDACAO_4B_KIT.md) registra a inspeção e os testes pendentes no Editor.
 
+## Kit Low-Poly na Cabine — v1.67, 19/11/2026
+
+A Cabine recebeu as quatro famílias de peças do kit nas áreas de chegada, exibição e registros. A inspeção confirmou as dimensões de circulação da configuração anterior e o posicionamento das peças. A validação em jogo foi organizada no [roteiro da Cabine](../Docs/VALIDACAO_4C_CABINE.md) antes da próxima integração, na Bilheteria.
+
 ## Cronograma acadêmico de referência
 
 A tabela abaixo reproduz os marcos do guia, não as datas reais de execução dos commits. O histórico subsequente registra a evolução efetiva. A cópia do guia informa apresentação em **03/12**, divergindo de 05/12 citado inicialmente; confirmar com a disciplina se houve mudança. Build é recomendada, não obrigatória.

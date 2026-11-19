@@ -1,6 +1,6 @@
 # Registro de decisões
 
-Atualizado em 18/11/2026. O usuário autorizou a revisão gráfica 2D e as revisões de mapa da Cabine, da Bilheteria, da Manutenção, do Depósito, do Corredor de Serviço, da Sala 2, do Saguão, da Administração, do Arquivo Fechado e de A Última Sessão em 3A a 3J. A prova visual 4A na Cabine e a preparação do kit 4B foram autorizadas. O escopo e o estado de execução estão em [STATUS](STATUS.md).
+Atualizado em 19/11/2026. O usuário autorizou a revisão gráfica 2D e as revisões de mapa da Cabine, da Bilheteria, da Manutenção, do Depósito, do Corredor de Serviço, da Sala 2, do Saguão, da Administração, do Arquivo Fechado e de A Última Sessão em 3A a 3J. A prova visual 4A, o kit 4B e a primeira integração 4C na Cabine foram autorizados. O escopo e o estado de execução estão em [STATUS](STATUS.md).
 
 | ID | Data | Decisão | Motivo / consequência |
 |---|---|---|---|
@@ -57,6 +57,7 @@ Atualizado em 18/11/2026. O usuário autorizou a revisão gráfica 2D e as revis
 | D-051 | 18/11/2026 | Marcar a entrada da sala principal, os comandos de preparação e o Cine Aurora. | A câmera original enquadra o letreiro e o fotograma. As faixas indicam as tarefas existentes. As oito poltronas das pontas se aproximam do centro para ampliar as passagens ao lado das colunas. |
 | D-052 | 18/11/2026 | Aplicar o Toon nos materiais da Cabine e converter a imagem do Passado por câmera. | O passe usa o recurso Full Screen Pass da URP nos dois renderers. A câmera da Cabine o solicita apenas no Passado. A mesma indicação em preto e branco é configurada no cartão de transição da cena. |
 | D-053 | 18/11/2026 | Preparar o kit em prefabs nativos e uma cena de inspeção. | Manter fontes OBJ e MTL versionadas fora de `Assets`, reutilizar a paleta da Cabine e inspecionar o conjunto antes de aplicar nos mapas em 4C. |
+| D-054 | 19/11/2026 | Integrar primeiro na Cabine sobre a planta existente. | As poltronas mantêm a colisão original. Os colisores decorativos do pórtico e da rebobinadeira ficam desativados nas instâncias. A placa da Cabine fica acima do pórtico no Passado e na posição anterior no Presente. |
 
 ## Propostas que ainda precisam de decisão
 

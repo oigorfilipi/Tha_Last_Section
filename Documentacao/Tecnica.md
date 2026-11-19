@@ -18,7 +18,7 @@ O save atual usa PlayerPrefs para conclusões/memórias e preferências. Continu
 |---|---|
 | Editor | Unity 6000.6.6f1 |
 | Plataforma-alvo | Windows x64 |
-| Configuração da versão | The Last Section 1.66, padrão de 1920 × 1080 em tela cheia sem bordas |
+| Configuração da versão | The Last Section 1.67, padrão de 1920 × 1080 em tela cheia sem bordas |
 | Renderização | URP 17.6.0 |
 | Entrada | Input System 1.20.0 |
 | Interface | Unity UI 2.6.0, Canvas, EventSystem e Input System UI Input Module |
@@ -384,6 +384,8 @@ A câmera do jogador nessa cena tem `CabinEraCamera` com a referência ao projet
 As malhas nativas estão em `Assets/TheLastSection/Arts/KitCinema`. Os prefabs correspondentes ficam em `Assets/TheLastSection/Prefabs/KitCinema`. Cada peça referencia partes com `MeshFilter` e `MeshRenderer` próprios e compartilha materiais Toon da Cabine. Os `BoxCollider` ficam em filhos separados das malhas, para permitir ajustes independentes.
 
 Os eixos das bobinas são pivôs próprios no prefab, disponíveis para futuros clips. A cena `Assets/TheLastSection/Scenes/KitCinema.unity` serve para inspeção no Editor. As fontes OBJ e MTL estão em `Arte/KitCinema`. [Dimensões, pivôs e roteiro de validação](../Docs/VALIDACAO_4B_KIT.md)
+
+Na Cabine, as 12 instâncias usam o `BoxCollider` da nova poltrona com as mesmas medidas e camada da original. Os colisores do pórtico e da rebobinadeira ficam desativados por override de cena. O primeiro pertence ao grupo **Passado** e mantém o vão da alvenaria. A segunda é filha de **Compartimento de Helena**, fora do volume da animação da tampa. O cartaz pertence à estrutura compartilhada. [Roteiro da integração](../Docs/VALIDACAO_4C_CABINE.md)
 
 ## Iluminação das épocas
 

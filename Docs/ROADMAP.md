@@ -121,7 +121,9 @@ Cada revisão começa com a cena atual, utiliza prefabs e produz primeiro um per
 
 **Situação de 4B · Kit Low-Poly Stylized.** A v1.66 entrega quatro prefabs com malhas próprias, materiais compartilhados e uma cena para inspeção. Escala, pivôs, colisores e fontes estão registrados no [roteiro do kit](VALIDACAO_4B_KIT.md).
 
-**Próxima entrega · 4C.** Aplicar o kit primeiro na Cabine após a aprovação do visual e nova autorização. Verificar os vãos, o acesso às interações e a leitura de pistas nas duas épocas, nas duas qualidades. Avançar para as demais fases uma por vez.
+**Situação de 4C · Cabine.** A v1.67 integra as quatro peças na Cabine e preserva a geometria de colisão. A verificação visual dos acessos, do percurso e da leitura das pistas segue no [roteiro da Cabine](VALIDACAO_4C_CABINE.md).
+
+**Próxima entrega · 4C na Bilheteria.** A integração avança uma fase por vez, após a verificação da Cabine no Editor e nova autorização.
 
 P&B e leitura de luz são identidade essencial, não uma opção pesada que desaparece ao desligar pós-processamento. Contornos, bloom e névoa devem complementar as faixas; contornos são condicionais à estética e desempenho. Névoa volumétrica real não é requisito de implementação imediato: avaliar alternativas estilizadas leves.
 

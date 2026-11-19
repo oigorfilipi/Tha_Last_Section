@@ -20,4 +20,4 @@ A inspeção estática confirmou 13 malhas e 4.788 triângulos, com índices, no
 3. Confira as faixas de luz e a leitura das silhuetas nas qualidades **Padrão** e **Econômico**. A cena de inspeção contém apenas os modelos. Teste a travessia do pórtico e o acesso aos objetos durante a integração de cada fase.
 4. Abra `CinemaPrototipo` e repita a verificação da imagem em ambas as épocas, com efeitos opcionais ativados e desativados. No Passado, espere uma imagem 3D em preto e branco. [Roteiro da Cabine](VALIDACAO_4A_CABINE.md)
 
-A tentativa de importar a cena e os prefabs em uma cópia pelo Unity em modo de lote foi interrompida por falha de comunicação com o Unity Licensing Client. A importação, a confirmação na aba **Game**, o Play Mode da Cabine e as medições no Profiler seguem pendentes.
+A tentativa de importar a cena e os prefabs em uma cópia pelo Unity em modo de lote foi interrompida por falha de comunicação com o Unity Licensing Client. A importação, a confirmação na aba **Game**, o Play Mode da Cabine e as medições no Profiler seguem pendentes. A v1.67 integrou o kit na Cabine. [Roteiro da integração](VALIDACAO_4C_CABINE.md)
