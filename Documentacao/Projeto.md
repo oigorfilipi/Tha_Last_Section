@@ -148,6 +148,10 @@ O Depósito recebeu o pórtico, a rebobinadeira, um cartaz e o contraste tempora
 
 O Corredor recebeu três peças do Cine Aurora, materiais Toon e iluminação por época. A simulação confirmou a circulação, o vão da grade e a mira das marcas. A revelação em movimento e a leitura sob a lanterna seguem no [roteiro do Corredor](../Docs/VALIDACAO_4C_CORREDOR.md).
 
+## Kit Low-Poly na Sala 2 — v1.72, 19/11/2026
+
+A Sala 2 recebeu as quatro famílias do kit, materiais Toon e o contraste temporal. A inspeção confirmou a circulação nas fileiras, a mira dos comandos e o enquadramento da tela em três pontos. As nove combinações de lente e fotograma foram cobertas nos ensaios isolados. A leitura, a revelação e a transição em jogo seguem no [roteiro da Sala 2](../Docs/VALIDACAO_4C_SALA2.md).
+
 ## Cronograma acadêmico de referência
 
 A tabela abaixo reproduz os marcos do guia, não as datas reais de execução dos commits. O histórico subsequente registra a evolução efetiva. A cópia do guia informa apresentação em **03/12**, divergindo de 05/12 citado inicialmente; confirmar com a disciplina se houve mudança. Build é recomendada, não obrigatória.

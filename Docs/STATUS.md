@@ -4,15 +4,22 @@ Atualizado em **19/11/2026**. Projeto: `I:/1 - Projetos Pessoais/Jogos/ProvaGabr
 
 ## Ponto exato de retomada
 
+- **4C · Kit integrado na Sala 2 em v1.72.** Geometria, circulação e enquadramento do fotograma conferidos por simulação. A renderização e o Play Mode seguem pendentes. [Roteiro da Sala 2](VALIDACAO_4C_SALA2.md)
 - **4C · Kit integrado no Corredor de Serviço em v1.71.** Geometria, circulação, feixe e abertura da grade conferidos por simulação. A renderização e o Play Mode seguem pendentes. [Roteiro do Corredor](VALIDACAO_4C_CORREDOR.md)
 - **4C · Kit integrado no Depósito em v1.70.** Geometria, circulação, símbolos e deslocamento das caixas passaram na inspeção. A renderização e a física em Play Mode seguem pendentes. [Roteiro do Depósito](VALIDACAO_4C_DEPOSITO.md)
 - **4C · Kit integrado na Manutenção em v1.69.** Geometria, circulação e mira passaram na inspeção. A renderização e o percurso em Play Mode seguem pendentes. [Roteiro da Manutenção](VALIDACAO_4C_MANUTENCAO.md)
 - **4C · Kit e contraste temporal integrados na Bilheteria em v1.68.** Geometria, circulação e mira passaram na inspeção. A renderização e o percurso em Play Mode seguem pendentes. [Roteiro da Bilheteria](VALIDACAO_4C_BILHETERIA.md)
 - **4C · Kit integrado na Cabine em v1.67.** Doze poltronas, pórtico no Passado, rebobinadeira no Presente e cartaz compartilhado. [Roteiro da Cabine](VALIDACAO_4C_CABINE.md)
 - Na 4A, os 95 scripts e 20 estágios HLSL compilaram. Passaram a inspeção da cena e dos dois renderers, 36 ensaios isolados da Cabine e a regressão da campanha. O [roteiro da prova visual](VALIDACAO_4A_CABINE.md) reúne os testes em jogo, a medição de desempenho e o aceite visual pendentes.
-- Base auditada `098c42d` (`v1.37.1`). Auditoria `0bd7360` (`v1.38`). Entrega anterior `7383ea8` (`v1.70`). Versão do aplicativo **1.71**.
-- A próxima integração prevista é a Sala 2, após a verificação do Corredor no Editor e nova autorização.
+- Base auditada `098c42d` (`v1.37.1`). Auditoria `0bd7360` (`v1.38`). Entrega anterior `16ddf55` (`v1.71`). Versão do aplicativo **1.72**.
+- A próxima integração prevista é o Saguão, após a verificação da Sala 2 no Editor e nova autorização.
 - Alterações preexistentes preservadas fora da entrega em `Assets/Settings/Mobile_Renderer.asset`, `Assets/Settings/PC_Renderer.asset` e `Assets/TheLastSection/Materials/Pele quente.mat`.
+
+## Execução da etapa 4C · Sala 2
+
+O pórtico marca a entrada, o cartaz fica na parede esquerda e a rebobinadeira fica sobre a mesa do Presente. As 18 poltronas Aurora mantêm as posições e os volumes de colisão. Os materiais Toon e a câmera separam as duas épocas. A grade de 5 cm preservou o acesso às pistas e aos comandos. A inspeção verificou o centro da tela a partir do console e os quatro cantos do quadro a partir da área de observação. Os 95 scripts compilaram e os 57 ensaios isolados passaram. [Roteiro da Sala 2](VALIDACAO_4C_SALA2.md)
+
+Commit local `[Visual] Integrado o kit low-poly à Sala 2 - v1.72` e tag `v1.72`. Publicação remota pendente.
 
 ## Execução da etapa 4C · Corredor de Serviço
 

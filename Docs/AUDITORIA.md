@@ -399,4 +399,6 @@ A v1.70 estendeu o kit e o passe monocromático ao Depósito. As formas quadrado
 
 A v1.71 estendeu o kit e o passe monocromático ao Corredor de Serviço. A simulação confirmou as linhas de mira da lanterna e das marcas, além do vão da grade. A revelação das marcas e a iluminação em jogo ainda precisam de confirmação no Editor. [Roteiro do Corredor](VALIDACAO_4C_CORREDOR.md)
 
+A v1.72 integrou o kit e o contraste temporal na Sala 2. As 18 poltronas mantiveram os volumes de colisão. Os quatro cantos do fotograma ficaram visíveis a partir dos três pontos amostrados em 16:9. A renderização e a leitura do fotograma em movimento seguem para o Editor. [Roteiro da Sala 2](VALIDACAO_4C_SALA2.md)
+
 **Acompanhamento 4A · Cabine — v1.65.** Em relação a A-014, a Cabine recebeu materiais com três faixas de luz e sombras duras configuradas nas luzes principais. Em relação a A-016, o preto e branco do Passado é um passe da câmera registrado nos dois renderers, independente da opção de efeitos. As variantes HLSL e as referências serializadas passaram. Legibilidade e desempenho em execução continuam pendentes, conforme A-015 e A-026. Consulte o [roteiro da prova visual](VALIDACAO_4A_CABINE.md).

@@ -18,7 +18,7 @@ O save atual usa PlayerPrefs para conclusões/memórias e preferências. Continu
 |---|---|
 | Editor | Unity 6000.6.6f1 |
 | Plataforma-alvo | Windows x64 |
-| Configuração da versão | The Last Section 1.71, padrão de 1920 × 1080 em tela cheia sem bordas |
+| Configuração da versão | The Last Section 1.72, padrão de 1920 × 1080 em tela cheia sem bordas |
 | Renderização | URP 17.6.0 |
 | Entrada | Input System 1.20.0 |
 | Interface | Unity UI 2.6.0, Canvas, EventSystem e Input System UI Input Module |
@@ -394,6 +394,8 @@ Na Manutenção, as peças e os overrides Toon ficam em `Manutencao.unity`. O p�
 No Depósito, o pórtico e seus três BoxColliders ficam no **Presente**, junto às paredes da Passagem. A rebobinadeira é decorativa e aparece sobre a estante do **Passado**. Os materiais Toon usam overrides na cena, e os overrides de malha dos círculos continuam nos marcadores correspondentes. A câmera usa `CabinEraCamera` com o projetor do Depósito. [Roteiro do Depósito](../Docs/VALIDACAO_4C_DEPOSITO.md)
 
 No Corredor, a luz direcional de preenchimento fica no grupo **Presente**. A lanterna continua usando sua luz Spot e o raio de interação original. O pórtico e a rebobinadeira têm seus BoxColliders desativados nas instâncias. O pórtico fica depois da folha da grade e a câmera reutiliza o passe monocromático. [Roteiro do Corredor](../Docs/VALIDACAO_4C_CORREDOR.md)
+
+Na Sala 2, as instâncias de `Poltrona Aurora` usam os mesmos volumes de colisão nas três fileiras. O pórtico tem os BoxColliders do prefab ativos. A rebobinadeira é decorativa no **Presente**. O `RawImage` do fotograma usa o Canvas em World Space, e o evento `CompleteReveal` ativa o registro e sua sinalização. A câmera usa `CabinEraCamera` com o projetor temporal da entrada. [Roteiro da Sala 2](../Docs/VALIDACAO_4C_SALA2.md)
 
 ## Iluminação das épocas
 

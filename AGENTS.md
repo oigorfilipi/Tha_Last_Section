@@ -1,7 +1,8 @@
 # Continuidade do projeto — Passado e Presente / The Last Section
 
 ## Escopo e autorização
-- Em 19/11/2026, o usuário autorizou a integração 4C no Corredor de Serviço. A v1.71 reaproveita o kit e o contraste temporal. A geometria, o percurso e o alcance da lanterna passaram em simulação. O Play Mode segue em `Docs/VALIDACAO_4C_CORREDOR.md`. A próxima integração prevista é a Sala 2.
+- Em 19/11/2026, o usuário autorizou a integração 4C na Sala 2. A v1.72 aplica o kit e o contraste temporal. O acesso ao console e o enquadramento do fotograma passaram em simulação. O Play Mode segue em `Docs/VALIDACAO_4C_SALA2.md`. A próxima integração prevista é o Saguão.
+- Em 19/11/2026, o usuário autorizou a integração 4C no Corredor de Serviço. A v1.71 reaproveita o kit e o contraste temporal. A geometria, o percurso e o alcance da lanterna passaram em simulação. O Play Mode segue em `Docs/VALIDACAO_4C_CORREDOR.md`.
 - Em 19/11/2026, o usuário autorizou a integração 4C no Depósito. A v1.70 aplica o kit e o contraste temporal. As rotas, o encaixe simulado e os símbolos das cargas passaram na inspeção. O Play Mode segue em `Docs/VALIDACAO_4C_DEPOSITO.md`.
 - Em 19/11/2026, o usuário autorizou a integração 4C na Manutenção. A v1.69 reaproveita o kit e o contraste temporal. A geometria e a simulação passaram. O Play Mode segue em `Docs/VALIDACAO_4C_MANUTENCAO.md`.
 - Em 19/11/2026, o usuário autorizou a integração 4C na Bilheteria. A v1.68 registra o kit e o contraste temporal na Bilheteria. A rechecagem geométrica passou. O Play Mode está pendente na Bilheteria e na Cabine. O roteiro está em `Docs/VALIDACAO_4C_BILHETERIA.md`.
