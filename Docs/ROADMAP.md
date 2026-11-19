@@ -139,7 +139,9 @@ Cada revisão começa com a cena atual, utiliza prefabs e produz primeiro um per
 
 **Situação de 4C · Arquivo Fechado.** A v1.75 integra o kit na entrada e no catálogo. A simulação passou nas duas épocas, com a tampa fechada e nos dois pontos de abertura. [Roteiro do Arquivo Fechado](VALIDACAO_4C_ARQUIVO.md)
 
-**Próxima integração · 4C em A Última Sessão.** Aplicar o kit e o contraste temporal à sala final, com atenção à mesa de montagem, à projeção e ao epílogo. A entrega depende de nova autorização.
+**Situação de 4C · A Última Sessão.** A v1.76 conclui a integração do kit e do contraste temporal nas dez fases. A simulação manteve a circulação e o enquadramento da projeção na sala final. [Roteiro de A Última Sessão](VALIDACAO_4C_ULTIMA_SESSAO.md)
+
+**Verificação para apresentação.** A próxima entrega proposta é percorrer a campanha em Play Mode, do menu ao epílogo, e registrar os problemas que impedirem a demonstração. A etapa 5A segue no roteiro de expansão. A próxima entrega depende de autorização.
 
 P&B e leitura de luz são identidade essencial, não uma opção pesada que desaparece ao desligar pós-processamento. Contornos, bloom e névoa devem complementar as faixas; contornos são condicionais à estética e desempenho. Névoa volumétrica real não é requisito de implementação imediato: avaliar alternativas estilizadas leves.
 

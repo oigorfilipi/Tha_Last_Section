@@ -4,6 +4,7 @@ Atualizado em **19/11/2026**. Projeto: `I:/1 - Projetos Pessoais/Jogos/ProvaGabr
 
 ## Ponto exato de retomada
 
+- **4C · Integração nas dez fases concluída em v1.76.** Em A Última Sessão, a simulação confirmou a circulação, a mira das estações e o enquadramento da projeção. [Roteiro de A Última Sessão](VALIDACAO_4C_ULTIMA_SESSAO.md)
 - **4C · Kit integrado no Arquivo Fechado em v1.75.** Percurso, leitura das placas e mira ao rolo B conferidos em simulação. [Roteiro do Arquivo Fechado](VALIDACAO_4C_ARQUIVO.md)
 - **4C · Kit integrado na Administração em v1.74.** Circulação, visada das fontes e alcance da cópia após a abertura conferidos em simulação. [Roteiro da Administração](VALIDACAO_4C_ADMINISTRACAO.md)
 - **4C · Kit integrado no Saguão em v1.73.** Circulação, alcance das fontes e visada das placas conferidos em simulação. A renderização e o Play Mode seguem pendentes. [Roteiro do Saguão](VALIDACAO_4C_SAGUAO.md)
@@ -14,9 +15,15 @@ Atualizado em **19/11/2026**. Projeto: `I:/1 - Projetos Pessoais/Jogos/ProvaGabr
 - **4C · Kit e contraste temporal integrados na Bilheteria em v1.68.** Geometria, circulação e mira passaram na inspeção. A renderização e o percurso em Play Mode seguem pendentes. [Roteiro da Bilheteria](VALIDACAO_4C_BILHETERIA.md)
 - **4C · Kit integrado na Cabine em v1.67.** Doze poltronas, pórtico no Passado, rebobinadeira no Presente e cartaz compartilhado. [Roteiro da Cabine](VALIDACAO_4C_CABINE.md)
 - Na 4A, os 95 scripts e 20 estágios HLSL compilaram. Passaram a inspeção da cena e dos dois renderers, 36 ensaios isolados da Cabine e a regressão da campanha. O [roteiro da prova visual](VALIDACAO_4A_CABINE.md) reúne os testes em jogo, a medição de desempenho e o aceite visual pendentes.
-- Base auditada `098c42d` (`v1.37.1`). Auditoria `0bd7360` (`v1.38`). Entrega anterior `01f73ac` (`v1.74`). Versão do aplicativo **1.75**.
-- A próxima integração prevista é A Última Sessão, após nova autorização.
+- Base auditada `098c42d` (`v1.37.1`). Auditoria `0bd7360` (`v1.38`). Entrega anterior `61cb841` (`v1.75`). Versão do aplicativo **1.76**.
+- O próximo passo proposto para a apresentação é validar a campanha completa na Unity. A etapa 5A segue no roteiro de expansão. Aguardar autorização para a próxima entrega.
 - Alterações preexistentes preservadas fora da entrega em `Assets/Settings/Mobile_Renderer.asset`, `Assets/Settings/PC_Renderer.asset` e `Assets/TheLastSection/Materials/Pele quente.mat`.
+
+## Execução da etapa 4C · A Última Sessão
+
+O pórtico Aurora substitui a geometria anterior. As 24 poltronas têm os modelos do kit e conservam posições e volumes de colisão. A rebobinadeira fica na bancada do rolo A no Passado e o cartaz fica junto à entrada. A simulação em grade de 5 cm e a inspeção confirmaram as estações, os corredores e o enquadramento da tela e do letreiro em 16:9. Os 95 scripts compilaram. Passaram 57 ensaios isolados do final, 33 do Arquivo Fechado e a regressão da campanha. A verificação em Play Mode ainda está pendente. O Editor em lote do ambiente registrou falha de licença em uma tentativa anterior, e a revisão automática bloqueou a continuação pelo risco de envio de identificadores a um serviço externo. [Roteiro de A Última Sessão](VALIDACAO_4C_ULTIMA_SESSAO.md)
+
+Commit local `[Visual] Integrado o kit low-poly a A Última Sessão - v1.76` e tag `v1.76`. Publicação remota pendente.
 
 ## Execução da etapa 4C · Arquivo Fechado
 

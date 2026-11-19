@@ -1,6 +1,6 @@
 # Registro de decisões
 
-Atualizado em 19/11/2026. O usuário autorizou a revisão gráfica 2D e as revisões de mapa da Cabine, da Bilheteria, da Manutenção, do Depósito, do Corredor de Serviço, da Sala 2, do Saguão, da Administração, do Arquivo Fechado e de A Última Sessão em 3A a 3J. A prova visual 4A, o kit 4B e as integrações 4C na Cabine, na Bilheteria, na Manutenção, no Depósito, no Corredor de Serviço, na Sala 2, no Saguão, na Administração e no Arquivo Fechado foram autorizados. O escopo e o estado de execução estão em [STATUS](STATUS.md).
+Atualizado em 19/11/2026. O usuário autorizou a revisão gráfica 2D e as revisões de mapa da Cabine, da Bilheteria, da Manutenção, do Depósito, do Corredor de Serviço, da Sala 2, do Saguão, da Administração, do Arquivo Fechado e de A Última Sessão em 3A a 3J. A prova visual 4A, o kit 4B e as integrações 4C na Cabine, na Bilheteria, na Manutenção, no Depósito, no Corredor de Serviço, na Sala 2, no Saguão, na Administração, no Arquivo Fechado e em A Última Sessão foram autorizados. O escopo e o estado de execução estão em [STATUS](STATUS.md).
 
 | ID | Data | Decisão | Motivo / consequência |
 |---|---|---|---|
@@ -66,6 +66,7 @@ Atualizado em 19/11/2026. O usuário autorizou a revisão gráfica 2D e as revis
 | D-060 | 19/11/2026 | Aplicar o kit no Saguão para distinguir a entrada, a recepção e a espera direita. | Posicionar as poltronas com folga para passar junto ao banco. Manter o casaco claro como pista de Marta e usar luz por época para destacar as fontes da investigação. |
 | D-061 | 19/11/2026 | Enquadrar a cronologia no Presente e colocar a rebobinadeira no escritório do Passado. | Posicionar os elementos fora da abertura da gaveta e da visada da cópia. Reusar a câmera temporal e a paleta Toon do kit. |
 | D-062 | 19/11/2026 | Marcar a entrada do Arquivo Fechado e acomodar a rebobinadeira na bancada do catálogo. | Manter a permuta legível por símbolos nas duas épocas e preservar a sinalização ligada ao evento de revelação. |
+| D-063 | 19/11/2026 | Usar as poltronas Aurora e o pórtico do kit na sala final. | Conservar a posição e o volume das 24 poltronas, dimensionar o pórtico para preservar o vão e manter o enquadramento dos depoimentos. |
 
 ## Propostas que ainda precisam de decisão
 

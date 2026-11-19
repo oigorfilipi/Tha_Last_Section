@@ -164,6 +164,10 @@ A Administração recebeu as quatro famílias do kit, materiais Toon e contraste
 
 O Arquivo Fechado recebeu quatro peças do kit, materiais Toon e contraste temporal. A análise comparou as rotas antes e depois da integração nas duas épocas e durante a liberação do compartimento. A validação em jogo segue no roteiro. [Roteiro do Arquivo Fechado](../Docs/VALIDACAO_4C_ARQUIVO.md)
 
+## Kit Low-Poly em A Última Sessão — v1.76, 19/11/2026
+
+A integração visual 4C alcançou as dez fases. A entrega de A Última Sessão revisou entrada, poltronas e bancada do rolo A. A simulação confirmou as rotas e o enquadramento original dos quatro depoimentos. O percurso completo em jogo segue para a verificação da versão de apresentação. [Roteiro de A Última Sessão](../Docs/VALIDACAO_4C_ULTIMA_SESSAO.md)
+
 ## Cronograma acadêmico de referência
 
 A tabela abaixo reproduz os marcos do guia, não as datas reais de execução dos commits. O histórico subsequente registra a evolução efetiva. A cópia do guia informa apresentação em **03/12**, divergindo de 05/12 citado inicialmente; confirmar com a disciplina se houve mudança. Build é recomendada, não obrigatória.

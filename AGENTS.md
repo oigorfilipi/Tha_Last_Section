@@ -1,7 +1,8 @@
 # Continuidade do projeto — Passado e Presente / The Last Section
 
 ## Escopo e autorização
-- Em 19/11/2026, o usuário autorizou a integração 4C no Arquivo Fechado. A v1.75 aplica o kit e o contraste temporal. A simulação cobriu a navegação, o catálogo, o leitor e a mira ao rolo B. O Play Mode consta em `Docs/VALIDACAO_4C_ARQUIVO.md`. A próxima integração prevista é A Última Sessão.
+- Em 19/11/2026, o usuário autorizou a integração 4C em A Última Sessão. A v1.76 estende o kit e o contraste temporal à sala final. A rota, o enquadramento e os vínculos do epílogo foram conferidos. O roteiro `Docs/VALIDACAO_4C_ULTIMA_SESSAO.md` registra as pendências em jogo.
+- Em 19/11/2026, o usuário autorizou a integração 4C no Arquivo Fechado. A v1.75 aplica o kit e o contraste temporal. A simulação cobriu a navegação, o catálogo, o leitor e a mira ao rolo B. O Play Mode consta em `Docs/VALIDACAO_4C_ARQUIVO.md`.
 - Em 19/11/2026, o usuário autorizou e retomou a integração 4C na Administração. A v1.74 aplica o kit e o contraste temporal. O percurso e a visada do protocolo passaram em simulação. A conferência em jogo consta em `Docs/VALIDACAO_4C_ADMINISTRACAO.md`.
 - Em 19/11/2026, o usuário autorizou a integração 4C no Saguão. A v1.73 aplica o kit e o contraste temporal. A circulação e a visada das fontes passaram em simulação. O Play Mode segue em `Docs/VALIDACAO_4C_SAGUAO.md`.
 - Em 19/11/2026, o usuário autorizou a integração 4C na Sala 2. A v1.72 aplica o kit e o contraste temporal. O acesso ao console e o enquadramento do fotograma passaram em simulação. O Play Mode segue em `Docs/VALIDACAO_4C_SALA2.md`.

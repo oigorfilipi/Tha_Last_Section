@@ -407,4 +407,6 @@ A v1.74 integrou o kit e o contraste temporal à Administração. A simulação 
 
 A v1.75 integrou o kit e o contraste temporal ao Arquivo Fechado. A inspeção confirmou as posições numeradas e a simulação manteve as rotas ao catálogo, às estantes e ao leitor. Quatro posições permitiram mirar no rolo no quadro de revelação e no fim do clipe. [Roteiro do Arquivo Fechado](VALIDACAO_4C_ARQUIVO.md)
 
+A v1.76 estendeu o kit e o contraste temporal a A Última Sessão. As dez fases receberam a integração 4C. Na sala final, a simulação confirmou o acesso às cinco estações, a circulação pelos corredores laterais e o enquadramento da tela e do letreiro em 16:9. [Roteiro de A Última Sessão](VALIDACAO_4C_ULTIMA_SESSAO.md)
+
 **Acompanhamento 4A · Cabine — v1.65.** Em relação a A-014, a Cabine recebeu materiais com três faixas de luz e sombras duras configuradas nas luzes principais. Em relação a A-016, o preto e branco do Passado é um passe da câmera registrado nos dois renderers, independente da opção de efeitos. As variantes HLSL e as referências serializadas passaram. Legibilidade e desempenho em execução continuam pendentes, conforme A-015 e A-026. Consulte o [roteiro da prova visual](VALIDACAO_4A_CABINE.md).
