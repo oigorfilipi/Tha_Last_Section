@@ -395,4 +395,6 @@ A tarefa **2A** foi autorizada após esta auditoria. O [registro de validação]
 
 A aplicação seguiu na Bilheteria em v1.68 e na Manutenção em v1.69. A simulação da Manutenção manteve a passagem central e os dois desvios junto aos batentes. O contraste visual entre épocas e a leitura das pistas ainda precisam de confirmação no Editor. [Roteiro da Manutenção](VALIDACAO_4C_MANUTENCAO.md)
 
+A v1.70 estendeu o kit e o passe monocromático ao Depósito. As formas quadrado e círculo continuam associadas às respectivas caixas e vagas. A geometria e a circulação nos oito cenários de encaixe passaram em simulação. O contraste dos símbolos e a física das caixas seguem para o Editor. [Roteiro do Depósito](VALIDACAO_4C_DEPOSITO.md)
+
 **Acompanhamento 4A · Cabine — v1.65.** Em relação a A-014, a Cabine recebeu materiais com três faixas de luz e sombras duras configuradas nas luzes principais. Em relação a A-016, o preto e branco do Passado é um passe da câmera registrado nos dois renderers, independente da opção de efeitos. As variantes HLSL e as referências serializadas passaram. Legibilidade e desempenho em execução continuam pendentes, conforme A-015 e A-026. Consulte o [roteiro da prova visual](VALIDACAO_4A_CABINE.md).

@@ -18,7 +18,7 @@ O save atual usa PlayerPrefs para conclusões/memórias e preferências. Continu
 |---|---|
 | Editor | Unity 6000.6.6f1 |
 | Plataforma-alvo | Windows x64 |
-| Configuração da versão | The Last Section 1.69, padrão de 1920 × 1080 em tela cheia sem bordas |
+| Configuração da versão | The Last Section 1.70, padrão de 1920 × 1080 em tela cheia sem bordas |
 | Renderização | URP 17.6.0 |
 | Entrada | Input System 1.20.0 |
 | Interface | Unity UI 2.6.0, Canvas, EventSystem e Input System UI Input Module |
@@ -390,6 +390,8 @@ Na Cabine, as 12 instâncias usam o `BoxCollider` da nova poltrona com as mesmas
 Na Bilheteria, os materiais Toon usam overrides na cena e nas instâncias de prefabs. Os dois focos existentes destacam o mapa no Passado e as gavetas no Presente. A câmera do jogador usa o mesmo `CabinEraCamera`, com referência ao projetor da Bilheteria. O componente aciona o passe monocromático já registrado nos dois renderers. [Roteiro da Bilheteria](../Docs/VALIDACAO_4C_BILHETERIA.md)
 
 Na Manutenção, as peças e os overrides Toon ficam em `Manutencao.unity`. O pórtico compartilhado usa os três BoxColliders do prefab. A rebobinadeira é filha do grupo **Passado**, com seus colisores desativados na instância. A câmera usa `CabinEraCamera` com o projetor local. Os focos existentes foram ajustados para iluminar a bancada e o quadro nas épocas correspondentes. [Roteiro da Manutenção](../Docs/VALIDACAO_4C_MANUTENCAO.md)
+
+No Depósito, o pórtico e seus três BoxColliders ficam no **Presente**, junto às paredes da Passagem. A rebobinadeira é decorativa e aparece sobre a estante do **Passado**. Os materiais Toon usam overrides na cena, e os overrides de malha dos círculos continuam nos marcadores correspondentes. A câmera usa `CabinEraCamera` com o projetor do Depósito. [Roteiro do Depósito](../Docs/VALIDACAO_4C_DEPOSITO.md)
 
 ## Iluminação das épocas
 

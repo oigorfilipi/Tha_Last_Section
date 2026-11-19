@@ -4,13 +4,20 @@ Atualizado em **19/11/2026**. Projeto: `I:/1 - Projetos Pessoais/Jogos/ProvaGabr
 
 ## Ponto exato de retomada
 
+- **4C · Kit integrado no Depósito em v1.70.** Geometria, circulação, símbolos e deslocamento das caixas passaram na inspeção. A renderização e a física em Play Mode seguem pendentes. [Roteiro do Depósito](VALIDACAO_4C_DEPOSITO.md)
 - **4C · Kit integrado na Manutenção em v1.69.** Geometria, circulação e mira passaram na inspeção. A renderização e o percurso em Play Mode seguem pendentes. [Roteiro da Manutenção](VALIDACAO_4C_MANUTENCAO.md)
 - **4C · Kit e contraste temporal integrados na Bilheteria em v1.68.** Geometria, circulação e mira passaram na inspeção. A renderização e o percurso em Play Mode seguem pendentes. [Roteiro da Bilheteria](VALIDACAO_4C_BILHETERIA.md)
 - **4C · Kit integrado na Cabine em v1.67.** Doze poltronas, pórtico no Passado, rebobinadeira no Presente e cartaz compartilhado. [Roteiro da Cabine](VALIDACAO_4C_CABINE.md)
 - Na 4A, os 95 scripts e 20 estágios HLSL compilaram. Passaram a inspeção da cena e dos dois renderers, 36 ensaios isolados da Cabine e a regressão da campanha. O [roteiro da prova visual](VALIDACAO_4A_CABINE.md) reúne os testes em jogo, a medição de desempenho e o aceite visual pendentes.
-- Base auditada `098c42d` (`v1.37.1`). Auditoria `0bd7360` (`v1.38`). Entrega anterior `d07cee2` (`v1.68`). Versão do aplicativo **1.69**.
-- A próxima integração prevista é o Depósito, após a verificação da Manutenção no Editor e nova autorização.
+- Base auditada `098c42d` (`v1.37.1`). Auditoria `0bd7360` (`v1.38`). Entrega anterior `c9f7637` (`v1.69`). Versão do aplicativo **1.70**.
+- A próxima integração prevista é o Corredor de Serviço, após a verificação do Depósito no Editor e nova autorização.
 - Alterações preexistentes preservadas fora da entrega em `Assets/Settings/Mobile_Renderer.asset`, `Assets/Settings/PC_Renderer.asset` e `Assets/TheLastSection/Materials/Pele quente.mat`.
+
+## Execução da etapa 4C · Depósito
+
+O pórtico marca a Passagem no Presente. A rebobinadeira fica sobre a estante antiga no Passado, e o cartaz da entrada aparece nas duas épocas. O pórtico mantém o vão de 2 m e os marcadores de quadrado e círculo continuam associados às respectivas caixas e vagas. A simulação conferiu oito cenários e 232 posições de deslocamento. O trajeto até a etiqueta no Presente segue condicionado aos dois encaixes. Os 95 scripts compilaram para Editor e Player. [Roteiro do Depósito](VALIDACAO_4C_DEPOSITO.md)
+
+Commit local `[Visual] Integrado o kit low-poly ao Depósito - v1.70` e tag `v1.70`. Publicação remota pendente.
 
 ## Execução da etapa 4C · Manutenção
 

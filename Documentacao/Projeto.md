@@ -140,6 +140,10 @@ A espera, os guichês e o arquivo receberam peças do Cine Aurora. A Bilheteria 
 
 A Manutenção recebeu três peças do Cine Aurora, materiais Toon e contraste temporal. A inspeção manteve os acessos, as placas e a mira das interações. A leitura em jogo e a abertura do compartimento seguem no [roteiro da Manutenção](../Docs/VALIDACAO_4C_MANUTENCAO.md).
 
+## Kit Low-Poly no Depósito — v1.70, 19/11/2026
+
+O Depósito recebeu o pórtico, a rebobinadeira, um cartaz e o contraste temporal das fases anteriores. A inspeção confirmou a navegação nas duas épocas, o deslocamento das caixas e o acesso à etiqueta após os dois encaixes em simulação. A leitura em jogo e a física real estão no [roteiro do Depósito](../Docs/VALIDACAO_4C_DEPOSITO.md).
+
 ## Cronograma acadêmico de referência
 
 A tabela abaixo reproduz os marcos do guia, não as datas reais de execução dos commits. O histórico subsequente registra a evolução efetiva. A cópia do guia informa apresentação em **03/12**, divergindo de 05/12 citado inicialmente; confirmar com a disciplina se houve mudança. Build é recomendada, não obrigatória.
