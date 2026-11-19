@@ -4,6 +4,10 @@ The Last Section é um quebra-cabeça 3D em primeira pessoa. Num cinema abandona
 
 O projeto é desenvolvido para a V2 de Projeto de Jogos Digitais II da UNITRI. O alvo é Windows e a direção visual é low poly.
 
+## Kit Low-Poly na Bilheteria — v1.68
+
+A Bilheteria recebeu duas poltronas e um cartaz na espera, um pórtico que indica o **Arquivo da fila B** e uma rebobinadeira sobre o armário. A cena usa a paleta Toon compartilhada e o passe monocromático no Passado. [Roteiro da Bilheteria](Docs/VALIDACAO_4C_BILHETERIA.md)
+
 ## Kit Low-Poly na Cabine — v1.67
 
 A sala ganhou doze poltronas facetadas e um cartaz na chegada. No Passado, o pórtico identifica o caminho para a Cabine. No Presente, a rebobinadeira compõe a bancada dos registros. [Roteiro de verificação da Cabine](Docs/VALIDACAO_4C_CABINE.md)
@@ -250,7 +254,7 @@ A direção futura é Low-Poly Stylized com Cel Shading, Presente azul acolhedor
 
 Na Unity, abra **File → Build Profiles**, selecione **Windows** com arquitetura **Intel 64-bit** e confira a ordem `MenuPrincipal`, `CinemaPrototipo`, `Bilheteria`, `Manutencao`, `Deposito`, `CorredorServico`, `Sala2`, `Saguao`, `Administracao`, `ArquivoFechado` e `UltimaSessao`. Use **Build And Run** e escolha `Builds/Windows/TheLastSection.exe` como destino. Ao mover o jogo, leve a pasta de saída inteira.
 
-O executável usa o nome **The Last Section**, versão `1.67` e exibição padrão de **1920 × 1080** em tela cheia sem bordas. A demonstração também pode ser feita no Play Mode do Editor.
+O executável usa o nome **The Last Section**, versão `1.68` e exibição padrão de **1920 × 1080** em tela cheia sem bordas. A demonstração também pode ser feita no Play Mode do Editor.
 
 ## Tecnologias e documentos
 
@@ -264,6 +268,7 @@ Unity 6000.6.6f1, C#, URP 17.6.0, Input System 1.20.0 e Unity UI 2.6.0.
 
 | Versão | Entrega |
 |---|---|
+| `v1.68` | Kit low-poly, materiais Toon e contraste do Presente azulado com o Passado em preto e branco na Bilheteria. |
 | `v1.67` | Integração das quatro peças do kit na Cabine com a planta e os volumes de colisão preservados. |
 | `v1.66` | Kit low-poly do Cine Aurora, cena de inspeção e correção da cópia de cor no passe da Cabine. |
 | `v1.65` | Prova de cel shading na Cabine com Presente azulado e Passado em preto e branco. |

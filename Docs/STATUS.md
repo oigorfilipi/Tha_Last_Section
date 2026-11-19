@@ -4,11 +4,18 @@ Atualizado em **19/11/2026**. Projeto: `I:/1 - Projetos Pessoais/Jogos/ProvaGabr
 
 ## Ponto exato de retomada
 
+- **4C · Kit e contraste temporal integrados na Bilheteria em v1.68.** Geometria, circulação e mira passaram na inspeção. A renderização e o percurso em Play Mode seguem pendentes. [Roteiro da Bilheteria](VALIDACAO_4C_BILHETERIA.md)
 - **4C · Kit integrado na Cabine em v1.67.** Doze poltronas, pórtico no Passado, rebobinadeira no Presente e cartaz compartilhado. [Roteiro da Cabine](VALIDACAO_4C_CABINE.md)
 - Na 4A, os 95 scripts e 20 estágios HLSL compilaram. Passaram a inspeção da cena e dos dois renderers, 36 ensaios isolados da Cabine e a regressão da campanha. O [roteiro da prova visual](VALIDACAO_4A_CABINE.md) reúne os testes em jogo, a medição de desempenho e o aceite visual pendentes.
-- Base auditada `098c42d` (`v1.37.1`). Auditoria `0bd7360` (`v1.38`). Entrega anterior `04a849d` (`v1.66`). Versão do aplicativo **1.67**.
-- A próxima integração prevista é a Bilheteria, após verificação da Cabine no Editor e nova autorização.
+- Base auditada `098c42d` (`v1.37.1`). Auditoria `0bd7360` (`v1.38`). Entrega anterior `8950017` (`v1.67`). Versão do aplicativo **1.68**.
+- A próxima integração prevista é a Manutenção, após a verificação da Bilheteria no Editor e nova autorização.
 - Alterações preexistentes preservadas fora da entrega em `Assets/Settings/Mobile_Renderer.asset`, `Assets/Settings/PC_Renderer.asset` e `Assets/TheLastSection/Materials/Pele quente.mat`.
+
+## Execução da etapa 4C · Bilheteria
+
+A Bilheteria recebeu duas poltronas e um cartaz na espera, o pórtico dos guichês e a rebobinadeira sobre o armário do Presente. A cena reaproveita os materiais Toon e o passe monocromático da Cabine. A checagem de geometria confirmou cerca de 2,69 m de altura livre sob o pórtico e a simulação manteve o acesso à fila, ao projetor, às pistas e às gavetas nas respectivas épocas. A validação no Editor está organizada no [roteiro da Bilheteria](VALIDACAO_4C_BILHETERIA.md).
+
+Commit local `[Visual] Integrado o kit low-poly à Bilheteria - v1.68` e tag `v1.68`. Publicação remota pendente.
 
 ## Execução da etapa 4C · Cabine
 
@@ -273,7 +280,7 @@ A base e os **247 hashes do inventário** foram reconferidos, sem diferenças. A
 2. **2B.1 e 2B.2:** verificar no jogo trocas livres e recusadas, colisores durante as animações, coleta e leitura das formas em monocromia.
 3. **2C.1:** executar o roteiro de save/reinício na Unity. **2C.2:** confirmar o avanço e o encerramento na Unity. **2C.3:** executar os roteiros pendentes da Cabine, da Bilheteria, da Manutenção, do Depósito, do Corredor de Serviço, da Sala 2, do Saguão, da Administração, do Arquivo Fechado e de A Última Sessão.
 4. **2D:** conferir a importação e o Console. Executar o [roteiro da URP](VALIDACAO_2D.md) nos modos Padrão e Econômica.
-5. **3A:** percorrer a Cabine nas duas épocas conforme o [roteiro do mapa da Cabine](VALIDACAO_3A_CABINE.md). Confirme a Bilheteria pelo [roteiro do mapa da Bilheteria](VALIDACAO_3B_BILHETERIA.md). Confirme a Manutenção pelo [roteiro do mapa da Manutenção](VALIDACAO_3C_MANUTENCAO.md). Confirme o Depósito pelo [roteiro do mapa do Depósito](VALIDACAO_3D_DEPOSITO.md). Confirme o Corredor de Serviço pelo [roteiro do mapa do Corredor de Serviço](VALIDACAO_3E_CORREDOR.md). Confirme a Sala 2 pelo [roteiro do mapa da Sala 2](VALIDACAO_3F_SALA2.md). Confirme o Saguão pelo [roteiro do mapa do Saguão](VALIDACAO_3G_SAGUAO.md). Confirme a Administração pelo [roteiro do mapa da Administração](VALIDACAO_3H_ADMINISTRACAO.md). Confirme o Arquivo Fechado pelo [roteiro do mapa do Arquivo Fechado](VALIDACAO_3I_ARQUIVO.md). Confirme A Última Sessão pelo [roteiro do mapa de A Última Sessão](VALIDACAO_3J_ULTIMA_SESSAO.md). Confira em seguida o [roteiro da prova visual](VALIDACAO_4A_CABINE.md). A próxima integração prevista é a Bilheteria, após verificação da Cabine no Editor e nova autorização.
+5. **3A:** percorrer a Cabine nas duas épocas conforme o [roteiro do mapa da Cabine](VALIDACAO_3A_CABINE.md). Confirme a Bilheteria pelo [roteiro do mapa da Bilheteria](VALIDACAO_3B_BILHETERIA.md). Confirme a Manutenção pelo [roteiro do mapa da Manutenção](VALIDACAO_3C_MANUTENCAO.md). Confirme o Depósito pelo [roteiro do mapa do Depósito](VALIDACAO_3D_DEPOSITO.md). Confirme o Corredor de Serviço pelo [roteiro do mapa do Corredor de Serviço](VALIDACAO_3E_CORREDOR.md). Confirme a Sala 2 pelo [roteiro do mapa da Sala 2](VALIDACAO_3F_SALA2.md). Confirme o Saguão pelo [roteiro do mapa do Saguão](VALIDACAO_3G_SAGUAO.md). Confirme a Administração pelo [roteiro do mapa da Administração](VALIDACAO_3H_ADMINISTRACAO.md). Confirme o Arquivo Fechado pelo [roteiro do mapa do Arquivo Fechado](VALIDACAO_3I_ARQUIVO.md). Confirme A Última Sessão pelo [roteiro do mapa de A Última Sessão](VALIDACAO_3J_ULTIMA_SESSAO.md). Confira em seguida o [roteiro da prova visual](VALIDACAO_4A_CABINE.md). Para a integração visual, siga os roteiros [4C da Cabine](VALIDACAO_4C_CABINE.md) e [4C da Bilheteria](VALIDACAO_4C_BILHETERIA.md).
 
 ## Documentos e evidências duráveis
 

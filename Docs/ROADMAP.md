@@ -123,7 +123,9 @@ Cada revisão começa com a cena atual, utiliza prefabs e produz primeiro um per
 
 **Situação de 4C · Cabine.** A v1.67 integra as quatro peças na Cabine e preserva a geometria de colisão. A verificação visual dos acessos, do percurso e da leitura das pistas segue no [roteiro da Cabine](VALIDACAO_4C_CABINE.md).
 
-**Próxima entrega · 4C na Bilheteria.** A integração avança uma fase por vez, após a verificação da Cabine no Editor e nova autorização.
+**Situação de 4C · Bilheteria.** A v1.68 integra o kit, os materiais Toon e o contraste temporal. A rechecagem confirmou o encaixe do pórtico e a simulação manteve o acesso às pistas e ao arquivo. A inspeção em jogo segue no [roteiro da Bilheteria](VALIDACAO_4C_BILHETERIA.md).
+
+**Próxima integração · 4C na Manutenção.** A etapa segue fase por fase, após a verificação da Bilheteria e nova autorização.
 
 P&B e leitura de luz são identidade essencial, não uma opção pesada que desaparece ao desligar pós-processamento. Contornos, bloom e névoa devem complementar as faixas; contornos são condicionais à estética e desempenho. Névoa volumétrica real não é requisito de implementação imediato: avaliar alternativas estilizadas leves.
 

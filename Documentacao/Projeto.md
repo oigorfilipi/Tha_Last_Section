@@ -132,6 +132,10 @@ A entrega preparou a arquitetura, o mobiliário, a máquina e a decoração repr
 
 A Cabine recebeu as quatro famílias de peças do kit nas áreas de chegada, exibição e registros. A inspeção confirmou as dimensões de circulação da configuração anterior e o posicionamento das peças. A validação em jogo foi organizada no [roteiro da Cabine](../Docs/VALIDACAO_4C_CABINE.md) antes da próxima integração, na Bilheteria.
 
+## Kit Low-Poly na Bilheteria — v1.68, 19/11/2026
+
+A espera, os guichês e o arquivo receberam peças do Cine Aurora. A Bilheteria também recebeu o Toon e o contraste de épocas testados estruturalmente na Cabine. A rechecagem do pórtico e a simulação dos percursos passaram. A confirmação visual e o percurso em jogo seguem no [roteiro da Bilheteria](../Docs/VALIDACAO_4C_BILHETERIA.md).
+
 ## Cronograma acadêmico de referência
 
 A tabela abaixo reproduz os marcos do guia, não as datas reais de execução dos commits. O histórico subsequente registra a evolução efetiva. A cópia do guia informa apresentação em **03/12**, divergindo de 05/12 citado inicialmente; confirmar com a disciplina se houve mudança. Build é recomendada, não obrigatória.

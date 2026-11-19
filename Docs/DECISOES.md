@@ -58,6 +58,7 @@ Atualizado em 19/11/2026. O usuário autorizou a revisão gráfica 2D e as revis
 | D-052 | 18/11/2026 | Aplicar o Toon nos materiais da Cabine e converter a imagem do Passado por câmera. | O passe usa o recurso Full Screen Pass da URP nos dois renderers. A câmera da Cabine o solicita apenas no Passado. A mesma indicação em preto e branco é configurada no cartão de transição da cena. |
 | D-053 | 18/11/2026 | Preparar o kit em prefabs nativos e uma cena de inspeção. | Manter fontes OBJ e MTL versionadas fora de `Assets`, reutilizar a paleta da Cabine e inspecionar o conjunto antes de aplicar nos mapas em 4C. |
 | D-054 | 19/11/2026 | Integrar primeiro na Cabine sobre a planta existente. | As poltronas mantêm a colisão original. Os colisores decorativos do pórtico e da rebobinadeira ficam desativados nas instâncias. A placa da Cabine fica acima do pórtico no Passado e na posição anterior no Presente. |
+| D-055 | 19/11/2026 | Levar o Toon e o passe monocromático existente à Bilheteria. | Configurar a câmera, as luzes e os materiais na cena da Bilheteria. Usar as poltronas na área de espera e o pórtico para orientar o acesso ao arquivo. |
 
 ## Propostas que ainda precisam de decisão
 
