@@ -125,7 +125,9 @@ Cada revisão começa com a cena atual, utiliza prefabs e produz primeiro um per
 
 **Situação de 4C · Bilheteria.** A v1.68 integra o kit, os materiais Toon e o contraste temporal. A rechecagem confirmou o encaixe do pórtico e a simulação manteve o acesso às pistas e ao arquivo. A inspeção em jogo segue no [roteiro da Bilheteria](VALIDACAO_4C_BILHETERIA.md).
 
-**Próxima integração · 4C na Manutenção.** A etapa segue fase por fase, após a verificação da Bilheteria e nova autorização.
+**Situação de 4C · Manutenção.** A v1.69 integra o pórtico da passagem de serviço, a rebobinadeira da bancada antiga, o cartaz de equipamentos e o contraste temporal. A simulação manteve as rotas e o acesso às interações. A inspeção em jogo segue no [roteiro da Manutenção](VALIDACAO_4C_MANUTENCAO.md).
+
+**Próxima integração · 4C no Depósito.** A etapa segue fase por fase, após a verificação da Manutenção e nova autorização.
 
 P&B e leitura de luz são identidade essencial, não uma opção pesada que desaparece ao desligar pós-processamento. Contornos, bloom e névoa devem complementar as faixas; contornos são condicionais à estética e desempenho. Névoa volumétrica real não é requisito de implementação imediato: avaliar alternativas estilizadas leves.
 

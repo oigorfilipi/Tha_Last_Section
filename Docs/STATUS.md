@@ -4,12 +4,19 @@ Atualizado em **19/11/2026**. Projeto: `I:/1 - Projetos Pessoais/Jogos/ProvaGabr
 
 ## Ponto exato de retomada
 
+- **4C · Kit integrado na Manutenção em v1.69.** Geometria, circulação e mira passaram na inspeção. A renderização e o percurso em Play Mode seguem pendentes. [Roteiro da Manutenção](VALIDACAO_4C_MANUTENCAO.md)
 - **4C · Kit e contraste temporal integrados na Bilheteria em v1.68.** Geometria, circulação e mira passaram na inspeção. A renderização e o percurso em Play Mode seguem pendentes. [Roteiro da Bilheteria](VALIDACAO_4C_BILHETERIA.md)
 - **4C · Kit integrado na Cabine em v1.67.** Doze poltronas, pórtico no Passado, rebobinadeira no Presente e cartaz compartilhado. [Roteiro da Cabine](VALIDACAO_4C_CABINE.md)
 - Na 4A, os 95 scripts e 20 estágios HLSL compilaram. Passaram a inspeção da cena e dos dois renderers, 36 ensaios isolados da Cabine e a regressão da campanha. O [roteiro da prova visual](VALIDACAO_4A_CABINE.md) reúne os testes em jogo, a medição de desempenho e o aceite visual pendentes.
-- Base auditada `098c42d` (`v1.37.1`). Auditoria `0bd7360` (`v1.38`). Entrega anterior `8950017` (`v1.67`). Versão do aplicativo **1.68**.
-- A próxima integração prevista é a Manutenção, após a verificação da Bilheteria no Editor e nova autorização.
+- Base auditada `098c42d` (`v1.37.1`). Auditoria `0bd7360` (`v1.38`). Entrega anterior `d07cee2` (`v1.68`). Versão do aplicativo **1.69**.
+- A próxima integração prevista é o Depósito, após a verificação da Manutenção no Editor e nova autorização.
 - Alterações preexistentes preservadas fora da entrega em `Assets/Settings/Mobile_Renderer.asset`, `Assets/Settings/PC_Renderer.asset` e `Assets/TheLastSection/Materials/Pele quente.mat`.
+
+## Execução da etapa 4C · Manutenção
+
+A cena recebeu um pórtico antes da bifurcação, a rebobinadeira ao lado do módulo no Passado e o cartaz na parede direita. A câmera aplica o mesmo contraste temporal das duas fases anteriores. Oito placas mantêm o encaixe e o registro fica acessível após a abertura simulada. A grade de 5 cm manteve a rota central e os desvios. O pórtico tem cerca de 2,74 m de altura livre. Os 95 scripts compilaram para Editor e Player. [Roteiro da Manutenção](VALIDACAO_4C_MANUTENCAO.md)
+
+Commit local `[Visual] Integrado o kit low-poly à Manutenção - v1.69` e tag `v1.69`. Publicação remota pendente.
 
 ## Execução da etapa 4C · Bilheteria
 

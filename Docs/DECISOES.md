@@ -1,6 +1,6 @@
 # Registro de decisões
 
-Atualizado em 19/11/2026. O usuário autorizou a revisão gráfica 2D e as revisões de mapa da Cabine, da Bilheteria, da Manutenção, do Depósito, do Corredor de Serviço, da Sala 2, do Saguão, da Administração, do Arquivo Fechado e de A Última Sessão em 3A a 3J. A prova visual 4A, o kit 4B e a primeira integração 4C na Cabine foram autorizados. O escopo e o estado de execução estão em [STATUS](STATUS.md).
+Atualizado em 19/11/2026. O usuário autorizou a revisão gráfica 2D e as revisões de mapa da Cabine, da Bilheteria, da Manutenção, do Depósito, do Corredor de Serviço, da Sala 2, do Saguão, da Administração, do Arquivo Fechado e de A Última Sessão em 3A a 3J. A prova visual 4A, o kit 4B e as integrações 4C na Cabine, na Bilheteria e na Manutenção foram autorizados. O escopo e o estado de execução estão em [STATUS](STATUS.md).
 
 | ID | Data | Decisão | Motivo / consequência |
 |---|---|---|---|
@@ -59,6 +59,7 @@ Atualizado em 19/11/2026. O usuário autorizou a revisão gráfica 2D e as revis
 | D-053 | 18/11/2026 | Preparar o kit em prefabs nativos e uma cena de inspeção. | Manter fontes OBJ e MTL versionadas fora de `Assets`, reutilizar a paleta da Cabine e inspecionar o conjunto antes de aplicar nos mapas em 4C. |
 | D-054 | 19/11/2026 | Integrar primeiro na Cabine sobre a planta existente. | As poltronas mantêm a colisão original. Os colisores decorativos do pórtico e da rebobinadeira ficam desativados nas instâncias. A placa da Cabine fica acima do pórtico no Passado e na posição anterior no Presente. |
 | D-055 | 19/11/2026 | Levar o Toon e o passe monocromático existente à Bilheteria. | Configurar a câmera, as luzes e os materiais na cena da Bilheteria. Usar as poltronas na área de espera e o pórtico para orientar o acesso ao arquivo. |
+| D-056 | 19/11/2026 | Usar o pórtico antes da bifurcação da Manutenção e a rebobinadeira na bancada do Passado. | Os batentes ficam fora das faixas centrais e mantêm a passagem lateral. A rebobinadeira fica separada do módulo reserva. A câmera reutiliza o passe monocromático do kit. |
 
 ## Propostas que ainda precisam de decisão
 
