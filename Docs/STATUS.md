@@ -4,6 +4,7 @@ Atualizado em **19/11/2026**. Projeto: `I:/1 - Projetos Pessoais/Jogos/ProvaGabr
 
 ## Ponto exato de retomada
 
+- **4C · Kit integrado no Saguão em v1.73.** Circulação, alcance das fontes e visada das placas conferidos em simulação. A renderização e o Play Mode seguem pendentes. [Roteiro do Saguão](VALIDACAO_4C_SAGUAO.md)
 - **4C · Kit integrado na Sala 2 em v1.72.** Geometria, circulação e enquadramento do fotograma conferidos por simulação. A renderização e o Play Mode seguem pendentes. [Roteiro da Sala 2](VALIDACAO_4C_SALA2.md)
 - **4C · Kit integrado no Corredor de Serviço em v1.71.** Geometria, circulação, feixe e abertura da grade conferidos por simulação. A renderização e o Play Mode seguem pendentes. [Roteiro do Corredor](VALIDACAO_4C_CORREDOR.md)
 - **4C · Kit integrado no Depósito em v1.70.** Geometria, circulação, símbolos e deslocamento das caixas passaram na inspeção. A renderização e a física em Play Mode seguem pendentes. [Roteiro do Depósito](VALIDACAO_4C_DEPOSITO.md)
@@ -11,9 +12,15 @@ Atualizado em **19/11/2026**. Projeto: `I:/1 - Projetos Pessoais/Jogos/ProvaGabr
 - **4C · Kit e contraste temporal integrados na Bilheteria em v1.68.** Geometria, circulação e mira passaram na inspeção. A renderização e o percurso em Play Mode seguem pendentes. [Roteiro da Bilheteria](VALIDACAO_4C_BILHETERIA.md)
 - **4C · Kit integrado na Cabine em v1.67.** Doze poltronas, pórtico no Passado, rebobinadeira no Presente e cartaz compartilhado. [Roteiro da Cabine](VALIDACAO_4C_CABINE.md)
 - Na 4A, os 95 scripts e 20 estágios HLSL compilaram. Passaram a inspeção da cena e dos dois renderers, 36 ensaios isolados da Cabine e a regressão da campanha. O [roteiro da prova visual](VALIDACAO_4A_CABINE.md) reúne os testes em jogo, a medição de desempenho e o aceite visual pendentes.
-- Base auditada `098c42d` (`v1.37.1`). Auditoria `0bd7360` (`v1.38`). Entrega anterior `16ddf55` (`v1.71`). Versão do aplicativo **1.72**.
-- A próxima integração prevista é o Saguão, após a verificação da Sala 2 no Editor e nova autorização.
+- Base auditada `098c42d` (`v1.37.1`). Auditoria `0bd7360` (`v1.38`). Entrega anterior `7598990` (`v1.72`). Versão do aplicativo **1.73**.
+- A próxima integração prevista é a Administração, após a verificação do Saguão no Editor e nova autorização.
 - Alterações preexistentes preservadas fora da entrega em `Assets/Settings/Mobile_Renderer.asset`, `Assets/Settings/PC_Renderer.asset` e `Assets/TheLastSection/Materials/Pele quente.mat`.
+
+## Execução da etapa 4C · Saguão
+
+O pórtico e o cartaz marcam a entrada. As duas poltronas ficam junto à parede direita, com passagem livre até o banco. A rebobinadeira fica no balcão no Passado. A cena usa materiais Toon e contraste temporal, com o casaco claro como pista para reconhecer Marta. A comparação em grade de 5 cm confirmou as rotas nas duas épocas. Os 95 scripts compilaram e os 29 ensaios isolados passaram. [Roteiro do Saguão](VALIDACAO_4C_SAGUAO.md)
+
+Commit local `[Visual] Integrado o kit low-poly ao Saguão - v1.73` e tag `v1.73`. Publicação remota pendente.
 
 ## Execução da etapa 4C · Sala 2
 

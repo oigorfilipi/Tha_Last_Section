@@ -133,7 +133,9 @@ Cada revisão começa com a cena atual, utiliza prefabs e produz primeiro um per
 
 **Situação de 4C · Sala 2.** A v1.72 integra as poltronas, o pórtico, a rebobinadeira, o cartaz e o contraste temporal. A simulação confirmou o acesso ao console e ao registro e o enquadramento do fotograma. A inspeção em jogo segue no [roteiro da Sala 2](VALIDACAO_4C_SALA2.md).
 
-**Próxima integração · 4C no Saguão.** A etapa segue fase por fase, após a verificação da Sala 2 e nova autorização.
+**Situação de 4C · Saguão.** A v1.73 integra o pórtico, o cartaz, a rebobinadeira e duas poltronas na espera direita. A simulação confirmou os acessos ao mural, à testemunha e à mesa de comparação. A inspeção em jogo segue no [roteiro do Saguão](VALIDACAO_4C_SAGUAO.md).
+
+**Próxima integração · 4C na Administração.** A etapa segue fase por fase, após a verificação do Saguão e nova autorização.
 
 P&B e leitura de luz são identidade essencial, não uma opção pesada que desaparece ao desligar pós-processamento. Contornos, bloom e névoa devem complementar as faixas; contornos são condicionais à estética e desempenho. Névoa volumétrica real não é requisito de implementação imediato: avaliar alternativas estilizadas leves.
 

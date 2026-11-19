@@ -152,6 +152,10 @@ O Corredor recebeu três peças do Cine Aurora, materiais Toon e iluminação po
 
 A Sala 2 recebeu as quatro famílias do kit, materiais Toon e o contraste temporal. A inspeção confirmou a circulação nas fileiras, a mira dos comandos e o enquadramento da tela em três pontos. As nove combinações de lente e fotograma foram cobertas nos ensaios isolados. A leitura, a revelação e a transição em jogo seguem no [roteiro da Sala 2](../Docs/VALIDACAO_4C_SALA2.md).
 
+## Kit Low-Poly no Saguão — v1.73, 19/11/2026
+
+O Saguão recebeu as quatro famílias do kit, materiais Toon e contraste temporal. A checagem da circulação orientou o ajuste das poltronas junto ao banco direito. A simulação confirmou os acessos às duas fontes e à comparação. A leitura e o avanço em jogo seguem no [roteiro do Saguão](../Docs/VALIDACAO_4C_SAGUAO.md).
+
 ## Cronograma acadêmico de referência
 
 A tabela abaixo reproduz os marcos do guia, não as datas reais de execução dos commits. O histórico subsequente registra a evolução efetiva. A cópia do guia informa apresentação em **03/12**, divergindo de 05/12 citado inicialmente; confirmar com a disciplina se houve mudança. Build é recomendada, não obrigatória.

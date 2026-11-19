@@ -401,4 +401,6 @@ A v1.71 estendeu o kit e o passe monocromático ao Corredor de Serviço. A simul
 
 A v1.72 integrou o kit e o contraste temporal na Sala 2. As 18 poltronas mantiveram os volumes de colisão. Os quatro cantos do fotograma ficaram visíveis a partir dos três pontos amostrados em 16:9. A renderização e a leitura do fotograma em movimento seguem para o Editor. [Roteiro da Sala 2](VALIDACAO_4C_SALA2.md)
 
+A v1.73 integrou o kit e o contraste temporal ao Saguão. A simulação confirmou as rotas da entrada e da espera e as linhas de mira das fontes. O casaco claro continua sendo a pista visual de Marta. A leitura, a atuação e a comparação em jogo seguem para o Editor. [Roteiro do Saguão](VALIDACAO_4C_SAGUAO.md)
+
 **Acompanhamento 4A · Cabine — v1.65.** Em relação a A-014, a Cabine recebeu materiais com três faixas de luz e sombras duras configuradas nas luzes principais. Em relação a A-016, o preto e branco do Passado é um passe da câmera registrado nos dois renderers, independente da opção de efeitos. As variantes HLSL e as referências serializadas passaram. Legibilidade e desempenho em execução continuam pendentes, conforme A-015 e A-026. Consulte o [roteiro da prova visual](VALIDACAO_4A_CABINE.md).
