@@ -145,6 +145,37 @@ Cada revisão começa com a cena atual, utiliza prefabs e produz primeiro um per
 
 P&B e leitura de luz são identidade essencial, não uma opção pesada que desaparece ao desligar pós-processamento. Contornos, bloom e névoa devem complementar as faixas; contornos são condicionais à estética e desempenho. Névoa volumétrica real não é requisito de implementação imediato: avaliar alternativas estilizadas leves.
 
+## Revisão visual e de interface — retorno do jogador
+
+Registrado em **23/11/2026** a partir do retorno do jogador. Ele apontou modelagem pouco trabalhada, ausência de animação perceptível da personagem, movimentos existentes pouco naturais, textos que às vezes aparecem borrados na abertura, menu simples e desorganizado, pouca variedade de cores no Presente, sinalização fora de lugar e salas visualmente repetidas. As entregas abaixo complementam as etapas existentes e aguardam implementação. A causa do texto borrado ainda precisa ser reproduzida.
+
+| Ordem proposta | Entrega | O que mudar | Como conferir |
+|---|---|---|---|
+| 1 | **Nitidez dos textos** · 8C | Investigar se o borrado vem do escalonamento do Canvas, da fonte, da escala de renderização ou da diferença entre Editor e executável. Começar pelo Menu Principal e pelo HUD da Cabine. Conferir tamanho mínimo, contraste e alinhamento. Experimentar TextMeshPro com fonte SDF se o problema vier da renderização do texto. | Comparar a abertura e a volta ao menu em 720p, 1080p e 4K, nas qualidades Padrão e Econômica. Conferir letras pequenas, acentos, botões e objetivos sem ampliação, recorte ou sobreposição. |
+| 2 | **Menu com identidade de jogo** · 8B | Compor um fundo do Cine Aurora com enquadramento, luz de projetor e movimento discreto. Dar hierarquia ao título e a Novo Jogo e Continuar. Levar a lista de fases para uma tela própria. Revisar a organização de Configurações, Créditos e Memórias, os estados de foco/pressão/bloqueio, o contraste e a navegação. | Testar entradas por mouse e teclado, retorno de submenus e confirmação de Novo Jogo. Mostrar o destino do save em Continuar e o estado de cada fase no seletor. |
+| 3 | **Cabine como primeiro cenário de referência** · 3A/4 | Retrabalhar silhuetas e proporções de projetor, carrinho, poltronas e bancada. Dar espessura, molduras e juntas aos elementos arquitetônicos. Compor piso, teto, paredes e luzes em conjunto. Usar azul em pontos selecionados do Presente e variar os materiais com madeira, estofado, latão e luz quente. Manter o Passado em preto e branco com planos e sombras legíveis. | Comparar as duas épocas do mesmo ponto de vista. Mostrar a diferença entre superfícies, ler os símbolos e concluir a rota do carrinho e da placa. |
+| 4 | **Salas, decoração e placas** · 3/4 | Dar a cada ambiente planta, silhueta, materiais e objeto marcante ligados à sua função. Colocar objetos onde seriam usados, guardados ou vistos. Reposicionar a sinalização na altura de leitura, perto de entradas e bifurcações, voltada ao caminho de chegada. Usar uma família visual para placas públicas e avisos técnicos. | Reconhecer em que sala se está pela arquitetura e pelo mobiliário. Chegar à saída ou ao próximo ponto de interesse sem depender de uma parede de texto. Conferir placas e pistas em ambas as épocas e a partir da rota real. |
+| 5 | **Modelo e animações de Lia** · 5A a 5C | Definir silhueta, proporções, roupa e paleta em uma ficha visual. Fazer corpo completo low-poly, mãos com formas claras e rig. Integrar o modelo ao prefab do jogador. Criar clips de repouso, caminhada, corrida, agachamento, salto, aterrissagem, interação e coleta, com atenção ao enquadramento em primeira pessoa. | Conferir modelo, rig e poses no Editor. Em jogo, validar transições, pés alinhados ao deslocamento, mãos sem atravessar objetos e câmera livre de recortes no corpo. |
+| 6 | **Animações existentes** · 5D | Revisar a porta, a grade, as gavetas, os rolos do projetor e o gesto de Marta em entregas pequenas. Usar curvas de aceleração e desaceleração, pivôs corretos e tempos coerentes com o peso de cada peça. Ajustar sincronização de colisores e pontos de interação. | Inspecionar os keyframes e curvas no Unity. Repetir o puzzle e verificar se a passagem ou coleta fica disponível no momento em que a animação libera o espaço. |
+| 7 | **Efeitos sonoros fornecidos pelo usuário** · 7B/7C | O usuário vai selecionar e substituir os efeitos com arquivos baixados. Na integração, registrar origem e licença de cada arquivo incorporado, ajustar ganho, duração e atenuação, e conferir eventos de reprodução e volumes. | Ouvir cada substituição em jogo, conferir repetição, volume e sincronização com a ação. |
+
+### Propostas de identidade por fase
+
+| Fase | Referência de forma, decoração e orientação |
+|---|---|
+| Cabine | Projetor como ponto focal, rebobinadeira e latas de filme junto à bancada, identificação do acesso técnico no batente. |
+| Bilheteria | Guichês envidraçados, fila com divisores e horário de sessões voltado para a entrada. |
+| Manutenção | Bancada com ferramentas, tubulação e quadro elétrico identificados por função. |
+| Depósito | Corredores entre estantes, caixas agrupadas por uso e numeração própria nas áreas de carga. |
+| Corredor de Serviço | Trecho estreito, portas técnicas e luz de serviço marcando a curva e a saída. |
+| Sala 2 | Tela mais íntima, fileiras compactas, console e focos de luz que conduzem à posição de observação. |
+| Saguão | Espaço vertical mais aberto, balcão, espera e mural com cartazes que o público veria ao entrar. |
+| Administração | Sala de trabalho com mesa, quadro de cronologia e armário de protocolos. |
+| Arquivo Fechado | Estantes altas, etiquetas de catálogo e vitrines ou suportes para rolos, com caminho legível até o mecanismo. |
+| A Última Sessão | Sala principal mais ampla, palco, cortina e poltronas conduzindo o olhar à grande tela e ao letreiro. |
+
+As propostas de ambientação e paleta devem ser testadas primeiro na [Cabine](../Documentacao/GDD.md#direção-de-arte-e-som). Aplicar o que funcionar a uma fase por vez e repetir a rota do puzzle, incluindo portas, colisões e alcance das interações.
+
 ## Etapa 5 — Personagens e animações
 
 1. **5A:** visual corporal completo de Lia com cabeça, tronco, membros e mãos/pés estilizados; integrar rig ao prefab existente. Decidir apresentação do corpo pela câmera em primeira pessoa antes de animar. Não mudar para terceira pessoa sem decisão explícita.

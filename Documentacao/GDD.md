@@ -425,6 +425,12 @@ O HUD da fase exibe época atual, missão, próximo objetivo, pista, mira, açã
 
 ## Direção de arte e som
 
+### Direção para a próxima revisão
+
+O Presente deve ter a aparência de um cinema acolhedor. A paleta proposta usa tecidos vinho, madeira quente, latão e luz de marquise junto aos azuis de destaque. Cada ambiente deve revelar sua função pela arquitetura, pelo mobiliário e pelos objetos que as pessoas deixariam ali. A sinalização acompanha a circulação do público e da equipe. No Passado, a mesma arquitetura continua reconhecível em preto e branco por silhueta, textura, contraste e iluminação. A Cabine será a primeira proposta de composição para avaliação. [Revisão visual](../Docs/ROADMAP.md#revisão-visual-e-de-interface--retorno-do-jogador)
+
+### Direção implementada
+
 Na Cabine da v1.65, o Presente usa azuis luminosos com detalhes claros nos controles. O Passado usa tons de cinza, sombras bem definidas e névoa mais próxima. O cartão de entrada do Passado acompanha essa paleta. Os dois períodos usam cel shading com três faixas. A chave e os fragmentos se distinguem pelas formas e pelos tons. Estrela, círculo e lua continuam sendo os símbolos do painel. A prova visual usa o percurso e os acontecimentos já escritos para Lia.
 
 O kit do Cine Aurora estabelece silhuetas facetadas, frisos metálicos e detalhes de latão. O coroamento do pórtico e a moldura de cartaz compartilham formas escalonadas. O estofado e os braços da poltrona definem a silhueta das fileiras. As bobinas abertas identificam a máquina na bancada. Na aplicação aos mapas, a forma e o contraste precisam identificar cada peça também em preto e branco.
