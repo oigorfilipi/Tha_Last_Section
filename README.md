@@ -306,6 +306,7 @@ Unity 6000.6.6f1, C#, URP 17.6.0, Input System 1.20.0 e Unity UI 2.6.0.
 
 | Versão | Entrega |
 |---|---|
+| `v1.79` | Inspeção do áudio e da interface da Cabine em 720p e 1080p. |
 | `v1.78` | Ensaio curto de Novo Jogo e Continuar e verificação isolada da retomada na Bilheteria. |
 | `v1.77` | Registro do teste da campanha em Play Mode e roteiro acadêmico. Versão jogável 1.76.1. |
 | `v1.76.1` | Material de baixo atrito para o carrinho da Cabine. |

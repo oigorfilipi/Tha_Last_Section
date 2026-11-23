@@ -63,6 +63,17 @@ Em uma nova sessão, comece pelo **Menu Principal** e use **Próxima fase** para
 | 9 · Arquivo Fechado | Leia a ficha no Passado e monte **Triângulo → Círculo → Barra**. Use o leitor no Presente, espere a tampa e recolha o rolo B. [Detalhes](VALIDACAO_2C3_ARQUIVO.md) | Cena carregada no log |
 | 10 · A Última Sessão | Pegue o rolo A e alinhe o projetor no Passado. No Presente, instale A à esquerda e B à direita. Exiba os quatro depoimentos e use **Encerrar campanha**. No menu, verifique **Campanha concluída** e **Memórias 10/10**. [Detalhes](VALIDACAO_4C_ULTIMA_SESSAO.md) | Epílogo, encerramento e **Memórias 10/10** após reabrir confirmados pelo jogador |
 
+## Ensaio de áudio e legibilidade na Cabine
+
+A inspeção confirmou os três controles da **Mixagem** e a conexão de oito fontes. **Sala Vazia** entra em **Música**. A troca de rolo, os sons do jogador, as ambiências das duas épocas, as coletas, o painel e os resultados entram em **Efeitos sonoros**. O menu e a pausa alteram o mesmo mixer. Os 18 arquivos WAV contêm amostras PCM válidas, com sinal e sem amostras no limite digital. A trilha dura 12 s e as duas ambiências duram 8 s cada. A medição se refere aos arquivos de origem. A percepção da emenda e do balanço segue para a escuta.
+
+Um cálculo de 52 posições e dimensões confirmou que os retângulos principais do menu, do HUD da Cabine e do painel de configurações ficam dentro da tela a 1280 × 720 e 1920 × 1080. Os presets **Padrão** e **Econômica** incluem o filtro do Passado no projeto principal e na cópia de teste. A conferência de enquadramento, contraste e texto renderizado segue para a aba Game.
+
+| Verificação em Play Mode | O que conferir |
+|---|---|
+| Música e efeitos | Ao entrar na Cabine, ouça a trilha. Em **Esc → Configurações**, mantenha **Volume geral** e **Efeitos sonoros**, reduza **Música** a zero e use **Aplicar**. O projetor e os passos devem continuar audíveis. Depois restaure a música, reduza **Efeitos sonoros** a zero e aplique. A trilha deve continuar. Escute o efeito após restaurar os volumes e trocar de época em ambas as direções. |
+| Legibilidade | Na aba **Game**, compare 1280 × 720 e 1920 × 1080. Confira o objetivo, o contador e a instrução do projetor. Em **Configurações**, alterne **Padrão** e **Econômica** com o pós-processamento desligado. Em ambas, a imagem do cenário deve continuar colorida no Presente e em preto e branco no Passado. |
+
 ## Retomada e pontos de risco
 
 O roteiro abaixo reúne os casos que ainda precisam de conferência em jogo. [Roteiro presencial e rubrica](../Documentacao/Projeto.md#roteiro-da-apresentação-presencial)
@@ -72,7 +83,7 @@ O roteiro abaixo reúne os casos que ainda precisam de conferência em jogo. [Ro
 - [x] **Derrota e reinício.** O jogador confirmou o reset do relógio para **03:00** e da pontuação para **0/2** na Cabine.
 - [ ] **Estado físico no reinício.** Confira a posição e o bloqueio da porta, da grade e do carrinho ao repetir a Cabine após derrota e após vitória. Volte ao menu e confira se as dez memórias continuam disponíveis após a repetição.
 - [ ] **Reinício da campanha.** Na cópia de teste, cancele **Novo Jogo** uma vez com o final salvo. O estado concluído deve permanecer. Depois, confirme o reinício e confira a primeira fase, memórias limpas e preferências mantidas.
-- [ ] **Legibilidade.** Compare 1920 × 1080 e 1280 × 720. Na Cabine, no Corredor e na fase final, confira os modos **Padrão** e **Econômica**, com e sem efeitos opcionais. O Passado deve continuar em preto e branco e os símbolos devem permanecer legíveis.
+- [ ] **Legibilidade.** Comece pelo [ensaio da Cabine](#ensaio-de-áudio-e-legibilidade-na-cabine). No Corredor e na fase final, confira os modos **Padrão** e **Econômica**, com e sem efeitos opcionais. O Passado deve continuar em preto e branco e os símbolos devem permanecer legíveis.
 - [ ] **Apresentação.** Faça o ensaio pelo Menu Principal em um perfil de teste. Confira **Novo Jogo**, áudio e passos de demonstração no [roteiro presencial](../Documentacao/Projeto.md#roteiro-da-apresentação-presencial). Se houver build Windows para a entrega, abra o executável e repita a entrada na Cabine.
 
 Em caso de bloqueio, registre fase, época, ação, resultado e o primeiro erro relacionado do Console, se houver.
