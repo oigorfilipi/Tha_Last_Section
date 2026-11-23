@@ -4,9 +4,15 @@ The Last Section é um quebra-cabeça 3D em primeira pessoa. Num cinema abandona
 
 O projeto é desenvolvido para a V2 de Projeto de Jogos Digitais II da UNITRI. O alvo é Windows e a direção visual é low poly.
 
+## Carrinho da Cabine — v1.76.1
+
+O colisor do carrinho usa um material de baixo atrito para facilitar o empurrão sobre a placa. A inspeção do prefab e os testes isolados passaram. O novo teste físico no Editor está pendente. [Roteiro da Cabine](Docs/VALIDACAO_2A.md#retorno-da-cabine-em-v1761)
+
 ## Kit Low-Poly em A Última Sessão — v1.76
 
 As dez fases receberam o tratamento visual da etapa 4C. Na sala final, o pórtico da entrada e as 24 poltronas usam os modelos do Cine Aurora. A rebobinadeira acompanha a preparação do rolo A no Passado em preto e branco. No Presente azulado, a mesa de montagem conduz à sessão dos quatro depoimentos. [Roteiro de A Última Sessão](Docs/VALIDACAO_4C_ULTIMA_SESSAO.md)
+
+A conferência completa para a apresentação está no [roteiro da campanha](Docs/VALIDACAO_CAMPANHA_V1_76.md).
 
 ## Kit Low-Poly no Arquivo Fechado — v1.75
 
@@ -286,7 +292,7 @@ A direção futura é Low-Poly Stylized com Cel Shading, Presente azul acolhedor
 
 Na Unity, abra **File → Build Profiles**, selecione **Windows** com arquitetura **Intel 64-bit** e confira a ordem `MenuPrincipal`, `CinemaPrototipo`, `Bilheteria`, `Manutencao`, `Deposito`, `CorredorServico`, `Sala2`, `Saguao`, `Administracao`, `ArquivoFechado` e `UltimaSessao`. Use **Build And Run** e escolha `Builds/Windows/TheLastSection.exe` como destino. Ao mover o jogo, leve a pasta de saída inteira.
 
-O executável usa o nome **The Last Section**, versão `1.76` e exibição padrão de **1920 × 1080** em tela cheia sem bordas. A demonstração também pode ser feita no Play Mode do Editor.
+O executável usa o nome **The Last Section**, versão `1.76.1` e exibição padrão de **1920 × 1080** em tela cheia sem bordas. A demonstração também pode ser feita no Play Mode do Editor.
 
 ## Tecnologias e documentos
 
@@ -300,6 +306,7 @@ Unity 6000.6.6f1, C#, URP 17.6.0, Input System 1.20.0 e Unity UI 2.6.0.
 
 | Versão | Entrega |
 |---|---|
+| `v1.76.1` | Material de baixo atrito para o carrinho da Cabine. |
 | `v1.76` | Kit Low-Poly e contraste temporal em A Última Sessão. Completa a integração nas dez fases. |
 | `v1.75` | Kit low-poly e contraste temporal no Arquivo Fechado, com circulação e mira ao rolo B conferidas em simulação. |
 | `v1.74` | Kit low-poly e contraste temporal na Administração, com circulação e visada da gaveta conferidas em simulação. |

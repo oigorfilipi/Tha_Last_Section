@@ -1,9 +1,11 @@
 # Estado para continuidade
 
-Atualizado em **19/11/2026**. Projeto: `I:/1 - Projetos Pessoais/Jogos/ProvaGabriel-V2/My project`.
+Atualizado em **23/11/2026**. Projeto: `I:/1 - Projetos Pessoais/Jogos/ProvaGabriel-V2/My project`.
 
 ## Ponto exato de retomada
 
+- **Cabine · Ajuste de empurrão em v1.76.1.** O jogador relatou que o carrinho ficava parado no Play Mode do projeto principal. A revisão aplicou um material físico exclusivo ao carrinho. A configuração, a compilação e a regressão passaram. Falta retestar o contato, a placa e a abertura da grade na Unity. [Roteiro da Cabine](VALIDACAO_2A.md#retorno-da-cabine-em-v1761)
+- **Apresentação · pré-validação da campanha v1.76 registrada.** As 11 cenas ativas, os 95 scripts e os ensaios isolados passaram. A execução do menu ao epílogo na Unity segue pendente. [Roteiro da campanha](VALIDACAO_CAMPANHA_V1_76.md)
 - **4C · Integração nas dez fases concluída em v1.76.** Em A Última Sessão, a simulação confirmou a circulação, a mira das estações e o enquadramento da projeção. [Roteiro de A Última Sessão](VALIDACAO_4C_ULTIMA_SESSAO.md)
 - **4C · Kit integrado no Arquivo Fechado em v1.75.** Percurso, leitura das placas e mira ao rolo B conferidos em simulação. [Roteiro do Arquivo Fechado](VALIDACAO_4C_ARQUIVO.md)
 - **4C · Kit integrado na Administração em v1.74.** Circulação, visada das fontes e alcance da cópia após a abertura conferidos em simulação. [Roteiro da Administração](VALIDACAO_4C_ADMINISTRACAO.md)
@@ -15,8 +17,8 @@ Atualizado em **19/11/2026**. Projeto: `I:/1 - Projetos Pessoais/Jogos/ProvaGabr
 - **4C · Kit e contraste temporal integrados na Bilheteria em v1.68.** Geometria, circulação e mira passaram na inspeção. A renderização e o percurso em Play Mode seguem pendentes. [Roteiro da Bilheteria](VALIDACAO_4C_BILHETERIA.md)
 - **4C · Kit integrado na Cabine em v1.67.** Doze poltronas, pórtico no Passado, rebobinadeira no Presente e cartaz compartilhado. [Roteiro da Cabine](VALIDACAO_4C_CABINE.md)
 - Na 4A, os 95 scripts e 20 estágios HLSL compilaram. Passaram a inspeção da cena e dos dois renderers, 36 ensaios isolados da Cabine e a regressão da campanha. O [roteiro da prova visual](VALIDACAO_4A_CABINE.md) reúne os testes em jogo, a medição de desempenho e o aceite visual pendentes.
-- Base auditada `098c42d` (`v1.37.1`). Auditoria `0bd7360` (`v1.38`). Entrega anterior `61cb841` (`v1.75`). Versão do aplicativo **1.76**.
-- O próximo passo proposto para a apresentação é validar a campanha completa na Unity. A etapa 5A segue no roteiro de expansão. Aguardar autorização para a próxima entrega.
+- Base auditada `098c42d` (`v1.37.1`). Auditoria `0bd7360` (`v1.38`). Entrega anterior `e3c6bf2` (`v1.76`). Versão do aplicativo **1.76.1**.
+- Retomar pela Cabine na v1.76.1. Após confirmar o carrinho, seguir para a Bilheteria e validar a campanha. O registro automático continua disponível na cópia de teste. A etapa 5A segue no roteiro de expansão.
 - Alterações preexistentes preservadas fora da entrega em `Assets/Settings/Mobile_Renderer.asset`, `Assets/Settings/PC_Renderer.asset` e `Assets/TheLastSection/Materials/Pele quente.mat`.
 
 ## Execução da etapa 4C · A Última Sessão

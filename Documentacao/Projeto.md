@@ -168,6 +168,10 @@ O Arquivo Fechado recebeu quatro peças do kit, materiais Toon e contraste tempo
 
 A integração visual 4C alcançou as dez fases. A entrega de A Última Sessão revisou entrada, poltronas e bancada do rolo A. A simulação confirmou as rotas e o enquadramento original dos quatro depoimentos. O percurso completo em jogo segue para a verificação da versão de apresentação. [Roteiro de A Última Sessão](../Docs/VALIDACAO_4C_ULTIMA_SESSAO.md)
 
+## Ajuste do carrinho da Cabine — v1.76.1, 23/11/2026
+
+O primeiro teste manual da campanha relatou um carrinho imóvel na Cabine. A entrega ajustou o atrito do BoxCollider e conferiu seus vínculos, a compilação e a regressão. O novo teste da placa e da grade deve preceder a retomada da campanha. [Roteiro do carrinho](../Docs/VALIDACAO_2A.md#retorno-da-cabine-em-v1761)
+
 ## Cronograma acadêmico de referência
 
 A tabela abaixo reproduz os marcos do guia, não as datas reais de execução dos commits. O histórico subsequente registra a evolução efetiva. A cópia do guia informa apresentação em **03/12**, divergindo de 05/12 citado inicialmente; confirmar com a disciplina se houve mudança. Build é recomendada, não obrigatória.

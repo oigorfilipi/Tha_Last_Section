@@ -409,7 +409,7 @@ O jogador explora a sala, identifica um caminho bloqueado, volta ao projetor, mu
 | Desafio | Ações planejadas |
 |---|---|
 | Cabine | Trocar para o passado, buscar a chave e o primeiro fragmento e usar a chave no presente para abrir o corredor técnico. |
-| Corredor técnico | Empurrar o carrinho até a placa, atravessar a grade e reproduzir Estrela, Círculo e Lua no painel. Recolher o segundo fragmento do compartimento e alcançar a saída. |
+| Corredor técnico | Contornar o carrinho pela direita e empurrá-lo até a placa. Atravessar a grade e reproduzir Estrela, Círculo e Lua no painel. Recolher o segundo fragmento do compartimento e alcançar a saída. |
 
 A pontuação sobe uma vez por fragmento. Na fase de teste, ajustar o painel e reunir os dois fragmentos permite concluir a tentativa. A contagem regressiva começa quando o carrinho aciona a placa e pausa durante a leitura. Seu esgotamento causa derrota. A nova tentativa restaura posição, época, objetos, pista, pontuação e tempo.
 

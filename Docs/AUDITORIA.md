@@ -60,7 +60,7 @@ As hierarquias agrupam arquitetura, versões temporais, iluminação, investiga�
 
 | ID | Prioridade / evidência | Achado, impacto e encaminhamento |
 |---|---|---|
-| A-001 | P1 · pendência de execução | O empurrão foi alterado em v1.37.1 após relato de falha. `PushRigidbody` agora aplica impulso horizontal por corpo/movimento e limita velocidade. Falta confirmar carrinho/placa e caixas/vagas na física real. Etapa 2A. |
+| A-001 | P1 · pendência de execução | O empurrão foi alterado em v1.37.1 após relato de falha. `PushRigidbody` agora aplica impulso horizontal por corpo/movimento e limita velocidade. Em 23/11, o jogador relatou que o carrinho não saiu do lugar na Cabine. A v1.76.1 reduziu o atrito do BoxCollider. Falta testar novamente carrinho e placa e conferir as caixas do Depósito em jogo. [Validação 2A](VALIDACAO_2A.md#retorno-da-cabine-em-v1761) |
 | A-002 | P1 · risco fundamentado | Na base auditada, `CinemaProjector.SetEra` ativava e desativava grupos sem consultar espaço livre ou apoio do jogador. A inspeção 2B.1 confirmou sobreposições geométricas em cinco cenas e v1.40 adicionou a checagem de colisão. Falta validar em [Play Mode](VALIDACAO_2B1.md). |
 | A-003 | P1 · corrigido em v1.43, Play Mode pendente | Os resultados oferecem repetição/menu; o avanço usa Menu → Continuar. Não há transição direta para a próxima fase. A continuidade narrativa fica fragmentada. Planejar avanço respeitando desbloqueios, depois de estabilizar a campanha. Etapa 2C. |
 | A-004 | P1 · confirmado / contrato | PlayerPrefs registra conclusões e memórias, não posição, inventário e puzzle no meio da fase. Continuar significa primeira fase incompleta. Testar abandono/reabertura e comunicar esse contrato; checkpoints dependem de decisão de escopo. Etapa 2C. |

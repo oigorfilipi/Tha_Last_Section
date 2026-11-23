@@ -68,6 +68,8 @@ Atualizado em 19/11/2026. O usuário autorizou a revisão gráfica 2D e as revis
 | D-062 | 19/11/2026 | Marcar a entrada do Arquivo Fechado e acomodar a rebobinadeira na bancada do catálogo. | Manter a permuta legível por símbolos nas duas épocas e preservar a sinalização ligada ao evento de revelação. |
 | D-063 | 19/11/2026 | Usar as poltronas Aurora e o pórtico do kit na sala final. | Conservar a posição e o volume das 24 poltronas, dimensionar o pórtico para preservar o vão e manter o enquadramento dos depoimentos. |
 
+| D-064 | 23/11/2026 | Aplicar um material físico de baixo atrito apenas ao carrinho da Cabine. | O carrinho usa um BoxCollider sobre o piso. O ajuste mantém o empurrão por contato e a ativação física da placa. Confirmar na Unity. |
+
 ## Propostas que ainda precisam de decisão
 
 | ID | Tema | Base para decidir na etapa correspondente |

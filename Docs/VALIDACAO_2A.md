@@ -2,6 +2,14 @@
 
 Registro de 17/11/2026. Base de gameplay `098c42d` (`1.37.1`), com a auditoria `0bd7360` (`v1.38`). Escopo autorizado: movimento, colisões, carrinho e placa da Cabine, caixas, vagas e reposição do Depósito. A etapa continua pendente de Play Mode.
 
+## Retorno da Cabine em v1.76.1
+
+Em 23/11/2026, no projeto principal, o jogador chegou à Cabine e relatou que o carrinho não saía do lugar ao tentar empurrá-lo para a placa. O prefab recebeu o material físico **Rolagem do carrinho** no BoxCollider. Ele usa atrito estático de 0,12, atrito dinâmico de 0,10 e combinação pelo menor valor. A causa exata da falha ainda precisa ser confirmada em jogo.
+
+A inspeção comparou o prefab com a v1.76 e confirmou a referência do material, o Rigidbody dinâmico, a massa e o vínculo da placa com aquele carrinho. Uma estimativa com contato contínuo verificou margem de força para o percurso. Os 95 scripts compilaram para Editor e Player. Passaram os 36 ensaios isolados da Cabine, os 28 do Depósito e as asserções de regressão da campanha.
+
+No Play Mode, abra o acesso técnico no **Presente**, fique à direita do carrinho e segure **W** olhando para a placa. Confirme que ele se move, que a grade abre e que o cronômetro inicia uma vez. Ao repetir a fase, confira a posição inicial do carrinho e a grade fechada.
+
 ## Verificações executadas
 
 | Verificação | Resultado |

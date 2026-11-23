@@ -18,7 +18,7 @@ O save atual usa PlayerPrefs para conclusões/memórias e preferências. Continu
 |---|---|
 | Editor | Unity 6000.6.6f1 |
 | Plataforma-alvo | Windows x64 |
-| Configuração da versão | The Last Section 1.76, padrão de 1920 × 1080 em tela cheia sem bordas |
+| Configuração da versão | The Last Section 1.76.1, padrão de 1920 × 1080 em tela cheia sem bordas |
 | Renderização | URP 17.6.0 |
 | Entrada | Input System 1.20.0 |
 | Interface | Unity UI 2.6.0, Canvas, EventSystem e Input System UI Input Module |
@@ -419,7 +419,7 @@ Para ajustar uma cena, abra o grupo da época no Inspector e edite **Color**, **
 - Na instância **Projetor**, confira **Present Set**, **Past Set** e **Initial Era**. O AudioSource da troca pertence ao prefab.
 - Em **Estado da partida**, edite **Duration Seconds** e use **Required Fragments** de acordo com o número de fragmentos na fase.
 - Nas instâncias de **Fragmento de filme**, vincule **Estado da partida**. O trigger com Rigidbody cinemático detecta entrada ou permanência, com coleta única. Na instância **Fragmento final**, os overrides do BoxCollider estendem o alcance para a frente do compartimento.
-- No prefab **Carrinho de rolos**, ajuste massa e amortecimento. A força por contato fica no prefab **Jogador**.
+- No prefab **Carrinho de rolos**, ajuste massa e amortecimento. O BoxCollider usa o material físico **Rolagem do carrinho**, com atrito estático 0,12 e dinâmico 0,10. A força por contato fica no prefab **Jogador**.
 - Em **Placa de pressão**, confira o carrinho aceito, o Animator e a superfície da placa. O BoxCollider fica na **Folha** da grade, movida pelo clipe **AbrirGrade**.
 - Na instância **Chave da cabine**, vincule **Estado da partida**. Em **Porta técnica**, confira o Animator, o BoxCollider e o estado da partida.
 - Na instância **Painel de projeção**, configure **First**, **Second** e **Third**. Mantenha os símbolos em ordem correspondente ao programa e confira as referências do estado da partida, Animator, BoxCollider da tampa e grupo de conteúdo.
