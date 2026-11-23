@@ -32,6 +32,14 @@ C:/Users/Igore/AppData/Local/Temp/TLS-audit-20261116/Apresentacao-v1.76/TheLastS
 
 Abra `Assets/TheLastSection/Scenes/MenuPrincipal.unity` e clique em **Play**. Na cópia de teste, confira se **Continuar** indica a Cabine, entre em **Novo Jogo** e confirme. A confirmação reinicia a campanha do perfil aberto.
 
+## Ensaio curto de Novo Jogo e Continuar
+
+1. Na cópia de teste, abra **Novo Jogo**, escolha **Cancelar** e confira o retorno ao menu. Abra de novo e confirme com **Reiniciar campanha**. A Cabine deve abrir com o placar em **0/2**.
+2. Conclua a Cabine e escolha **Voltar ao menu** na tela de vitória. Confira uma memória da Cabine (página **1/1** em **Memórias**) e o destino **Bilheteria** com o aviso **Do início da fase**. Pare e reinicie o Play Mode com a cena **MenuPrincipal** aberta.
+3. Escolha **Continuar**. A Bilheteria deve abrir do início. A cópia de teste registra em `Logs/Campaign-*.log` a entrada na Cabine com zero conclusões e a volta ao menu e entrada na Bilheteria com uma conclusão.
+
+A inspeção conferiu os eventos gravados nos quatro botões e a saída da Cabine para o menu. Em dois processos, 19 verificações usaram esses eventos com substitutos da Unity e um arquivo JSON isolado. O ensaio simulado confirmou que cancelar conserva o progresso, confirmar abre a Cabine uma vez e mantém as preferências, e reabrir após a vitória preserva uma memória e abre a Bilheteria. Os arquivos do menu, da Cabine e da Bilheteria conferem entre o projeto principal e a cópia de teste. A execução desse percurso no Editor segue pendente.
+
 ## Registro do Play Mode
 
 A cópia de teste inclui um registrador do Editor que grava `Logs/Campaign-*.log` no próprio projeto de teste. Pressionar **Play** inicia o registro da cena inicial, das transições, do total de fases concluídas e dos erros. Ao parar o Play Mode, o arquivo registra o estado final e a contagem de erros. O registrador não altera os saves.
@@ -59,7 +67,7 @@ Em uma nova sessão, comece pelo **Menu Principal** e use **Próxima fase** para
 
 O roteiro abaixo reúne os casos que ainda precisam de conferência em jogo. [Roteiro presencial e rubrica](../Documentacao/Projeto.md#roteiro-da-apresentação-presencial)
 
-- [ ] **Retomada.** Depois do Corredor de Serviço, volte ao menu pelo resultado. Pare e reinicie o Play Mode em **MenuPrincipal**. **Continuar** deve abrir a Sala 2 do início, com cinco memórias preservadas. Prossiga com a mesma campanha.
+- [ ] **Retomada.** Comece pelo [ensaio curto](#ensaio-curto-de-novo-jogo-e-continuar). Para uma segunda checagem, depois do Corredor de Serviço, volte ao menu pelo resultado. Pare e reinicie o Play Mode em **MenuPrincipal**. **Continuar** deve abrir a Sala 2 do início, com cinco memórias preservadas. Prossiga com a mesma campanha.
 - [ ] **Pausa e controles.** Teste **Esc** durante a exibição final. Ao retomar, o depoimento e a legenda voltam do mesmo ponto. Confira **WASD**, mouse, **E**, **J** e **F** nos locais em que se aplicam.
 - [x] **Derrota e reinício.** O jogador confirmou o reset do relógio para **03:00** e da pontuação para **0/2** na Cabine.
 - [ ] **Estado físico no reinício.** Confira a posição e o bloqueio da porta, da grade e do carrinho ao repetir a Cabine após derrota e após vitória. Volte ao menu e confira se as dez memórias continuam disponíveis após a repetição.
