@@ -6,13 +6,13 @@ O projeto é desenvolvido para a V2 de Projeto de Jogos Digitais II da UNITRI. O
 
 ## Carrinho da Cabine — v1.76.1
 
-O colisor do carrinho usa um material de baixo atrito para facilitar o empurrão sobre a placa. A inspeção do prefab e os testes isolados passaram. O novo teste físico no Editor está pendente. [Roteiro da Cabine](Docs/VALIDACAO_2A.md#retorno-da-cabine-em-v1761)
+O colisor do carrinho usa um material de baixo atrito para facilitar o empurrão sobre a placa. No reteste em Play Mode, o jogador confirmou que o carrinho se moveu e a grade abriu. [Roteiro da Cabine](Docs/VALIDACAO_2A.md#retorno-da-cabine-em-v1761)
 
 ## Kit Low-Poly em A Última Sessão — v1.76
 
 As dez fases receberam o tratamento visual da etapa 4C. Na sala final, o pórtico da entrada e as 24 poltronas usam os modelos do Cine Aurora. A rebobinadeira acompanha a preparação do rolo A no Passado em preto e branco. No Presente azulado, a mesa de montagem conduz à sessão dos quatro depoimentos. [Roteiro de A Última Sessão](Docs/VALIDACAO_4C_ULTIMA_SESSAO.md)
 
-A conferência completa para a apresentação está no [roteiro da campanha](Docs/VALIDACAO_CAMPANHA_V1_76.md).
+O ensaio da v1.76.1 confirmou o epílogo, **Memórias 10/10** após reabrir a Unity e a volta a **03:00** e **0/2** depois de perder e repetir a Cabine. Consulte o [roteiro da campanha](Docs/VALIDACAO_CAMPANHA_V1_76.md).
 
 ## Kit Low-Poly no Arquivo Fechado — v1.75
 
@@ -306,6 +306,7 @@ Unity 6000.6.6f1, C#, URP 17.6.0, Input System 1.20.0 e Unity UI 2.6.0.
 
 | Versão | Entrega |
 |---|---|
+| `v1.77` | Registro do teste da campanha em Play Mode e roteiro acadêmico. Versão jogável 1.76.1. |
 | `v1.76.1` | Material de baixo atrito para o carrinho da Cabine. |
 | `v1.76` | Kit Low-Poly e contraste temporal em A Última Sessão. Completa a integração nas dez fases. |
 | `v1.75` | Kit low-poly e contraste temporal no Arquivo Fechado, com circulação e mira ao rolo B conferidas em simulação. |

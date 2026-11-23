@@ -60,7 +60,7 @@ As hierarquias agrupam arquitetura, versões temporais, iluminação, investiga�
 
 | ID | Prioridade / evidência | Achado, impacto e encaminhamento |
 |---|---|---|
-| A-001 | P1 · pendência de execução | O empurrão foi alterado em v1.37.1 após relato de falha. `PushRigidbody` agora aplica impulso horizontal por corpo/movimento e limita velocidade. Em 23/11, o jogador relatou que o carrinho não saiu do lugar na Cabine. A v1.76.1 reduziu o atrito do BoxCollider. Falta testar novamente carrinho e placa e conferir as caixas do Depósito em jogo. [Validação 2A](VALIDACAO_2A.md#retorno-da-cabine-em-v1761) |
+| A-001 | P1 · pendência de execução | O empurrão foi alterado em v1.37.1 após relato de falha. `PushRigidbody` agora aplica impulso horizontal por corpo/movimento e limita velocidade. Em 23/11, o jogador relatou que o carrinho não saiu do lugar na Cabine. A v1.76.1 reduziu o atrito do BoxCollider. O jogador confirmou movimento e grade aberta no reteste. A recuperação do carrinho junto à parede e os cenários de reposição das caixas ainda precisam de conferência. [Validação 2A](VALIDACAO_2A.md#retorno-da-cabine-em-v1761) |
 | A-002 | P1 · risco fundamentado | Na base auditada, `CinemaProjector.SetEra` ativava e desativava grupos sem consultar espaço livre ou apoio do jogador. A inspeção 2B.1 confirmou sobreposições geométricas em cinco cenas e v1.40 adicionou a checagem de colisão. Falta validar em [Play Mode](VALIDACAO_2B1.md). |
 | A-003 | P1 · corrigido em v1.43, Play Mode pendente | Os resultados oferecem repetição/menu; o avanço usa Menu → Continuar. Não há transição direta para a próxima fase. A continuidade narrativa fica fragmentada. Planejar avanço respeitando desbloqueios, depois de estabilizar a campanha. Etapa 2C. |
 | A-004 | P1 · confirmado / contrato | PlayerPrefs registra conclusões e memórias, não posição, inventário e puzzle no meio da fase. Continuar significa primeira fase incompleta. Testar abandono/reabertura e comunicar esse contrato; checkpoints dependem de decisão de escopo. Etapa 2C. |
@@ -320,7 +320,9 @@ Obrigações adicionais: equipe de até cinco (quatro informados), projeto-fonte
 
 O guia prevê duas perguntas técnicas por integrante, com desconto de 1 ponto por pergunta não respondida e limite de 2 por integrante. Não apresentar o projeto final presencialmente aciona a regra de anulação. A cópia local menciona N1 e N2 na fórmula, mas não detalha N1 no trecho de critérios negativos disponível; não inventar sua penalidade. Manter créditos completos e confirmar essa lacuna com a disciplina se necessário. Não há desconto por ausência de build ou commits.
 
-## 9. Plano de validação na Unity — ainda não executado
+## 9. Plano de validação na Unity
+
+O teste manual de 23/11/2026 confirmou o carrinho e a grade, o epílogo, as dez memórias após reabrir a Unity e o retorno a **03:00** e **0/2** após a derrota na Cabine. O log do Editor registra as fases seguintes até o retorno ao menu. As situações ainda pendentes estão no [roteiro da campanha](VALIDACAO_CAMPANHA_V1_76.md).
 
 Antes de testar, usar o Editor da versão registrada, preservar o save pessoal, anotar commit, cena, qualidade, resolução, aparelho e sistema. Para cada caso registrar **ação, esperado, observado, aprovado/reprovado, evidência e responsável/data**. Um caso não executado permanece pendente. Usar o README para o passo a passo de cada puzzle.
 

@@ -166,11 +166,11 @@ O Arquivo Fechado recebeu quatro peças do kit, materiais Toon e contraste tempo
 
 ## Kit Low-Poly em A Última Sessão — v1.76, 19/11/2026
 
-A integração visual 4C alcançou as dez fases. A entrega de A Última Sessão revisou entrada, poltronas e bancada do rolo A. A simulação confirmou as rotas e o enquadramento original dos quatro depoimentos. O percurso completo em jogo segue para a verificação da versão de apresentação. [Roteiro de A Última Sessão](../Docs/VALIDACAO_4C_ULTIMA_SESSAO.md)
+A integração visual 4C alcançou as dez fases. A entrega de A Última Sessão revisou entrada, poltronas e bancada do rolo A. A simulação confirmou as rotas e o enquadramento original dos quatro depoimentos. O teste manual da v1.76.1 confirmou o epílogo e o retorno ao menu. [Roteiro de A Última Sessão](../Docs/VALIDACAO_4C_ULTIMA_SESSAO.md)
 
 ## Ajuste do carrinho da Cabine — v1.76.1, 23/11/2026
 
-O primeiro teste manual da campanha relatou um carrinho imóvel na Cabine. A entrega ajustou o atrito do BoxCollider e conferiu seus vínculos, a compilação e a regressão. O novo teste da placa e da grade deve preceder a retomada da campanha. [Roteiro do carrinho](../Docs/VALIDACAO_2A.md#retorno-da-cabine-em-v1761)
+O primeiro teste manual da campanha relatou um carrinho imóvel na Cabine. A entrega ajustou o atrito do BoxCollider e conferiu seus vínculos, a compilação e a regressão. No reteste em Play Mode, o jogador confirmou que o carrinho se moveu e a grade abriu. O Editor registrou a sequência das fases seguintes até o retorno ao menu. O jogador confirmou o epílogo. [Roteiro do carrinho](../Docs/VALIDACAO_2A.md#retorno-da-cabine-em-v1761)
 
 ## Cronograma acadêmico de referência
 
@@ -230,14 +230,18 @@ Peça a uma pessoa que abra o menu e jogue usando as instruções na tela. Anote
 
 ## Roteiro da apresentação presencial
 
-| Momento | O que demonstrar |
-|---|---|
-| Início | Abra `MenuPrincipal`, pressione Play e clique em **Jogar**. Mostre o Canvas, os controles, o cronômetro e a pontuação. |
-| Primeiro desafio | Mostre a porta bloqueada, troque o rolo, confirme o efeito sonoro e recolha a chave e o primeiro fragmento no passado. Volte ao presente e use a chave na porta técnica. |
-| Segundo desafio | Mostre o Rigidbody do carrinho. Empurre-o até a placa, atravesse a grade, recolha o segundo fragmento e entre na saída verde. |
-| Resultados | Reinicie após a vitória. Em outra tentativa, deixe o tempo acabar. Reinicie novamente e confira `03:00`, `0/2`, chave pendente, posição inicial e passagens bloqueadas. |
-| Animação | Selecione a **Porta técnica** e a **Grade do corredor técnico**. Mostre o Animator e os três keyframes da trilha **Folha → Position** em cada clip na janela Animation. |
-| Organização | Abra os grupos **Presente** e **Passado**, o prefab **Fragmento de filme** e suas duas instâncias. Localize os componentes do jogador, do projetor, da placa e da interface. |
+| Momento | O que demonstrar | Critérios |
+|---|---|---|
+| Menu | Abra `MenuPrincipal`, pressione Play e confirme **Novo Jogo** em um perfil de teste. Mostre que o botão do Canvas carrega a Cabine. | AC-09, AC-10 |
+| Entrada | Mostre os controles, a colisão com chão e parede, a música e a leitura do HUD. | AC-01, AC-05, AC-13, AC-16 |
+| Chave temporal | Mostre a porta bloqueada, alterne as épocas duas vezes para repetir o som e recolha a chave e o primeiro fragmento no Passado. Use a chave no Presente e confira `1/2` no HUD. | AC-02–04, AC-11, AC-14, AC-17, AC-18 |
+| Carrinho e painel | Mostre o Rigidbody, empurre o carrinho até a placa e confira grade e cronômetro. Atravesse e use **Estrela → Círculo → Lua**. Recolha o segundo fragmento e alcance a saída. | AC-06, AC-07, AC-11, AC-18, AC-19 |
+| Resultados | Mostre a vitória e reinicie. Em outra tentativa, deixe o tempo acabar. Reinicie pelo resultado e confira `03:00`, `0/2`, posição inicial e passagens bloqueadas. | AC-12, AC-20 |
+| Inspector | Mostre as duas instâncias de **Fragmento de filme**, os grupos de época e a trilha **Folha → Position** em `AbrirPortaTecnica` e `AbrirGrade`. | AC-08, AC-15 |
+
+A demonstração acima cobre a [matriz de 20 critérios](../Docs/AUDITORIA.md#8-checklist-acadêmico-e-escopo-obrigatório). Na v1.76.1, o jogador confirmou o carrinho e a grade, o epílogo, **Memórias 10/10** após reabrir a Unity e **03:00** e **0/2** ao repetir a Cabine após derrota. O [registro da campanha](../Docs/VALIDACAO_CAMPANHA_V1_76.md) reúne as evidências e as verificações pendentes.
+
+Para mostrar os keyframes, selecione na Hierarchy **Porta técnica** ou **Grade do corredor técnico** e abra **Window → Animation → Animation**. Os dois clipes animam a posição do objeto filho **Folha**. A porta tem chaves em **0 s, 0,15 s e 0,65 s**. A grade tem chaves em **0 s, 0,25 s e 0,85 s**.
 
 ### Pontos para a explicação técnica
 

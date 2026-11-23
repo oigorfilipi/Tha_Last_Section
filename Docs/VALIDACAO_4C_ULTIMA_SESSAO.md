@@ -13,7 +13,7 @@ A inspeção confirmou 70 MeshRenderers, 29 slots Toon de prefabs e as referênc
 
 ## Validação em jogo
 
-A verificação em Play Mode ainda está pendente. O Editor em lote do ambiente registrou falha de licença em uma tentativa anterior, e a revisão automática bloqueou a continuação pelo risco de envio de identificadores a um serviço externo.
+Em 23/11/2026, o jogador confirmou no projeto principal com a v1.76.1 que viu o epílogo, encerrou a campanha e encontrou **Memórias 10/10** após reabrir a Unity. O log registra o carregamento de A Última Sessão e o retorno ao menu. A conferência específica de enquadramento, áudio, pausa e modos gráficos continua pendente. [Registro da campanha](VALIDACAO_CAMPANHA_V1_76.md)
 
 1. Entre em **A Última Sessão** pelo resultado do Arquivo Fechado, com o **rolo B** recolhido. Alterne as épocas com **E** no projetor. Confira a placa no pórtico, os dois corredores e o acesso às bancadas.
 2. No Passado, use **E** para recolher o **rolo A** à direita e alinhar o projetor à esquerda. No Presente, encaixe **A** à esquerda e **B** à direita. Use **E** em **Exibir**.

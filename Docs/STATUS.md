@@ -4,8 +4,8 @@ Atualizado em **23/11/2026**. Projeto: `I:/1 - Projetos Pessoais/Jogos/ProvaGabr
 
 ## Ponto exato de retomada
 
-- **Cabine · Ajuste de empurrão em v1.76.1.** O jogador relatou que o carrinho ficava parado no Play Mode do projeto principal. A revisão aplicou um material físico exclusivo ao carrinho. A configuração, a compilação e a regressão passaram. Falta retestar o contato, a placa e a abertura da grade na Unity. [Roteiro da Cabine](VALIDACAO_2A.md#retorno-da-cabine-em-v1761)
-- **Apresentação · pré-validação da campanha v1.76 registrada.** As 11 cenas ativas, os 95 scripts e os ensaios isolados passaram. A execução do menu ao epílogo na Unity segue pendente. [Roteiro da campanha](VALIDACAO_CAMPANHA_V1_76.md)
+- **Cabine · Carrinho confirmado em Play Mode na v1.76.1.** O jogador confirmou que o carrinho se moveu e a grade abriu. O Editor registrou a importação do material físico antes da partida. [Roteiro da Cabine](VALIDACAO_2A.md#retorno-da-cabine-em-v1761)
+- **Apresentação · Sequência da campanha observada em Play Mode.** O log do projeto principal registra a Bilheteria, as fases seguintes até A Última Sessão e o retorno ao menu em uma sessão. O jogador confirmou o epílogo e o encerramento. Após reabrir a Unity, o jogador encontrou **Memórias 10/10**. A derrota na Cabine e o retorno a **03:00** e **0/2** também foram confirmados. [Roteiro da campanha](VALIDACAO_CAMPANHA_V1_76.md)
 - **4C · Integração nas dez fases concluída em v1.76.** Em A Última Sessão, a simulação confirmou a circulação, a mira das estações e o enquadramento da projeção. [Roteiro de A Última Sessão](VALIDACAO_4C_ULTIMA_SESSAO.md)
 - **4C · Kit integrado no Arquivo Fechado em v1.75.** Percurso, leitura das placas e mira ao rolo B conferidos em simulação. [Roteiro do Arquivo Fechado](VALIDACAO_4C_ARQUIVO.md)
 - **4C · Kit integrado na Administração em v1.74.** Circulação, visada das fontes e alcance da cópia após a abertura conferidos em simulação. [Roteiro da Administração](VALIDACAO_4C_ADMINISTRACAO.md)
@@ -18,12 +18,13 @@ Atualizado em **23/11/2026**. Projeto: `I:/1 - Projetos Pessoais/Jogos/ProvaGabr
 - **4C · Kit integrado na Cabine em v1.67.** Doze poltronas, pórtico no Passado, rebobinadeira no Presente e cartaz compartilhado. [Roteiro da Cabine](VALIDACAO_4C_CABINE.md)
 - Na 4A, os 95 scripts e 20 estágios HLSL compilaram. Passaram a inspeção da cena e dos dois renderers, 36 ensaios isolados da Cabine e a regressão da campanha. O [roteiro da prova visual](VALIDACAO_4A_CABINE.md) reúne os testes em jogo, a medição de desempenho e o aceite visual pendentes.
 - Base auditada `098c42d` (`v1.37.1`). Auditoria `0bd7360` (`v1.38`). Entrega anterior `e3c6bf2` (`v1.76`). Versão do aplicativo **1.76.1**.
-- Retomar pela Cabine na v1.76.1. Após confirmar o carrinho, seguir para a Bilheteria e validar a campanha. O registro automático continua disponível na cópia de teste. A etapa 5A segue no roteiro de expansão.
+- **Entrega documental v1.77.** Reúne o teste de campanha e o roteiro acadêmico. A versão jogável testada foi a **1.76.1**.
+- Retomar pelo ensaio presencial. Conferir **Novo Jogo**, **Continuar** após progresso parcial, áudio, legibilidade e estados físicos depois de repetir a Cabine. A build Windows é recomendada pelo guia e ainda precisa ser gerada e validada caso seja usada. A etapa 5A segue no roteiro de expansão.
 - Alterações preexistentes preservadas fora da entrega em `Assets/Settings/Mobile_Renderer.asset`, `Assets/Settings/PC_Renderer.asset` e `Assets/TheLastSection/Materials/Pele quente.mat`.
 
 ## Execução da etapa 4C · A Última Sessão
 
-O pórtico Aurora substitui a geometria anterior. As 24 poltronas têm os modelos do kit e conservam posições e volumes de colisão. A rebobinadeira fica na bancada do rolo A no Passado e o cartaz fica junto à entrada. A simulação em grade de 5 cm e a inspeção confirmaram as estações, os corredores e o enquadramento da tela e do letreiro em 16:9. Os 95 scripts compilaram. Passaram 57 ensaios isolados do final, 33 do Arquivo Fechado e a regressão da campanha. A verificação em Play Mode ainda está pendente. O Editor em lote do ambiente registrou falha de licença em uma tentativa anterior, e a revisão automática bloqueou a continuação pelo risco de envio de identificadores a um serviço externo. [Roteiro de A Última Sessão](VALIDACAO_4C_ULTIMA_SESSAO.md)
+O pórtico Aurora substitui a geometria anterior. As 24 poltronas têm os modelos do kit e conservam posições e volumes de colisão. A rebobinadeira fica na bancada do rolo A no Passado e o cartaz fica junto à entrada. A simulação em grade de 5 cm e a inspeção confirmaram as estações, os corredores e o enquadramento da tela e do letreiro em 16:9. Os 95 scripts compilaram. Passaram 57 ensaios isolados do final, 33 do Arquivo Fechado e a regressão da campanha. No teste manual da v1.76.1, o jogador confirmou o epílogo, o retorno ao menu e a persistência das dez memórias. A conferência de enquadramento, áudio e pausa nos depoimentos segue pendente. [Roteiro de A Última Sessão](VALIDACAO_4C_ULTIMA_SESSAO.md)
 
 Commit local `[Visual] Integrado o kit low-poly a A Última Sessão - v1.76` e tag `v1.76`. Publicação remota pendente.
 
@@ -334,9 +335,9 @@ A base e os **247 hashes do inventário** foram reconferidos, sem diferenças. A
 
 ## Prioridades para a próxima sessão
 
-1. **2A / A-001 e A-008:** executar os nove casos pendentes na Cabine e no Depósito, incluindo vitória, derrota e reinícios (T-02/03).
+1. **2A / A-001 e A-008:** concluir os casos de movimento, colisão e reposição do Depósito, conferir recuperação do carrinho e estado físico após vitória e derrota (T-02/03).
 2. **2B.1 e 2B.2:** verificar no jogo trocas livres e recusadas, colisores durante as animações, coleta e leitura das formas em monocromia.
-3. **2C.1:** executar o roteiro de save/reinício na Unity. **2C.2:** confirmar o avanço e o encerramento na Unity. **2C.3:** executar os roteiros pendentes da Cabine, da Bilheteria, da Manutenção, do Depósito, do Corredor de Serviço, da Sala 2, do Saguão, da Administração, do Arquivo Fechado e de A Última Sessão.
+3. **2C.1:** conferir **Continuar** após progresso parcial e **Novo Jogo** em um perfil de teste. **2C.2:** conferir repetição de fases e ações alternativas de navegação. **2C.3:** executar os roteiros pendentes da Cabine, da Bilheteria, da Manutenção, do Depósito, do Corredor de Serviço, da Sala 2, do Saguão, da Administração, do Arquivo Fechado e de A Última Sessão.
 4. **2D:** conferir a importação e o Console. Executar o [roteiro da URP](VALIDACAO_2D.md) nos modos Padrão e Econômica.
 5. **3A:** percorrer a Cabine nas duas épocas conforme o [roteiro do mapa da Cabine](VALIDACAO_3A_CABINE.md). Confirme a Bilheteria pelo [roteiro do mapa da Bilheteria](VALIDACAO_3B_BILHETERIA.md). Confirme a Manutenção pelo [roteiro do mapa da Manutenção](VALIDACAO_3C_MANUTENCAO.md). Confirme o Depósito pelo [roteiro do mapa do Depósito](VALIDACAO_3D_DEPOSITO.md). Confirme o Corredor de Serviço pelo [roteiro do mapa do Corredor de Serviço](VALIDACAO_3E_CORREDOR.md). Confirme a Sala 2 pelo [roteiro do mapa da Sala 2](VALIDACAO_3F_SALA2.md). Confirme o Saguão pelo [roteiro do mapa do Saguão](VALIDACAO_3G_SAGUAO.md). Confirme a Administração pelo [roteiro do mapa da Administração](VALIDACAO_3H_ADMINISTRACAO.md). Confirme o Arquivo Fechado pelo [roteiro do mapa do Arquivo Fechado](VALIDACAO_3I_ARQUIVO.md). Confirme A Última Sessão pelo [roteiro do mapa de A Última Sessão](VALIDACAO_3J_ULTIMA_SESSAO.md). Confira em seguida o [roteiro da prova visual](VALIDACAO_4A_CABINE.md). Para a integração visual, siga os roteiros [4C da Cabine](VALIDACAO_4C_CABINE.md) e [4C da Bilheteria](VALIDACAO_4C_BILHETERIA.md).
 

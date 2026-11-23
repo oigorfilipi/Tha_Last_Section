@@ -1,6 +1,12 @@
 # Validação da campanha para apresentação
 
-**Base v1.76 · commit `e3c6bf2` · Unity 6000.6.6f1.** A inspeção e os testes isolados passaram em 19/11/2026. Em 23/11/2026, o jogador abriu a Cabine no projeto principal e relatou um bloqueio ao empurrar o carrinho. A v1.76.1 aplica um material de baixo atrito. O reteste da placa e o restante da campanha estão pendentes. [Roteiro do carrinho](VALIDACAO_2A.md#retorno-da-cabine-em-v1761)
+**Unity 6000.6.6f1 · v1.76.1 · commit `9a1a227`.** Em 23/11/2026, o jogador confirmou que, após o ajuste, o carrinho da Cabine se moveu e acionou a abertura da grade. [Roteiro do carrinho](VALIDACAO_2A.md#retorno-da-cabine-em-v1761)
+
+## Sessão em Play Mode
+
+No projeto principal, o Editor registrou a importação do material do carrinho e entrou em Play Mode. Na mesma sessão, `Logs/Editor.log` registrou **Bilheteria → Manutenção → Depósito → Corredor de Serviço → Sala 2 → Saguão → Administração → Arquivo Fechado → A Última Sessão → Menu Principal**. No trecho, a busca por exceções de referência, erros de compilação, erros de shader e falhas de carregamento de cena ficou sem ocorrências.
+
+O jogador confirmou que viu o epílogo e voltou ao menu pelo encerramento. Após reabrir a Unity no projeto principal, abriu **Memórias** e conferiu **10/10**. Também deixou o tempo da Cabine chegar a zero e verificou que **Tentar novamente** devolveu o HUD a **03:00** e **0/2**.
 
 ## Verificações realizadas
 
@@ -9,10 +15,12 @@
 | Cenas e montagem | Conferidos 6.317 objetos do menu e das dez fases. A ordem do perfil de build corresponde à campanha e os IDs referenciados localmente estão presentes. |
 | Navegação | Conferidos os vínculos de **Novo Jogo**, **Continuar**, seleção, **Próxima fase**, repetição e retorno. A simulação cobriu a campanha completa e 1.024 combinações de progresso. |
 | Mecânicas | 95 scripts compilaram para Player e Editor. Passaram 367 verificações específicas das dez fases e 53.367 asserções da campanha com APIs substitutas. |
-| Persistência | Dois processos registraram e recuperaram o progresso de um arquivo JSON isolado. A gravação nativa da Unity ainda precisa ser confirmada. |
+| Persistência | No teste manual no Unity Editor, o jogador reabriu o projeto e encontrou **Memórias 10/10**. Dois processos no teste isolado também gravaram e recuperaram um arquivo JSON. |
+| Derrota e reinício | O jogador confirmou que a Cabine reiniciou em **03:00** e **0/2** após o tempo zerar. |
+| Animação | Inspeção das referências da Cabine confirmou **Porta técnica → PortaTecnica → AbrirPortaTecnica** e **Grade do corredor técnico → Grade → AbrirGrade**. Cada clipe tem três keyframes de posição em **Folha**. |
 | Gráficos | Conferidos os vínculos do projetor com a câmera nas dez fases e o efeito monocromático nos dois renderers. A leitura visual continua pendente. |
 
-A execução automatizada do Editor em lote foi bloqueada na tentativa anterior após erro de licenciamento. A revisão automática apontou o risco de envio de identificadores a um serviço externo. Em jogo ainda faltam a importação, os controles, as colisões físicas, a renderização e o PlayerPrefs nativo.
+Em uma tentativa anterior, o licenciamento falhou no Editor em lote, e a revisão automática bloqueou a continuação pelo risco de envio de identificadores a um serviço externo. O registro acima vem do teste manual no projeto principal.
 
 ## Abrir a cópia de teste
 
@@ -32,30 +40,33 @@ O registrador compilou com as referências da Unity e passou no teste com APIs s
 
 ## Passagem contínua
 
-Use **Próxima fase** em cada resultado até **A Última Sessão**. Confira o HUD e a leitura das pistas durante as trocas de época. Marque cada fase depois de obter a recompensa e chegar ao destino.
+Em uma nova sessão, comece pelo **Menu Principal** e use **Próxima fase** para avançar. O registro abaixo resume a sessão observada. Use o caminho da fase para conferir os detalhes em um ensaio.
 
 | Fase | Caminho e verificação principal | Play Mode |
 |---|---|---|
-| 1 · Cabine | Leia o ingresso. Corra, pule e agache. No Passado, leia o programa e recolha a chave e o fragmento. Volte ao Presente, abra a porta técnica e empurre o carrinho para a placa. A grade sobe e o tempo começa. Use **Estrela → Círculo → Lua**, recolha o fragmento final e atravesse a saída. [Detalhes](VALIDACAO_2C3_CABINE.md) | ☐ |
-| 2 · Bilheteria | Leia o canhoto no Presente e o mapa no Passado. Volte e abra a gaveta central para ler o registro. [Detalhes](VALIDACAO_2C3_BILHETERIA.md) | ☐ |
-| 3 · Manutenção | No Passado, pegue o módulo e leia o diagrama. Instale o módulo no Presente, selecione **Cabine → Corredor** e teste. Aguarde o registro. [Detalhes](VALIDACAO_2C3_MANUTENCAO.md) | ☐ |
-| 4 · Depósito | Leia o mapa no Passado, encaixe as duas caixas pelo símbolo e volte ao Presente para atravessar e ler a etiqueta. [Detalhes](VALIDACAO_2C3_DEPOSITO.md) | ☐ |
-| 5 · Corredor de Serviço | Pegue a lanterna no Passado. No Presente, revele e confirme as marcas na ordem **esquerda → direita → esquerda**. Espere a grade subir e leia o registro. [Detalhes](VALIDACAO_2C3_CORREDOR.md) | ☐ |
-| 6 · Sala 2 | Leia a ficha de Helena no Passado. No Presente, projete o **fotograma 17** com a lente de **50 mm** e recolha o registro revelado. [Detalhes](VALIDACAO_2C3_SALA2.md) | ☐ |
-| 7 · Saguão | Compare o relatório do Presente com o relato de Marta no Passado. Selecione **Outro filme entrou no lugar dos depoimentos** na mesa. [Detalhes](VALIDACAO_2C3_SAGUAO.md) | ☐ |
-| 8 · Administração | Reúna as três fontes. No quadro, use **Ordem de recolhimento → Controle da rede → Relatório de encerramento**. Aguarde a gaveta abrir antes de ler a cópia. [Detalhes](VALIDACAO_2C3_ADMINISTRACAO.md) | ☐ |
-| 9 · Arquivo Fechado | Leia a ficha no Passado e monte **Triângulo → Círculo → Barra**. Use o leitor no Presente, espere a tampa e recolha o rolo B. [Detalhes](VALIDACAO_2C3_ARQUIVO.md) | ☐ |
-| 10 · A Última Sessão | Pegue o rolo A e alinhe o projetor no Passado. No Presente, instale A à esquerda e B à direita. Exiba os quatro depoimentos e use **Encerrar campanha**. No menu, verifique **Campanha concluída** e **Memórias 10/10**. [Detalhes](VALIDACAO_4C_ULTIMA_SESSAO.md) | ☐ |
+| 1 · Cabine | Leia o ingresso. Corra, pule e agache. No Passado, leia o programa e recolha a chave e o fragmento. Volte ao Presente, abra a porta técnica e empurre o carrinho para a placa. A grade sobe e o tempo começa. Use **Estrela → Círculo → Lua**, recolha o fragmento final e atravesse a saída. [Detalhes](VALIDACAO_2C3_CABINE.md) | Carrinho e grade confirmados pelo jogador |
+| 2 · Bilheteria | Leia o canhoto no Presente e o mapa no Passado. Volte e abra a gaveta central para ler o registro. [Detalhes](VALIDACAO_2C3_BILHETERIA.md) | Cena carregada no log |
+| 3 · Manutenção | No Passado, pegue o módulo e leia o diagrama. Instale o módulo no Presente, selecione **Cabine → Corredor** e teste. Aguarde o registro. [Detalhes](VALIDACAO_2C3_MANUTENCAO.md) | Cena carregada no log |
+| 4 · Depósito | Leia o mapa no Passado, encaixe as duas caixas pelo símbolo e volte ao Presente para atravessar e ler a etiqueta. [Detalhes](VALIDACAO_2C3_DEPOSITO.md) | Cena carregada no log |
+| 5 · Corredor de Serviço | Pegue a lanterna no Passado. No Presente, revele e confirme as marcas na ordem **esquerda → direita → esquerda**. Espere a grade subir e leia o registro. [Detalhes](VALIDACAO_2C3_CORREDOR.md) | Cena carregada no log |
+| 6 · Sala 2 | Leia a ficha de Helena no Passado. No Presente, projete o **fotograma 17** com a lente de **50 mm** e recolha o registro revelado. [Detalhes](VALIDACAO_2C3_SALA2.md) | Cena carregada no log |
+| 7 · Saguão | Compare o relatório do Presente com o relato de Marta no Passado. Selecione **Outro filme entrou no lugar dos depoimentos** na mesa. [Detalhes](VALIDACAO_2C3_SAGUAO.md) | Cena carregada no log |
+| 8 · Administração | Reúna as três fontes. No quadro, use **Ordem de recolhimento → Controle da rede → Relatório de encerramento**. Aguarde a gaveta abrir antes de ler a cópia. [Detalhes](VALIDACAO_2C3_ADMINISTRACAO.md) | Cena carregada no log |
+| 9 · Arquivo Fechado | Leia a ficha no Passado e monte **Triângulo → Círculo → Barra**. Use o leitor no Presente, espere a tampa e recolha o rolo B. [Detalhes](VALIDACAO_2C3_ARQUIVO.md) | Cena carregada no log |
+| 10 · A Última Sessão | Pegue o rolo A e alinhe o projetor no Passado. No Presente, instale A à esquerda e B à direita. Exiba os quatro depoimentos e use **Encerrar campanha**. No menu, verifique **Campanha concluída** e **Memórias 10/10**. [Detalhes](VALIDACAO_4C_ULTIMA_SESSAO.md) | Epílogo, encerramento e **Memórias 10/10** após reabrir confirmados pelo jogador |
 
 ## Retomada e pontos de risco
 
-Estes casos ficam pendentes até a verificação na Unity.
+O roteiro abaixo reúne os casos que ainda precisam de conferência em jogo. [Roteiro presencial e rubrica](../Documentacao/Projeto.md#roteiro-da-apresentação-presencial)
 
 - [ ] **Retomada.** Depois do Corredor de Serviço, volte ao menu pelo resultado. Pare e reinicie o Play Mode em **MenuPrincipal**. **Continuar** deve abrir a Sala 2 do início, com cinco memórias preservadas. Prossiga com a mesma campanha.
 - [ ] **Pausa e controles.** Teste **Esc** durante a exibição final. Ao retomar, o depoimento e a legenda voltam do mesmo ponto. Confira **WASD**, mouse, **E**, **J** e **F** nos locais em que se aplicam.
-- [ ] **Repetição.** Depois do final, abra novamente a Cabine pelo seletor. Deixe o cronômetro expirar e confira que a derrota permite repetir ou retornar. Jogue novamente, confirme o estado inicial e confira se as memórias anteriores continuam no menu.
+- [x] **Derrota e reinício.** O jogador confirmou o reset do relógio para **03:00** e da pontuação para **0/2** na Cabine.
+- [ ] **Estado físico no reinício.** Confira a posição e o bloqueio da porta, da grade e do carrinho ao repetir a Cabine após derrota e após vitória. Volte ao menu e confira se as dez memórias continuam disponíveis após a repetição.
 - [ ] **Reinício da campanha.** Na cópia de teste, cancele **Novo Jogo** uma vez com o final salvo. O estado concluído deve permanecer. Depois, confirme o reinício e confira a primeira fase, memórias limpas e preferências mantidas.
-- [ ] **Legibilidade.** Compare 1920 × 1080 e 1280 × 720. Na Cabine, no Corredor e na fase final, confira os modos **Padrão** e **Econômico**, com e sem efeitos opcionais. O Passado deve continuar em preto e branco e os símbolos devem permanecer legíveis.
-- [ ] **Console.** Em caso de bloqueio, registre fase, época, ação, resultado e o primeiro erro relacionado, se houver. Guarde o texto ou uma captura do Console com o contexto da ação.
+- [ ] **Legibilidade.** Compare 1920 × 1080 e 1280 × 720. Na Cabine, no Corredor e na fase final, confira os modos **Padrão** e **Econômica**, com e sem efeitos opcionais. O Passado deve continuar em preto e branco e os símbolos devem permanecer legíveis.
+- [ ] **Apresentação.** Faça o ensaio pelo Menu Principal em um perfil de teste. Confira **Novo Jogo**, áudio e passos de demonstração no [roteiro presencial](../Documentacao/Projeto.md#roteiro-da-apresentação-presencial). Se houver build Windows para a entrega, abra o executável e repita a entrada na Cabine.
+
+Em caso de bloqueio, registre fase, época, ação, resultado e o primeiro erro relacionado do Console, se houver.
 
 A [validação de avanço](VALIDACAO_2C2.md) detalha o teste de clique duplicado e a [validação de progresso](VALIDACAO_2C1.md) detalha o comportamento de saves existentes.
