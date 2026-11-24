@@ -12,6 +12,8 @@ Na etapa de gameplay da reestruturação, foram corrigidas a liberação do regi
 
 A etapa de inventário reaproveitou a lanterna do Corredor e introduziu uma barra presente nas dez fases. A recuperação da ferramenta a partir de registros antigos e o funcionamento da grade e da progressão foram conferidos em ensaio isolado. [Validação da v1.88](../Docs/VALIDACAO_INVENTARIO.md)
 
+A etapa de arquitetura começou com a medição da circulação da primeira fase. A simulação e o comando do Unity Editor passaram nas duas épocas e confirmaram um deslocamento de 1,90 m do carrinho até a placa. Em Play Mode, o jogador confirmou a passagem pela grade após o empurrão. Essa referência orienta o primeiro blockout da Cabine. [Circulação da Cabine](../Docs/VALIDACAO_7_CABINE.md)
+
 ## Auditoria v1.38 — 17/11/2026
 
 A auditoria iniciada em 16/11 foi interrompida pela indisponibilidade do ambiente e retomada com acesso aos arquivos. Os registros iniciais foram conferidos: AUDITORIA ainda estava em rascunho; relatórios auxiliares preservavam a análise. Foram consolidados sem repetir as verificações concluídas, após confirmar que os 247 arquivos inventariados mantinham os mesmos hashes.

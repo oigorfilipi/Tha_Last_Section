@@ -1,6 +1,7 @@
 # Continuidade do projeto — Passado e Presente / The Last Section
 
 ## Escopo e autorização
+- A v1.90 inicia a etapa 7 com a referência de circulação da Cabine jogável. Consultar o [roteiro](Docs/VALIDACAO_7_CABINE.md) antes do blockout. O teste no Editor usa os colisores e os clips da fase em uma cena temporária.
 - A v1.88.1 limita a disponibilidade da lanterna ao Corredor e fases posteriores e inicia cada cena de mãos vazias. O teste de atalhos e saves no Play Mode está no [roteiro do inventário](Docs/VALIDACAO_INVENTARIO.md).
 - O usuário confirmou que o inventário da v1.88 funcionou e autorizou a Cabine piloto de arte. O prefab Jogador carrega o inventário da campanha e o equipamento da lanterna. As cenas usam o prefab de barra com referência ao jogador. Consultar o [roteiro](Docs/VALIDACAO_INVENTARIO.md) para os casos detalhados de teste.
 - A v1.89 grava a cena Unity da [Cabine piloto](Docs/CABINE_PILOTO.md). O menu do Editor abre a cena e alterna as épocas. A captura nativa passou em PC e Mobile após o ajuste de luz. O `.blend` aguarda geração no Blender local, que retorna `0xC0000022` pela sessão. A aplicação na Cabine jogável depende do aceite visual.

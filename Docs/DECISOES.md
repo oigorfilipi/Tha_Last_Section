@@ -79,6 +79,7 @@ Atualizado em 19/11/2026. O usuário autorizou a revisão gráfica 2D e as revis
 | D-073 | 23/11/2026 | Reservar o primeiro slot para a lanterna e guardar o conteúdo e a seleção no progresso da campanha. | A ferramenta exigida no Corredor tem vaga garantida. O registro antigo do Corredor recupera a lanterna guardada. Novo Jogo limpa as ferramentas junto com a campanha. [Roteiro](VALIDACAO_INVENTARIO.md) |
 | D-074 | 23/11/2026 | Usar a mesma composição para comparar a arte das duas épocas fora da campanha. | A referência do Cine Aurora combina geometria art déco, materiais azulados e âmbar no Presente e iluminação em cinza contrastada no Passado. [Cabine piloto](CABINE_PILOTO.md) |
 | D-075 | 23/11/2026 | Disponibilizar a lanterna a partir do Corredor e iniciar cada cena com as mãos vazias. | A propriedade dos itens persiste. O slot ativo, **Q** ou **0** guardam a ferramenta. [Roteiro](VALIDACAO_INVENTARIO.md) |
+| D-076 | 24/11/2026 | Usar o percurso da Cabine jogável como referência antes de ampliar o mapa. | O comando de Editor mede a circulação com os colisores e poses da fase em uma cena temporária. Repetir o trajeto em Play Mode para conferir controles e gatilhos. [Roteiro](VALIDACAO_7_CABINE.md) |
 
 ## Propostas que ainda precisam de decisão
 

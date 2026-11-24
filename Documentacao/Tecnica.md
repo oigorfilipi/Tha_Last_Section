@@ -8,6 +8,8 @@ A etapa 2 mapeou o conteúdo editável, o uso dos prefabs e as relações entre 
 
 A prova de integração da v1.83 preserva um arquivo fonte Blender ao lado do gerador e importa apenas sua exportação FBX em Assets. As três chaves autoradas e as 25 amostras exportadas foram conferidas. O validador pode ser aberto pelo menu Tools do Editor. [Fluxo Blender → Unity](../Docs/PIPELINE_BLENDER_UNITY.md)
 
+O comando de circulação da v1.90 abre `CinemaPrototipo` em uma cena temporária. Ele usa a cápsula configurada no jogador, consulta os colisores nativos e amostra as poses finais dos clips de porta e grade. Os pontos no script descrevem a rota de referência do mapa e devem acompanhar as mudanças de layout. O resultado fica em `Logs/CirculacaoCabine.log`. [Circulação da Cabine](../Docs/VALIDACAO_7_CABINE.md)
+
 ## Auditoria técnica v1.38 — 17/11/2026
 
 Esta versão documenta a base de código `098c42d` / aplicativo `1.37.1`. Não altera scripts, cenas, prefabs, shaders, pacotes ou PlayerSettings. A [auditoria](../Docs/AUDITORIA.md) concentra os achados e a matriz de validação; [STATUS](../Docs/STATUS.md) define a retomada.

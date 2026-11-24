@@ -67,6 +67,8 @@ Na chegada à Cabine, a tela escura revela o cartão e a sala ao fundo em pouco 
 
 A descoberta é a confirmação de que o filme foi trocado deliberadamente. Vencer guarda a memória da sessão e libera a Bilheteria. A ficha opcional complementa a memória. A contagem de três minutos começa na placa.
 
+Na ampliação da Cabine, a sala de projeção deve orientar Lia até a chave no Passado. No Presente, a área técnica deve oferecer espaço para contornar o carrinho e empurrá-lo até a placa antes de seguir pelo corredor liberado. [Percurso de referência](../Docs/VALIDACAO_7_CABINE.md)
+
 **Programa da última sessão**
 
 > 1. Abertura · Estrela
