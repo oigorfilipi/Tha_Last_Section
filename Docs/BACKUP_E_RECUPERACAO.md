@@ -1,0 +1,29 @@
+# Backup e recuperação
+
+| Item | Registro |
+|---|---|
+| Cópia independente | `I:\1 - Projetos Pessoais\Jogos\ProvaGabriel-V2\TheLastSection-Backup-v1.80` |
+| Criação em São Paulo | 23/11/2026 às 21:22 |
+| Tamanho e conteúdo | 25.024.954 bytes em 3.187 arquivos, com Assets, Packages, ProjectSettings, Arte, documentação, UserSettings e histórico Git. |
+| Unity e versão | Unity 6000.6.6f1. Tag documental `v1.80` e versão jogável `1.76.1`. |
+| Commit de origem | `92a436797425efa6e610d9e92d69a953370bedd1` |
+| Tag de restauração local | `backup-pre-reestruturacao`, no commit de origem. |
+| Ramos | `main` preserva a base. As entregas entram em `feature/reestruturacao-geral`. |
+| GitHub | `main` e as 89 tags versionadas até `v1.80` foram conferidas no remoto. A tag de segurança adicional é local. |
+
+## Verificações
+
+- Os 3.187 arquivos foram comparados por SHA-256 com o original. A relação de diretórios também conferiu. A cópia tem o próprio banco de dados Git e arquivos físicos independentes.
+- O `git fsck --full --no-dangling` da cópia passou. O commit, as referências, as 89 tags da época da cópia e o estado da árvore de trabalho conferiram.
+- Os três arquivos editados localmente foram preservados na cópia. São `Assets/Settings/Mobile_Renderer.asset`, `Assets/Settings/PC_Renderer.asset` e `Assets/TheLastSection/Materials/Pele quente.mat`. A tag de restauração identifica o commit versionado. A cópia física preserva também essas edições.
+- As 11 cenas do perfil de build foram encontradas na cópia. O manifesto de pacotes foi lido e não usa dependências externas por caminhos locais. O teste de abertura em uma nova cópia no Unity Editor continua pendente.
+- A cópia exclui os caches, logs e arquivos de IDE regeneráveis que estavam presentes na raiz. As preferências e o progresso em PlayerPrefs são armazenados pelo Unity fora da pasta do projeto.
+
+## Recuperação
+
+1. Duplique a pasta do backup para um novo diretório de recuperação.
+2. Na pasta recuperada, confira `git log -1` e `git status --short`. O commit de origem e as três edições locais devem aparecer.
+3. No Unity Hub, adicione a pasta recuperada e abra com a versão 6000.6.6f1. Aguarde a importação e abra `Assets/TheLastSection/Scenes/MenuPrincipal.unity`.
+4. Para conferir a inicialização, use a cena de menu e teste a abertura da Cabine em Play Mode. Use um perfil de teste separado se for confirmar Novo Jogo.
+
+O trabalho de reestruturação segue na branch indicada no [Roadmap](ROADMAP.md#reestruturação-geral--sequência-de-entregas).

@@ -4,7 +4,7 @@ Atualizado em **23/11/2026**. Projeto: `I:/1 - Projetos Pessoais/Jogos/ProvaGabr
 
 ## Ponto exato de retomada
 
-- **Nova revisão visual planejada · v1.80.** O retorno do jogador está no [Roadmap](ROADMAP.md#revisão-visual-e-de-interface--retorno-do-jogador). A ordem proposta começa pela nitidez dos textos, seguida pelo menu e por uma Cabine de referência. Modelos, salas, placas e animações entram em entregas próprias. Os efeitos sonoros serão escolhidos e substituídos pelo usuário. A implementação aguarda autorização.
+- **Reestruturação geral · v1.81.** Backup conferido, tag local `backup-pre-reestruturacao` criada e branch `feature/reestruturacao-geral` aberta. A main publicada continua em `92a4367`. O inventário e o plano atualizado estão na [auditoria](AUDITORIA.md#retomada-da-reestruturação) e no [Roadmap](ROADMAP.md#reestruturação-geral--sequência-de-entregas). A próxima etapa é auditar estrutura e animações por asset e comportamento. [Backup e recuperação](BACKUP_E_RECUPERACAO.md)
 - **Cabine · Carrinho confirmado em Play Mode na v1.76.1.** O jogador confirmou que o carrinho se moveu e a grade abriu. O Editor registrou a importação do material físico antes da partida. [Roteiro da Cabine](VALIDACAO_2A.md#retorno-da-cabine-em-v1761)
 - **Apresentação · Sequência da campanha observada em Play Mode.** O log do projeto principal registra a Bilheteria, as fases seguintes até A Última Sessão e o retorno ao menu em uma sessão. O jogador confirmou o epílogo e o encerramento. Após reabrir a Unity, o jogador encontrou **Memórias 10/10**. A derrota na Cabine e o retorno a **03:00** e **0/2** também foram confirmados. [Roteiro da campanha](VALIDACAO_CAMPANHA_V1_76.md)
 - **4C · Integração nas dez fases concluída em v1.76.** Em A Última Sessão, a simulação confirmou a circulação, a mira das estações e o enquadramento da projeção. [Roteiro de A Última Sessão](VALIDACAO_4C_ULTIMA_SESSAO.md)
@@ -22,7 +22,7 @@ Atualizado em **23/11/2026**. Projeto: `I:/1 - Projetos Pessoais/Jogos/ProvaGabr
 - **Ensaio de Novo Jogo e Continuar.** Os eventos gravados na cena e 19 verificações isoladas confirmaram cancelamento, reinício da campanha e retomada na Bilheteria com uma memória. A execução na Unity segue pendente. [Ensaio curto](VALIDACAO_CAMPANHA_V1_76.md#ensaio-curto-de-novo-jogo-e-continuar)
 - **Áudio e legibilidade da Cabine.** Conferidos os 18 WAV, os vínculos do mixer, 52 medidas de interface e o filtro monocromático nos dois níveis de qualidade. Testes de escuta e renderização pendentes. [Ensaio da Cabine](VALIDACAO_CAMPANHA_V1_76.md#ensaio-de-áudio-e-legibilidade-na-cabine)
 - **Entrega documental v1.77.** Reúne o teste de campanha e o roteiro acadêmico. A versão jogável testada foi a **1.76.1**.
-- Retomar pelo ensaio presencial. Conferir **Novo Jogo**, **Continuar** após progresso parcial, áudio, legibilidade e estados físicos depois de repetir a Cabine. A build Windows é recomendada pelo guia e ainda precisa ser gerada e validada caso seja usada. A etapa 5A segue no roteiro de expansão.
+- **Ensaio da versão acadêmica.** Conferir **Novo Jogo**, **Continuar** após progresso parcial, áudio, legibilidade e estados físicos depois de repetir a Cabine. A build Windows é recomendada pelo guia e ainda precisa ser gerada e validada caso seja usada.
 - Alterações preexistentes preservadas fora da entrega em `Assets/Settings/Mobile_Renderer.asset`, `Assets/Settings/PC_Renderer.asset` e `Assets/TheLastSection/Materials/Pele quente.mat`.
 
 ## Execução da etapa 4C · A Última Sessão

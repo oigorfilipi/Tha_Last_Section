@@ -1,7 +1,8 @@
 # Continuidade do projeto — Passado e Presente / The Last Section
 
 ## Escopo e autorização
-- Em 23/11/2026, o usuário confirmou na v1.76.1 o carrinho e a grade da Cabine, o epílogo, Memórias 10/10 após reabrir a Unity e o retorno a 03:00 e 0/2 após derrota. Retomar pelo ensaio acadêmico e pelos casos pendentes em `Docs/VALIDACAO_CAMPANHA_V1_76.md`. A etapa 5A aguarda autorização específica.
+- A reestruturação geral usa `feature/reestruturacao-geral` e o [Roadmap atualizado](Docs/ROADMAP.md#reestruturação-geral--sequência-de-entregas). A `main` em `92a4367`, a tag `backup-pre-reestruturacao` e a [cópia física](Docs/BACKUP_E_RECUPERACAO.md) são pontos de recuperação. O próximo trabalho é a auditoria da estrutura e das animações. A autorização de continuidade segue por etapa. O mapa contínuo exige autorização específica.
+- Em 23/11/2026, o usuário confirmou na v1.76.1 o carrinho e a grade da Cabine, o epílogo, Memórias 10/10 após reabrir a Unity e o retorno a 03:00 e 0/2 após derrota. Os casos pendentes do ensaio acadêmico estão em `Docs/VALIDACAO_CAMPANHA_V1_76.md`.
 - Em 19/11/2026, o usuário autorizou a integração 4C em A Última Sessão. A v1.76 estende o kit e o contraste temporal à sala final. A rota, o enquadramento e os vínculos do epílogo foram conferidos. O roteiro `Docs/VALIDACAO_4C_ULTIMA_SESSAO.md` registra as pendências em jogo.
 - Em 19/11/2026, o usuário autorizou a integração 4C no Arquivo Fechado. A v1.75 aplica o kit e o contraste temporal. A simulação cobriu a navegação, o catálogo, o leitor e a mira ao rolo B. O Play Mode consta em `Docs/VALIDACAO_4C_ARQUIVO.md`.
 - Em 19/11/2026, o usuário autorizou e retomou a integração 4C na Administração. A v1.74 aplica o kit e o contraste temporal. O percurso e a visada do protocolo passaram em simulação. A conferência em jogo consta em `Docs/VALIDACAO_4C_ADMINISTRACAO.md`.

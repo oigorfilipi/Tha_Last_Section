@@ -2,6 +2,45 @@
 
 Consolidado em **17/11/2026** a partir da [auditoria](AUDITORIA.md). A etapa 1 está concluída. O usuário autorizou a tarefa 2A, que iniciou pela validação dos controles e da física. Cada entrega termina com demonstração, registro e autorização do usuário para a seguinte.
 
+## Reestruturação geral — sequência de entregas
+
+A revisão mais recente amplia o plano da v1.80. A sequência abaixo governa as próximas entregas na branch `feature/reestruturacao-geral`. O plano anterior continua como histórico e detalhamento dos problemas levantados. Use a [auditoria de retomada](AUDITORIA.md#retomada-da-reestruturação) e o [registro de recuperação](BACKUP_E_RECUPERACAO.md).
+
+| Etapa | Escopo e teste de saída |
+|---|---|
+| 0 · Backup | Cópia física, tag e branch criadas. Arquivos, estados Git e presença das cenas conferidos. Abertura no Editor pendente. |
+| 1 · Auditoria e planejamento | Inventário atual, dependências e conflitos registrados. Referências organizadas por ambiente. |
+| 2 · Estrutura e animações | Mapear o que está serializado ou é criado em execução. Inventariar clips, controllers, curvas, eventos e movimentos controlados por código. Documentar exceções e peças prioritárias para o Animator. |
+| 3 · Blender e Unity | Provar criação de um `.blend` com keyframes e exportação. Abrir o FBX na Unity, conferir escala, eixo, pivô, materiais e curvas. O Blender 5.2.2 LTS responde no PowerShell do usuário. A execução direta pelo Codex permanece bloqueada. |
+| 4 · Gameplay | Revisar interações, controle, câmera, colisão e retorno por fase. Revalidar troca temporal, chave, carrinho, grade, resultado e avanço na Cabine. |
+| 5 · Inventário e ferramentas | Cinco slots nas teclas 1–5, mãos vazias, equipar, guardar e persistir. Testar coleta com inventário cheio, reposição da lanterna, progresso e ferramentas obrigatórias. |
+| 6 · Arte piloto | Produzir uma Cabine de referência no Blender e na Unity, com Low-Poly e Cel Shading. Aprovar silhuetas, proporções, materiais e comparação das épocas antes de replicar. |
+| 7 · Arquitetura e circulação | Fazer blockouts por ambiente, ampliar áreas com finalidade e planejar Saguão e Bomboniere. Verificar cápsula, portas, deslocamento de objetos e rota de saída. |
+| 8 · Puzzles e dicas | Graduar a dificuldade, espalhar pistas entre áreas e épocas e oferecer três níveis opcionais de ajuda. Jogar cada solução a partir somente das pistas da fase. |
+| 9 · Arte e animações | Produzir Lia, NPCs, equipamentos, móveis e mecanismos com fontes editáveis, rig ou pivôs e clips. Conferir keyframes, colisores e encaixes. |
+| 10 · Luz e terror | Criar corredor longo e escuro com lanterna necessária. Testar leitura do feixe e da saída em Padrão e Econômica, com e sem luz, nas duas épocas quando aplicável. |
+| 11 · NPCs e interações | Adicionar NPCs, gestos, diálogos e interações opcionais que reforcem a função de cada lugar. Conferir cancelamento e retorno do controle. |
+| 12 · Narrativa e cutscenes | Introdução em Novo Jogo, transições e revelações em Timeline quando cabível. Testar o mesmo estado inicial ao assistir e ao pular. |
+| 13 · Segredos e recompensas | Relíquias, segredos, conquistas e colecionáveis com IDs estáveis. Conferir gravação, reinício e desbloqueio único. |
+| 14 · Interface e apresentação | Refazer menu e HUD, integrar inventário, preparar tipografia TextMeshPro e escala de referência em 1920 × 1080. Comparar abertura e retorno em 720p, 1080p e 4K. |
+| 15 · Polimento e entrega | Validar campanha, áudio integrado, keyframes, configurações, créditos, apresentação acadêmica e build quando usada. |
+| 16 · Mapa contínuo | Projeto futuro. A execução depende de autorização específica e de planejamento da progressão, pistas e migração de saves. |
+
+As nove imagens foram usadas como referência de composição. As soluções abaixo são propostas para validação. A Bomboniere é um ambiente novo. A decisão de integrá-la ao Saguão ou tratá-la como fase própria depende do papel que ela terá na história e no puzzle.
+
+| Ambiente | Aplicação proposta |
+|---|---|
+| Cabine | Usar madeira, luminárias quentes e enquadramento simétrico na chegada. Organizar a área técnica em torno do projetor, da bancada e do carrinho. |
+| Bilheteria | Trabalhar atendimento, altura dos guichês e uma fila que conduz ao ponto de venda e deixa claro o acesso de funcionários. |
+| Manutenção | Aproveitar a silhueta dos equipamentos analógicos, bobinas, conduítes e bancadas. Deixar o circuito rastreável pelo espaço. |
+| Depósito | Usar latas de filme e estantes altas. Separar circulação, triagem e a área útil para manobrar as caixas. |
+| Sala 2 | Adaptar o projetor com rolos aparentes e usar a posição de operação para ligar o equipamento à tela. |
+| Saguão | Explorar pé-direito, composição aberta, assentos e cartazes junto aos trajetos do público. |
+| Administração | Organizar a sala como local de trabalho, com mesa, arquivos e objetos junto aos pontos em que seriam usados. |
+| A Última Sessão | Usar fileiras, luzes laterais, corredor central e tela como ponto focal da conclusão. |
+| Bomboniere | Usar balcão, vitrine, máquina de pipoca, cardápio e estoque de apoio. Definir fluxo de atendimento e circulação. |
+| Corredor de Serviço e Arquivo Fechado | Desenvolver referências próprias. Contrastar o corredor longo com pontos de orientação e o arquivo com divisões por catálogo, rotas entre estantes e uma estação de consulta. |
+
 ## Critérios comuns de entrega
 
 - Trabalhar sobre a base existente, preservando alterações do usuário e recursos funcionais.

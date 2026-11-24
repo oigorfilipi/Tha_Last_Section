@@ -4,6 +4,10 @@
 
 The Last Section é o jogo 3D da equipe para a V2 de Projeto de Jogos Digitais II da UNITRI, em revisão sob a visão Passado e Presente. O escopo inicial de uma fase curta evoluiu para dez fases com exploração, pistas temporais, puzzles, memórias e desbloqueios. A entrega acadêmica inclui o projeto Unity inspecionável, o GDD atualizado, créditos e apresentação presencial. A nova visão artística e de terror psicológico está planejada; não está implementada nesta auditoria.
 
+## Início da reestruturação
+
+A base publicada v1.80 foi guardada em uma cópia independente com histórico Git, configurações, cenas e as três edições locais. A branch de trabalho foi criada a partir do mesmo commit. A primeira inspeção atualizou o inventário e mapeou dependências de controle, puzzles, animações, salvamento e interface. A próxima etapa detalha a estrutura e as animações. [Recuperação](../Docs/BACKUP_E_RECUPERACAO.md) · [Sequência de entregas](../Docs/ROADMAP.md#reestruturação-geral--sequência-de-entregas)
+
 ## Auditoria v1.38 — 17/11/2026
 
 A auditoria iniciada em 16/11 foi interrompida pela indisponibilidade do ambiente e retomada com acesso aos arquivos. Os registros iniciais foram conferidos: AUDITORIA ainda estava em rascunho; relatórios auxiliares preservavam a análise. Foram consolidados sem repetir as verificações concluídas, após confirmar que os 247 arquivos inventariados mantinham os mesmos hashes.

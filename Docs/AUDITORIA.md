@@ -2,6 +2,21 @@
 
 Inspeção iniciada em **16/11/2026**, consolidada em **17/11/2026**. Base: commit `098c42d`, tag `v1.37.1`. Esta entrega modifica somente documentação. O relatório encerra a inspeção dos arquivos e o planejamento; **não certifica a campanha em execução**. Os testes na Unity permanecem pendentes e estão definidos na seção 9.
 
+## Retomada da reestruturação
+
+Base conferida em 23/11/2026, commit `92a4367`. O inventário atual inclui 95 scripts, 29 prefabs, 13 Animation Clips e 13 Animator Controllers. São 12 cenas sob `Assets/TheLastSection/Scenes`, sendo 11 no perfil de build e uma cena de inspeção do kit. As evidências da auditoria original e do ensaio da campanha continuam nos registros próprios.
+
+| Sistema existente | Preservação e conflito a resolver |
+|---|---|
+| Movimento e interação | `FirstPersonController` vincula a câmera ao jogador. `PlayerInteraction` verifica mira, alcance e pausa antes de chamar o objeto. Integrar corpo, rig e animação a esse controlador e validar a posição da mira e os colisores. |
+| Épocas e puzzles | `CinemaProjector` verifica espaço no destino da troca. Porta, grade e projetor acionam Animation Clips. Preservar verificação espacial, ordem dos eventos e vínculos de pistas quando ampliar os mapas ou alterar os clips. |
+| Lanterna e inventário | A lanterna já tem prefab e um `PlayerFlashlight` com modelo, luz, cone e raycast. O estado equipado é direto e o Corredor depende dele. Usar essa lógica no inventário e garantir recuperação da lanterna após guarda, perda ou inventário cheio. A necessidade visual do feixe é um retorno do jogador a ser testado em jogo. |
+| Progressão | `CampaignProgress` ordena dez conclusões e `SceneFlow` usa essa ordem no menu. Novas ferramentas persistentes, relíquias e uma possível fase na Bomboniere precisam de regras próprias de gravação. Preservar acesso aos saves e às fases atuais. |
+| Cena, arte e animação | Há quatro modelos OBJ com fonte em Arte e prefabs de cenário. O jogador ainda usa meshes de mãos e braços. A câmera usa ajustes procedurais de mira e agachamento. Os mecanismos conferidos usam Animator. A próxima auditoria detalha quais movimentos serão tratados com clips e quais pertencem ao controle responsivo. |
+| Interface | Menu e HUD da Cabine estão serializados com Unity UI Text, fonte Liberation Sans e Canvas de referência 1280 × 720. A inspeção anterior conferiu posição dos elementos em 720p e 1080p. O relato de texto borrado ainda precisa ser reproduzido na aba Game ou no executável. A migração prevista para TextMeshPro deve preservar referências dos scripts e acentos, revisar escala e comparação visual. |
+
+A leitura atual se limitou ao inventário, arquivo de build, dependências, Canvas e pontos de integração do código. O planejamento e os critérios estão no [Roadmap](ROADMAP.md#reestruturação-geral--sequência-de-entregas).
+
 ## 1. Diagnóstico executivo
 
 Existe uma campanha de dez fases, com investigação temporal, objetivos, puzzles distintos, memórias persistentes, menus e configurações. O projeto não precisa ser recriado. Os 91 scripts próprios têm responsabilidades relativamente pequenas; cenas, prefabs, materiais, textos e animações já são recursos editáveis. Os problemas principais são a falta de evidência recente do percurso completo, riscos físicos e temporais, interrupção do avanço pelo menu e distância entre a apresentação atual e a nova direção artística.

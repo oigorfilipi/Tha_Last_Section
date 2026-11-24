@@ -69,6 +69,8 @@ Atualizado em 19/11/2026. O usuário autorizou a revisão gráfica 2D e as revis
 | D-063 | 19/11/2026 | Usar as poltronas Aurora e o pórtico do kit na sala final. | Conservar a posição e o volume das 24 poltronas, dimensionar o pórtico para preservar o vão e manter o enquadramento dos depoimentos. |
 | D-064 | 23/11/2026 | Aplicar um material físico de baixo atrito apenas ao carrinho da Cabine. | O carrinho usa um BoxCollider sobre o piso. O ajuste mantém o empurrão por contato e a ativação física da placa. Confirmar na Unity. |
 | D-065 | 23/11/2026 | Reforçar a identidade de cinema do Presente com materiais e cores variados. O usuário vai escolher e substituir os efeitos sonoros baixados. | Provar a nova direção em uma sala e preservar a leitura do Passado em preto e branco. Registrar origem e licença dos efeitos incorporados. [Revisão visual](ROADMAP.md#revisão-visual-e-de-interface--retorno-do-jogador) |
+| D-066 | 23/11/2026 | Preservar a base na main, usar a cópia física como recuperação e desenvolver na branch feature/reestruturacao-geral. | A tag backup-pre-reestruturacao identifica o commit v1.80. As edições locais fazem parte da cópia. [Recuperação](BACKUP_E_RECUPERACAO.md) |
+| D-067 | 23/11/2026 | Seguir a sequência da reestruturação geral e validar a direção artística na Cabine antes de estender o kit. | A interface entra depois das dependências de gameplay, inventário e direção de arte. A posição da Bomboniere será decidida no projeto de circulação. |
 
 ## Propostas que ainda precisam de decisão
 

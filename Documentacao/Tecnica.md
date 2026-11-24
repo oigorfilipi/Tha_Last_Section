@@ -1,5 +1,9 @@
 # Documentação técnica
 
+## Base técnica da reestruturação
+
+A base jogável 1.76.1 usa Unity 6000.6.6f1 e tem 95 scripts, 29 prefabs e 13 clips com seus controllers. A troca de época usa a checagem de espaço do projetor. A interface está nas cenas e nos prefabs. O plano inclui TextMeshPro para os textos e a prova de exportação do Blender para a Unity na etapa 3. O Blender 5.2.2 LTS está acessível no PowerShell do Windows. A execução direta pelo Codex retornou `0xC0000022`. A análise das dependências está na [auditoria atualizada](../Docs/AUDITORIA.md#retomada-da-reestruturação).
+
 ## Auditoria técnica v1.38 — 17/11/2026
 
 Esta versão documenta a base de código `098c42d` / aplicativo `1.37.1`. Não altera scripts, cenas, prefabs, shaders, pacotes ou PlayerSettings. A [auditoria](../Docs/AUDITORIA.md) concentra os achados e a matriz de validação; [STATUS](../Docs/STATUS.md) define a retomada.
