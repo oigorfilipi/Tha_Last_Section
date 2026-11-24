@@ -27,3 +27,7 @@
 4. Para conferir a inicialização, use a cena de menu e teste a abertura da Cabine em Play Mode. Use um perfil de teste separado se for confirmar Novo Jogo.
 
 O trabalho de reestruturação segue na branch indicada no [Roadmap](ROADMAP.md#reestruturação-geral--sequência-de-entregas).
+
+## Restauração antes da Cabine ampliada
+
+Em 24/11/2026, às 11:39 no horário de São Paulo, foi criada a cópia física `I:\1 - Projetos Pessoais\Jogos\ProvaGabriel-V2\TheLastSection-Restore-v1.90-Pre-Cabine`. Ela preserva a branch `feature/reestruturacao-geral` em `d99f759` (`v1.90`), o histórico Git, as três edições preexistentes e o pacote da Cabine com os arquivos extraídos. Os 3.690 arquivos somam 29.000.586 bytes. A comparação por SHA-256 e `git fsck --full --no-dangling` passaram. Para recuperar essa revisão, duplique a pasta e abra a cópia com a Unity 6000.6.6f1.

@@ -10,6 +10,8 @@ A prova de integração da v1.83 preserva um arquivo fonte Blender ao lado do ge
 
 O comando de circulação da v1.90 abre `CinemaPrototipo` em uma cena temporária. Ele usa a cápsula configurada no jogador, consulta os colisores nativos e amostra as poses finais dos clips de porta e grade. Os pontos no script descrevem a rota de referência do mapa e devem acompanhar as mudanças de layout. O resultado fica em `Logs/CirculacaoCabine.log`. [Circulação da Cabine](../Docs/VALIDACAO_7_CABINE.md)
 
+Na v1.91 a cena usa as dimensões da Cabine ampliada e os clips de abertura da porta, da grade e do compartimento. O comando inclui a verificação dos acessos impedidos por época, as rotas de coleta e o alcance dos volumes de gatilho. [Cabine ampliada na campanha](../Docs/VALIDACAO_7_CABINE.md#cabine-ampliada-na-campanha)
+
 ## Auditoria técnica v1.38 — 17/11/2026
 
 Esta versão documenta a base de código `098c42d` / aplicativo `1.37.1`. Não altera scripts, cenas, prefabs, shaders, pacotes ou PlayerSettings. A [auditoria](../Docs/AUDITORIA.md) concentra os achados e a matriz de validação; [STATUS](../Docs/STATUS.md) define a retomada.

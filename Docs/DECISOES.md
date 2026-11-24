@@ -80,6 +80,7 @@ Atualizado em 19/11/2026. O usuário autorizou a revisão gráfica 2D e as revis
 | D-074 | 23/11/2026 | Usar a mesma composição para comparar a arte das duas épocas fora da campanha. | A referência do Cine Aurora combina geometria art déco, materiais azulados e âmbar no Presente e iluminação em cinza contrastada no Passado. [Cabine piloto](CABINE_PILOTO.md) |
 | D-075 | 23/11/2026 | Disponibilizar a lanterna a partir do Corredor e iniciar cada cena com as mãos vazias. | A propriedade dos itens persiste. O slot ativo, **Q** ou **0** guardam a ferramenta. [Roteiro](VALIDACAO_INVENTARIO.md) |
 | D-076 | 24/11/2026 | Usar o percurso da Cabine jogável como referência antes de ampliar o mapa. | O comando de Editor mede a circulação com os colisores e poses da fase em uma cena temporária. Repetir o trajeto em Play Mode para conferir controles e gatilhos. [Roteiro](VALIDACAO_7_CABINE.md) |
+| D-077 | 24/11/2026 | Aplicar o blockout ampliado à cena `CinemaPrototipo` e integrar os objetos do puzzle existentes. | A campanha usa o mesmo recurso de cena e mantém o fluxo de progressão. A grade passa a compor o Presente e seu Animator preserva o estado ao trocar de época. [Roteiro integrado](VALIDACAO_7_CABINE.md#cabine-ampliada-na-campanha) |
 
 ## Propostas que ainda precisam de decisão
 

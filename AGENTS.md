@@ -1,6 +1,7 @@
 # Continuidade do projeto — Passado e Presente / The Last Section
 
 ## Escopo e autorização
+- A v1.91 integra a planta ampliada ao puzzle em `CinemaPrototipo.unity`. A cena `CabineAmpliada.unity` registra o blockout de referência. Use o [roteiro integrado](Docs/VALIDACAO_7_CABINE.md#cabine-ampliada-na-campanha) para conferir o percurso e as interações.
 - A v1.90 inicia a etapa 7 com a referência de circulação da Cabine jogável. Consultar o [roteiro](Docs/VALIDACAO_7_CABINE.md) antes do blockout. O teste no Editor usa os colisores e os clips da fase em uma cena temporária.
 - A v1.88.1 limita a disponibilidade da lanterna ao Corredor e fases posteriores e inicia cada cena de mãos vazias. O teste de atalhos e saves no Play Mode está no [roteiro do inventário](Docs/VALIDACAO_INVENTARIO.md).
 - O usuário confirmou que o inventário da v1.88 funcionou e autorizou a Cabine piloto de arte. O prefab Jogador carrega o inventário da campanha e o equipamento da lanterna. As cenas usam o prefab de barra com referência ao jogador. Consultar o [roteiro](Docs/VALIDACAO_INVENTARIO.md) para os casos detalhados de teste.
@@ -43,4 +44,5 @@
 - Commits incrementais no padrão `[Categoria] Descrição - vX.Y`, com terceiro número para correções específicas; tags e releases correspondentes, títulos e resumos em português.
 - Documentar separadamente operações locais e publicação remota. Não misturar alterações preexistentes do usuário.
 - Comunicar em português: o que foi feito, arquivos alterados, como verificar, limitações, versão e próxima etapa.
+- Ao concluir cada entrega, estimar o percentual que falta em cada frente da reestruturação e informar a pendência concreta. Atualizar a [lista de pendências](Docs/STATUS.md#quanto-falta-na-reestruturação).
 - Créditos conhecidos: Igor Filipi Teixeira de Oliveira (@oigorfilipi), Heloisa (@heloisl), Isaac (@Gorgommel), Amanda. Responsabilidades informadas: Igor — design, arte 3D, animação, level e áudio; Heloisa — áudio, QA e programação; Isaac — QA e programação; Amanda — produção. Não inventar outros dados.

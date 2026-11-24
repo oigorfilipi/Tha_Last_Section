@@ -435,6 +435,8 @@ O Presente deve ter a aparência de um cinema acolhedor. A paleta proposta usa t
 
 A reestruturação prevê uma Bomboniere com circulação própria, a ampliar junto ao Saguão quando as relações espaciais e narrativas forem definidas. O Corredor de Serviço será o trecho de terror em que a lanterna é necessária para ler o espaço e encontrar pistas. Objetivos comunicarão o que Lia precisa alcançar, com dicas opcionais graduais. As histórias já registradas das dez fases são a base para adaptar pistas, rotas e desafios.
 
+Na v1.91, Lia chega por um hall com a ficha de ocorrência no balcão. O projetor fica junto à última fileira da sala de 24 poltronas. O acesso esquerdo do Passado leva ao programa, à chave e ao primeiro fragmento. O acesso direito do Presente leva ao carrinho. A grade separa a área de manobra do painel e do compartimento de Helena. [Cabine ampliada na campanha](../Docs/VALIDACAO_7_CABINE.md#cabine-ampliada-na-campanha)
+
 ### Direção implementada
 
 Na Cabine da v1.65, o Presente usa azuis luminosos com detalhes claros nos controles. O Passado usa tons de cinza, sombras bem definidas e névoa mais próxima. O cartão de entrada do Passado acompanha essa paleta. Os dois períodos usam cel shading com três faixas. A chave e os fragmentos se distinguem pelas formas e pelos tons. Estrela, círculo e lua continuam sendo os símbolos do painel. A prova visual usa o percurso e os acontecimentos já escritos para Lia.

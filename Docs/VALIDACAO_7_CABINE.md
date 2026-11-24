@@ -2,6 +2,8 @@
 
 Verificação de referência da etapa 7 da reestruturação, registrada em 24/11/2026. O mapa verificado é `Assets/TheLastSection/Scenes/CinemaPrototipo.unity`, a primeira fase da campanha.
 
+As medidas da planta anterior correspondem à tag `v1.90`. Na versão atual, o comando verifica a [Cabine ampliada na campanha](#cabine-ampliada-na-campanha).
+
 ## Resultado da inspeção
 
 | Trecho | Resultado em simulação |
@@ -32,3 +34,28 @@ Em 24/11/2026, o log da Unity registrou a abertura de `CinemaPrototipo` e a entr
 4. Após ativar a placa, atravesse a grade, complete o puzzle e chegue à saída. Registre qualquer ponto de bloqueio, o período e o controle usado.
 
 A simulação e o comando do Editor verificam o espaço geométrico. A execução em jogo estabelece a referência da v1.90 para comparação durante o primeiro blockout.
+
+## Cabine ampliada na campanha
+
+A v1.91 integra a [planta da Cabine ampliada](Planta_Cabine_Ampliada.png) à primeira fase. Abra `Assets/TheLastSection/Scenes/CinemaPrototipo.unity` ou comece pela Cabine no menu. Na Hierarchy, **Cenário compartilhado** contém a chegada, a sala de projeção, a área técnica e as coberturas. **Versões do cinema** reúne os acessos e objetos de cada época.
+
+- O hall leva ao projetor, à esquerda do corredor central. A ficha de ocorrência fica no balcão da chegada. A sala tem quatro fileiras de seis poltronas.
+- No Passado, o acesso esquerdo leva ao programa, à chave e ao primeiro fragmento. O retorno ao projetor permite trocar de época.
+- No Presente, a porta à direita da tela leva à área de manobra. A folga lateral direita é de 1,93 m na posição inicial do carrinho. O deslocamento nominal até o centro da placa é de 1,90 m.
+- Depois da grade, o painel fica junto à divisória. O compartimento de Helena fica próximo, e a saída está sinalizada junto à parede do fundo. A porta, a grade e o compartimento usam os clips de abertura originais.
+
+### Verificações executadas
+
+- A inspeção da cena conferiu 24 poltronas, 66 GUIDs externos e os vínculos locais. A simulação em passos de até 5 cm confirmou a circulação e o movimento nominal do carrinho.
+- A Unity 6000.6.6f1 abriu o blockout em uma cena temporária na cópia Windows. A checagem encontrou cinco grupos de raiz, um jogador e os scripts referenciados.
+- O comando **The Last Section → Cabine jogável → Validar circulação** registrou `CABINE_CIRCULACAO_OK` na cena da campanha. A checagem nativa usou a cápsula do jogador, as poses finais dos clips e os volumes de gatilho.
+- O ensaio em Play Mode numa cópia Windows com perfil próprio registrou `CABINE_PLAY_OK`. Passaram a mira da ficha, do projetor, do programa, da porta e dos três botões, as coletas por contato, o empurrão físico pelo controlador, a reposição, o gatilho do carrinho, as sequências incorreta e correta, a memória e o carregamento da Bilheteria. Ao carregar novamente a Cabine, o relógio voltou a 03:00, os fragmentos a 0/2 e o carrinho voltou à posição inicial. O ensaio posicionou o jogador nos pontos de interação e usou a física real nos contatos e no empurrão.
+- As capturas nativas em Direct3D 11, a 960 × 540, mostraram o Presente azulado e o Passado em preto e branco nos perfis PC e Mobile. As imagens gravadas são do perfil PC. [Presente](Cabine_Ampliada_Presente.png) · [Passado](Cabine_Ampliada_Passado.png)
+- O Editor registrou uma exceção no indexador de busca da cópia temporária durante a partida. A fase continuou e o roteiro automatizado chegou ao fim. O percurso contínuo com teclado e mouse, a escuta e a build Windows seguem para a validação de jogo.
+
+### Roteiro de Play Mode
+
+1. Troque o rolo, passe pelo acesso oeste e leia o programa. Se estiver junto à base do suporte, faça a leitura pelo corredor à direita dele. Colete a chave e o primeiro fragmento, volte ao projetor e retorne ao Presente.
+2. Abra a porta com a chave. Contorne o carrinho pela direita, teste a reposição antes da placa e empurre-o até abrir a grade. Confira o início do cronômetro.
+3. Teste uma sequência incorreta e depois siga o programa. Colete o segundo fragmento e chegue à marca de saída. Confira a memória e o botão da Bilheteria.
+4. Volte à Cabine para conferir 03:00, 0/2 e o carrinho na sua posição inicial. Em ambas as épocas, confira a legibilidade das placas, o som e a orientação do jogador.

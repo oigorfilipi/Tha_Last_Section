@@ -4,6 +4,7 @@ Atualizado em **24/11/2026**. Projeto: `I:/1 - Projetos Pessoais/Jogos/ProvaGabr
 
 ## Ponto exato de retomada
 
+- **Cabine ampliada na campanha · v1.91.** `CinemaPrototipo` usa hall, sala com 24 poltronas e área técnica ampliada. A checagem de circulação passou na Unity, e o ensaio automatizado em Play Mode confirmou a solução, o avanço à Bilheteria e a reposição do estado da fase. O percurso manual com teclado e mouse e a escuta seguem no roteiro. [Roteiro integrado](VALIDACAO_7_CABINE.md#cabine-ampliada-na-campanha)
 - **Circulação da Cabine · v1.90.** Passaram a simulação e a consulta de colisores no Unity Editor. O log registrou `CABINE_CIRCULACAO_OK` para as duas épocas, a porta, a grade, o deslocamento de 1,90 m do carrinho e a rota de saída. Em Play Mode, o jogador confirmou a abertura da grade pela placa e a travessia. [Roteiro de circulação](VALIDACAO_7_CABINE.md)
 
 - **Lanterna · v1.88.1.** O usuário relatou a lanterna na fase inicial e dificuldade para guardá-la. As quatro primeiras fases ocultam a lanterna mesmo com um save antigo. As cenas começam de mãos vazias. O mesmo número equipa e guarda, com **Q** e **0** também disponíveis. Compilação e ensaios isolados passaram. A conferência em Play Mode está no [roteiro do inventário](VALIDACAO_INVENTARIO.md).
@@ -28,7 +29,7 @@ Atualizado em **24/11/2026**. Projeto: `I:/1 - Projetos Pessoais/Jogos/ProvaGabr
 - **4C · Kit e contraste temporal integrados na Bilheteria em v1.68.** Geometria, circulação e mira passaram na inspeção. A renderização e o percurso em Play Mode seguem pendentes. [Roteiro da Bilheteria](VALIDACAO_4C_BILHETERIA.md)
 - **4C · Kit integrado na Cabine em v1.67.** Doze poltronas, pórtico no Passado, rebobinadeira no Presente e cartaz compartilhado. [Roteiro da Cabine](VALIDACAO_4C_CABINE.md)
 - Na 4A, os 95 scripts e 20 estágios HLSL compilaram. Passaram a inspeção da cena e dos dois renderers, 36 ensaios isolados da Cabine e a regressão da campanha. O [roteiro da prova visual](VALIDACAO_4A_CABINE.md) reúne os testes em jogo, a medição de desempenho e o aceite visual pendentes.
-- Base auditada `098c42d` (`v1.37.1`). Auditoria `0bd7360` (`v1.38`). Entrega anterior `6237211` (`v1.89`). Versão do aplicativo **1.90.0**. A campanha completa foi testada em Play Mode na **1.76.1**.
+- Base auditada `098c42d` (`v1.37.1`). Auditoria `0bd7360` (`v1.38`). Entrega anterior `d99f759` (`v1.90`). Versão do aplicativo **1.91.0**. A campanha completa foi testada em Play Mode na **1.76.1**.
 - **Ensaio de Novo Jogo e Continuar.** Os eventos gravados na cena e 19 verificações isoladas confirmaram cancelamento, reinício da campanha e retomada na Bilheteria com uma memória. A execução na Unity segue pendente. [Ensaio curto](VALIDACAO_CAMPANHA_V1_76.md#ensaio-curto-de-novo-jogo-e-continuar)
 - **Áudio e legibilidade da Cabine.** Conferidos os 18 WAV, os vínculos do mixer, 52 medidas de interface e o filtro monocromático nos dois níveis de qualidade. Testes de escuta e renderização pendentes. [Ensaio da Cabine](VALIDACAO_CAMPANHA_V1_76.md#ensaio-de-áudio-e-legibilidade-na-cabine)
 - **Entrega documental v1.77.** Reúne o teste de campanha e o roteiro acadêmico. A versão jogável testada foi a **1.76.1**.
@@ -374,6 +375,31 @@ Auxiliares usados na inspeção original: `C:/Users/Igore/AppData/Local/Temp/TLS
 - Em 17/11, a consulta `git ls-remote origin refs/heads/main` falhou com **Could not resolve host: github.com**. Publicação remota não concluída; não existe release criada por esta entrega. Não presumir que o remoto corresponde ao histórico local.
 - Título previsto para a release, quando a conexão permitir: **v1.38 - Auditoria e Plano de Revisão**. Resumo: diagnóstico estático da base 1.37.1, cobertura das dez fases, prioridades e roadmap, registros de continuidade, checklist acadêmico e testes na Unity pendentes; sem alterações de gameplay.
 - Após restabelecer acesso remoto, conferir o histórico remoto antes de enviar; nunca usar force push para resolver divergência sem análise. Commit/tag locais não são prova de publicação.
+
+## Quanto falta na reestruturação
+
+Estimativas de escopo restante, a partir dos critérios de cada etapa do [Roadmap](ROADMAP.md#reestruturação-geral--sequência-de-entregas).
+
+| Frente | Falta | Trabalho restante |
+|---|---:|---|
+| Backup e recuperação | 5% | Abrir uma cópia de recuperação da v1.80 no Editor. |
+| Auditoria e planejamento | 0% | Inventários e sequência registrados nas entregas v1.81 e v1.82. |
+| Auditoria de estrutura e animações | 0% | Inventário de cenas, prefabs, clips e controllers concluído. |
+| Integração Blender e Unity | 0% | Fluxo e alavanca com keyframes validados na v1.84. |
+| Gameplay fundamental | 20% | Completar os testes de controles, colisões, pausa e recuperação em jogo. |
+| Inventário e ferramentas | 20% | Refinar modelo e animações da lanterna e testar atalhos, persistência e feixe. |
+| Direção artística e piloto | 30% | Finalizar a fonte `.blend` e aprovar a leitura da arte piloto na fase. |
+| Remodelação e Level Design | 85% | Jogar a Cabine com teclado e mouse e ampliar a arquitetura das outras fases, incluindo Saguão e Bomboniere. |
+| Puzzles e dicas | 85% | Graduar dificuldade, encadear pistas e testar soluções da campanha. |
+| Modelagem e animações | 90% | Produzir novos modelos, rigs, clips, fontes Blender e integração. |
+| Iluminação, terror e efeitos | 85% | Refinar iluminação dinâmica, tratamento de épocas e áreas escuras. |
+| NPCs e interações opcionais | 95% | Adicionar personagens, diálogos, gestos e uso de mobiliário. |
+| Narrativa e cutscenes | 90% | Implementar introdução, Timeline e narrativa ambiental. |
+| Segredos, relíquias e conquistas | 90% | Produzir segredos, implementar conquistas e validar persistência. |
+| Interface e apresentação | 85% | Refazer menus e HUD, animar transições e validar resoluções. |
+| Áudio e efeitos sonoros | 75% | Refinar ambiência, mixagem e transições temporais. |
+| Polimento, otimização e testes | 95% | Testar a campanha, medir desempenho e preparar a build e a apresentação. |
+| Mapa interconectado | 100% | Etapa futura com autorização específica. |
 
 ## Condições para declarar a revisão jogável validada
 
