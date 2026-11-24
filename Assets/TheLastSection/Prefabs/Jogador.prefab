@@ -644,6 +644,7 @@ MonoBehaviour:
   m_Name:
   m_EditorClassIdentifier:
   flashlight: {fileID: 11400000, guid: 76c6f789146b46abbca287c863df4d85, type: 2}
+  flashlightAvailable: 1
   otherItems: []
 --- !u!114 &1041
 MonoBehaviour:

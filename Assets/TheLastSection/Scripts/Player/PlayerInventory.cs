@@ -8,8 +8,10 @@ namespace TheLastSection
         internal const string SaveKey = "TheLastSection.Inventory";
         public const int SlotCount = 5;
         public const int EmptyHands = -1;
+        private const int FlashlightSlot = 0;
 
         [SerializeField] private InventoryItem flashlight;
+        [SerializeField] private bool flashlightAvailable = true;
         [SerializeField] private InventoryItem[] otherItems = Array.Empty<InventoryItem>();
 
         private readonly InventoryItem[] slots = new InventoryItem[SlotCount];
@@ -24,35 +26,40 @@ namespace TheLastSection
             for (var slot = 0; slot < SlotCount && slot + 1 < saved.Length; slot++)
             {
                 var item = ResolveItem(saved[slot + 1]);
-                if (item != null && (slot == 0) == (item == flashlight) && !Contains(item))
+                if (item != null && (slot == FlashlightSlot) == (item == flashlight) && Array.IndexOf(slots, item) < 0)
                     slots[slot] = item;
             }
 
             // A corridor record from older versions proves that the tool was collected.
-            if (slots[0] == null && CorridorProgress.HasRecord)
-                slots[0] = flashlight;
-
-            if (int.TryParse(saved[0], out var selected) && GetItem(selected) != null)
-                SelectedSlot = selected;
+            if (slots[FlashlightSlot] == null && CorridorProgress.HasRecord)
+                slots[FlashlightSlot] = flashlight;
         }
 
-        public InventoryItem GetItem(int slot) => slot >= 0 && slot < SlotCount ? slots[slot] : null;
+        public InventoryItem GetItem(int slot)
+        {
+            if (slot < 0 || slot >= SlotCount || (slot == FlashlightSlot && !flashlightAvailable))
+                return null;
+            return slots[slot];
+        }
 
-        public bool Contains(InventoryItem item) => item != null && Array.IndexOf(slots, item) >= 0;
+        public bool Contains(InventoryItem item) =>
+            item != null && GetItem(Array.IndexOf(slots, item)) == item;
 
         public bool TryCollect(InventoryItem item)
         {
-            if (item == null || ResolveItem(item.Id) != item || Contains(item))
+            if (item == null || (item == flashlight && !flashlightAvailable) ||
+                ResolveItem(item.Id) != item || Contains(item))
                 return false;
 
             // Keep the essential tool available even when every general-purpose slot is occupied.
-            var slot = item == flashlight ? 0 : Array.IndexOf(slots, null, 1);
+            var slot = item == flashlight ? FlashlightSlot : Array.IndexOf(slots, null, FlashlightSlot + 1);
             if (slot < 0)
                 return false;
 
             slots[slot] = item;
             SelectedSlot = slot;
             Save();
+            Changed?.Invoke();
             return true;
         }
 
@@ -63,7 +70,7 @@ namespace TheLastSection
                 return;
 
             SelectedSlot = selection;
-            Save();
+            Changed?.Invoke();
         }
 
         private InventoryItem ResolveItem(string id)
@@ -82,12 +89,12 @@ namespace TheLastSection
         private void Save()
         {
             var values = new string[SlotCount + 1];
-            values[0] = SelectedSlot.ToString();
+            // Keep the v1.88 save layout. Equipment selection lasts only for the current scene.
+            values[0] = EmptyHands.ToString();
             for (var slot = 0; slot < SlotCount; slot++)
                 values[slot + 1] = slots[slot]?.Id;
             PlayerPrefs.SetString(SaveKey, string.Join("|", values));
             PlayerPrefs.Save();
-            Changed?.Invoke();
         }
     }
 }

@@ -38,7 +38,7 @@ namespace TheLastSection
                 {
                     if (!slotActions[slot].WasPressedThisFrame())
                         continue;
-                    inventory.SelectSlot(slot);
+                    inventory.SelectSlot(inventory.SelectedSlot == slot ? PlayerInventory.EmptyHands : slot);
                     break;
                 }
             }

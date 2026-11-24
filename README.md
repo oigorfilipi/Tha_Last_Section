@@ -219,8 +219,8 @@ A direção futura é Low-Poly Stylized com Cel Shading, Presente azul acolhedor
 | C | Segurar para agachar |
 | Mouse | Olhar |
 | E | Interagir com o projetor, programa, porta ou botão na mira |
-| 1–5 | Selecionar um slot do inventário |
-| 0 | Guardar a ferramenta e ficar de mãos vazias |
+| 1–5 | Equipar ou guardar o item do slot |
+| Q ou 0 | Guardar a ferramenta e ficar de mãos vazias |
 | F | Ligar ou desligar a lanterna equipada |
 | J | Consultar o programa, as pistas, o mapa, a ficha descoberta, o fotograma ou os documentos |
 | Enter | Fechar a leitura e retomar a tentativa |
@@ -308,6 +308,7 @@ Unity 6000.6.6f1, C#, URP 17.6.0, Input System 1.20.0 e Unity UI 2.6.0.
 
 | Versão | Entrega |
 |---|---|
+| `v1.88.1` | [Lanterna a partir do Corredor e atalhos para equipar e guardar](Docs/VALIDACAO_INVENTARIO.md). |
 | `v1.88` | [Inventário persistente em cinco slots e lanterna equipada pela barra](Docs/VALIDACAO_INVENTARIO.md). |
 | `v1.87` | [Altura para levantar e posição da câmera ao agachar](Docs/VALIDACAO_2A.md#agachamento-e-colisões-na-v187). |
 | `v1.86` | [Reposição e área de mira do carrinho na Cabine](Docs/VALIDACAO_2A.md#recuperação-e-mira-na-v186). |

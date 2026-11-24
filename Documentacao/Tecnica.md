@@ -151,7 +151,7 @@ O prefab **Lanterna** contém o modelo low poly usado na bancada e em mãos. No 
 
 ### Inventário da campanha
 
-`PlayerInventory` no prefab **Jogador** grava os IDs dos cinco itens e a seleção numa única chave PlayerPrefs, `TheLastSection.Inventory`. `LanternaInventario.asset` define o ID persistente `flashlight`. Alterar um ID exige migração de saves. As ferramentas opcionais podem ser cadastradas no campo **Other Items** quando tiverem comportamento ou coleta implementados.
+`PlayerInventory` no prefab **Jogador** grava os IDs dos cinco itens na chave PlayerPrefs `TheLastSection.Inventory`. A leitura aceita o layout da v1.88 e inicia cada cena de mãos vazias. `LanternaInventario.asset` define o ID persistente `flashlight`. Nas quatro primeiras cenas, **Flashlight Available** fica desativado no Inspector e esconde a lanterna do inventário local. A disponibilidade retorna nas cenas seguintes. As ferramentas opcionais podem ser cadastradas no campo **Other Items** quando tiverem comportamento ou coleta implementados.
 
 `InventoryControls` usa as ações **Slot1** a **Slot5**, **EmptyHands** e **ToggleFlashlight** no mapa **Player**. O prefab **InventarioHUD** recebe a referência do inventário de cada cena. Os textos e fundos podem ser ajustados no prefab. A barra se oculta durante pausas e leituras. [Roteiro de validação](../Docs/VALIDACAO_INVENTARIO.md)
 

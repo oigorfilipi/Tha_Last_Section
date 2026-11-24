@@ -8408,6 +8408,10 @@ PrefabInstance:
       propertyPath: extraInteractionArea
       value:
       objectReference: {fileID: 9542}
+    - target: {fileID: 1040, guid: 097f298777fc67d1d9d6c473cb3fc81c, type: 3}
+      propertyPath: flashlightAvailable
+      value: 0
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []

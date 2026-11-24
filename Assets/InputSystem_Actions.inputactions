@@ -604,6 +604,28 @@
                 },
                 {
                     "name": "",
+                    "id": "ffcc4e02-04bb-4302-9e3b-025d0be2a283",
+                    "path": "<Keyboard>/q",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "Keyboard&Mouse",
+                    "action": "EmptyHands",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "45357abd-e13c-45f2-9a42-b9039ba2ee94",
+                    "path": "<Keyboard>/numpad0",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "Keyboard&Mouse",
+                    "action": "EmptyHands",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
                     "id": "5a29959e-98f2-4971-b91d-ddc0c1d6fe15",
                     "path": "<Keyboard>/f",
                     "interactions": "",
