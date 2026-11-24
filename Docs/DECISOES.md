@@ -75,6 +75,7 @@ Atualizado em 19/11/2026. O usuário autorizou a revisão gráfica 2D e as revis
 | D-069 | 23/11/2026 | Modelar em metros, manter o arquivo fonte no Blender e exportar FBX com pivôs nomeados e animação. | A alavanca valida a escala e a animação no importador antes de aplicar o fluxo aos ambientes. [Fluxo Blender → Unity](PIPELINE_BLENDER_UNITY.md) |
 | D-070 | 23/11/2026 | Sincronizar a disponibilidade do registro da Bilheteria com o fim do estado de abertura no Animator. | O clip continua compartilhado com a Administração. A condição acompanha o progresso do Animator. [Correção](VALIDACAO_2C3_BILHETERIA.md#sincronização-da-gaveta-na-v185) |
 | D-071 | 23/11/2026 | Permitir reposição do carrinho antes da pressão da placa quando a posição inicial estiver livre. | A área de mira alcança a caixa de filme e as bordas. O primeiro sólido bloqueia a mira, e a placa exige o collider físico. [Recuperação e mira na Cabine](VALIDACAO_2A.md#recuperação-e-mira-na-v186) |
+| D-072 | 23/11/2026 | Verificar a altura em pé ao sair do agachamento e limitar o pivô da câmera à altura da cápsula agachada. | Preserva a base da cápsula e a subida gradual da câmera. [Validação](VALIDACAO_2A.md#agachamento-e-colisões-na-v187) |
 
 ## Propostas que ainda precisam de decisão
 

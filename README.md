@@ -306,6 +306,7 @@ Unity 6000.6.6f1, C#, URP 17.6.0, Input System 1.20.0 e Unity UI 2.6.0.
 
 | Versão | Entrega |
 |---|---|
+| `v1.87` | [Altura para levantar e posição da câmera ao agachar](Docs/VALIDACAO_2A.md#agachamento-e-colisões-na-v187). |
 | `v1.86` | [Reposição e área de mira do carrinho na Cabine](Docs/VALIDACAO_2A.md#recuperação-e-mira-na-v186). |
 | `v1.85` | [A leitura da Bilheteria aguarda a abertura da gaveta](Docs/VALIDACAO_2C3_BILHETERIA.md#sincronização-da-gaveta-na-v185). |
 | `v1.84` | [Alavanca validada na Unity](Docs/PIPELINE_BLENDER_UNITY.md) com escala, pivô, materiais e animação importada. |

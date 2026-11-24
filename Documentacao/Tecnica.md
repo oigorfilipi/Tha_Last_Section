@@ -57,7 +57,7 @@ Em v1.40, `CinemaProjector.SwitchEra` consulta `EraCollisionCheck` antes de ativ
 
 | Componente | Entrada ou condição | Efeito |
 |---|---|---|
-| `FirstPersonController` | Move, Look, Sprint, Jump e Crouch do mapa Player | Aplica movimento, salto, corrida, gravidade e agachamento com redução de cápsula e câmera |
+| `FirstPersonController` | Move, Look, Sprint, Jump e Crouch do mapa Player | Aplica movimento, salto, corrida e gravidade. Ao agachar, fixa a base da cápsula e limita a altura da câmera. A postura em pé exige espaço até o topo da cápsula. |
 | `PlayerMovementAudio` | Deslocamento no chão, impulsão e velocidade da aterrissagem | Reproduz passos, salto e impacto do contato com o chão |
 | `PlayerInteraction` | Projetor, programa ou porta técnica na mira e E pressionado | Exibe a ação e chama o `CinemaInteractable` encontrado |
 | `CinemaProjector` | Interação válida | Alterna os grupos de época e reproduz o efeito sonoro |

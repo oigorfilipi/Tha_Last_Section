@@ -28,6 +28,23 @@ O jogador confirmou a primeira reposição e relatou pontos sem resposta ao mira
 
 Passaram 11 verificações isoladas de reposição e placa, nove da mira, 36 da Cabine e 53.367 asserções da campanha. Foram conferidas a regulação do alcance de 3 m, as referências da cena e a compilação dos 96 scripts. A mira ampliada e a ativação física da placa ainda precisam ser confirmadas em Play Mode na versão final da correção.
 
+## Agachamento e colisões na v1.87
+
+O prefab `Jogador` configura cápsula de 1,78 m em pé, 1,06 m agachada, raio de 0,34 m e margem de colisão de 0,04 m. A consulta anterior atingia 1,74 m na vertical. O ensaio reproduziu a tentativa de levantar sob um obstáculo a 1,76 m. Também reproduziu o pivô da câmera acima da cápsula no primeiro quadro ao agachar.
+
+O `FirstPersonController` verifica até o topo da cápsula em pé, com a folga lateral da margem de colisão. A consulta desconsidera triggers, colliders da própria personagem e pares ignorados pela configuração de colisão. O pivô baixa junto com a cápsula até seu limite superior e volta gradualmente à altura normal ao levantar.
+
+Os 96 scripts compilaram para Editor e Player. O ensaio isolado, com o controlador real e a física simulada, passou de 6 para 12 casos aprovados. Incluiu caminhada, corrida, salto, pés na mesma altura ao alternar postura, impedimento sob o obstáculo, liberação após sair e retorno da câmera.
+
+Também passaram 11 casos de reposição e placa, nove da mira, 12 da gaveta da Bilheteria, 36 da Cabine e 53.367 asserções da regressão isolada da campanha.
+
+### Validação pendente no Play Mode
+
+1. Abra `Assets/TheLastSection/Scenes/CinemaPrototipo.unity` e clique em **Play**. Em área livre, teste WASD, Shift esquerdo, Espaço e C. Segure C enquanto se move. A câmera baixa, a caminhada desacelera e Espaço fica sem efeito nessa postura.
+2. Durante o Play Mode, abra a pausa com Esc. Na Hierarchy, use **GameObject → 3D Object → Cube**. Deixe o cubo na raiz, com o BoxCollider padrão. No Inspector, use Scale **(2, 0.2, 2)**, Position Y **1.86** e posicione X/Z sobre um trecho livre do piso perto da personagem. A face inferior fica a 1,76 m do piso.
+3. Retome a partida. Segure C, vá até o centro sob o cubo e solte C. A personagem deve permanecer agachada. Saia para a área livre e confira se ela levanta e a câmera sobe. Encerre o Play Mode para descartar o cubo.
+4. No Presente, empurre o carrinho, confira **[E] Repor carrinho** mirando a caixa de filme e as bordas, depois leve o carrinho à placa. A grade deve abrir e o cronômetro deve iniciar. Confira o Console após o teste.
+
 ## Verificações executadas
 
 | Verificação | Resultado |

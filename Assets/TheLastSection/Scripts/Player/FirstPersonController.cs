@@ -113,8 +113,11 @@ namespace TheLastSection
                 SetHeight(standingHeight, false);
 
             var targetView = standingView - Vector3.up * (standingHeight - controller.height);
-            viewPivot.localPosition = Vector3.MoveTowards(viewPivot.localPosition, targetView,
+            var viewPosition = Vector3.MoveTowards(viewPivot.localPosition, targetView,
                 stanceViewSpeed * Time.deltaTime);
+            if (isCrouching)
+                viewPosition.y = Mathf.Min(viewPosition.y, controller.center.y + controller.height * 0.5f - controller.skinWidth);
+            viewPivot.localPosition = viewPosition;
         }
 
         private void SetHeight(float height, bool crouching)
@@ -128,17 +131,23 @@ namespace TheLastSection
         {
             var radius = controller.radius;
             var lower = transform.TransformPoint(controller.center + Vector3.up * (controller.height * 0.5f - radius));
-            var upper = transform.TransformPoint(standingCenter + Vector3.up * (standingHeight * 0.5f - radius));
             var scale = transform.lossyScale;
             var worldRadius = Mathf.Max(0.01f, radius - controller.skinWidth) * Mathf.Max(Mathf.Abs(scale.x), Mathf.Abs(scale.z));
+            // Leave room at the sides while checking the full standing height.
+            var standingTop = transform.TransformPoint(standingCenter + Vector3.up * (standingHeight * 0.5f));
+            var upper = standingTop - transform.up * worldRadius;
             var count = Physics.OverlapCapsuleNonAlloc(lower, upper, worldRadius, headroomHits,
-                Physics.DefaultRaycastLayers, QueryTriggerInteraction.Ignore);
+                Physics.AllLayers, QueryTriggerInteraction.Ignore);
 
             for (var i = 0; i < count; i++)
             {
                 var hit = headroomHits[i];
-                if (hit != controller && !hit.transform.IsChildOf(transform))
-                    return false;
+                if (hit == controller || hit.transform.IsChildOf(transform) ||
+                    Physics.GetIgnoreLayerCollision(gameObject.layer, hit.gameObject.layer) ||
+                    Physics.GetIgnoreCollision(controller, hit))
+                    continue;
+
+                return false;
             }
 
             return count < headroomHits.Length;
