@@ -306,6 +306,7 @@ Unity 6000.6.6f1, C#, URP 17.6.0, Input System 1.20.0 e Unity UI 2.6.0.
 
 | Versão | Entrega |
 |---|---|
+| `v1.85` | [A leitura da Bilheteria aguarda a abertura da gaveta](Docs/VALIDACAO_2C3_BILHETERIA.md#sincronização-da-gaveta-na-v185). |
 | `v1.84` | [Alavanca validada na Unity](Docs/PIPELINE_BLENDER_UNITY.md) com escala, pivô, materiais e animação importada. |
 | `v1.83` | Primeira alavanca com keyframes em Blender, exportação FBX e [validador no Editor](Docs/PIPELINE_BLENDER_UNITY.md). |
 | `v1.82` | Auditoria da [estrutura editável](Docs/ESTRUTURA_DO_PROJETO.md) e dos [keyframes existentes](Docs/ANIMACOES.md). |

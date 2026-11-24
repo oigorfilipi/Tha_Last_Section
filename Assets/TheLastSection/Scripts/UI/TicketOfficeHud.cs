@@ -100,6 +100,9 @@ namespace TheLastSection
             if (inPast)
                 return "Volte ao presente para conferir as gavetas";
 
+            if (run.IsOpeningDrawer)
+                return "Aguarde a gaveta abrir";
+
             if (run.IsDrawerOpen)
                 return "Leia o registro revelado na gaveta";
 

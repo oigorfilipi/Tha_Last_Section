@@ -26,12 +26,13 @@ namespace TheLastSection
         [SerializeField] private PlayerInteraction playerInteraction;
         [SerializeField] private GameObject record;
 
-        private DrawerPosition? openedDrawer;
+        private DrawerPosition? selectedDrawer;
 
         public bool HasTicket { get; private set; }
         public bool HasMap { get; private set; }
         public bool HasRequiredClues => HasTicket && HasMap;
-        public bool IsDrawerOpen => openedDrawer.HasValue;
+        public bool IsDrawerOpen => selectedDrawer.HasValue && record.activeSelf;
+        public bool IsOpeningDrawer => selectedDrawer.HasValue && !IsDrawerOpen;
         public bool TriedWrongDrawer { get; private set; }
         public bool IsComplete { get; private set; }
         public TicketOfficeDocument Document { get; private set; }
@@ -79,20 +80,25 @@ namespace TheLastSection
             Present(TicketOfficeDocument.None);
         }
 
-        public bool IsDrawerOpenAt(DrawerPosition drawer) => openedDrawer == drawer;
+        internal bool IsDrawerSelected(DrawerPosition drawer) => selectedDrawer == drawer;
 
         public bool TryOpenDrawer(DrawerPosition drawer)
         {
-            if (Document != TicketOfficeDocument.None || !HasRequiredClues || IsDrawerOpen)
+            if (Document != TicketOfficeDocument.None || !HasRequiredClues || selectedDrawer.HasValue)
                 return false;
 
             TriedWrongDrawer = drawer != caseData.Solution;
             if (TriedWrongDrawer)
                 return false;
 
-            openedDrawer = drawer;
-            record.SetActive(true);
+            selectedDrawer = drawer;
             return true;
+        }
+
+        internal void RevealRecord(DrawerPosition drawer)
+        {
+            if (IsOpeningDrawer && IsDrawerSelected(drawer))
+                record.SetActive(true);
         }
 
         private void Present(TicketOfficeDocument document)

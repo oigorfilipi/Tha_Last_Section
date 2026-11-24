@@ -10,6 +10,10 @@ A inspeção comparou o prefab com a v1.76 e confirmou a referência do material
 
 No reteste de 23/11/2026, o jogador confirmou que o carrinho se moveu e a grade abriu. O Editor importou o material físico antes da sessão que carregou a Bilheteria. Em outro teste manual, o jogador deixou o cronômetro zerar e confirmou **03:00** e **0/2** após selecionar **Tentar novamente**. A posição do carrinho, o estado da grade após repetir e a reposição no Depósito ainda precisam ser conferidos. [Registro da campanha](VALIDACAO_CAMPANHA_V1_76.md#sessão-em-play-mode)
 
+## Regressão da Cabine na v1.85
+
+A inspeção conferiu as entradas WASD/setas, mouse, Shift esquerdo, Espaço, C e E vinculadas ao prefab do jogador. A mira mantém alcance de 3 m. A relação entre o Rigidbody do carrinho e o trigger da placa foi conferida novamente. Os 36 ensaios isolados da Cabine passaram, incluindo ordem de coleta, resultado, derrota, repetição e avanço. A configuração da Cabine e os scripts de controle e empurrão foram preservados. A execução física dessa versão continua pendente. [Correção da Bilheteria](VALIDACAO_2C3_BILHETERIA.md#sincronização-da-gaveta-na-v185)
+
 ## Verificações executadas
 
 | Verificação | Resultado |

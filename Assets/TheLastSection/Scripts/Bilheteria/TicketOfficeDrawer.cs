@@ -16,11 +16,25 @@ namespace TheLastSection
         {
             get
             {
-                if (run.IsDrawerOpen)
-                    return run.IsDrawerOpenAt(drawer) ? "Registro disponível nesta gaveta" : drawerName;
+                if (run.IsDrawerSelected(drawer))
+                    return run.IsDrawerOpen ? "Registro disponível nesta gaveta" : "Gaveta abrindo…";
+
+                if (run.IsOpeningDrawer || run.IsDrawerOpen)
+                    return drawerName;
+
 
                 return run.HasRequiredClues ? "[E] " + drawerName : "Leia as duas pistas antes de abrir";
             }
+        }
+
+        private void Update()
+        {
+            if (!run.IsOpeningDrawer || !run.IsDrawerSelected(drawer))
+                return;
+
+            var state = animator.GetCurrentAnimatorStateInfo(0);
+            if (state.fullPathHash == OpenState && state.normalizedTime >= 1f)
+                run.RevealRecord(drawer);
         }
 
         public override void Interact()
