@@ -18,6 +18,8 @@ A v1.91 integra o hall, a sala de 24 poltronas e o setor técnico ampliado na fa
 
 A v1.92 amplia o Saguão, integra nove prefabs modelados no Blender e documenta uma área de 33 m² para a futura Bomboniere. A comparação entre relatório e depoimento foi concluída em Play Mode com transição à Administração. [Saguão e Bomboniere](../Docs/VALIDACAO_7_SAGUAO.md)
 
+A v1.93 integra atendimento e estoque nos 33 m² previstos. Cinco equipamentos acionam clips editáveis na Unity. O ensaio confirmou o recibo opcional e o avanço à Administração. [Bomboniere jogável](../Docs/VALIDACAO_7_BOMBONIERE.md)
+
 ## Auditoria v1.38 — 17/11/2026
 
 A auditoria iniciada em 16/11 foi interrompida pela indisponibilidade do ambiente e retomada com acesso aos arquivos. Os registros iniciais foram conferidos: AUDITORIA ainda estava em rascunho; relatórios auxiliares preservavam a análise. Foram consolidados sem repetir as verificações concluídas, após confirmar que os 247 arquivos inventariados mantinham os mesmos hashes.

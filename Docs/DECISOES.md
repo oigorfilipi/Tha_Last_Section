@@ -83,6 +83,7 @@ Atualizado em 19/11/2026. O usuário autorizou a revisão gráfica 2D e as revis
 | D-077 | 24/11/2026 | Aplicar o blockout ampliado à cena `CinemaPrototipo` e integrar os objetos do puzzle existentes. | A campanha usa o mesmo recurso de cena e mantém o fluxo de progressão. A grade passa a compor o Presente e seu Animator preserva o estado ao trocar de época. [Roteiro integrado](VALIDACAO_7_CABINE.md#cabine-ampliada-na-campanha) |
 | D-078 | 24/11/2026 | Dividir o Saguão ampliado em eixo central e galerias laterais. | O relatório fica a leste, Marta na espera oeste e a comparação no fundo. Os painéis promocionais têm UVs e materiais próprios para receber as imagens pelo Inspector. [Saguão](VALIDACAO_7_SAGUAO.md) |
 | D-079 | 24/11/2026 | Reservar a fachada leste para uma Bomboniere opcional. | A proposta usa fila no Saguão, atendimento em 33 m² e pista ambiental ligada à troca de filme. O interior e a eventual pista serão avaliados em uma entrega específica. [Bomboniere](VALIDACAO_7_SAGUAO.md#bomboniere-proposta) |
+| D-080 | 24/11/2026 | Abrir o interior da Bomboniere nas duas épocas e usar o recibo como leitura opcional no Passado. | A caixa, o refrigerador, a vitrine, a pipoqueira e o dispensador usam clips nos prefabs. A leitura contextualiza a troca de filme e a conclusão da fase segue pela comparação entre relatório e depoimento. [Bomboniere jogável](VALIDACAO_7_BOMBONIERE.md) |
 
 ## Propostas que ainda precisam de decisão
 

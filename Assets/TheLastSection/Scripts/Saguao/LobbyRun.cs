@@ -2,8 +2,8 @@ using UnityEngine;
 
 namespace TheLastSection
 {
-    public enum LobbyDocument { None, Opening, Report, Witness, Photo, Comparison, Record }
-    public enum LobbyAction { Report, Witness, Compare }
+    public enum LobbyDocument { None, Opening, Report, Witness, Photo, Comparison, Record, Receipt }
+    public enum LobbyAction { Report, Witness, Compare, Receipt }
     public enum LobbyConclusion { Continuation, Cancellation, Replacement }
 
     public sealed class LobbyRun : MonoBehaviour
@@ -38,6 +38,9 @@ namespace TheLastSection
                 case LobbyAction.Witness when InPast:
                     HasWitness = true;
                     Show(LobbyDocument.Witness);
+                    break;
+                case LobbyAction.Receipt when InPast:
+                    Show(LobbyDocument.Receipt);
                     break;
                 case LobbyAction.Compare when !InPast && CanCompare:
                     IncorrectChoice = false;

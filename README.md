@@ -4,6 +4,10 @@ The Last Section é um quebra-cabeça 3D em primeira pessoa. Num cinema abandona
 
 O projeto é desenvolvido para a V2 de Projeto de Jogos Digitais II da UNITRI. O alvo é Windows e a direção visual é low poly.
 
+## Bomboniere jogável — v1.93
+
+Na galeria leste do Saguão, a área de atendimento e estoque tem 33 m², cinco equipamentos acionáveis e nove clips com keyframes. No Passado, um recibo junto à caixa complementa a investigação. [Bomboniere](Docs/VALIDACAO_7_BOMBONIERE.md)
+
 ## Saguão ampliado — v1.92
 
 A investigação de Marta ganha um salão de 18,40 × 20,00 m, galerias de espera, nove prefabs produzidos no Blender e painéis com imagens trocáveis no Inspector. A fachada leste reserva a área da futura Bomboniere. [Saguão e Bomboniere](Docs/VALIDACAO_7_SAGUAO.md)
@@ -324,6 +328,7 @@ Unity 6000.6.6f1, C#, URP 17.6.0, Input System 1.20.0 e Unity UI 2.6.0.
 
 | Versão | Entrega |
 |---|---|
+| `v1.93` | [Bomboniere aberta no Saguão](Docs/VALIDACAO_7_BOMBONIERE.md). |
 | `v1.92` | [Saguão ampliado e Bomboniere planejada](Docs/VALIDACAO_7_SAGUAO.md). |
 | `v1.91` | [Cabine ampliada na campanha](Docs/VALIDACAO_7_CABINE.md#cabine-ampliada-na-campanha). |
 | `v1.90` | [Verificação de circulação da Cabine jogável](Docs/VALIDACAO_7_CABINE.md). |

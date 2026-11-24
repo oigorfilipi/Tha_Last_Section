@@ -30,6 +30,8 @@ Na Unity, expanda **Arquitetura do saguão → Divulgação e programação** e 
 
 ## Bomboniere proposta
 
+A planta abaixo registra a proposta da v1.92. A [Bomboniere aberta no Saguão](VALIDACAO_7_BOMBONIERE.md) documenta a integração da v1.93, os equipamentos e a leitura opcional.
+
 A fachada fechada ocupa a parede leste. A área proposta atrás dela mede **5,00 × 6,60 m** e soma **33 m²**. Na planta Unity, sua projeção é de **X 9,20 a 14,20 m** e **Z 0,90 a 7,50 m**.
 
 1. A fila começa na extremidade sul da fachada, paralela à parede. A saída do atendimento fica no extremo norte, voltada para as salas. A proposta reserva uma faixa de cerca de 2 m pelo lado interno do Saguão para organizar a espera.

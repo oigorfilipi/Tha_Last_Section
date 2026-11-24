@@ -16,6 +16,8 @@ namespace TheLastSection
         [SerializeField] private string comparisonTitle;
         [SerializeField] private string recordTitle;
         [SerializeField, TextArea(3, 8)] private string recordBody;
+        [SerializeField] private string receiptTitle;
+        [SerializeField, TextArea(3, 8)] private string receiptBody;
         [SerializeField] private ScreeningCase screeningCase;
 
         public string OpeningTitle => openingTitle;
@@ -29,6 +31,8 @@ namespace TheLastSection
         public string ComparisonTitle => comparisonTitle;
         public string RecordTitle => recordTitle;
         public string RecordBody => recordBody;
+        public string ReceiptTitle => receiptTitle;
+        public string ReceiptBody => receiptBody;
         public Texture2D WitnessPhoto => screeningCase.DeliveryImage;
     }
 }

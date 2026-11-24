@@ -262,6 +262,8 @@ Lia segue a pista da Sala 2 até o saguão. O relatório exposto no presente reg
 
 Na v1.92, o salão de 18,40 × 20,00 m separa a espera de Marta a oeste e a galeria do relatório a leste. A comparação fica no eixo central antes do acesso administrativo. A Bomboniere tem fachada na galeria leste. Sua área de atendimento é proposta como complemento opcional à investigação, com um registro da retomada do atendimento após a troca do filme. [Saguão e Bomboniere](../Docs/VALIDACAO_7_SAGUAO.md)
 
+Na v1.93, Lia pode cruzar a Bomboniere pelas duas passagens da galeria leste. No Passado, a segunda via da caixa menciona uma cliente que procurava as entrevistas após o reinício da projeção. A conclusão da fase continua pela comparação do relatório com o depoimento de Marta. [Bomboniere jogável](../Docs/VALIDACAO_7_BOMBONIERE.md)
+
 #### Percurso do Saguão
 
 | Trecho | Orientação e função |

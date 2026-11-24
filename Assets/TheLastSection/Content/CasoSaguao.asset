@@ -23,4 +23,6 @@ MonoBehaviour:
   comparisonTitle: "O que voltou à tela?"
   recordTitle: "Depoimento de Marta · A troca de filme"
   recordBody: "O relatório afirma que o mesmo filme voltou. Marta viu as entrevistas sobre o fechamento sumirem da tela. O fotograma mostra a lata passando para Inês antes da interrupção. Na Administração, vou procurar a ordem de recolhimento."
+  receiptTitle: "Bomboniere · Segunda via do caixa"
+  receiptBody: "Vendas suspensas durante a interrupção. Reabrimos quando a projeção voltou. Anotação a lápis: «Uma cliente voltou ao balcão e perguntou em que sessão passariam as entrevistas»."
   screeningCase: {fileID: 11400000, guid: 4f2487e864d54b43d9046d3a7efa14fd, type: 2}

@@ -120,6 +120,7 @@ namespace TheLastSection
                 LobbyDocument.Photo => (caseData.PhotoTitle, string.Empty),
                 LobbyDocument.Comparison => (caseData.ComparisonTitle, string.Empty),
                 LobbyDocument.Record => (caseData.RecordTitle, caseData.RecordBody),
+                LobbyDocument.Receipt => (caseData.ReceiptTitle, caseData.ReceiptBody),
                 _ => (caseData.OpeningTitle, caseData.OpeningBody)
             };
 

@@ -35,3 +35,7 @@ Em 24/11/2026, às 11:39 no horário de São Paulo, foi criada a cópia física 
 ## Restauração antes do Saguão ampliado
 
 Em 24/11/2026, às 12:11 no horário de São Paulo, foi criada a cópia `I:\1 - Projetos Pessoais\Jogos\ProvaGabriel-V2\TheLastSection-Restore-v1.91-Pre-Saguao`. A pasta guarda a branch `feature/reestruturacao-geral` em `2e74a98` (`v1.91`), o histórico, os ajustes locais de renderização e pele e o ZIP da Cabine. A comparação dos 3.729 arquivos por SHA-256 e a verificação do Git passaram. A cópia soma 29.797.815 bytes e pode ser duplicada e aberta na Unity 6000.6.6f1.
+
+## Restauração antes de abrir a Bomboniere
+
+Em 24/11/2026, às 16:44 no horário de São Paulo, a cópia `I:\1 - Projetos Pessoais\Jogos\ProvaGabriel-V2\TheLastSection-Restore-v1.92-Pre-Bomboniere` guardou o projeto em `048b955` (`v1.92`), com histórico e ajustes locais. Passaram a comparação SHA-256 de 3.949 arquivos e `git fsck --full --no-dangling`. A cópia soma 36.196.157 bytes. Para restaurar, duplique a pasta e abra a cópia na Unity 6000.6.6f1.

@@ -15,7 +15,7 @@ A revisão mais recente amplia o plano da v1.80. A sequência abaixo governa as 
 | 4 · Gameplay | O jogador confirmou a gaveta da Bilheteria e a reposição do carrinho. A v1.86 amplia a mira do carrinho. A v1.87 corrige o espaço para levantar e o pivô da câmera. A revisão nativa da recuperação, da placa, da câmera e da colisão permanece no roteiro. [Roteiro da Cabine](VALIDACAO_2A.md#agachamento-e-colisões-na-v187) · [Bilheteria](VALIDACAO_2C3_BILHETERIA.md#sincronização-da-gaveta-na-v185) |
 | 5 · Inventário e ferramentas | A v1.88 integra cinco slots. A v1.88.1 libera a lanterna a partir do Corredor de Serviço e inicia cada cena de mãos vazias. Testar os atalhos e o feixe no Editor. [Roteiro do inventário](VALIDACAO_INVENTARIO.md) |
 | 6 · Arte piloto | A v1.89 entrega a cena de comparação Unity com arte Low-Poly e Cinema Toon. A renderização passou em PC e Mobile, incluindo o reteste após o ajuste de luz. A fonte `.blend` aguarda geração no Blender local. [Cabine piloto](CABINE_PILOTO.md) |
-| 7 · Arquitetura e circulação | A v1.91 amplia a Cabine. A v1.92 quase dobra a área do Saguão, com recepção, galerias, espera, investigação e fachada leste reservada para a Bomboniere. O interior e os equipamentos da Bomboniere entram em entrega própria. [Cabine](VALIDACAO_7_CABINE.md#cabine-ampliada-na-campanha) · [Saguão e Bomboniere](VALIDACAO_7_SAGUAO.md) |
+| 7 · Arquitetura e circulação | A v1.91 amplia a Cabine e a v1.92 quase dobra o Saguão. A v1.93 abre 33 m² de Bomboniere com atendimento, estoque e mecanismos. A próxima ampliação prevista é a Bilheteria. [Cabine](VALIDACAO_7_CABINE.md#cabine-ampliada-na-campanha) · [Saguão](VALIDACAO_7_SAGUAO.md) · [Bomboniere](VALIDACAO_7_BOMBONIERE.md) |
 | 8 · Puzzles e dicas | Graduar a dificuldade, espalhar pistas entre áreas e épocas e oferecer três níveis opcionais de ajuda. Jogar cada solução a partir somente das pistas da fase. |
 | 9 · Arte e animações | Produzir Lia, NPCs, equipamentos, móveis e mecanismos com fontes editáveis, rig ou pivôs e clips. Conferir keyframes, colisores e encaixes. |
 | 10 · Luz e terror | Criar corredor longo e escuro com lanterna necessária. Testar leitura do feixe e da saída em Padrão e Econômica, com e sem luz, nas duas épocas quando aplicável. |
@@ -26,7 +26,7 @@ A revisão mais recente amplia o plano da v1.80. A sequência abaixo governa as 
 | 15 · Polimento e entrega | Validar campanha, áudio integrado, keyframes, configurações, créditos, apresentação acadêmica e build quando usada. |
 | 16 · Mapa contínuo | Projeto futuro. A execução depende de autorização específica e de planejamento da progressão, pistas e migração de saves. |
 
-As nove imagens foram usadas como referência de composição. A v1.92 reserva a ampliação leste para a Bomboniere. A primeira proposta é uma área opcional do Saguão com atendimento, estoque e uma pista complementar à história de Marta. [Planta e proposta](VALIDACAO_7_SAGUAO.md#bomboniere-proposta)
+As nove imagens foram usadas como referência de composição. A Bomboniere ocupa a galeria leste do Saguão na v1.93. O recibo do Passado complementa a história de Marta. [Implantação e validação](VALIDACAO_7_BOMBONIERE.md)
 
 | Ambiente | Aplicação proposta |
 |---|---|
