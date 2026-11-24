@@ -260,6 +260,8 @@ A imagem e a leitura são guardadas juntas em **Memórias**. A espectadora vista
 
 Lia segue a pista da Sala 2 até o saguão. O relatório exposto no presente registra a versão comunicada ao público. No passado, Marta, a espectadora de casaco claro, está perto dos bancos. O fotograma pode ser consultado com **J**.
 
+Na v1.92, o salão de 18,40 × 20,00 m separa a espera de Marta a oeste e a galeria do relatório a leste. A comparação fica no eixo central antes do acesso administrativo. A Bomboniere tem fachada na galeria leste. Sua área de atendimento é proposta como complemento opcional à investigação, com um registro da retomada do atendimento após a troca do filme. [Saguão e Bomboniere](../Docs/VALIDACAO_7_SAGUAO.md)
+
 #### Percurso do Saguão
 
 | Trecho | Orientação e função |

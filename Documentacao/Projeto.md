@@ -16,6 +16,8 @@ A etapa de arquitetura começou com a medição da circulação da primeira fase
 
 A v1.91 integra o hall, a sala de 24 poltronas e o setor técnico ampliado na fase jogável. A abertura da grade conduz ao painel, ao compartimento de Helena e à saída. [Cabine ampliada na campanha](../Docs/VALIDACAO_7_CABINE.md#cabine-ampliada-na-campanha)
 
+A v1.92 amplia o Saguão, integra nove prefabs modelados no Blender e documenta uma área de 33 m² para a futura Bomboniere. A comparação entre relatório e depoimento foi concluída em Play Mode com transição à Administração. [Saguão e Bomboniere](../Docs/VALIDACAO_7_SAGUAO.md)
+
 ## Auditoria v1.38 — 17/11/2026
 
 A auditoria iniciada em 16/11 foi interrompida pela indisponibilidade do ambiente e retomada com acesso aos arquivos. Os registros iniciais foram conferidos: AUDITORIA ainda estava em rascunho; relatórios auxiliares preservavam a análise. Foram consolidados sem repetir as verificações concluídas, após confirmar que os 247 arquivos inventariados mantinham os mesmos hashes.

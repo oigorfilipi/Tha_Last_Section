@@ -1,6 +1,7 @@
 # Continuidade do projeto — Passado e Presente / The Last Section
 
 ## Escopo e autorização
+- A v1.92 amplia `Saguao.unity`, integra nove prefabs Blender e deixa a fachada leste preparada para a Bomboniere. O [roteiro do Saguão](Docs/VALIDACAO_7_SAGUAO.md) registra a troca de imagens pelo Inspector, a circulação e a proposta de atendimento.
 - A v1.91 integra a planta ampliada ao puzzle em `CinemaPrototipo.unity`. A cena `CabineAmpliada.unity` registra o blockout de referência. Use o [roteiro integrado](Docs/VALIDACAO_7_CABINE.md#cabine-ampliada-na-campanha) para conferir o percurso e as interações.
 - A v1.90 inicia a etapa 7 com a referência de circulação da Cabine jogável. Consultar o [roteiro](Docs/VALIDACAO_7_CABINE.md) antes do blockout. O teste no Editor usa os colisores e os clips da fase em uma cena temporária.
 - A v1.88.1 limita a disponibilidade da lanterna ao Corredor e fases posteriores e inicia cada cena de mãos vazias. O teste de atalhos e saves no Play Mode está no [roteiro do inventário](Docs/VALIDACAO_INVENTARIO.md).

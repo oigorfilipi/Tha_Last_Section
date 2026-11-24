@@ -4,6 +4,7 @@ Atualizado em **24/11/2026**. Projeto: `I:/1 - Projetos Pessoais/Jogos/ProvaGabr
 
 ## Ponto exato de retomada
 
+- **Saguão ampliado · v1.92.** A sétima fase tem 18,40 × 20,00 m, pé-direito central de 6 m, nove prefabs modelados no Blender e sete superfícies independentes para imagens. A circulação, a comparação e o avanço à Administração passaram na Unity. A Bomboniere tem fachada e planta de atendimento. [Saguão e Bomboniere](VALIDACAO_7_SAGUAO.md)
 - **Cabine ampliada na campanha · v1.91.** `CinemaPrototipo` usa hall, sala com 24 poltronas e área técnica ampliada. A checagem de circulação passou na Unity, e o ensaio automatizado em Play Mode confirmou a solução, o avanço à Bilheteria e a reposição do estado da fase. O percurso manual com teclado e mouse e a escuta seguem no roteiro. [Roteiro integrado](VALIDACAO_7_CABINE.md#cabine-ampliada-na-campanha)
 - **Circulação da Cabine · v1.90.** Passaram a simulação e a consulta de colisores no Unity Editor. O log registrou `CABINE_CIRCULACAO_OK` para as duas épocas, a porta, a grade, o deslocamento de 1,90 m do carrinho e a rota de saída. Em Play Mode, o jogador confirmou a abertura da grade pela placa e a travessia. [Roteiro de circulação](VALIDACAO_7_CABINE.md)
 
@@ -29,7 +30,7 @@ Atualizado em **24/11/2026**. Projeto: `I:/1 - Projetos Pessoais/Jogos/ProvaGabr
 - **4C · Kit e contraste temporal integrados na Bilheteria em v1.68.** Geometria, circulação e mira passaram na inspeção. A renderização e o percurso em Play Mode seguem pendentes. [Roteiro da Bilheteria](VALIDACAO_4C_BILHETERIA.md)
 - **4C · Kit integrado na Cabine em v1.67.** Doze poltronas, pórtico no Passado, rebobinadeira no Presente e cartaz compartilhado. [Roteiro da Cabine](VALIDACAO_4C_CABINE.md)
 - Na 4A, os 95 scripts e 20 estágios HLSL compilaram. Passaram a inspeção da cena e dos dois renderers, 36 ensaios isolados da Cabine e a regressão da campanha. O [roteiro da prova visual](VALIDACAO_4A_CABINE.md) reúne os testes em jogo, a medição de desempenho e o aceite visual pendentes.
-- Base auditada `098c42d` (`v1.37.1`). Auditoria `0bd7360` (`v1.38`). Entrega anterior `d99f759` (`v1.90`). Versão do aplicativo **1.91.0**. A campanha completa foi testada em Play Mode na **1.76.1**.
+- Base auditada `098c42d` (`v1.37.1`). Auditoria `0bd7360` (`v1.38`). Entrega anterior `2e74a98` (`v1.91`). Versão do aplicativo **1.92.0**. A campanha completa foi testada em Play Mode na **1.76.1**.
 - **Ensaio de Novo Jogo e Continuar.** Os eventos gravados na cena e 19 verificações isoladas confirmaram cancelamento, reinício da campanha e retomada na Bilheteria com uma memória. A execução na Unity segue pendente. [Ensaio curto](VALIDACAO_CAMPANHA_V1_76.md#ensaio-curto-de-novo-jogo-e-continuar)
 - **Áudio e legibilidade da Cabine.** Conferidos os 18 WAV, os vínculos do mixer, 52 medidas de interface e o filtro monocromático nos dois níveis de qualidade. Testes de escuta e renderização pendentes. [Ensaio da Cabine](VALIDACAO_CAMPANHA_V1_76.md#ensaio-de-áudio-e-legibilidade-na-cabine)
 - **Entrega documental v1.77.** Reúne o teste de campanha e o roteiro acadêmico. A versão jogável testada foi a **1.76.1**.
@@ -389,9 +390,10 @@ Estimativas de escopo restante, a partir dos critérios de cada etapa do [Roadma
 | Gameplay fundamental | 20% | Completar os testes de controles, colisões, pausa e recuperação em jogo. |
 | Inventário e ferramentas | 20% | Refinar modelo e animações da lanterna e testar atalhos, persistência e feixe. |
 | Direção artística e piloto | 30% | Finalizar a fonte `.blend` e aprovar a leitura da arte piloto na fase. |
-| Remodelação e Level Design | 85% | Jogar a Cabine com teclado e mouse e ampliar a arquitetura das outras fases, incluindo Saguão e Bomboniere. |
+| Remodelação e Level Design | 78% | Jogar a Cabine e o Saguão com teclado e mouse e ampliar a arquitetura das demais fases. |
+| Bomboniere | 85% | Montar o interior e o atendimento, modelar equipamentos e testar a pista opcional. |
 | Puzzles e dicas | 85% | Graduar dificuldade, encadear pistas e testar soluções da campanha. |
-| Modelagem e animações | 90% | Produzir novos modelos, rigs, clips, fontes Blender e integração. |
+| Modelagem e animações | 85% | Produzir equipamentos da Bomboniere, personagens, rigs, clips e as demais fontes Blender. |
 | Iluminação, terror e efeitos | 85% | Refinar iluminação dinâmica, tratamento de épocas e áreas escuras. |
 | NPCs e interações opcionais | 95% | Adicionar personagens, diálogos, gestos e uso de mobiliário. |
 | Narrativa e cutscenes | 90% | Implementar introdução, Timeline e narrativa ambiental. |

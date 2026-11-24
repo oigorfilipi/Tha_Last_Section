@@ -12,6 +12,8 @@ O comando de circulação da v1.90 abre `CinemaPrototipo` em uma cena temporári
 
 Na v1.91 a cena usa as dimensões da Cabine ampliada e os clips de abertura da porta, da grade e do compartimento. O comando inclui a verificação dos acessos impedidos por época, as rotas de coleta e o alcance dos volumes de gatilho. [Cabine ampliada na campanha](../Docs/VALIDACAO_7_CABINE.md#cabine-ampliada-na-campanha)
 
+Na v1.92, `Saguao.unity` usa prefabs com FBX de mobiliário, sinalização e iluminação produzidos no Blender. As superfícies de arte são malhas com UVs próprias e usam materiais URP editáveis pelo campo **Base Map**. Os colisores pertencem aos prefabs do mobiliário e à arquitetura na cena. [Modelos e validação do Saguão](../Docs/VALIDACAO_7_SAGUAO.md)
+
 ## Auditoria técnica v1.38 — 17/11/2026
 
 Esta versão documenta a base de código `098c42d` / aplicativo `1.37.1`. Não altera scripts, cenas, prefabs, shaders, pacotes ou PlayerSettings. A [auditoria](../Docs/AUDITORIA.md) concentra os achados e a matriz de validação; [STATUS](../Docs/STATUS.md) define a retomada.

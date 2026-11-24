@@ -31,3 +31,7 @@ O trabalho de reestruturação segue na branch indicada no [Roadmap](ROADMAP.md#
 ## Restauração antes da Cabine ampliada
 
 Em 24/11/2026, às 11:39 no horário de São Paulo, foi criada a cópia física `I:\1 - Projetos Pessoais\Jogos\ProvaGabriel-V2\TheLastSection-Restore-v1.90-Pre-Cabine`. Ela preserva a branch `feature/reestruturacao-geral` em `d99f759` (`v1.90`), o histórico Git, as três edições preexistentes e o pacote da Cabine com os arquivos extraídos. Os 3.690 arquivos somam 29.000.586 bytes. A comparação por SHA-256 e `git fsck --full --no-dangling` passaram. Para recuperar essa revisão, duplique a pasta e abra a cópia com a Unity 6000.6.6f1.
+
+## Restauração antes do Saguão ampliado
+
+Em 24/11/2026, às 12:11 no horário de São Paulo, foi criada a cópia `I:\1 - Projetos Pessoais\Jogos\ProvaGabriel-V2\TheLastSection-Restore-v1.91-Pre-Saguao`. A pasta guarda a branch `feature/reestruturacao-geral` em `2e74a98` (`v1.91`), o histórico, os ajustes locais de renderização e pele e o ZIP da Cabine. A comparação dos 3.729 arquivos por SHA-256 e a verificação do Git passaram. A cópia soma 29.797.815 bytes e pode ser duplicada e aberta na Unity 6000.6.6f1.
