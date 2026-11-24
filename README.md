@@ -4,6 +4,10 @@ The Last Section é um quebra-cabeça 3D em primeira pessoa. Num cinema abandona
 
 O projeto é desenvolvido para a V2 de Projeto de Jogos Digitais II da UNITRI. O alvo é Windows e a direção visual é low poly.
 
+## Manutenção ampliada — v1.95
+
+A terceira fase ocupa 16,20 × 19,00 m, com oficina, consulta técnica e galeria do quadro. O módulo e o diagrama no Passado permitem restaurar o circuito no Presente. O registro das 22h17 libera o Depósito. [Manutenção](Docs/VALIDACAO_7_MANUTENCAO.md)
+
 ## Bilheteria ampliada — v1.94
 
 A segunda fase ocupa 16,40 × 18,60 m, com fila, quadro de sessões, guichês envidraçados e um arquivo de serviço. O canhoto e o mapa levam à gaveta central, que revela o registro de Inês no fim da animação. [Bilheteria](Docs/VALIDACAO_7_BILHETERIA.md)
@@ -333,6 +337,7 @@ Unity 6000.6.6f1, C#, URP 17.6.0, Input System 1.20.0 e Unity UI 2.6.0.
 | Versão | Entrega |
 |---|---|
 | `v1.94` | [Bilheteria ampliada](Docs/VALIDACAO_7_BILHETERIA.md). |
+| `v1.95` | [Manutenção ampliada](Docs/VALIDACAO_7_MANUTENCAO.md). |
 | `v1.93` | [Bomboniere aberta no Saguão](Docs/VALIDACAO_7_BOMBONIERE.md). |
 | `v1.92` | [Saguão ampliado e Bomboniere planejada](Docs/VALIDACAO_7_SAGUAO.md). |
 | `v1.91` | [Cabine ampliada na campanha](Docs/VALIDACAO_7_CABINE.md#cabine-ampliada-na-campanha). |

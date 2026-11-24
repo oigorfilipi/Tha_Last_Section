@@ -85,6 +85,7 @@ Atualizado em 19/11/2026. O usuário autorizou a revisão gráfica 2D e as revis
 | D-079 | 24/11/2026 | Reservar a fachada leste para uma Bomboniere opcional. | A proposta usa fila no Saguão, atendimento em 33 m² e pista ambiental ligada à troca de filme. O interior e a eventual pista serão avaliados em uma entrega específica. [Bomboniere](VALIDACAO_7_SAGUAO.md#bomboniere-proposta) |
 | D-080 | 24/11/2026 | Abrir o interior da Bomboniere nas duas épocas e usar o recibo como leitura opcional no Passado. | A caixa, o refrigerador, a vitrine, a pipoqueira e o dispensador usam clips nos prefabs. A leitura contextualiza a troca de filme e a conclusão da fase segue pela comparação entre relatório e depoimento. [Bomboniere jogável](VALIDACAO_7_BOMBONIERE.md) |
 | D-081 | 24/11/2026 | Ampliar a Bilheteria em torno da fila, dos dois guichês e do acesso central do arquivo. | A persiana do Presente e a grade do Passado situam as pistas originais. As gavetas mantêm as posições identificadas e o clip que libera o registro de retirada. [Bilheteria ampliada](VALIDACAO_7_BILHETERIA.md) |
+| D-082 | 24/11/2026 | Organizar a Manutenção em bancada oeste, consulta leste e galeria do quadro. | A bancada e o ponto de consulta ancoram as pistas do Passado. No Presente, o conduíte guia do circuito ao registro. [Manutenção ampliada](VALIDACAO_7_MANUTENCAO.md) |
 
 ## Propostas que ainda precisam de decisão
 

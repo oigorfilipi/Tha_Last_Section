@@ -441,3 +441,5 @@ A v1.76 estendeu o kit e o contraste temporal a A Última Sessão. As dez fases 
 **Reestruturação 7 · Bomboniere — v1.93.** O Editor confirmou as rotas em ambas as épocas e nove clips com curvas editáveis. O teste de Play Mode atravessou a área, acionou os cinco equipamentos e manteve a progressão do Saguão ao consultar o recibo opcional. [Roteiro](VALIDACAO_7_BOMBONIERE.md)
 
 **Reestruturação 7 · Bilheteria ampliada — v1.94.** A consulta de colisores cobriu a fila, os desvios e a passagem de serviço. A fase passou em Play Mode nas duas ordens de leitura, com pausa durante a abertura da gaveta, retorno de época, gravação da memória e avanço à Manutenção. [Roteiro](VALIDACAO_7_BILHETERIA.md)
+
+**Reestruturação 7 · Manutenção ampliada — v1.95.** Passaram a circulação nas duas épocas, a interação com as sete estações, a liberação animada do registro, a memória e a transição ao Depósito em Play Mode. [Roteiro](VALIDACAO_7_MANUTENCAO.md)

@@ -22,6 +22,8 @@ A v1.93 integra atendimento e estoque nos 33 m² previstos. Cinco equipamentos a
 
 A v1.94 amplia a Bilheteria e integra cinco módulos Blender. O ensaio percorreu a fila e o acesso de serviço, leu as pistas nas duas épocas, conferiu a abertura da gaveta e avançou à Manutenção. [Bilheteria ampliada](../Docs/VALIDACAO_7_BILHETERIA.md)
 
+A v1.95 amplia a Manutenção e integra cinco módulos Blender. Em Play Mode, o circuito liberou o registro no quadro 35 e a leitura abriu o Depósito. [Manutenção ampliada](../Docs/VALIDACAO_7_MANUTENCAO.md)
+
 ## Auditoria v1.38 — 17/11/2026
 
 A auditoria iniciada em 16/11 foi interrompida pela indisponibilidade do ambiente e retomada com acesso aos arquivos. Os registros iniciais foram conferidos: AUDITORIA ainda estava em rascunho; relatórios auxiliares preservavam a análise. Foram consolidados sem repetir as verificações concluídas, após confirmar que os 247 arquivos inventariados mantinham os mesmos hashes.

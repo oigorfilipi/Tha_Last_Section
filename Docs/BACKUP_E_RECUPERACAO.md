@@ -43,3 +43,7 @@ Em 24/11/2026, às 16:44 no horário de São Paulo, a cópia `I:\1 - Projetos Pe
 ## Restauração antes da Bilheteria ampliada
 
 Em 24/11/2026, às 17:13 no horário de São Paulo, a cópia `I:\1 - Projetos Pessoais\Jogos\ProvaGabriel-V2\TheLastSection-Restore-v1.93-Pre-Bilheteria` guardou o projeto em `4e536b9` (`v1.93`), com histórico Git e ajustes locais. Passaram a comparação SHA-256 de 4.144 arquivos e `git fsck --full --no-dangling`. A cópia soma 43.093.156 bytes. Para restaurar, duplique a pasta e abra a cópia na Unity 6000.6.6f1.
+
+## Restauração antes da Manutenção ampliada
+
+Para a entrega de 24/11/2026, a cópia física `I:\1 - Projetos Pessoais\Jogos\ProvaGabriel-V2\TheLastSection-Restore-v1.94-Pre-Manutencao` guardou a revisão `650f0ce` (`v1.94`), seu histórico e os ajustes locais. Os 4.235 arquivos somam 48.798.811 bytes. A comparação por SHA-256 e `git fsck --full --no-dangling` passaram. Duplique a pasta antes de abri-la na Unity 6000.6.6f1.

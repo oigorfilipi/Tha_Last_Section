@@ -28,3 +28,5 @@ Abra **Manutenção** pelo menu ou pela conclusão da Bilheteria. Os estados do 
 | Legibilidade | Confira os rótulos em **Padrão** e **Econômica**, de frente e ao passar pelo quadro. |
 
 A revisão seguinte foi registrada no [roteiro do mapa do Depósito](VALIDACAO_3D_DEPOSITO.md).
+
+A v1.95 amplia a planta e valida a circulação e a investigação no [ensaio nativo atualizado](VALIDACAO_7_MANUTENCAO.md).

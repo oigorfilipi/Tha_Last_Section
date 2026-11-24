@@ -4,6 +4,7 @@ Atualizado em **24/11/2026**. Projeto: `I:/1 - Projetos Pessoais/Jogos/ProvaGabr
 
 ## Ponto exato de retomada
 
+- **Manutenção ampliada · v1.95.** A terceira fase tem 16,20 × 19,00 m, cinco modelos Blender, bancada a oeste, consulta a leste e quadro ao fundo. O ensaio nas duas épocas confirmou o circuito das 22h17, o registro e o avanço ao Depósito. [Roteiro da Manutenção](VALIDACAO_7_MANUTENCAO.md)
 - **Bilheteria ampliada · v1.94.** A segunda fase tem 16,40 × 18,60 m, cinco módulos Blender, guichês envidraçados e arquivo de serviço. Passaram a circulação nas duas épocas e o ensaio de pistas, gavetas, memória e avanço à Manutenção. [Roteiro da Bilheteria](VALIDACAO_7_BILHETERIA.md)
 - **Bomboniere jogável · v1.93.** O Saguão ganhou 33 m² de atendimento e estoque, nove prefabs Blender, cinco equipamentos interativos e nove clips. O recibo no Passado é uma leitura opcional. O ensaio nativo confirmou as duas passagens, a operação dos equipamentos e o avanço à Administração. [Roteiro da Bomboniere](VALIDACAO_7_BOMBONIERE.md)
 - **Saguão ampliado · v1.92.** A sétima fase tem 18,40 × 20,00 m, pé-direito central de 6 m, nove prefabs modelados no Blender e sete superfícies independentes para imagens. A circulação, a comparação e o avanço à Administração passaram na Unity. A Bomboniere tem fachada e planta de atendimento. [Saguão e Bomboniere](VALIDACAO_7_SAGUAO.md)
@@ -32,7 +33,7 @@ Atualizado em **24/11/2026**. Projeto: `I:/1 - Projetos Pessoais/Jogos/ProvaGabr
 - **4C · Kit e contraste temporal integrados na Bilheteria em v1.68.** Geometria, circulação e mira passaram na inspeção. A renderização e o percurso em Play Mode seguem pendentes. [Roteiro da Bilheteria](VALIDACAO_4C_BILHETERIA.md)
 - **4C · Kit integrado na Cabine em v1.67.** Doze poltronas, pórtico no Passado, rebobinadeira no Presente e cartaz compartilhado. [Roteiro da Cabine](VALIDACAO_4C_CABINE.md)
 - Na 4A, os 95 scripts e 20 estágios HLSL compilaram. Passaram a inspeção da cena e dos dois renderers, 36 ensaios isolados da Cabine e a regressão da campanha. O [roteiro da prova visual](VALIDACAO_4A_CABINE.md) reúne os testes em jogo, a medição de desempenho e o aceite visual pendentes.
-- Base auditada `098c42d` (`v1.37.1`). Auditoria `0bd7360` (`v1.38`). Entrega anterior `4e536b9` (`v1.93`). Versão do aplicativo **1.94.0**. A campanha completa foi testada em Play Mode na **1.76.1**.
+- Base auditada `098c42d` (`v1.37.1`). Auditoria `0bd7360` (`v1.38`). Entrega anterior `650f0ce` (`v1.94`). Versão do aplicativo **1.95.0**. A campanha completa foi testada em Play Mode na **1.76.1**.
 - **Ensaio de Novo Jogo e Continuar.** Os eventos gravados na cena e 19 verificações isoladas confirmaram cancelamento, reinício da campanha e retomada na Bilheteria com uma memória. A execução na Unity segue pendente. [Ensaio curto](VALIDACAO_CAMPANHA_V1_76.md#ensaio-curto-de-novo-jogo-e-continuar)
 - **Áudio e legibilidade da Cabine.** Conferidos os 18 WAV, os vínculos do mixer, 52 medidas de interface e o filtro monocromático nos dois níveis de qualidade. Testes de escuta e renderização pendentes. [Ensaio da Cabine](VALIDACAO_CAMPANHA_V1_76.md#ensaio-de-áudio-e-legibilidade-na-cabine)
 - **Entrega documental v1.77.** Reúne o teste de campanha e o roteiro acadêmico. A versão jogável testada foi a **1.76.1**.
@@ -392,11 +393,12 @@ Estimativas de escopo restante, a partir dos critérios de cada etapa do [Roadma
 | Gameplay fundamental | 20% | Completar os testes de controles, colisões, pausa e recuperação em jogo. |
 | Inventário e ferramentas | 20% | Refinar modelo e animações da lanterna e testar atalhos, persistência e feixe. |
 | Direção artística e piloto | 30% | Finalizar a fonte `.blend` e aprovar a leitura da arte piloto na fase. |
-| Remodelação e Level Design | 68% | Jogar as áreas ampliadas com teclado e mouse e ampliar a arquitetura das demais fases. |
+| Remodelação e Level Design | 62% | Jogar as áreas ampliadas com teclado e mouse e ampliar a arquitetura das demais fases, começando pelo Depósito. |
+| Manutenção | 10% | Fazer o percurso completo com teclado e mouse no executável e conferir a leitura das placas e a escuta. |
 | Bilheteria | 15% | Conferir a fase inteira com teclado e mouse, revisar a escuta e testar a build Windows. |
 | Bomboniere | 15% | Fazer percurso manual, ajustar som e efeitos dos equipamentos e conferir a área na build Windows. |
 | Puzzles e dicas | 85% | Graduar dificuldade, encadear pistas e testar soluções da campanha. |
-| Modelagem e animações | 78% | Produzir personagens, rigs, clips e as demais fontes Blender. |
+| Modelagem e animações | 75% | Produzir personagens, rigs, clips e as demais fontes Blender. |
 | Iluminação, terror e efeitos | 85% | Refinar iluminação dinâmica, tratamento de épocas e áreas escuras. |
 | NPCs e interações opcionais | 95% | Adicionar personagens, diálogos, gestos e uso de mobiliário. |
 | Narrativa e cutscenes | 90% | Implementar introdução, Timeline e narrativa ambiental. |

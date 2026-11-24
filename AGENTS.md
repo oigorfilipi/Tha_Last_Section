@@ -1,6 +1,7 @@
 # Continuidade do projeto — Passado e Presente / The Last Section
 
 ## Escopo e autorização
+- A v1.95 amplia a Manutenção da campanha para 16,20 × 19,00 m e integra cinco modelos Blender. O [roteiro da Manutenção](Docs/VALIDACAO_7_MANUTENCAO.md) registra a circulação, a abertura do registro no quadro 35 e o avanço ao Depósito.
 - A v1.94 amplia `Bilheteria.unity` para 16,40 × 18,60 m, com novos guichês, fila e arquivo. O [roteiro da Bilheteria](Docs/VALIDACAO_7_BILHETERIA.md) registra os módulos Blender, a investigação nas duas épocas e o avanço à Manutenção.
 - A v1.93 abre a Bomboniere no Saguão com entrada sul, saída norte, nove prefabs Blender, cinco mecanismos e uma leitura opcional no Passado. Os clips e o [roteiro da Bomboniere](Docs/VALIDACAO_7_BOMBONIERE.md) registram a circulação e a regressão da investigação.
 - A v1.92 amplia `Saguao.unity`, integra nove prefabs Blender e deixa a fachada leste preparada para a Bomboniere. O [roteiro do Saguão](Docs/VALIDACAO_7_SAGUAO.md) registra a troca de imagens pelo Inspector, a circulação e a proposta de atendimento.
