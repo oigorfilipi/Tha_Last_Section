@@ -24,6 +24,8 @@ A v1.94 amplia a Bilheteria e integra cinco módulos Blender. O ensaio percorreu
 
 A v1.95 amplia a Manutenção e integra cinco módulos Blender. Em Play Mode, o circuito liberou o registro no quadro 35 e a leitura abriu o Depósito. [Manutenção ampliada](../Docs/VALIDACAO_7_MANUTENCAO.md)
 
+A v1.96 amplia o Depósito e integra cinco modelos Blender. O ensaio executou as duas ordens de encaixe com a física do Unity, confirmou a reposição e abriu o Corredor de Serviço. [Depósito ampliado](../Docs/VALIDACAO_7_DEPOSITO.md)
+
 ## Auditoria v1.38 — 17/11/2026
 
 A auditoria iniciada em 16/11 foi interrompida pela indisponibilidade do ambiente e retomada com acesso aos arquivos. Os registros iniciais foram conferidos: AUDITORIA ainda estava em rascunho; relatórios auxiliares preservavam a análise. Foram consolidados sem repetir as verificações concluídas, após confirmar que os 247 arquivos inventariados mantinham os mesmos hashes.

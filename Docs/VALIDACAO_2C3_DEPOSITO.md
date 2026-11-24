@@ -27,3 +27,5 @@ Abra **MenuPrincipal** na Unity 6000.6.6f1. Entre no **Depósito** pelo resultad
 | Etiqueta e avanço | No Presente, leia a etiqueta das 22h17. **Próxima fase** deve abrir o **Corredor de Serviço**. Ao repetir pelo resultado, as caixas devem voltar às posições iniciais. Confira a etiqueta em **Memórias** após fechar e reabrir. |
 
 A [revisão do Corredor de Serviço](VALIDACAO_2C3_CORREDOR.md) foi autorizada e concluída em código e configuração. Os casos do Depósito ainda aguardam Play Mode.
+
+Na v1.96, o [ensaio em Play Mode do Depósito ampliado](VALIDACAO_7_DEPOSITO.md) confirmou os casos de caixa incorreta, espaço ocupado, reposição e passagem. Use as posições das vagas da cena atual para repetir a obstrução.

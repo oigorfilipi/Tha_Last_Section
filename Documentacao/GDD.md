@@ -174,6 +174,8 @@ A leitura confirma a descoberta e salva o registro no arquivo de memórias. O te
 
 O registro da manutenção leva Lia ao depósito. No presente, duas caixas bloqueiam a passagem de serviço. No passado, a sala ainda tem espaço para manobrar e o mapa indica onde guardar cada caixa. Lia combina o quadrado com a vaga à esquerda da própria fileira e o círculo com a vaga à direita. O HUD conta as duas vagas, que ficam verdes ao receber a caixa correta. Ele aponta o símbolo restante a partir do primeiro encaixe. Uma vaga obstruída pede espaço livre ou a reposição das caixas.
 
+Na v1.96, a triagem a oeste concentra o mapa e a reposição. As estantes numeradas guardam latas de filme aos lados da área de manobra. No Presente, a passagem de transferência conduz às marcas de Inês. [Depósito ampliado](../Docs/VALIDACAO_7_DEPOSITO.md)
+
 #### Percurso do Depósito
 
 | Trecho | Orientação e função |

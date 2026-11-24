@@ -20,6 +20,8 @@ Na v1.94, as duas pistas e as três gavetas foram reposicionadas na cena da Bilh
 
 Na v1.95, a cena Manutencao organiza a arquitetura em entrada, oficina e consulta, e galeria. O quadro, o módulo instalado, o compartimento e o registro foram movidos juntos para preservar o alinhamento do Animator e dos comandos. O evento original **RevealContents** no quadro 35 foi confirmado em Play Mode. [Manutenção ampliada](../Docs/VALIDACAO_7_MANUTENCAO.md)
 
+Na v1.96, os vínculos de DepotCrateBay conservam as duas versões de cada caixa. A cena reposiciona os corpos rígidos, os gatilhos de vaga, os sinais e os pisos de manobra. O ensaio em Play Mode moveu as caixas com CharacterController e PushRigidbody e confirmou a consulta de ocupação. [Depósito ampliado](../Docs/VALIDACAO_7_DEPOSITO.md)
+
 ## Auditoria técnica v1.38 — 17/11/2026
 
 Esta versão documenta a base de código `098c42d` / aplicativo `1.37.1`. Não altera scripts, cenas, prefabs, shaders, pacotes ou PlayerSettings. A [auditoria](../Docs/AUDITORIA.md) concentra os achados e a matriz de validação; [STATUS](../Docs/STATUS.md) define a retomada.
