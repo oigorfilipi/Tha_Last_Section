@@ -10278,6 +10278,44 @@ MonoBehaviour:
   m_Name:
   m_EditorClassIdentifier:
   projector: {fileID: 1183}
+--- !u!1 &188800005 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 1001, guid: 097f298777fc67d1d9d6c473cb3fc81c, type: 3}
+  m_PrefabInstance: {fileID: 1177}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &188800001 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 1040, guid: 097f298777fc67d1d9d6c473cb3fc81c, type: 3}
+  m_PrefabInstance: {fileID: 1177}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 188800005}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 965d0b4b581a469a9c0177f1109253c8, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+--- !u!1001 &188800002
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 3004, guid: 3e60dbe8a4a84b4a8353bfa0184f047f, type: 3}
+      propertyPath: inventory
+      value:
+      objectReference: {fileID: 188800001}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 3e60dbe8a4a84b4a8353bfa0184f047f, type: 3}
+--- !u!224 &188800003 stripped
+RectTransform:
+  m_CorrespondingSourceObject: {fileID: 3001, guid: 3e60dbe8a4a84b4a8353bfa0184f047f, type: 3}
+  m_PrefabInstance: {fileID: 188800002}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0
@@ -10291,3 +10329,4 @@ SceneRoots:
   - {fileID: 2174}
   - {fileID: 2180}
   - {fileID: 2307}
+  - {fileID: 188800003}

@@ -18,7 +18,8 @@ namespace TheLastSection
         public int MarksRead { get; private set; }
         public int MarkCount => route.Length;
         public bool IsRouteOpen => MarksRead == MarkCount;
-        public bool CanCollect => projector.CurrentEra == CinemaEra.Past && !flashlight.IsHeld;
+        public bool HasFlashlight => flashlight.IsOwned;
+        public bool CanCollect => projector.CurrentEra == CinemaEra.Past && !HasFlashlight;
         public string NextMarkHint => IsRouteOpen ? string.Empty : route[MarksRead].SearchHint;
 
         private void Start()
@@ -28,11 +29,7 @@ namespace TheLastSection
 
         public bool CollectFlashlight()
         {
-            if (Document != CorridorDocument.None || !CanCollect)
-                return false;
-
-            flashlight.Equip();
-            return true;
+            return Document == CorridorDocument.None && CanCollect && flashlight.TryCollect();
         }
 
         public bool IsConfirmed(CorridorMark mark)
@@ -58,12 +55,6 @@ namespace TheLastSection
             MarksRead++;
             if (IsRouteOpen)
                 exitGate.Play("Abrir", 0, 0f);
-        }
-
-        public void ToggleFlashlight()
-        {
-            if (Document == CorridorDocument.None && Cursor.lockState == CursorLockMode.Locked)
-                flashlight.Toggle();
         }
 
         public void ReadRecord()

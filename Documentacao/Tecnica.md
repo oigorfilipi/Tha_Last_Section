@@ -141,13 +141,19 @@ A cena **CorredorServico** tem um posto de vigia, um corredor principal e a saí
 
 | Componente | Responsabilidade |
 |---|---|
-| `PlayerFlashlight` | Vincula o equipamento à câmera, ativa o modelo em mãos e controla o Spot Light. Verifica alcance, ângulo e o primeiro collider atingido pelo feixe. |
+| `PlayerFlashlight` | Acompanha o item selecionado no inventário, ativa o modelo em mãos e controla o Spot Light que é filho da câmera. Verifica alcance, ângulo e o primeiro collider atingido pelo feixe. |
 | `CorridorMark` | Revela as faixas sob o feixe e troca para o indicador verde quando a marca é registrada. |
 | `CorridorRun` | Verifica a época, a coleta, a ordem das marcas e a conclusão. Aciona o Animator ao registrar a última marca. |
 | `CorridorStation` | Associa os colliders da bancada e do registro final às ações de interação. |
 | `CorridorCase`, `CorridorHud` e `CorridorProgress` | Fornecem os textos de CasoCorredor, mostram o objetivo e salvam o registro em `TheLastSection.Corredor.Record`. |
 
-O prefab **Lanterna** contém o modelo low poly usado na bancada e em mãos. Em **Equipamento da lanterna → Feixe da lanterna**, ajuste alcance, intensidade e abertura do componente **Light**. Em **Investigação do corredor**, ajuste a ordem na lista **Route**. Cada marca tem o próprio collider, a localização **Search Hint** e dois grupos de faixas editáveis. Com a lanterna ligada no Presente, `CorridorHud` combina a localização atual com o comando E.
+O prefab **Lanterna** contém o modelo low poly usado na bancada e em mãos. No prefab **Jogador**, em **Câmera → Equipamento da lanterna → Feixe da lanterna**, ajuste alcance, intensidade e abertura do componente **Light**. Em **Investigação do corredor**, ajuste a ordem na lista **Route**. Cada marca tem o próprio collider, a localização **Search Hint** e dois grupos de faixas editáveis. Com a lanterna ligada no Presente, `CorridorHud` combina a localização atual com o comando E.
+
+### Inventário da campanha
+
+`PlayerInventory` no prefab **Jogador** grava os IDs dos cinco itens e a seleção numa única chave PlayerPrefs, `TheLastSection.Inventory`. `LanternaInventario.asset` define o ID persistente `flashlight`. Alterar um ID exige migração de saves. As ferramentas opcionais podem ser cadastradas no campo **Other Items** quando tiverem comportamento ou coleta implementados.
+
+`InventoryControls` usa as ações **Slot1** a **Slot5**, **EmptyHands** e **ToggleFlashlight** no mapa **Player**. O prefab **InventarioHUD** recebe a referência do inventário de cada cena. Os textos e fundos podem ser ajustados no prefab. A barra se oculta durante pausas e leituras. [Roteiro de validação](../Docs/VALIDACAO_INVENTARIO.md)
 
 A **Grade da saída lateral** reutiliza o Animator **Grade** e o clip **AbrirGrade**. O BoxCollider está na **Folha**, que se move entre os quadros 0, 15 e 51. O bloco acima da passagem esconde a folha aberta. A etiqueta do Depósito habilita a fase no menu, e o registro da saída é lido pelo arquivo **Memórias**.
 

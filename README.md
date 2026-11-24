@@ -219,7 +219,9 @@ A direção futura é Low-Poly Stylized com Cel Shading, Presente azul acolhedor
 | C | Segurar para agachar |
 | Mouse | Olhar |
 | E | Interagir com o projetor, programa, porta ou botão na mira |
-| F | Ligar ou desligar a lanterna na Fase 5 |
+| 1–5 | Selecionar um slot do inventário |
+| 0 | Guardar a ferramenta e ficar de mãos vazias |
+| F | Ligar ou desligar a lanterna equipada |
 | J | Consultar o programa, as pistas, o mapa, a ficha descoberta, o fotograma ou os documentos |
 | Enter | Fechar a leitura e retomar a tentativa |
 | Esc | Abrir ou fechar o menu de pausa, ou voltar das Configurações |
@@ -249,7 +251,7 @@ A direção futura é Low-Poly Stylized com Cel Shading, Presente azul acolhedor
 ## Fase 5 · Corredor de Serviço
 
 1. Com a etiqueta do Depósito salva, abra **Corredor de Serviço** no menu e leia a abertura.
-2. Troque para o Passado com **E** no projetor. Procure a placa **Lanterna** no posto de vigia à esquerda e pegue o equipamento com **E**. Use **F** para ligar ou desligar a luz.
+2. Na primeira visita, troque para o Passado com **E** no projetor. Procure a placa **Lanterna** no posto de vigia à esquerda e pegue o equipamento com **E**. Se a lanterna já estiver na barra, use **1** para equipá-la. Use **F** para ligar ou desligar a luz.
 3. Volte ao Presente. Ilumine o rodapé e use **E** em cada par de marcas na ordem do objetivo. Procure primeiro à esquerda, depois à direita antes da curva e, por fim, à esquerda no corredor lateral. A faixa do piso indica onde virar.
 4. Com três marcas registradas, aguarde a grade da **Saída lateral** subir. Atravesse e leia o **Registro** com **E**. Use **Próxima fase** para abrir a Sala 2 ou consulte a descoberta em **Memórias**.
 
@@ -306,6 +308,7 @@ Unity 6000.6.6f1, C#, URP 17.6.0, Input System 1.20.0 e Unity UI 2.6.0.
 
 | Versão | Entrega |
 |---|---|
+| `v1.88` | [Inventário persistente em cinco slots e lanterna equipada pela barra](Docs/VALIDACAO_INVENTARIO.md). |
 | `v1.87` | [Altura para levantar e posição da câmera ao agachar](Docs/VALIDACAO_2A.md#agachamento-e-colisões-na-v187). |
 | `v1.86` | [Reposição e área de mira do carrinho na Cabine](Docs/VALIDACAO_2A.md#recuperação-e-mira-na-v186). |
 | `v1.85` | [A leitura da Bilheteria aguarda a abertura da gaveta](Docs/VALIDACAO_2C3_BILHETERIA.md#sincronização-da-gaveta-na-v185). |

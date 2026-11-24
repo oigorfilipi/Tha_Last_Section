@@ -14,5 +14,6 @@ MonoBehaviour:
   m_EditorClassIdentifier:
   openingTitle: "Corredor de Serviço"
   openingBody: "A etiqueta de Inês menciona duas faixas no rodapé. No presente, a luz do corredor quase não alcança o chão. Vou procurar a lanterna no antigo posto de vigia e seguir as marcas até a saída lateral."
+  openingBodyWithFlashlight: "A etiqueta de Inês fala de marcas no rodapé. Já estou com a lanterna. Preciso voltar ao presente, iluminar as marcas na ordem e abrir caminho até a saída lateral."
   recordTitle: "Registro da saída lateral · 22h19"
   recordBody: "Saída principal interditada. Inês saiu pela grade lateral com a lata lacrada e entrou pela porta de serviço da Sala 2. O último rolo daquela sala ainda pode guardar uma imagem da entrega."

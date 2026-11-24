@@ -35,8 +35,6 @@ namespace TheLastSection
 
             if (keyboard.enterKey.wasPressedThisFrame)
                 run.CloseOpening();
-            if (keyboard.fKey.wasPressedThisFrame)
-                run.ToggleFlashlight();
         }
 
         private void LateUpdate()
@@ -47,7 +45,7 @@ namespace TheLastSection
             marksLabel.text = $"Marcas registradas  {run.MarksRead}/{run.MarkCount}";
             flashlightLabel.text = flashlight.IsHeld
                 ? (flashlight.IsOn ? "[F] Desligar lanterna" : "[F] Ligar lanterna")
-                : "Lanterna no posto de vigia do passado";
+                : run.HasFlashlight ? "[1] Equipar lanterna" : "Lanterna no posto de vigia do passado";
             interactionLabel.text = playerInteraction.Prompt;
             interactionLabel.enabled = run.Document == CorridorDocument.None &&
                 !string.IsNullOrEmpty(playerInteraction.Prompt);
@@ -67,19 +65,22 @@ namespace TheLastSection
 
             var result = document == CorridorDocument.Record;
             heading.text = result ? caseData.RecordTitle : caseData.OpeningTitle;
-            body.text = result ? caseData.RecordBody : caseData.OpeningBody;
+            body.text = result ? caseData.RecordBody :
+                (run.HasFlashlight ? caseData.OpeningBodyWithFlashlight : caseData.OpeningBody);
             closeButton.SetActive(!result);
             resultButtons.SetActive(result);
         }
 
         private string Objective(bool inPast)
         {
-            if (!flashlight.IsHeld)
+            if (!run.HasFlashlight)
                 return inPast ? "Pegue a lanterna na bancada do posto de vigia" : "Troque para o passado e procure a lanterna";
             if (inPast)
                 return "Volte ao presente com a lanterna";
             if (run.IsRouteOpen)
                 return "Atravesse a grade e leia o registro da saída lateral";
+            if (!flashlight.IsHeld)
+                return "Equipe a lanterna com 1 e ilumine o rodapé";
             return flashlight.IsOn
                 ? $"{run.NextMarkHint} · Mire e use [E]"
                 : "Ligue a lanterna com F e ilumine o rodapé";

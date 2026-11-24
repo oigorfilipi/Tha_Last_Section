@@ -4,26 +4,42 @@ namespace TheLastSection
 {
     public sealed class PlayerFlashlight : MonoBehaviour
     {
-        [SerializeField] private Transform view;
+        [SerializeField] private InventoryItem item;
         [SerializeField] private GameObject heldModel;
         [SerializeField] private Light beam;
 
-        public bool IsHeld { get; private set; }
+        private PlayerInventory inventory;
+
+        public bool IsOwned => inventory.Contains(item);
+        public bool IsHeld => item != null && inventory.SelectedItem == item;
         public bool IsOn => IsHeld && beam.enabled;
 
-        private void Awake()
+        private void Awake() => inventory = GetComponentInParent<PlayerInventory>();
+
+        private void OnEnable()
         {
-            transform.SetParent(view, false);
+            inventory.Changed += RefreshEquipment;
+            RefreshEquipment();
         }
 
-        public void Equip()
-        {
-            if (IsHeld)
-                return;
+        private void Start() => RefreshEquipment();
 
-            IsHeld = true;
-            heldModel.SetActive(true);
-            beam.enabled = true;
+        private void OnDisable()
+        {
+            inventory.Changed -= RefreshEquipment;
+            heldModel.SetActive(false);
+            beam.enabled = false;
+        }
+
+        public bool TryCollect() => inventory.TryCollect(item);
+
+        private void RefreshEquipment()
+        {
+            var held = IsHeld;
+            if (heldModel.activeSelf == held)
+                return;
+            heldModel.SetActive(held);
+            beam.enabled = held;
         }
 
         public void Toggle()

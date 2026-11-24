@@ -46,6 +46,7 @@ namespace TheLastSection
             PlayerPrefs.DeleteKey(AdministrationProgress.SaveKey);
             PlayerPrefs.DeleteKey(ArchiveProgress.SaveKey);
             PlayerPrefs.DeleteKey(FinaleProgress.SaveKey);
+            PlayerPrefs.DeleteKey(PlayerInventory.SaveKey);
             PlayerPrefs.Save();
         }
     }

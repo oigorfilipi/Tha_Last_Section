@@ -12,6 +12,12 @@ namespace TheLastSection
             ? "[E] Pegar lanterna"
             : "[E] Ler registro da saída lateral";
 
+        private void Start()
+        {
+            if (action == CorridorStationAction.Flashlight && run.HasFlashlight)
+                gameObject.SetActive(false);
+        }
+
         public override void Interact()
         {
             if (action == CorridorStationAction.Record)

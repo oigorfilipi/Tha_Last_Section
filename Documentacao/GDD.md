@@ -199,6 +199,8 @@ As caixas estacionadas no passado assumem as mesmas posições no presente. Quan
 
 A etiqueta do Depósito leva Lia ao corredor. No passado, o posto de vigia ainda guarda uma lanterna, e a porta do corredor está fechada. Lia pega a lanterna na bancada e retorna ao presente com ela.
 
+A partir dessa descoberta, a lanterna acompanha Lia pelo cinema. O primeiro dos cinco slots é reservado à ferramenta. Lia pode guardá-la e voltar a equipá-la quando precisar investigar um lugar escuro. Os rodapés do corredor apresentam esse uso antes de liberar a saída para a Sala 2.
+
 #### Percurso do Corredor de Serviço
 
 | Trecho | Orientação e função |
