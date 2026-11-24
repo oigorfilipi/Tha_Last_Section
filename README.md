@@ -4,6 +4,10 @@ The Last Section é um quebra-cabeça 3D em primeira pessoa. Num cinema abandona
 
 O projeto é desenvolvido para a V2 de Projeto de Jogos Digitais II da UNITRI. O alvo é Windows e a direção visual é low poly.
 
+## Cabine piloto — v1.89
+
+A cena de comparação do Cine Aurora reúne cinco modelos Low-Poly e 24 materiais Cinema Toon. Na Unity, abra **The Last Section → Cabine piloto → Abrir comparação**. A câmera mantém o mesmo enquadramento no Presente em azul e âmbar e no Passado em preto e branco. A renderização e o reteste do ajuste de luz passaram nos perfis PC e Mobile. O arquivo Blender permanece pendente. [Cabine piloto](Docs/CABINE_PILOTO.md)
+
 ## Carrinho da Cabine — v1.76.1
 
 O colisor do carrinho usa um material de baixo atrito para facilitar o empurrão sobre a placa. No reteste em Play Mode, o jogador confirmou que o carrinho se moveu e a grade abriu. [Roteiro da Cabine](Docs/VALIDACAO_2A.md#retorno-da-cabine-em-v1761)
@@ -308,6 +312,7 @@ Unity 6000.6.6f1, C#, URP 17.6.0, Input System 1.20.0 e Unity UI 2.6.0.
 
 | Versão | Entrega |
 |---|---|
+| `v1.89` | [Cabine piloto editável na Unity, com comparação entre as épocas](Docs/CABINE_PILOTO.md). |
 | `v1.88.1` | [Lanterna a partir do Corredor e atalhos para equipar e guardar](Docs/VALIDACAO_INVENTARIO.md). |
 | `v1.88` | [Inventário persistente em cinco slots e lanterna equipada pela barra](Docs/VALIDACAO_INVENTARIO.md). |
 | `v1.87` | [Altura para levantar e posição da câmera ao agachar](Docs/VALIDACAO_2A.md#agachamento-e-colisões-na-v187). |

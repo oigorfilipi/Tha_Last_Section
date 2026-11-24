@@ -1,11 +1,12 @@
 # Estado para continuidade
 
-Atualizado em **23/11/2026**. Projeto: `I:/1 - Projetos Pessoais/Jogos/ProvaGabriel-V2/My project`.
+Atualizado em **24/11/2026**. Projeto: `I:/1 - Projetos Pessoais/Jogos/ProvaGabriel-V2/My project`.
 
 ## Ponto exato de retomada
 
 - **Lanterna · v1.88.1.** O usuário relatou a lanterna na fase inicial e dificuldade para guardá-la. As quatro primeiras fases ocultam a lanterna mesmo com um save antigo. As cenas começam de mãos vazias. O mesmo número equipa e guarda, com **Q** e **0** também disponíveis. Compilação e ensaios isolados passaram. A conferência em Play Mode está no [roteiro do inventário](VALIDACAO_INVENTARIO.md).
-- **Inventário e ferramentas · v1.88.** Cinco slots com persistência, mãos vazias e lanterna integrada às dez fases. O primeiro slot é reservado à lanterna. Passaram a compilação, 30 ensaios de inventário, 29 do Corredor e a regressão da campanha. Falta conferir a barra, o modelo e o feixe em Play Mode. A próxima etapa é a Cabine piloto de arte após autorização. [Roteiro do inventário](VALIDACAO_INVENTARIO.md)
+- **Arte piloto · v1.89.** A Unity abriu a cena editável e registrou `CABINE_UNITY_OK` com 68 renderizadores. Dois retestes após o ajuste de iluminação registraram `CABINE_RENDER_OK` em PC e Mobile. O Passado continuou monocromático. Ainda há serrilhado fino em algumas bordas. A geração do `.blend` permanece pendente. [Cabine piloto](CABINE_PILOTO.md)
+- **Inventário e ferramentas · v1.88.** Cinco slots com persistência, mãos vazias e lanterna integrada às dez fases. O primeiro slot é reservado à lanterna. Passaram a compilação, 30 ensaios de inventário, 29 do Corredor e a regressão da campanha. O usuário confirmou que funcionou e autorizou a Cabine piloto de arte. [Roteiro do inventário](VALIDACAO_INVENTARIO.md)
 - **Gameplay · v1.87.** Ajustados o espaço para levantar e a descida do pivô da câmera ao agachar. A compilação Editor/Player e os 12 ensaios isolados do controlador passaram. A continuidade foi autorizada. Falta registrar o contato da cápsula, a câmera, a mira e a placa da Cabine em Play Mode. [Roteiro da Cabine](VALIDACAO_2A.md#agachamento-e-colisões-na-v187)
 - **Gameplay · v1.86.** O jogador confirmou o encurralamento no canto direito do fundo e a reposição na primeira revisão. A mira ganhou uma área própria que cobre a caixa de filme e as bordas. Falta confirmar a mira ampliada e a ativação física da placa no mesmo ensaio. [Recuperação e mira na Cabine](VALIDACAO_2A.md#recuperação-e-mira-na-v186)
 - **Gameplay · v1.85.** O jogador confirmou a correção da gaveta da Bilheteria. O log da sessão registra a fase, o Play Mode e o retorno ao menu. [Cabine](VALIDACAO_2A.md#regressão-da-cabine-na-v185) · [Bilheteria](VALIDACAO_2C3_BILHETERIA.md#sincronização-da-gaveta-na-v185)
@@ -25,7 +26,7 @@ Atualizado em **23/11/2026**. Projeto: `I:/1 - Projetos Pessoais/Jogos/ProvaGabr
 - **4C · Kit e contraste temporal integrados na Bilheteria em v1.68.** Geometria, circulação e mira passaram na inspeção. A renderização e o percurso em Play Mode seguem pendentes. [Roteiro da Bilheteria](VALIDACAO_4C_BILHETERIA.md)
 - **4C · Kit integrado na Cabine em v1.67.** Doze poltronas, pórtico no Passado, rebobinadeira no Presente e cartaz compartilhado. [Roteiro da Cabine](VALIDACAO_4C_CABINE.md)
 - Na 4A, os 95 scripts e 20 estágios HLSL compilaram. Passaram a inspeção da cena e dos dois renderers, 36 ensaios isolados da Cabine e a regressão da campanha. O [roteiro da prova visual](VALIDACAO_4A_CABINE.md) reúne os testes em jogo, a medição de desempenho e o aceite visual pendentes.
-- Base auditada `098c42d` (`v1.37.1`). Auditoria `0bd7360` (`v1.38`). Entrega anterior `e3c6bf2` (`v1.76`). Versão do aplicativo **1.88.1**. A campanha completa foi testada em Play Mode na **1.76.1**.
+- Base auditada `098c42d` (`v1.37.1`). Auditoria `0bd7360` (`v1.38`). Entrega anterior `e3c6bf2` (`v1.76`). Versão do aplicativo **1.89.0**. A campanha completa foi testada em Play Mode na **1.76.1**.
 - **Ensaio de Novo Jogo e Continuar.** Os eventos gravados na cena e 19 verificações isoladas confirmaram cancelamento, reinício da campanha e retomada na Bilheteria com uma memória. A execução na Unity segue pendente. [Ensaio curto](VALIDACAO_CAMPANHA_V1_76.md#ensaio-curto-de-novo-jogo-e-continuar)
 - **Áudio e legibilidade da Cabine.** Conferidos os 18 WAV, os vínculos do mixer, 52 medidas de interface e o filtro monocromático nos dois níveis de qualidade. Testes de escuta e renderização pendentes. [Ensaio da Cabine](VALIDACAO_CAMPANHA_V1_76.md#ensaio-de-áudio-e-legibilidade-na-cabine)
 - **Entrega documental v1.77.** Reúne o teste de campanha e o roteiro acadêmico. A versão jogável testada foi a **1.76.1**.
