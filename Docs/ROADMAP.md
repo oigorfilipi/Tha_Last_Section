@@ -10,7 +10,7 @@ A revisão mais recente amplia o plano da v1.80. A sequência abaixo governa as 
 |---|---|
 | 0 · Backup | Cópia física, tag e branch criadas. Arquivos, estados Git e presença das cenas conferidos. Abertura no Editor pendente. |
 | 1 · Auditoria e planejamento | Inventário atual, dependências e conflitos registrados. Referências organizadas por ambiente. |
-| 2 · Estrutura e animações | Mapear o que está serializado ou é criado em execução. Inventariar clips, controllers, curvas, eventos e movimentos controlados por código. Documentar exceções e peças prioritárias para o Animator. |
+| 2 · Estrutura e animações | Inventário e vínculos conferidos na v1.82. O teste isolado reproduziu a liberação antecipada do registro da Bilheteria. A conferência em Play Mode está descrita nos docs. [Estrutura](ESTRUTURA_DO_PROJETO.md) · [Animações](ANIMACOES.md) |
 | 3 · Blender e Unity | Provar criação de um `.blend` com keyframes e exportação. Abrir o FBX na Unity, conferir escala, eixo, pivô, materiais e curvas. O Blender 5.2.2 LTS responde no PowerShell do usuário. A execução direta pelo Codex permanece bloqueada. |
 | 4 · Gameplay | Revisar interações, controle, câmera, colisão e retorno por fase. Revalidar troca temporal, chave, carrinho, grade, resultado e avanço na Cabine. |
 | 5 · Inventário e ferramentas | Cinco slots nas teclas 1–5, mãos vazias, equipar, guardar e persistir. Testar coleta com inventário cheio, reposição da lanterna, progresso e ferramentas obrigatórias. |

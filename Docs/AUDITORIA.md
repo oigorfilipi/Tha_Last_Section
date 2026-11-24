@@ -17,6 +17,10 @@ Base conferida em 23/11/2026, commit `92a4367`. O inventário atual inclui 95 sc
 
 A leitura atual se limitou ao inventário, arquivo de build, dependências, Canvas e pontos de integração do código. O planejamento e os critérios estão no [Roadmap](ROADMAP.md#reestruturação-geral--sequência-de-entregas).
 
+### Auditoria de estrutura e animações
+
+A v1.82 conferiu 7.379 documentos de cenas e prefabs, os 13 clips e seus 13 controllers. As 14 curvas originais somam 54 keyframes. A inspeção rastreou os eventos até os scripts que recebem cada chamada. O caso prioritário da Bilheteria foi reproduzido em teste isolado. O registro aceita leitura e gravação com a gaveta no início da abertura. A confirmação por mira e colisão depende da Unity. [Inventário de animações](ANIMACOES.md) · [Estrutura do projeto](ESTRUTURA_DO_PROJETO.md)
+
 ## 1. Diagnóstico executivo
 
 Existe uma campanha de dez fases, com investigação temporal, objetivos, puzzles distintos, memórias persistentes, menus e configurações. O projeto não precisa ser recriado. Os 91 scripts próprios têm responsabilidades relativamente pequenas; cenas, prefabs, materiais, textos e animações já são recursos editáveis. Os problemas principais são a falta de evidência recente do percurso completo, riscos físicos e temporais, interrupção do avanço pelo menu e distância entre a apresentação atual e a nova direção artística.

@@ -6,7 +6,7 @@ The Last Section é o jogo 3D da equipe para a V2 de Projeto de Jogos Digitais I
 
 ## Início da reestruturação
 
-A base publicada v1.80 foi guardada em uma cópia independente com histórico Git, configurações, cenas e as três edições locais. A branch de trabalho foi criada a partir do mesmo commit. A primeira inspeção atualizou o inventário e mapeou dependências de controle, puzzles, animações, salvamento e interface. A próxima etapa detalha a estrutura e as animações. [Recuperação](../Docs/BACKUP_E_RECUPERACAO.md) · [Sequência de entregas](../Docs/ROADMAP.md#reestruturação-geral--sequência-de-entregas)
+A base publicada v1.80 foi guardada em uma cópia independente com histórico Git, configurações, cenas e as três edições locais. A branch de trabalho foi criada a partir do mesmo commit. A primeira inspeção atualizou o inventário e mapeou dependências de controle, puzzles, animações, salvamento e interface. O inventário da v1.82 identificou os clips, onde são usados e a liberação antecipada do registro na Bilheteria em teste isolado. A próxima etapa é provar a integração entre Blender e Unity. [Animações](../Docs/ANIMACOES.md) · [Recuperação](../Docs/BACKUP_E_RECUPERACAO.md) · [Sequência de entregas](../Docs/ROADMAP.md#reestruturação-geral--sequência-de-entregas)
 
 ## Auditoria v1.38 — 17/11/2026
 

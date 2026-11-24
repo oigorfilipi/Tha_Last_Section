@@ -71,6 +71,7 @@ Atualizado em 19/11/2026. O usuário autorizou a revisão gráfica 2D e as revis
 | D-065 | 23/11/2026 | Reforçar a identidade de cinema do Presente com materiais e cores variados. O usuário vai escolher e substituir os efeitos sonoros baixados. | Provar a nova direção em uma sala e preservar a leitura do Passado em preto e branco. Registrar origem e licença dos efeitos incorporados. [Revisão visual](ROADMAP.md#revisão-visual-e-de-interface--retorno-do-jogador) |
 | D-066 | 23/11/2026 | Preservar a base na main, usar a cópia física como recuperação e desenvolver na branch feature/reestruturacao-geral. | A tag backup-pre-reestruturacao identifica o commit v1.80. As edições locais fazem parte da cópia. [Recuperação](BACKUP_E_RECUPERACAO.md) |
 | D-067 | 23/11/2026 | Seguir a sequência da reestruturação geral e validar a direção artística na Cabine antes de estender o kit. | A interface entra depois das dependências de gameplay, inventário e direção de arte. A posição da Bomboniere será decidida no projeto de circulação. |
+| D-068 | 23/11/2026 | Preservar controle responsivo e física nos scripts e priorizar keyframes para movimentos planejados de personagens, mecanismos e UI. | O inventário registra as curvas, os pivôs e os eventos a preservar. A liberação de objetos interativos deverá acompanhar a posição física da abertura. [Animações](ANIMACOES.md) |
 
 ## Propostas que ainda precisam de decisão
 
