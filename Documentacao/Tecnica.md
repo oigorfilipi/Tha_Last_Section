@@ -16,6 +16,8 @@ Na v1.92, `Saguao.unity` usa prefabs com FBX de mobiliário, sinalização e ilu
 
 Na v1.93, `ConcessionEquipment` usa o Animator de cada prefab para abrir, fechar ou acionar o equipamento. Os movimentos ficam nos nove clips de `Animations/Bomboniere` e usam os pivôs nos FBX. O recibo usa a leitura de `LobbyHud` e tem texto editável no asset `CasoSaguao`. [Modelos, keyframes e validação da Bomboniere](../Docs/VALIDACAO_7_BOMBONIERE.md)
 
+Na v1.94, as duas pistas e as três gavetas foram reposicionadas na cena da Bilheteria. `TicketOfficeDrawer` observa o fim do estado **Abrir** do Animator para exibir o registro de retirada. Os guichês e as estantes têm colisores no prefab. O quadro de sessões usa placas Unity editáveis sobre a malha do modelo. [Bilheteria ampliada](../Docs/VALIDACAO_7_BILHETERIA.md)
+
 ## Auditoria técnica v1.38 — 17/11/2026
 
 Esta versão documenta a base de código `098c42d` / aplicativo `1.37.1`. Não altera scripts, cenas, prefabs, shaders, pacotes ou PlayerSettings. A [auditoria](../Docs/AUDITORIA.md) concentra os achados e a matriz de validação; [STATUS](../Docs/STATUS.md) define a retomada.

@@ -1,5 +1,7 @@
 # Validação 3B · Mapa da Bilheteria
 
+O [roteiro da Bilheteria ampliada](VALIDACAO_7_BILHETERIA.md) registra a planta e os testes da v1.94.
+
 ## Resultado na v1.56
 
 Dois divisores demarcam a fila antes do projetor. A passadeira termina no atendimento. A travessa e o piso de madeira identificam o **Arquivo da fila B** além dos guichês. Oito placas distinguem as áreas e as pistas. Os nomes das gavetas indicam posição, e os intervalos de assentos continuam no mapa.

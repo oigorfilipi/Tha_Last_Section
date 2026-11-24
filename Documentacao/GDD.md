@@ -98,6 +98,8 @@ Lia leva a indicação de Helena à bilheteria. O canhoto ficou no balcão esque
 
 #### Percurso da Bilheteria
 
+Na v1.94, a fila leva ao projetor num salão com guichês envidraçados. A passagem central leva ao arquivo de serviço e às gavetas da fila B. O canhoto no guichê esquerdo do Presente e o mapa no guichê direito do Passado apontam para o registro de Inês na gaveta central. [Bilheteria ampliada](../Docs/VALIDACAO_7_BILHETERIA.md)
+
 | Trecho | Orientação e função |
 |---|---|
 | Fila | Dois divisores demarcam a chegada e deixam espaço para alcançar o projetor e contornar o atendimento pelos dois lados. |

@@ -439,3 +439,5 @@ A v1.76 estendeu o kit e o contraste temporal a A Última Sessão. As dez fases 
 **Reestruturação 7 · Saguão ampliado — v1.92.** A consulta nativa confirmou oito trechos de circulação e a validação em Play Mode cobriu as fontes, a comparação, a memória e o avanço à Administração. A fase traz nove prefabs de modelos Blender e sete materiais independentes para as artes. A Bomboniere tem fachada e planta de atendimento propostas na galeria leste. [Roteiro](VALIDACAO_7_SAGUAO.md)
 
 **Reestruturação 7 · Bomboniere — v1.93.** O Editor confirmou as rotas em ambas as épocas e nove clips com curvas editáveis. O teste de Play Mode atravessou a área, acionou os cinco equipamentos e manteve a progressão do Saguão ao consultar o recibo opcional. [Roteiro](VALIDACAO_7_BOMBONIERE.md)
+
+**Reestruturação 7 · Bilheteria ampliada — v1.94.** A consulta de colisores cobriu a fila, os desvios e a passagem de serviço. A fase passou em Play Mode nas duas ordens de leitura, com pausa durante a abertura da gaveta, retorno de época, gravação da memória e avanço à Manutenção. [Roteiro](VALIDACAO_7_BILHETERIA.md)

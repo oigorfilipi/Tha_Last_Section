@@ -39,3 +39,7 @@ Em 24/11/2026, às 12:11 no horário de São Paulo, foi criada a cópia `I:\1 - 
 ## Restauração antes de abrir a Bomboniere
 
 Em 24/11/2026, às 16:44 no horário de São Paulo, a cópia `I:\1 - Projetos Pessoais\Jogos\ProvaGabriel-V2\TheLastSection-Restore-v1.92-Pre-Bomboniere` guardou o projeto em `048b955` (`v1.92`), com histórico e ajustes locais. Passaram a comparação SHA-256 de 3.949 arquivos e `git fsck --full --no-dangling`. A cópia soma 36.196.157 bytes. Para restaurar, duplique a pasta e abra a cópia na Unity 6000.6.6f1.
+
+## Restauração antes da Bilheteria ampliada
+
+Em 24/11/2026, às 17:13 no horário de São Paulo, a cópia `I:\1 - Projetos Pessoais\Jogos\ProvaGabriel-V2\TheLastSection-Restore-v1.93-Pre-Bilheteria` guardou o projeto em `4e536b9` (`v1.93`), com histórico Git e ajustes locais. Passaram a comparação SHA-256 de 4.144 arquivos e `git fsck --full --no-dangling`. A cópia soma 43.093.156 bytes. Para restaurar, duplique a pasta e abra a cópia na Unity 6000.6.6f1.
