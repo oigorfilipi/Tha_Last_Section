@@ -4,6 +4,7 @@ Atualizado em **23/11/2026**. Projeto: `I:/1 - Projetos Pessoais/Jogos/ProvaGabr
 
 ## Ponto exato de retomada
 
+- **Prova Blender → Unity · v1.83.** Blender 5.2.2 LTS gerou a alavanca editável e o FBX. A conferência binária confirmou dimensões, pivô, três materiais e a animação de 25 amostras. O validador C# compilou. Falta executar **Tools → The Last Section → Validar prova Blender** na Unity para conferir o resultado importado. [Fluxo Blender → Unity](PIPELINE_BLENDER_UNITY.md)
 - **Estrutura e animações · v1.82.** Conferidos 12 cenas, 29 prefabs, 13 clips, 13 controllers, 14 curvas originais e seis eventos. O teste isolado da Bilheteria confirmou que o registro aceita leitura e gravação no início da abertura. Conferir por mira e colisão na Unity. A próxima etapa é a prova Blender–Unity com modelo, pivô, escala, exportação e keyframes. [Estrutura](ESTRUTURA_DO_PROJETO.md) · [Animações](ANIMACOES.md)
 - **Reestruturação geral · v1.81.** Backup conferido, tag local `backup-pre-reestruturacao` criada e branch `feature/reestruturacao-geral` aberta. A main publicada continua em `92a4367`. O inventário e o plano atualizado estão na [auditoria](AUDITORIA.md#retomada-da-reestruturação) e no [Roadmap](ROADMAP.md#reestruturação-geral--sequência-de-entregas). [Backup e recuperação](BACKUP_E_RECUPERACAO.md)
 - **Cabine · Carrinho confirmado em Play Mode na v1.76.1.** O jogador confirmou que o carrinho se moveu e a grade abriu. O Editor registrou a importação do material físico antes da partida. [Roteiro da Cabine](VALIDACAO_2A.md#retorno-da-cabine-em-v1761)
@@ -361,7 +362,7 @@ Auxiliares usados na inspeção original: `C:/Users/Igore/AppData/Local/Temp/TLS
 
 - Mensagem da entrega: `[Documentação] Registrada a auditoria e o plano de revisão - v1.38`.
 - Tag documental correspondente: `v1.38`. Consultar o hash real no Git com `git show --no-patch v1.38`; não inserir um hash autorreferente no próprio commit.
-- Branch de trabalho: `main`. Repositório: `https://github.com/oigorfilipi/Tha_Last_Section.git`.
+- A auditoria original usou a branch `main`. A reestruturação usa `feature/reestruturacao-geral` no mesmo repositório.
 - Em 17/11, a consulta `git ls-remote origin refs/heads/main` falhou com **Could not resolve host: github.com**. Publicação remota não concluída; não existe release criada por esta entrega. Não presumir que o remoto corresponde ao histórico local.
 - Título previsto para a release, quando a conexão permitir: **v1.38 - Auditoria e Plano de Revisão**. Resumo: diagnóstico estático da base 1.37.1, cobertura das dez fases, prioridades e roadmap, registros de continuidade, checklist acadêmico e testes na Unity pendentes; sem alterações de gameplay.
 - Após restabelecer acesso remoto, conferir o histórico remoto antes de enviar; nunca usar force push para resolver divergência sem análise. Commit/tag locais não são prova de publicação.

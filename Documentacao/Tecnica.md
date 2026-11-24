@@ -6,6 +6,8 @@ A base jogável 1.76.1 usa Unity 6000.6.6f1 e tem 95 scripts, 29 prefabs e 13 cl
 
 A etapa 2 mapeou o conteúdo editável, o uso dos prefabs e as relações entre scripts e Animator. Os modelos futuros devem expor encaixes e pivôs no prefab. Os clips existentes dependem dos caminhos e dos eventos listados no inventário. [Estrutura](../Docs/ESTRUTURA_DO_PROJETO.md) · [Animações](../Docs/ANIMACOES.md)
 
+A prova de integração da v1.83 preserva um arquivo fonte Blender ao lado do gerador e importa apenas sua exportação FBX em Assets. As três chaves autoradas e as 25 amostras exportadas foram conferidas. O validador pode ser aberto pelo menu Tools do Editor. [Fluxo Blender → Unity](../Docs/PIPELINE_BLENDER_UNITY.md)
+
 ## Auditoria técnica v1.38 — 17/11/2026
 
 Esta versão documenta a base de código `098c42d` / aplicativo `1.37.1`. Não altera scripts, cenas, prefabs, shaders, pacotes ou PlayerSettings. A [auditoria](../Docs/AUDITORIA.md) concentra os achados e a matriz de validação; [STATUS](../Docs/STATUS.md) define a retomada.
