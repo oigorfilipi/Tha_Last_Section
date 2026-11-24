@@ -8404,6 +8404,10 @@ PrefabInstance:
       propertyPath: m_Materials.Array.data[0]
       value:
       objectReference: {fileID: 2100000, guid: 3c4d4d17a6604454a9e65b92d2577f68, type: 2}
+    - target: {fileID: 1013, guid: 097f298777fc67d1d9d6c473cb3fc81c, type: 3}
+      propertyPath: extraInteractionArea
+      value:
+      objectReference: {fileID: 9542}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -8596,7 +8600,13 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 1001, guid: f607c9a28652b4ac17c8a768a96ea55d, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 9541}
+    - targetCorrespondingSourceObject: {fileID: 1001, guid: f607c9a28652b4ac17c8a768a96ea55d, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 9542}
   m_SourcePrefab: {fileID: 100100000, guid: f607c9a28652b4ac17c8a768a96ea55d, type: 3}
 --- !u!1001 &1203
 PrefabInstance:
@@ -9068,6 +9078,51 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a9498be2354b8eabf469d7a53dd7bfd6, type: 3}
   m_Name:
   m_EditorClassIdentifier:
+--- !u!1 &9540 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 1001, guid: f607c9a28652b4ac17c8a768a96ea55d, type: 3}
+  m_PrefabInstance: {fileID: 1194}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &9541
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 9540}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b95463ea50be4333abc8cb7051ecb1d4, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  run: {fileID: 1199}
+  cartCollider: {fileID: 9543}
+--- !u!65 &9542
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 9540}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 1.02, y: 1.08, z: 0.9}
+  m_Center: {x: 0, y: 0.54, z: 0}
+--- !u!65 &9543 stripped
+BoxCollider:
+  m_CorrespondingSourceObject: {fileID: 1031, guid: f607c9a28652b4ac17c8a768a96ea55d, type: 3}
+  m_PrefabInstance: {fileID: 1194}
+  m_PrefabAsset: {fileID: 0}
 --- !u!4 &1195 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 1002, guid: f607c9a28652b4ac17c8a768a96ea55d, type: 3}

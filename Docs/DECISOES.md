@@ -74,6 +74,7 @@ Atualizado em 19/11/2026. O usuário autorizou a revisão gráfica 2D e as revis
 | D-068 | 23/11/2026 | Preservar controle responsivo e física nos scripts e priorizar keyframes para movimentos planejados de personagens, mecanismos e UI. | O inventário registra as curvas, os pivôs e os eventos a preservar. A liberação de objetos interativos deverá acompanhar a posição física da abertura. [Animações](ANIMACOES.md) |
 | D-069 | 23/11/2026 | Modelar em metros, manter o arquivo fonte no Blender e exportar FBX com pivôs nomeados e animação. | A alavanca valida a escala e a animação no importador antes de aplicar o fluxo aos ambientes. [Fluxo Blender → Unity](PIPELINE_BLENDER_UNITY.md) |
 | D-070 | 23/11/2026 | Sincronizar a disponibilidade do registro da Bilheteria com o fim do estado de abertura no Animator. | O clip continua compartilhado com a Administração. A condição acompanha o progresso do Animator. [Correção](VALIDACAO_2C3_BILHETERIA.md#sincronização-da-gaveta-na-v185) |
+| D-071 | 23/11/2026 | Permitir reposição do carrinho antes da pressão da placa quando a posição inicial estiver livre. | A área de mira alcança a caixa de filme e as bordas. O primeiro sólido bloqueia a mira, e a placa exige o collider físico. [Recuperação e mira na Cabine](VALIDACAO_2A.md#recuperação-e-mira-na-v186) |
 
 ## Propostas que ainda precisam de decisão
 

@@ -6,7 +6,7 @@ O ensaio da v1.82 reproduziu leitura e gravação com o Animator ainda no iníci
 
 O clip compartilhado de **0,55 s** e o prefab da gaveta permaneceram iguais. O prefab conserva o estado do Animator quando sai da época. O código usa o progresso do Animator para acompanhar o tempo efetivo do clip. [Inventário de animações](ANIMACOES.md)
 
-Passaram 12 verificações específicas do tempo da gaveta e 44 da Bilheteria, com a abertura em 0%, 50% e 99%, seleção incorreta, conclusão, repetição e avanço. Também passaram 36 verificações da Cabine e 53.367 asserções de regressão com APIs substitutas. A compilação dos 95 scripts de gameplay passou para Player e Editor. O teste de mira, collider e animação na Unity segue no roteiro abaixo.
+Passaram 12 verificações específicas do tempo da gaveta e 44 da Bilheteria, com a abertura em 0%, 50% e 99%, seleção incorreta, conclusão, repetição e avanço. Também passaram 36 verificações da Cabine e 53.367 asserções de regressão com APIs substitutas. A compilação dos 95 scripts de gameplay passou para Player e Editor. O jogador confirmou que o teste funcionou na Unity. O log da sessão registra entrada na Bilheteria, Play Mode e retorno ao menu. O destino Manutenção passou no ensaio isolado.
 
 ## Resultado na v1.45
 
@@ -35,4 +35,4 @@ Abra **MenuPrincipal** no Unity 6000.6.6f1. Para usar uma campanha vazia sem sub
 | Pausa e época | Pause no início da abertura e retome. Confira que o registro só aparece depois de a gaveta terminar. Se retornar ao Passado e depois ao Presente, confira o estado da gaveta e a disponibilidade do registro. |
 | Avanço, memória e repetição | **Próxima fase** abre a Manutenção. Confirme o registro em **Memórias** após fechar e reabrir. Em outra conclusão, use **Jogar novamente**. A fase reabre com as duas pistas pendentes, as gavetas fechadas e a memória anterior disponível no menu. |
 
-O percurso anterior da campanha abriu a Bilheteria e avançou até o final. O comportamento da gaveta da v1.85 ainda aguarda a conferência em Play Mode. [Validação da campanha v1.76.1](VALIDACAO_CAMPANHA_V1_76.md)
+O percurso anterior da campanha abriu a Bilheteria e avançou até o final. O jogador confirmou a correção da gaveta da v1.85 em Play Mode. [Validação da campanha v1.76.1](VALIDACAO_CAMPANHA_V1_76.md)

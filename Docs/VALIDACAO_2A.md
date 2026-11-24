@@ -14,6 +14,20 @@ No reteste de 23/11/2026, o jogador confirmou que o carrinho se moveu e a grade 
 
 A inspeção conferiu as entradas WASD/setas, mouse, Shift esquerdo, Espaço, C e E vinculadas ao prefab do jogador. A mira mantém alcance de 3 m. A relação entre o Rigidbody do carrinho e o trigger da placa foi conferida novamente. Os 36 ensaios isolados da Cabine passaram, incluindo ordem de coleta, resultado, derrota, repetição e avanço. A configuração da Cabine e os scripts de controle e empurrão foram preservados. A execução física dessa versão continua pendente. [Correção da Bilheteria](VALIDACAO_2C3_BILHETERIA.md#sincronização-da-gaveta-na-v185)
 
+## Recuperação e mira na v1.86
+
+O jogador reproduziu o encurralamento ao empurrar o carrinho contra as paredes do fundo e da direita. A simulação da geometria confirmou a posição aproximada de X 5,43 m e Z 6,91 m, com as duas faces de empurrão inacessíveis à cápsula. O carrinho tem **[E] Repor carrinho** depois de sair da posição inicial. A ação exige espaço livre no destino, zera as velocidades, conserva a tentativa e fica indisponível depois de acionar a placa.
+
+O jogador confirmou a primeira reposição e relatou pontos sem resposta ao mirar. O BoxCollider sólido tem 0,89 m de altura e a caixa de filme alcança 1,02 m. A cena ganhou uma área de interação configurável de 1,02 × 1,08 × 0,90 m. A mira compara a distância da área com o primeiro impacto sólido. A placa usa o collider físico do carrinho para disparar a grade e o cronômetro.
+
+| Caso | Procedimento e resultado esperado |
+|---|---|
+| Repor depois de encurralar | No Presente, pressione W para empurrar o carrinho para o canto do fundo à direita. Aponte para a caixa de filme de cima ou para a lateral. Use **E** e confira o retorno à posição inicial. |
+| Destino ocupado | Com o carrinho deslocado, fique sobre a posição inicial. Mire e tente repor. O carrinho permanece onde está e o aviso pede para se afastar. Livre o destino e repita. |
+| Proteção da interação | No Passado, a área fica inativa. Uma parede sólida na frente do carrinho bloqueia a mira. Quando a placa dispara, a opção de reposição desaparece. O relógio começa e a grade abre como na rota original. |
+
+Passaram 11 verificações isoladas de reposição e placa, nove da mira, 36 da Cabine e 53.367 asserções da campanha. Foram conferidas a regulação do alcance de 3 m, as referências da cena e a compilação dos 96 scripts. A mira ampliada e a ativação física da placa ainda precisam ser confirmadas em Play Mode na versão final da correção.
+
 ## Verificações executadas
 
 | Verificação | Resultado |
@@ -39,7 +53,7 @@ Abra `Assets/TheLastSection/Scenes/CinemaPrototipo.unity` e pressione Play. Fech
 | 2A-02 · Colisão | Caminhe contra a parede e salte perto dela. Agache junto a um obstáculo baixo, solte C e saia para uma área livre. Se não houver um vão baixo adequado na cena, faça esse caso com um cubo de teste só na cópia. | Jogador fica do lado correto da parede, pousa no piso, permanece agachado sob o bloqueio e se levanta ao sair. | Pendente de Play Mode |
 | 2A-03 · Porta e placa | Leia o programa e pegue chave e fragmento no Passado. No Presente, abra a porta técnica com E. Caminhe e pule sobre a placa sem o carrinho. | A porta exige a chave. Apenas o carrinho ativa a placa, a grade e o relógio. | Pendente de Play Mode |
 | 2A-04 · Empurrão | No Presente, fique entre o carrinho ciano e a parede direita, vire para a placa e pressione W contra ele. Faça tentativas separadas com caminhada e corrida. | O carrinho responde ao contato, alcança a placa, abre a grade e inicia a contagem uma vez. A grade permanece aberta após retirar o carrinho, conforme a regra atual. | O jogador confirmou movimento e abertura da grade na v1.76.1. Caminhada versus corrida e retirada ainda pendentes. |
-| 2A-05 · Recuperação | Em outra tentativa antes da ativação da placa, empurre o carrinho para a parede e depois para um canto. Tente recuperá-lo empurrando de lado. Alterne a época pelo projetor e volte à área técnica. | Verificar se é possível recuperar o carrinho e concluir. Se ficar preso, registrar a posição do carrinho e do jogador, direção de contato, passos anteriores e se o reinício recupera a tentativa. | Pendente de Play Mode |
+| 2A-05 · Recuperação | Antes da ativação da placa, encurrale o carrinho no canto do fundo à direita. Mire na caixa de cima e depois na lateral. Use E para repor. | A opção aparece nas faces visíveis e o carrinho volta à posição inicial se houver espaço. A seguir, complete o empurrão à placa. | Encurralamento e primeira reposição confirmados pelo jogador. Mira ampliada pendente. |
 | 2A-06 · Caixas e vagas | No Passado do Depósito, empurre as caixas pelas laterais. Em uma tentativa, leve uma à vaga da outra. Reponha e leve cada caixa à vaga correta. | A errada não conta. As corretas encaixam, ficam fixas e atualizam o painel uma vez cada. Com 2/2, a troca para o Presente mostra os volumes fora da passagem. | Pendente de Play Mode |
 | 2A-07 · Reposição | No Passado, mire no comando à esquerda da entrada e pressione E após mover uma caixa e novamente após estacionar as duas. Troque para o Presente após repor. | A mira mostra `[E] Repor as duas caixas`. O painel volta a 0/2, as caixas retornam às posições iniciais, os indicadores apagam e as contrapartes bloqueiam a passagem novamente. É possível empurrar e encaixar outra vez. | Pendente de Play Mode |
 | 2A-08 · Vitória e reinício | Passe pela grade, tente uma sequência errada e faça Estrela → Círculo → Lua. Recolha o fragmento pela frente do compartimento, confira 2/2 e atravesse a saída. Em seguida, use Tentar novamente. | Vitória, pontuação sem duplicação, memória e desbloqueio da Bilheteria no save de teste. Ao reiniciar: 0/2, relógio em 03:00 parado, carrinho na posição inicial, grade fechada e pistas a descobrir. | Pendente de Play Mode |

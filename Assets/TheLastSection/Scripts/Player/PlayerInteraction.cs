@@ -8,6 +8,7 @@ namespace TheLastSection
     {
         [SerializeField] private Camera viewCamera;
         [SerializeField, Min(0.1f)] private float interactionDistance = 3f;
+        [SerializeField] private Collider extraInteractionArea;
 
         private InputAction interact;
 
@@ -25,17 +26,28 @@ namespace TheLastSection
                 return;
 
             var view = viewCamera.transform;
-            if (!Physics.Raycast(view.position, view.forward, out var hit,
-                interactionDistance, Physics.DefaultRaycastLayers, QueryTriggerInteraction.Ignore))
-                return;
-
-            var target = hit.collider.GetComponentInParent<CinemaInteractable>();
+            var ray = new Ray(view.position, view.forward);
+            var hitSolid = Physics.Raycast(ray, out var hit, interactionDistance,
+                Physics.DefaultRaycastLayers, QueryTriggerInteraction.Ignore);
+            var target = hitSolid ? hit.collider.GetComponentInParent<CinemaInteractable>() : null;
+            target = GetExtraTarget(ray, hitSolid ? hit.distance : interactionDistance) ?? target;
             if (target == null)
                 return;
 
             Prompt = target.Prompt;
             if (interact.WasPressedThisFrame())
                 target.Interact();
+        }
+
+        private CinemaInteractable GetExtraTarget(Ray ray, float maxDistance)
+        {
+            if (extraInteractionArea == null || !extraInteractionArea.enabled ||
+                !extraInteractionArea.gameObject.activeInHierarchy ||
+                !extraInteractionArea.Raycast(ray, out _, maxDistance))
+                return null;
+
+            var target = extraInteractionArea.GetComponentInParent<CinemaInteractable>();
+            return target != null && !string.IsNullOrEmpty(target.Prompt) ? target : null;
         }
     }
 }

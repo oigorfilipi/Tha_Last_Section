@@ -17,7 +17,7 @@ namespace TheLastSection
 
         private void OnTriggerEnter(Collider other)
         {
-            if (IsOpen || run.Result != RunResult.Playing || other.attachedRigidbody == null ||
+            if (IsOpen || run.Result != RunResult.Playing || other.isTrigger || other.attachedRigidbody == null ||
                 other.attachedRigidbody.transform != cart)
                 return;
 
