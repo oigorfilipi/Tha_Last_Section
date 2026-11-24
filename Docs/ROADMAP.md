@@ -11,7 +11,7 @@ A revisão mais recente amplia o plano da v1.80. A sequência abaixo governa as 
 | 0 · Backup | Cópia física, tag e branch criadas. Arquivos, estados Git e presença das cenas conferidos. Abertura no Editor pendente. |
 | 1 · Auditoria e planejamento | Inventário atual, dependências e conflitos registrados. Referências organizadas por ambiente. |
 | 2 · Estrutura e animações | Inventário e vínculos conferidos na v1.82. O teste isolado reproduziu a liberação antecipada do registro da Bilheteria. A conferência em Play Mode está descrita nos docs. [Estrutura](ESTRUTURA_DO_PROJETO.md) · [Animações](ANIMACOES.md) |
-| 3 · Blender e Unity | A v1.83 traz o `.blend` e o `.fbx` da alavanca. Dimensões, pivô, materiais e amostras conferidos no FBX. Teste de importação no Editor pendente. [Fluxo Blender → Unity](PIPELINE_BLENDER_UNITY.md) |
+| 3 · Blender e Unity | Prova validada no Editor na v1.84. A alavanca foi importada com dimensões corretas, pivô, três materiais e clip de 1 s com rotação de 70°. [Fluxo Blender → Unity](PIPELINE_BLENDER_UNITY.md) |
 | 4 · Gameplay | Revisar interações, controle, câmera, colisão e retorno por fase. Revalidar troca temporal, chave, carrinho, grade, resultado e avanço na Cabine. |
 | 5 · Inventário e ferramentas | Cinco slots nas teclas 1–5, mãos vazias, equipar, guardar e persistir. Testar coleta com inventário cheio, reposição da lanterna, progresso e ferramentas obrigatórias. |
 | 6 · Arte piloto | Produzir uma Cabine de referência no Blender e na Unity, com Low-Poly e Cel Shading. Aprovar silhuetas, proporções, materiais e comparação das épocas antes de replicar. |
