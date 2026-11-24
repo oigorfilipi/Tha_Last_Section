@@ -26,6 +26,8 @@ A v1.95 amplia a Manutenção e integra cinco módulos Blender. Em Play Mode, o 
 
 A v1.96 amplia o Depósito e integra cinco modelos Blender. O ensaio executou as duas ordens de encaixe com a física do Unity, confirmou a reposição e abriu o Corredor de Serviço. [Depósito ampliado](../Docs/VALIDACAO_7_DEPOSITO.md)
 
+A v1.97 amplia o Corredor de Serviço, integra cinco modelos Blender e anima a luz de emergência. O teste nativo comparou o feixe nos dois perfis e concluiu a passagem à Sala 2. [Corredor ampliado](../Docs/VALIDACAO_7_CORREDOR.md)
+
 ## Auditoria v1.38 — 17/11/2026
 
 A auditoria iniciada em 16/11 foi interrompida pela indisponibilidade do ambiente e retomada com acesso aos arquivos. Os registros iniciais foram conferidos: AUDITORIA ainda estava em rascunho; relatórios auxiliares preservavam a análise. Foram consolidados sem repetir as verificações concluídas, após confirmar que os 247 arquivos inventariados mantinham os mesmos hashes.

@@ -4,6 +4,10 @@ The Last Section é um quebra-cabeça 3D em primeira pessoa. Num cinema abandona
 
 O projeto é desenvolvido para a V2 de Projeto de Jogos Digitais II da UNITRI. O alvo é Windows e a direção visual é low poly.
 
+## Corredor de Serviço ampliado — v1.97
+
+A rota até o registro tem cerca de 33 m. A luz de emergência oscila na entrada e a lanterna revela as marcas no rodapé. A porta lateral dá acesso ao vestíbulo da Sala 2. [Corredor de Serviço](Docs/VALIDACAO_7_CORREDOR.md)
+
 ## Depósito ampliado — v1.96
 
 A quarta fase ocupa 18,40 × 20,00 m, com triagem, estantes de película e duas fileiras de manobra. Encaixar as duas caixas no Passado libera a passagem de transferência no Presente. A etiqueta das 22h17 libera o Corredor de Serviço. [Depósito](Docs/VALIDACAO_7_DEPOSITO.md)
@@ -343,6 +347,7 @@ Unity 6000.6.6f1, C#, URP 17.6.0, Input System 1.20.0 e Unity UI 2.6.0.
 | `v1.94` | [Bilheteria ampliada](Docs/VALIDACAO_7_BILHETERIA.md). |
 | `v1.95` | [Manutenção ampliada](Docs/VALIDACAO_7_MANUTENCAO.md). |
 | `v1.96` | [Depósito ampliado](Docs/VALIDACAO_7_DEPOSITO.md). |
+| `v1.97` | [Corredor de Serviço ampliado](Docs/VALIDACAO_7_CORREDOR.md). |
 | `v1.93` | [Bomboniere aberta no Saguão](Docs/VALIDACAO_7_BOMBONIERE.md). |
 | `v1.92` | [Saguão ampliado e Bomboniere planejada](Docs/VALIDACAO_7_SAGUAO.md). |
 | `v1.91` | [Cabine ampliada na campanha](Docs/VALIDACAO_7_CABINE.md#cabine-ampliada-na-campanha). |

@@ -32,3 +32,5 @@ Abra `Assets/TheLastSection/Scenes/MenuPrincipal.unity` e selecione **Corredor d
 O [roteiro da v1.48](VALIDACAO_2C3_CORREDOR.md) detalha as verificações de obstrução do feixe, alcance e ordem. Observe o Console durante a abertura e o avanço para a Sala 2.
 
 A revisão seguinte está no [roteiro do mapa da Sala 2](VALIDACAO_3F_SALA2.md).
+
+Na v1.97, a nova planta passou na [validação de circulação e progressão em Play Mode](VALIDACAO_7_CORREDOR.md).

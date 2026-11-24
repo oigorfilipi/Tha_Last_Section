@@ -11,11 +11,13 @@ namespace TheLastSection
         [SerializeField] private Collider extraInteractionArea;
 
         private InputAction interact;
+        private PlayerRaycast playerRaycast;
 
         public string Prompt { get; private set; }
 
         private void Start()
         {
+            playerRaycast = new PlayerRaycast(transform);
             interact = GetComponent<PlayerInput>().actions.FindAction("Player/Interact", true);
         }
 
@@ -27,8 +29,7 @@ namespace TheLastSection
 
             var view = viewCamera.transform;
             var ray = new Ray(view.position, view.forward);
-            var hitSolid = Physics.Raycast(ray, out var hit, interactionDistance,
-                Physics.DefaultRaycastLayers, QueryTriggerInteraction.Ignore);
+            var hitSolid = playerRaycast.TryHit(ray, interactionDistance, out var hit);
             var target = hitSolid ? hit.collider.GetComponentInParent<CinemaInteractable>() : null;
             target = GetExtraTarget(ray, hitSolid ? hit.distance : interactionDistance) ?? target;
             if (target == null)

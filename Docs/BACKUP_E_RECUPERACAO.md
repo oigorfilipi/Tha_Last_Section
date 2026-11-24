@@ -51,3 +51,7 @@ Para a entrega de 24/11/2026, a cópia física `I:\1 - Projetos Pessoais\Jogos\P
 ## Restauração antes do Depósito ampliado
 
 Para a entrega de 24/11/2026, a cópia física `I:\1 - Projetos Pessoais\Jogos\ProvaGabriel-V2\TheLastSection-Restore-v1.95-Pre-Deposito` guardou a revisão `b93bde9` (`v1.95`), o histórico Git e os ajustes locais. Passaram a comparação por SHA-256 dos 4.330 arquivos e `git fsck --full --no-dangling`. A cópia soma 55.499.615 bytes. Duplique a pasta antes de abri-la na Unity 6000.6.6f1.
+
+## Restauração antes do Corredor de Serviço ampliado
+
+Para a entrega de 24/11/2026, a cópia física `I:\1 - Projetos Pessoais\Jogos\ProvaGabriel-V2\TheLastSection-Restore-v1.96-Pre-Corredor` guardou a revisão `82e3e02` (`v1.96`), o histórico e os ajustes locais. Passaram a comparação por SHA-256 dos 4.424 arquivos e `git fsck --full --no-dangling`. A cópia soma 62.825.911 bytes. Duplique a pasta antes de abri-la na Unity 6000.6.6f1.

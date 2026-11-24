@@ -26,3 +26,5 @@ Abra **MenuPrincipal** na Unity 6000.6.6f1. Avance do Depósito ou selecione o *
 | Qualidade visual | Repita a revelação das marcas nos modos Padrão e Econômico, com efeitos ativados e desativados. Confira a leitura das faixas baixas e do objetivo. |
 
 A [revisão da Sala 2](VALIDACAO_2C3_SALA2.md) foi autorizada e concluída em código e configuração. Os casos do Corredor de Serviço ainda aguardam Play Mode.
+
+Na v1.97, o [ensaio no Corredor de Serviço ampliado](VALIDACAO_7_CORREDOR.md) confirmou a revelação e o registro em ordem, a grade e a transição à Sala 2. O feixe e a mira passaram a filtrar os colisores do próprio jogador.

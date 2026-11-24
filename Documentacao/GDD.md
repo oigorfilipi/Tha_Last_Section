@@ -209,6 +209,8 @@ A etiqueta do Depósito leva Lia ao corredor. No passado, o posto de vigia ainda
 
 A partir dessa descoberta, a lanterna acompanha Lia nas fases seguintes. O primeiro dos cinco slots é reservado à ferramenta. Lia começa cada fase de mãos vazias e pode equipar a lanterna quando precisar investigar um lugar escuro. Os rodapés do corredor apresentam esse uso antes de liberar a saída para a Sala 2.
 
+Na v1.97, o posto de vigia antecede dois trechos em penumbra. A luz de emergência e a curva orientam a busca das marcas. A saída lateral abre para o vestíbulo da Sala 2, onde a ficha das 22h19 confirma o trajeto de Inês. [Corredor ampliado](../Docs/VALIDACAO_7_CORREDOR.md)
+
 #### Percurso do Corredor de Serviço
 
 | Trecho | Orientação e função |
