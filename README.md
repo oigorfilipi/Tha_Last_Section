@@ -4,6 +4,10 @@ The Last Section é um quebra-cabeça 3D em primeira pessoa. Num cinema abandona
 
 O projeto é desenvolvido para a V2 de Projeto de Jogos Digitais II da UNITRI. O alvo é Windows e a direção visual é low poly.
 
+## Puzzles e dicas da Cabine — v1.102
+
+Cruze as marcas do programa do Passado com a ordem do painel no Presente. Use **H** durante a exploração se quiser uma dica para a meta atual. Solicite cada nível adicional no cartão de ajuda. **J** continua abrindo o programa depois da leitura. [Puzzles e dicas da Cabine](Docs/VALIDACAO_8_DICAS_CABINE.md)
+
 ## A Última Sessão ampliada — v1.101
 
 O auditório final tem 20,80 × 29,40 m, 40 poltronas, corredores laterais com balizadores e uma tela de 9,60 × 5,40 m. O Passado guarda o rolo A e o alinhamento. No Presente, a mesa recebe os dois rolos e inicia os quatro depoimentos. [A Última Sessão](Docs/VALIDACAO_7_ULTIMA_SESSAO.md)
@@ -233,7 +237,7 @@ A direção futura é Low-Poly Stylized com Cel Shading, Presente azul acolhedor
 - A Cabine abre com uma transição do preto para o cartão **Cine Aurora**, que apresenta a volta de Lia e o ingresso de Helena. **Continuar** ou **Enter** inicia a exploração.
 - Objetivo atual no HUD e programa investigável na cabine do passado. A pista permanece consultável com **J** durante a tentativa.
 - Dois fragmentos do mesmo prefab. Cada coleta soma um ponto. A chave da cabine atravessa a troca de época e libera a porta técnica no presente. A coleta da chave tem um tilintar metálico. Os dois fragmentos têm o mesmo toque curto de confirmação.
-- O carrinho aciona a placa de pressão, abre a grade e inicia o cronômetro. O painel do presente usa a sequência do programa para liberar o fragmento final.
+- O carrinho aciona a placa de pressão, abre a grade e inicia o cronômetro. As marcas do programa no Passado e a ordem da placa no Presente revelam a sequência que libera o fragmento final.
 - Porta técnica, grade e compartimento com clips do Animator e três keyframes de posição em cada um. Na Cabine, a porta e a grade reproduzem efeitos 3D durante a abertura. A grade do Corredor de Serviço usa o mesmo efeito.
 - A iluminação das dez fases acompanha a troca de época. O **Passado** usa luz âmbar nas áreas em uso, e o **Presente** destaca pontos de interesse com luz azul e sombras suaves. No Corredor de Serviço, as marcas ainda dependem da lanterna.
 - Vinheta e bloom por época nas dez fases, com névoa mais próxima no Presente e mais distante no Passado. Os efeitos são ajustáveis pelo Inspector.
@@ -256,9 +260,9 @@ A direção futura é Low-Poly Stylized com Cel Shading, Presente azul acolhedor
 
 1. Abra a pasta raiz no Unity Hub com **6000.6.6f1**.
 2. Abra `Assets/TheLastSection/Scenes/MenuPrincipal.unity` e use **Play → Cabine**. Leia o ingresso e clique em **Continuar** ou pressione **Enter**.
-3. Mire no projetor e pressione **E** para ir ao passado. Passe à direita da tela, examine o programa no suporte da cabine com **E** e encoste na chave e no primeiro fragmento. A ordem da coleta é livre. Pressione **J** no presente para conferir a pista.
+3. Mire no projetor e pressione **E** para ir ao Passado. Siga pelo acesso à esquerda da tela, examine o programa com **E** e encoste na chave e no primeiro fragmento. A ordem da coleta é livre. Pressione **J** para rever o programa.
 4. Volte ao projetor e pressione **E** para retornar ao presente. Se quiser o registro adicional, examine a ficha em um suporte à esquerda da tela. Use a chave na porta dourada à direita.
-5. Fique entre o carrinho ciano e a parede direita, vire para a placa dourada e caminhe contra o carrinho com **W** para empurrá-lo. O cronômetro inicia e a grade abre. Após a grade, aponte para os botões do painel e use **E**. Uma ordem errada zera a sequência e toca um aviso grave.
+5. Fique entre o carrinho ciano e a parede direita, vire para a placa dourada e caminhe contra o carrinho com **W** para empurrá-lo. O cronômetro inicia e a grade abre. Após a grade, compare a placa acima dos botões com o programa. Aponte para os símbolos deduzidos e use **E**. Uma ordem errada zera os acertos e toca um aviso grave.
 6. Consulte o programa com **J** e acione **Estrela → Círculo → Lua**. A sequência correta toca três notas ascendentes e abre o compartimento. Aproxime-se da frente do compartimento aberto para recolher o fragmento por contato. Depois pise na saída verde.
 7. Na vitória, leia a memória e clique em **Próxima fase** para abrir a Bilheteria. No menu, consulte **Memórias**. Feche e reabra o jogo para conferir o progresso salvo.
 8. Para testar a derrota, energize o painel e espere o tempo chegar a zero. Após cada resultado, **Tentar novamente** restaura a pista pendente, `0/2`, o painel desligado e `03:00`.
@@ -365,6 +369,7 @@ Unity 6000.6.6f1, C#, URP 17.6.0, Input System 1.20.0 e Unity UI 2.6.0.
 | `v1.96` | [Depósito ampliado](Docs/VALIDACAO_7_DEPOSITO.md). |
 | `v1.97` | [Corredor de Serviço ampliado](Docs/VALIDACAO_7_CORREDOR.md). |
 | `v1.98` | [Sala 2 ampliada](Docs/VALIDACAO_7_SALA2.md). |
+| `v1.102` | [Puzzles e dicas da Cabine](Docs/VALIDACAO_8_DICAS_CABINE.md). |
 | `v1.101` | [A Última Sessão ampliada](Docs/VALIDACAO_7_ULTIMA_SESSAO.md). |
 | `v1.100` | [Arquivo Fechado ampliado](Docs/VALIDACAO_7_ARQUIVO.md). |
 | `v1.99` | [Administração ampliada](Docs/VALIDACAO_7_ADMINISTRACAO.md). |

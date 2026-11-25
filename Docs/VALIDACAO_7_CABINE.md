@@ -59,3 +59,5 @@ A v1.91 integra a [planta da Cabine ampliada](Planta_Cabine_Ampliada.png) à pri
 2. Abra a porta com a chave. Contorne o carrinho pela direita, teste a reposição antes da placa e empurre-o até abrir a grade. Confira o início do cronômetro.
 3. Teste uma sequência incorreta e depois siga o programa. Colete o segundo fragmento e chegue à marca de saída. Confira a memória e o botão da Bilheteria.
 4. Volte à Cabine para conferir 03:00, 0/2 e o carrinho na sua posição inicial. Em ambas as épocas, confira a legibilidade das placas, o som e a orientação do jogador.
+
+A leitura do programa e a operação do painel receberam a revisão de pistas da v1.102. Consulte o [roteiro de puzzles e dicas da Cabine](VALIDACAO_8_DICAS_CABINE.md).

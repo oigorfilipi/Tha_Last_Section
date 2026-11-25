@@ -94,12 +94,16 @@ Em v1.40, `CinemaProjector.SwitchEra` consulta `EraCollisionCheck` antes de ativ
 | `FilmFragment` | Jogador toca o trigger durante a partida | Registra a coleta e desativa a instância |
 | `ExitZone` | Jogador entra no trigger | Solicita vitória ao estado da partida |
 | `CinemaClue` | Interação com o programa no passado ou a ficha no presente | Entrega conteúdo ao painel de leitura e identifica o tipo da pista |
-| `CinemaReadingPanel` | Abertura da fase, interação com a pista ou tecla J | Exibe o ingresso ou o programa e coordena a leitura com o estado da tentativa |
+| `CinemaReadingPanel` | Abertura da fase, interação com a pista, J ou H | Exibe o ingresso, o documento encontrado ou a dica solicitada. Coordena a leitura com o estado da tentativa. |
 | `CinemaRun` | Coleta, leitura, saída ou fim do cronômetro | Controla chave, pista descoberta, pontuação, suspensão durante a leitura e resultado |
-| `CinemaHud` | Estado da partida e coleta na Cabine | Exibe época, objetivo, pontuação, tempo e resultado. Usa `CinemaRun.HasKey` e `FilmFragment.IsCollected` para indicar o item que falta. |
+| `CinemaHud` | Estado da partida e coleta na Cabine | Exibe a meta de investigação e o estado da partida. Consulta o asset `CabinGuidance` para a etapa atual. |
 | `PhaseOneProgress` | Vitória na cabine | Salva a memória e a ficha opcional de modo cumulativo com PlayerPrefs |
 | `MemoryArchive` | Botão Memórias no menu | Exibe uma página por fase concluída e habilita Anterior e Próxima quando aplicável |
 | `SceneFlow` | Ações de navegação no menu e no resultado | Abre cenas, repete a fase atual e aplica a ordem de desbloqueio ao avanço |
+
+## Objetivos e dicas da Cabine
+
+O asset **OrientacaoCabine** relaciona cada estado da investigação a uma meta e a até três dicas. `CinemaHud` resolve a meta com base na época, nas coletas e no estado dos mecanismos. `CinemaReadingPanel` usa a mesma pausa de leitura do programa e mantém os níveis revelados em memória durante a tentativa. **Revelar próxima dica** é um botão da cena ligado ao leitor. [Puzzles e dicas da Cabine](../Docs/VALIDACAO_8_DICAS_CABINE.md)
 
 ## Bilheteria
 
@@ -456,7 +460,7 @@ Para ajustar uma cena, abra o grupo da época no Inspector e edite **Color**, **
 - No prefab **Carrinho de rolos**, ajuste massa e amortecimento. O BoxCollider usa o material físico **Rolagem do carrinho**, com atrito estático 0,12 e dinâmico 0,10. A força por contato fica no prefab **Jogador**.
 - Em **Placa de pressão**, confira o carrinho aceito, o Animator e a superfície da placa. O BoxCollider fica na **Folha** da grade, movida pelo clipe **AbrirGrade**.
 - Na instância **Chave da cabine**, vincule **Estado da partida**. Em **Porta técnica**, confira o Animator, o BoxCollider e o estado da partida.
-- Na instância **Painel de projeção**, configure **First**, **Second** e **Third**. Mantenha os símbolos em ordem correspondente ao programa e confira as referências do estado da partida, Animator, BoxCollider da tampa e grupo de conteúdo.
+- Na instância **Painel de projeção**, configure **First**, **Second** e **Third**. Cruze as marcas do programa com a ordem da placa para conferir a combinação e atualize também a ajuda direta em **OrientacaoCabine**. Confira as referências do estado da partida, Animator, BoxCollider da tampa e grupo de conteúdo.
 - No prefab **Programa de sessão**, edite **Title** e **Content**. Na instância do passado, vincule **Reader** ao componente **CinemaReadingPanel** da interface.
 - Em **Content → MemoriaCabine**, edite o título e o texto da memória e da ficha. A vitória, a leitura da ficha e o arquivo do menu usam esse asset. O programa continua sendo a pista consultada com J.
 - Na **Interface da partida**, edite **Opening Title** e **Opening Text** para alterar a abertura. Mantenha os textos jogáveis sincronizados com o [GDD](GDD.md#história-do-jogo).

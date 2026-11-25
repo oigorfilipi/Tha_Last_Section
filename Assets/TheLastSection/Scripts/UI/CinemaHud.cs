@@ -11,6 +11,7 @@ namespace TheLastSection
         [SerializeField] private FilmFragment boothFragment;
         [SerializeField] private CartPressurePlate pressurePlate;
         [SerializeField] private ProjectionPanel projectionPanel;
+        [SerializeField] private CabinGuidance guidance;
         [SerializeField] private PlayerInteraction playerInteraction;
         [SerializeField] private Text eraLabel;
         [SerializeField] private Text objectiveLabel;
@@ -26,16 +27,23 @@ namespace TheLastSection
         [SerializeField] private Text resultDetails;
         [SerializeField] private CinemaMemory memory;
 
+        internal CabinGuidance.Step CurrentGuidance => guidance != null ? guidance.For(CurrentGoal()) : null;
+
         private void LateUpdate()
         {
             var inPast = projector.CurrentEra == CinemaEra.Past;
             var playing = run.Result == RunResult.Playing;
             var seconds = Mathf.CeilToInt(run.RemainingSeconds);
+            var step = CurrentGuidance;
 
             eraLabel.text = inPast ? "PASSADO" : "PRESENTE";
-            objectiveLabel.text = Objective(inPast);
+            objectiveLabel.text = step?.Objective ?? "Investigue o que aconteceu na cabine";
             var clueStatus = run.DiscoveredClue != null ? "[J] Consultar programa" : "Pista pendente";
-            clueLabel.text = run.HasReadIncident ? clueStatus + " · Ficha lida" : clueStatus;
+            if (run.HasReadIncident)
+                clueStatus += " · Ficha lida";
+            if (playing && !run.IsReading && !PauseMenu.IsPaused && step?.HasHints == true)
+                clueStatus += " · [H] Dicas";
+            clueLabel.text = clueStatus;
             projectionLabel.text = ProjectionStatus();
             scoreLabel.text = $"Filme  {run.Fragments}/{run.RequiredFragments}";
             timerLabel.text = $"{seconds / 60:00}:{seconds % 60:00}";
@@ -59,7 +67,7 @@ namespace TheLastSection
         private string ProjectionStatus()
         {
             if (!run.HasStartedCountdown)
-                return "Tempo começa quando o carrinho chega à placa";
+                return "Cronômetro aguardando";
 
             if (run.HasRestoredProjection)
                 return projectionPanel.IsCompartmentOpen
@@ -72,44 +80,35 @@ namespace TheLastSection
             return $"Sequência  {projectionPanel.AcceptedSymbols}/{ProjectionPanel.SequenceLength}";
         }
 
-        private string Objective(bool inPast)
+        private CabinGoal CurrentGoal()
         {
             var hasClue = run.DiscoveredClue != null;
             var hasBoothItems = run.HasKey && boothFragment.IsCollected;
-            if (inPast)
+            if (projector.CurrentEra == CinemaEra.Past)
             {
                 if (!hasClue)
-                    return "Examine o programa no suporte da cabine";
-
-                if (hasBoothItems)
-                    return "Volte ao projetor e troque para o presente";
-
-                if (run.HasKey)
-                    return "Encoste no fragmento da cabine";
-
-                return boothFragment.IsCollected
-                    ? "Encoste na chave da cabine"
-                    : "Encoste na chave e no fragmento da cabine";
+                    return CabinGoal.ReadProgramme;
+                return hasBoothItems ? CabinGoal.ReturnToPresent : CabinGoal.SearchBooth;
             }
 
             if (!hasClue || !hasBoothItems)
-                return "Troque o rolo para acessar a cabine no passado";
+                return CabinGoal.FindBooth;
 
             if (!technicalDoor.IsOpen)
-                return "Use a chave na porta dourada à direita da tela";
+                return CabinGoal.EnterTechnicalArea;
 
             if (!pressurePlate.IsOpen)
-                return "Empurre o carrinho ciano até a placa dourada";
+                return CabinGoal.OpenPassage;
 
             if (!run.HasRestoredProjection)
-                return "Use o programa no painel de símbolos após a grade";
+                return CabinGoal.RestoreProjection;
 
             if (!projectionPanel.IsCompartmentOpen)
-                return "Aguarde a abertura do compartimento";
+                return CabinGoal.WaitForCompartment;
 
             return run.Fragments == run.RequiredFragments
-                ? "Siga até a marca verde para sair"
-                : "Encoste no fragmento no compartimento aberto";
+                ? CabinGoal.Exit
+                : CabinGoal.FindFragment;
         }
     }
 }

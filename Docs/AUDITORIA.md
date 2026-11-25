@@ -455,3 +455,5 @@ A v1.76 estendeu o kit e o contraste temporal a A Última Sessão. As dez fases 
 **Reestruturação 7 · Arquivo Fechado ampliado — v1.100.** A circulação nas duas épocas, as permutas, o bloqueio na abertura e o avanço a A Última Sessão com o rolo B passaram na Unity. [Roteiro](VALIDACAO_7_ARQUIVO.md)
 
 **Reestruturação 7 · A Última Sessão ampliada — v1.101.** A Unity conferiu a circulação, o enquadramento, os requisitos dos rolos, a pausa em cada depoimento, o epílogo, o retorno ao menu e a memória final. [Roteiro](VALIDACAO_7_ULTIMA_SESSAO.md)
+
+**Reestruturação 8 · Puzzles e dicas na Cabine — v1.102.** O programa identifica as marcas fora de ordem e a placa do painel indica a ordem de operação. O HUD informa metas e H abre ajuda opcional. [Roteiro e curva da campanha](VALIDACAO_8_DICAS_CABINE.md)

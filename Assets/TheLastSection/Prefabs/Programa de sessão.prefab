@@ -494,7 +494,7 @@ MonoBehaviour:
   m_Name:
   m_EditorClassIdentifier:
   title: "Programa da última sessão"
-  content: "1. Abertura · Estrela\n2. Filme principal · Círculo\n3. Encerramento · Lua\n\nHá uma anotação de Helena no rodapé.\n«O painel segue esta ordem.»"
+  content: "Marcas dos rolos anotadas por Helena\n\nEncerramento · Lua\nAbertura · Estrela\nFilme principal · Círculo\n\n«Deixei a ordem de operação na placa do painel técnico.»"
   reader: {fileID: 0}
   kind: 0
   interactionPrompt: "[E] Examinar programa"

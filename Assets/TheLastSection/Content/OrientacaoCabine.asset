@@ -1,0 +1,65 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 22d0ab5922d40ca4787479da8ba699a8, type: 3}
+  m_Name: OrientacaoCabine
+  m_EditorClassIdentifier: Assembly-CSharp::TheLastSection.CabinGuidance
+  steps:
+  - goal: 0
+    objective: Investigue a troca de filme
+    subtleHint: Procure na sala algo que ainda reaja ao toque.
+    specificHint: "O projetor do corredor central permite comparar as duas \xE9pocas."
+    directHint: "Use E no projetor para ir ao Passado. Na sala de proje\xE7\xE3o, siga o acesso do lado esquerdo da tela."
+  - goal: 1
+    objective: "Descubra como a sess\xE3o era preparada"
+    subtleHint: "Algu\xE9m na cabine deixou instru\xE7\xF5es para identificar os rolos."
+    specificHint: "Procure um documento de Helena no acesso oeste da sala de proje\xE7\xE3o."
+    directHint: "Na cabine do Passado, examine com E o programa no suporte. Ele associa cada parte da sess\xE3o a um s\xEDmbolo."
+  - goal: 2
+    objective: Recupere o que restou na cabine
+    subtleHint: "Ainda h\xE1 objetos da sess\xE3o no mesmo setor em que estava o programa."
+    specificHint: Procure uma chave e um trecho do filme depois do suporte do programa.
+    directHint: "Continue pelo acesso oeste. Aproxime-se da chave e do fragmento para recolh\xEA-los por contato."
+  - goal: 3
+    objective: "Leve a investiga\xE7\xE3o ao setor t\xE9cnico"
+    subtleHint: O projetor pode trazer de volta os acessos do cinema atual.
+    specificHint: "A chave que voc\xEA encontrou serve \xE0 \xE1rea t\xE9cnica, dispon\xEDvel no Presente."
+    directHint: "Retorne ao projetor no hall e use E. V\xE1 at\xE9 a porta t\xE9cnica \xE0 direita da tela no Presente."
+  - goal: 4
+    objective: "Descubra como entrar na \xE1rea t\xE9cnica"
+    subtleHint: "H\xE1 um segundo acesso na sala de proje\xE7\xE3o."
+    specificHint: "A porta ao lado direito da tela tem uma fechadura compat\xEDvel com a chave da cabine."
+    directHint: "No Presente, mire na porta t\xE9cnica \xE0 direita da tela e pressione E para usar a chave."
+  - goal: 5
+    objective: "Libere a passagem de servi\xE7o"
+    subtleHint: "Observe o piso da \xE1rea t\xE9cnica e o que poderia mant\xEA-lo pressionado."
+    specificHint: "A placa junto \xE0 grade exige peso. O carrinho pode fornecer esse peso."
+    directHint: "Contorne o carrinho pela direita e caminhe contra a lateral dele para empurr\xE1-lo at\xE9 a placa junto \xE0 grade. Se ele ficar preso, use E mirando no carrinho para rep\xF4-lo."
+  - goal: 6
+    objective: "Restabele\xE7a a proje\xE7\xE3o"
+    subtleHint: "As anota\xE7\xF5es de Helena e a placa do painel dizem coisas diferentes sobre a mesma sess\xE3o."
+    specificHint: "Consulte o programa com J para identificar os s\xEDmbolos. Leia a placa acima dos bot\xF5es para saber em que ordem us\xE1-los."
+    directHint: "Mire em cada bot\xE3o e use E. A ordem \xE9 Estrela, C\xEDrculo e Lua."
+  - goal: 7
+    objective: Aguarde a abertura do compartimento
+    subtleHint:
+    specificHint:
+    directHint:
+  - goal: 8
+    objective: Recupere o restante do filme
+    subtleHint: "O painel acionou um mecanismo perto de voc\xEA."
+    specificHint: "Procure o nicho que acaba de abrir junto \xE0 bancada de proje\xE7\xE3o."
+    directHint: "Com a tampa aberta, aproxime-se do fragmento no compartimento para recolh\xEA-lo por contato."
+  - goal: 9
+    objective: Saia com o filme recuperado
+    subtleHint: "A \xE1rea t\xE9cnica tamb\xE9m tem uma rota para fora da sala."
+    specificHint: "Procure a sinaliza\xE7\xE3o de sa\xEDda depois do compartimento, na parede do fundo."
+    directHint: "Siga at\xE9 a placa de SA\xCDDA no fim do corredor t\xE9cnico. Atravesse a \xE1rea marcada com os dois fragmentos."

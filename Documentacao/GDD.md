@@ -36,7 +36,7 @@ A tabela registra o arco da campanha. A cabine está jogável desde a `v1.3`, a 
 
 | Fase | O que acontece | O que Lia descobre |
 |---|---|---|
-| 1 · Cabine da última sessão | Lia chega com o ingresso de Helena. O programa do passado registra a ordem da sessão. Ela reúne os fragmentos do filme e segue a pista para a bilheteria. | O rolo original foi trocado de propósito. A bilheteria guardou o canhoto que permite rastrear o material. |
+| 1 · Cabine da última sessão | Lia chega com o ingresso de Helena, cruza as marcas do programa com a ordem do painel e reúne os fragmentos. | O rolo original foi trocado de propósito. A bilheteria guardou o canhoto que permite rastrear o material. |
 | 2 · Bilheteria | Lia cruza o canhoto com o mapa de assentos e localiza a gaveta usada para guardar os registros da noite. | Inês assinou o recebimento de uma lata durante a sessão. O horário da entrega leva ao registro da manutenção. |
 | 3 · Manutenção | Um circuito incompleto impede a leitura do quadro de registros. Lia recupera um componente no passado e restaura o circuito no presente. | O quadro não registra a falha elétrica apontada na versão oficial. O acesso de serviço foi liberado da cabine. |
 | 4 · Depósito | Lia muda a disposição de caixas no passado para alcançar, no presente, o trecho fechado da rota de transporte. | O caminho ligava a bilheteria ao depósito. Uma marca nas caixas indica a passagem usada por Inês. |
@@ -69,7 +69,7 @@ A descoberta é a confirmação de que o filme foi trocado deliberadamente. Venc
 
 Na ampliação da Cabine, a sala de projeção deve orientar Lia até a chave no Passado. No Presente, a área técnica deve oferecer espaço para contornar o carrinho e empurrá-lo até a placa antes de seguir pelo corredor liberado. [Percurso de referência](../Docs/VALIDACAO_7_CABINE.md)
 
-**Programa da última sessão**
+**Programa da última sessão na v1.1**
 
 > 1. Abertura · Estrela
 > 2. Filme principal · Círculo
@@ -78,7 +78,9 @@ Na ampliação da Cabine, a sala de projeção deve orientar Lia até a chave no
 > Há uma anotação de Helena no rodapé.
 > «O painel segue esta ordem.»
 
-A investigação começa no projetor. O programa fica em um suporte na cabine do passado e permanece consultável com **J** durante a tentativa. O programa registra a ordem que Helena usava no painel da cabine. No presente, Lia energiza esse painel com a placa e reproduz a ordem para abrir o compartimento onde foi deixado o segundo fragmento. O HUD mostra o avanço da sequência e confirma a abertura. No presente, uma ficha opcional fica no suporte à esquerda da tela. A vitória arquiva a ficha se Lia a leu durante a tentativa. A primeira memória fica disponível no resultado e no menu **Memórias**.
+A investigação começa no projetor. O programa fica em um suporte na cabine do Passado e permanece consultável com **J** durante a tentativa. No Presente, Lia aciona a placa de pressão com o carrinho. O painel libera o segundo fragmento quando recebe a sequência certa. O HUD mostra o avanço da sequência e confirma a abertura. A vitória arquiva a ficha opcional se Lia a leu durante a tentativa. A primeira memória fica disponível no resultado e no menu **Memórias**.
+
+Na v1.102, o programa de Helena lista as marcas dos rolos fora da ordem de operação. A placa no painel técnico do Presente dá a sequência das partes da sessão. Lia leva o programa de uma época para a outra e cruza os registros no painel. [Puzzles e dicas da Cabine](../Docs/VALIDACAO_8_DICAS_CABINE.md)
 
 ### Fase 1 · Ficha e memória recuperadas na v1.3
 

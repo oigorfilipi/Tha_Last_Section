@@ -92,6 +92,7 @@ Atualizado em 19/11/2026. O usuário autorizou a revisão gráfica 2D e as revis
 | D-086 | 24/11/2026 | Distribuir a Administração em recepção, consulta, escritório e arquivo interno. | O quadro antecede o pórtico. O gabinete mantém a abertura da gaveta e a visada da cópia sobre a pilha. [Administração ampliada](VALIDACAO_7_ADMINISTRACAO.md) |
 | D-087 | 24/11/2026 | Separar catálogo, acervos laterais e conferência no Arquivo Fechado. | Os corredores atendem as duas épocas. A moldura preserva as posições dos porta-rolos e a faixa da coleta depende da abertura. [Arquivo Fechado ampliado](VALIDACAO_7_ARQUIVO.md) |
 | D-088 | 25/11/2026 | Organizar A Última Sessão em vestíbulo, preparação, plateia e palco. | O palco enquadra a tela de 9,60 × 5,40 m e o letreiro. A preparação e a montagem têm zonas próprias. [A Última Sessão ampliada](VALIDACAO_7_ULTIMA_SESSAO.md) |
+| D-089 | 25/11/2026 | Separar as marcas da sessão da ordem de operação na Cabine e oferecer ajuda com H. | O jogador cruza pistas de duas épocas. Cada nível adicional depende de uma solicitação e a leitura usa a pausa de cronômetro já existente. [Puzzles e dicas da Cabine](VALIDACAO_8_DICAS_CABINE.md) |
 
 ## Propostas que ainda precisam de decisão
 
