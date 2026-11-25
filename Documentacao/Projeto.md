@@ -30,6 +30,8 @@ A v1.97 amplia o Corredor de Serviço, integra cinco modelos Blender e anima a l
 
 A v1.98 amplia a Sala 2, integra cinco modelos Blender numa cena editável e anima os rolos do projetor. Em Play Mode, as nove combinações deram os resultados esperados e o registro levou ao Saguão. [Sala 2 ampliada](../Docs/VALIDACAO_7_SALA2.md)
 
+A v1.101 amplia A Última Sessão com 40 lugares, palco e nova tela. O ensaio em Play Mode percorreu a montagem, a sequência dos depoimentos, o epílogo e a verificação de Memórias 10/10. [A Última Sessão ampliada](../Docs/VALIDACAO_7_ULTIMA_SESSAO.md)
+
 A v1.100 amplia o Arquivo Fechado com seis modelos Blender. O ensaio conferiu a ficha do Passado, o leitor do Presente, a coleta do rolo B e a entrega dessa memória a A Última Sessão. [Arquivo Fechado ampliado](../Docs/VALIDACAO_7_ARQUIVO.md)
 
 A v1.99 amplia a Administração e integra seis modelos Blender. O ensaio percorreu o quadro pelo teclado virtual, conferiu a pausa, leu o protocolo e avançou ao Arquivo Fechado. [Administração ampliada](../Docs/VALIDACAO_7_ADMINISTRACAO.md)

@@ -91,6 +91,7 @@ Atualizado em 19/11/2026. O usuário autorizou a revisão gráfica 2D e as revis
 | D-085 | 24/11/2026 | Posicionar o console da Sala 2 à esquerda e liberar o corredor central para observar a tela. | A consulta fica à direita. A área marcada enquadra a projeção inteira em 16:9. Os rolos usam a mesma ação que abre o obturador. [Sala 2 ampliada](VALIDACAO_7_SALA2.md) |
 | D-086 | 24/11/2026 | Distribuir a Administração em recepção, consulta, escritório e arquivo interno. | O quadro antecede o pórtico. O gabinete mantém a abertura da gaveta e a visada da cópia sobre a pilha. [Administração ampliada](VALIDACAO_7_ADMINISTRACAO.md) |
 | D-087 | 24/11/2026 | Separar catálogo, acervos laterais e conferência no Arquivo Fechado. | Os corredores atendem as duas épocas. A moldura preserva as posições dos porta-rolos e a faixa da coleta depende da abertura. [Arquivo Fechado ampliado](VALIDACAO_7_ARQUIVO.md) |
+| D-088 | 25/11/2026 | Organizar A Última Sessão em vestíbulo, preparação, plateia e palco. | O palco enquadra a tela de 9,60 × 5,40 m e o letreiro. A preparação e a montagem têm zonas próprias. [A Última Sessão ampliada](VALIDACAO_7_ULTIMA_SESSAO.md) |
 
 ## Propostas que ainda precisam de decisão
 

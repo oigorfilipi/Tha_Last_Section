@@ -4,6 +4,10 @@ The Last Section é um quebra-cabeça 3D em primeira pessoa. Num cinema abandona
 
 O projeto é desenvolvido para a V2 de Projeto de Jogos Digitais II da UNITRI. O alvo é Windows e a direção visual é low poly.
 
+## A Última Sessão ampliada — v1.101
+
+O auditório final tem 20,80 × 29,40 m, 40 poltronas, corredores laterais com balizadores e uma tela de 9,60 × 5,40 m. O Passado guarda o rolo A e o alinhamento. No Presente, a mesa recebe os dois rolos e inicia os quatro depoimentos. [A Última Sessão](Docs/VALIDACAO_7_ULTIMA_SESSAO.md)
+
 ## Arquivo Fechado ampliado — v1.100
 
 A nona fase tem 17,20 × 20,40 m, com catálogo a oeste, corredores de matrizes e cópias e uma estação de conservação ao fundo. Recuperar o rolo B libera A Última Sessão. [Arquivo Fechado](Docs/VALIDACAO_7_ARQUIVO.md)
@@ -361,6 +365,7 @@ Unity 6000.6.6f1, C#, URP 17.6.0, Input System 1.20.0 e Unity UI 2.6.0.
 | `v1.96` | [Depósito ampliado](Docs/VALIDACAO_7_DEPOSITO.md). |
 | `v1.97` | [Corredor de Serviço ampliado](Docs/VALIDACAO_7_CORREDOR.md). |
 | `v1.98` | [Sala 2 ampliada](Docs/VALIDACAO_7_SALA2.md). |
+| `v1.101` | [A Última Sessão ampliada](Docs/VALIDACAO_7_ULTIMA_SESSAO.md). |
 | `v1.100` | [Arquivo Fechado ampliado](Docs/VALIDACAO_7_ARQUIVO.md). |
 | `v1.99` | [Administração ampliada](Docs/VALIDACAO_7_ADMINISTRACAO.md). |
 | `v1.93` | [Bomboniere aberta no Saguão](Docs/VALIDACAO_7_BOMBONIERE.md). |

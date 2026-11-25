@@ -67,3 +67,7 @@ Para a entrega de 24/11/2026, a cópia física `I:\1 - Projetos Pessoais\Jogos\P
 ## Restauração antes do Arquivo Fechado ampliado
 
 Para a entrega de 24/11/2026, a cópia física `I:\1 - Projetos Pessoais\Jogos\ProvaGabriel-V2\TheLastSection-Restore-v1.99-Pre-Arquivo` guardou a revisão `8a3103c` (`v1.99`), o histórico Git e os três ajustes locais. A cópia tem 4.790 arquivos e soma 87.575.281 bytes. A comparação SHA-256 conferiu os arquivos do projeto no escopo e o Git passou em `git fsck --full --no-dangling`. Quatro reflogs diferiram na comparação e a cópia abre em `8a3103c`. Duplique a pasta antes de abri-la na Unity 6000.6.6f1.
+
+## Restauração antes de ampliar A Última Sessão
+
+Em 25/11/2026, a cópia física `I:\1 - Projetos Pessoais\Jogos\ProvaGabriel-V2\TheLastSection-Restore-v1.100-Pre-UltimaSessao` guardou a revisão `4222820` (`v1.100`), com histórico Git e três ajustes locais. A cópia tem 4.895 arquivos e soma 96.165.786 bytes. A comparação SHA-256 dos 1.167 arquivos do projeto passou e `git fsck --full --no-dangling` confirmou a integridade do histórico. Duplique a pasta antes de abri-la na Unity 6000.6.6f1.

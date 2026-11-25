@@ -21,3 +21,5 @@ Em 23/11/2026, o jogador confirmou no projeto principal com a v1.76.1 que viu o 
 4. No epílogo, confirme **Encerrar campanha**. No menu, confira o estado **Campanha concluída** e a memória final em **Memórias**.
 
 O [roteiro de conclusão da campanha](VALIDACAO_2C3_ULTIMA_SESSAO.md) inclui pausa, repetição e persistência.
+
+A ampliação da v1.101, o ensaio nativo da projeção e a confirmação de Memórias 10/10 estão no [roteiro atual de A Última Sessão](VALIDACAO_7_ULTIMA_SESSAO.md).

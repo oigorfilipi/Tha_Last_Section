@@ -25,3 +25,5 @@ Abra **MenuPrincipal** na Unity 6000.6.6f1. Entre em **A Última Sessão** pelo 
 | Persistência e repetição | Abra **Memórias → 10/10** e confira a imagem de Helena. Feche e reabra o jogo para checar a persistência. Em outra tentativa, escolha **Jogar novamente** e confirme que o alinhamento e a montagem reiniciam. A memória já gravada continua disponível. |
 
 A próxima frente prevista no roteiro é **2D · Integridade gráfica da base**, após autorização. A validação em jogo das dez fases permanece registrada nos roteiros de 2C.3.
+
+A ampliação da v1.101, o ensaio nativo da projeção e a confirmação de Memórias 10/10 estão no [roteiro atual de A Última Sessão](VALIDACAO_7_ULTIMA_SESSAO.md).

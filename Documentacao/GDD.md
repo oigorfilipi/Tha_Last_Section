@@ -384,6 +384,8 @@ A coleta registra o rolo B e a anotação de Helena em **Memórias**. A ordem do
 
 A última fase começa na sala principal do Aurora. Lia já tem o rolo B guardado no Arquivo Fechado. A anotação de Helena, consultável com **J**, indica que o rolo A deve ser exibido primeiro. No passado, Lia recolhe o rolo A na bancada e usa o painel à esquerda para direcionar a luz para a tela. No presente, instala os dois rolos e inicia a projeção.
 
+Na v1.101, o vestíbulo separa a chegada da preparação dos rolos. A passadeira, as cinco fileiras e os balizadores levam ao palco com cortinas e ao letreiro que identifica o cinema durante os depoimentos. [A Última Sessão ampliada](../Docs/VALIDACAO_7_ULTIMA_SESSAO.md)
+
 #### Percurso de A Última Sessão
 
 | Trecho | Orientação e função |

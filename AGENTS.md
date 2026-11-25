@@ -1,6 +1,8 @@
 # Continuidade do projeto — Passado e Presente / The Last Section
 
 ## Escopo e autorização
+- A v1.101 amplia A Última Sessão para 20,80 × 29,40 m, com 40 poltronas, palco e tela de 9,60 × 5,40 m. O [roteiro da sala final](Docs/VALIDACAO_7_ULTIMA_SESSAO.md) registra a montagem, os quatro depoimentos, o epílogo e Memórias 10/10.
+
 - A v1.100 amplia o Arquivo Fechado para 17,20 × 20,40 m, com catálogo, corredores de acervo e estação de conservação. O [roteiro do Arquivo Fechado](Docs/VALIDACAO_7_ARQUIVO.md) registra a troca dos símbolos, a abertura da tampa e o avanço com o rolo B.
 
 - A v1.99 amplia a Administração para 16,20 × 19,00 m, com seis modelos Blender, recepção, consulta e arquivo interno. O [roteiro da Administração](Docs/VALIDACAO_7_ADMINISTRACAO.md) registra a navegação do quadro pelo teclado virtual, a gaveta e o avanço ao Arquivo Fechado.

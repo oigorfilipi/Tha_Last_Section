@@ -32,3 +32,5 @@ Abra `Assets/TheLastSection/Scenes/MenuPrincipal.unity` e entre em **A Última S
 O [roteiro da v1.53](VALIDACAO_2C3_ULTIMA_SESSAO.md) detalha a exibição, a pausa, a navegação no epílogo e a persistência.
 
 A etapa de mapas é seguida pelo [roteiro da prova visual](VALIDACAO_4A_CABINE.md).
+
+A ampliação da v1.101, o ensaio nativo da projeção e a confirmação de Memórias 10/10 estão no [roteiro atual de A Última Sessão](VALIDACAO_7_ULTIMA_SESSAO.md).
