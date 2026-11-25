@@ -26,6 +26,8 @@ Na v1.97, PlayerInteraction e PlayerFlashlight consultam PlayerRaycast. A consul
 
 Na v1.98, o Animator Override Controller do projetor amplia o clip do obturador com rotações nos pivôs dos dois rolos. O Canvas da tela permanece em 16:9, e o evento **CompleteReveal** continua vinculado ao clip de revelação que ativa o registro. [Sala 2 ampliada](../Docs/VALIDACAO_7_SALA2.md)
 
+Na v1.99, o gabinete usa o modelo de madeira ao redor da gaveta original. O Animator desloca a folha em 0,46 m. AdministrationRun mantém o registro oculto até o fim do estado Abrir. A validação percorreu a interface com eventos do teclado virtual do Unity. [Administração ampliada](../Docs/VALIDACAO_7_ADMINISTRACAO.md)
+
 ## Auditoria técnica v1.38 — 17/11/2026
 
 Esta versão documenta a base de código `098c42d` / aplicativo `1.37.1`. Não altera scripts, cenas, prefabs, shaders, pacotes ou PlayerSettings. A [auditoria](../Docs/AUDITORIA.md) concentra os achados e a matriz de validação; [STATUS](../Docs/STATUS.md) define a retomada.

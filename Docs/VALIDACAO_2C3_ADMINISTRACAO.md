@@ -27,3 +27,5 @@ Abra **MenuPrincipal** na Unity 6000.6.6f1. Entre na Administração pelo result
 | Registro e avanço | Após a abertura, mire na cópia e use **E**. O resultado destaca **Próxima fase** e **Enter** carrega **Arquivo Fechado**. Confira a cópia em **Memórias** depois de reabrir o jogo. **Jogar novamente** inicia uma nova tentativa com contagem zero e gaveta fechada. |
 
 A [revisão do Arquivo Fechado](VALIDACAO_2C3_ARQUIVO.md) foi autorizada e concluída em código e configuração. Os casos da Administração ainda aguardam Play Mode.
+
+Na v1.99, o [ensaio em Play Mode da Administração ampliada](VALIDACAO_7_ADMINISTRACAO.md) confirmou os controles do quadro pelo teclado virtual, a pausa, a abertura da gaveta, a leitura e a progressão ao Arquivo Fechado.

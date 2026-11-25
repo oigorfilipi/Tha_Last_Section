@@ -449,3 +449,5 @@ A v1.76 estendeu o kit e o contraste temporal a A Última Sessão. As dez fases 
 **Reestruturação 7 · Corredor de Serviço ampliado — v1.97.** O Play Mode reproduziu a colisão do feixe com o jogador ao mirar para o rodapé. Os raios filtram o próprio jogador e mantêm as obstruções do cenário. Passaram o contraste em Padrão e Econômica, a ordem das marcas, a abertura da grade e a transição à Sala 2. [Roteiro](VALIDACAO_7_CORREDOR.md)
 
 **Reestruturação 7 · Sala 2 ampliada — v1.98.** Passaram a circulação, o enquadramento em três pontos, as nove combinações, o movimento do novo projetor, o registro após a revelação e a transição ao Saguão em Play Mode. [Roteiro](VALIDACAO_7_SALA2.md)
+
+**Reestruturação 7 · Administração ampliada — v1.99.** O ensaio confirmou a circulação, as três fontes, a escolha pelo teclado virtual, o retorno da pausa, a leitura do protocolo após os 46 cm de abertura e o avanço ao Arquivo Fechado. [Roteiro](VALIDACAO_7_ADMINISTRACAO.md)

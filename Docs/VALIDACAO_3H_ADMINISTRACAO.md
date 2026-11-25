@@ -33,3 +33,5 @@ Abra `Assets/TheLastSection/Scenes/MenuPrincipal.unity`. Selecione **Administra�
 O [roteiro da v1.51](VALIDACAO_2C3_ADMINISTRACAO.md) cobre o foco no quadro, a pausa durante a abertura e a persistência do protocolo.
 
 A revisão seguinte está no [roteiro do mapa do Arquivo Fechado](VALIDACAO_3I_ARQUIVO.md).
+
+Na v1.99, a nova planta passou na [validação de circulação e leitura em Play Mode](VALIDACAO_7_ADMINISTRACAO.md).

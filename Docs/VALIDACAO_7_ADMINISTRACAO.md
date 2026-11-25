@@ -1,0 +1,40 @@
+# Administração ampliada do Cine Aurora
+
+A v1.99 amplia a oitava fase em `Assets/TheLastSection/Scenes/Administracao.unity`. A planta passou de **11,40 × 13,40 m** para **16,20 × 19,00 m**, de aproximadamente **153 m² a 308 m²**, com **4,65 m** de pé-direito.
+
+## Percurso e investigação
+
+| Área | Função |
+|---|---|
+| Recepção | O balcão, o livro de visitantes e a campainha ficam à esquerda. Duas poltronas marcam a espera a leste do projetor. |
+| Salão de consulta | No Presente, o pupitre a oeste guarda o **controle da rede**. O pupitre a leste apresenta o **relatório de encerramento**. |
+| Escritório | No Passado, a **ordem de recolhimento** fica na mesa à direita, junto da rebobinadeira e do abajur. |
+| Cronologia e arquivo interno | O quadro fica antes do pórtico. Depois dos três acertos, a gaveta à direita revela a cópia do protocolo e a faixa de leitura. |
+
+A solução usa os horários **21h40 → 22h17–22h19 → 22h26**, da ordem de recolhimento ao relatório. A cópia do protocolo registra a investigação e libera o **Arquivo Fechado**.
+
+## Recursos editáveis
+
+A [fonte Blender](../Arte/Administracao/Administracao_Aurora.blend) contém **balcão de recepção**, **mesa administrativa**, **pupitre de consultas**, **estante de dossiês**, **gabinete de protocolos** e **painel de cronologia**. O Blender 5.2.2 reabriu a fonte e conferiu as UVs das **182 malhas**. São seis FBX sob `Assets/TheLastSection/Arte/Administracao` e seis prefabs sob `Assets/TheLastSection/Prefabs/Administracao`. [Modelos no Blender](Modelos_Administracao_Blender.png)
+
+Na Hierarchy, **Arquitetura da administração** reúne recepção, consulta, escritório e arquivo de protocolos. As fontes e os mecanismos pertencem aos grupos de época. O gabinete reaproveita os colisores da estrutura, os três keyframes do clip **AbrirGaveta** e o componente que aguarda o fim da abertura. A folha da gaveta percorre **46 cm em 0,55 s**. O conteúdo das três pistas continua no asset **CasoAdministracao**.
+
+## Verificações executadas
+
+- Na Unity 6000.6.6f1, a cápsula do jogador percorreu sete trechos em cada época, com amostras de 5 cm. A consulta geométrica confirmou os **46 cm** e a aproximação ao armário com a gaveta aberta.
+- Em Play Mode, o ensaio leu as três fontes, conferiu que reler um documento mantém a contagem e reabriu o diário com **J**. O quadro recusou a ordem incorreta. O teclado virtual do Unity percorreu as opções com as setas e confirmou com **Enter**. A pausa manteve a seleção ao retomar.
+- A pausa durante a abertura manteve a folha na mesma posição e o protocolo oculto. A cópia ficou disponível ao fim do movimento e voltou visível depois da troca de época. A mira alcançou a folha por cima da frente da gaveta. Ler o registro gravou a memória e **Próxima fase** abriu **Arquivo Fechado**. Uma nova visita reiniciou a gaveta e a investigação com a memória gravada.
+- As capturas em Direct3D 11 mostram o Presente em cor e o escritório do Passado monocromático. O contraste também apareceu em **Econômica** com os efeitos opcionais desligados. [Recepção](Administracao_Recepcao.png) · [Galeria](Administracao_Galeria.png) · [Consulta](Administracao_Consulta.png) · [Escritório no Passado](Administracao_Escritorio_Passado.png) · [Cronologia](Administracao_Cronologia.png) · [Arquivo](Administracao_Arquivo.png) · [Protocolo revelado](Administracao_Protocolo.png) · [Econômica no Presente](Administracao_Economica_Presente.png) · [Econômica no Passado](Administracao_Economica_Passado.png)
+
+A build Windows x64 empacotou as 11 cenas com zero erros. O executável carregou a primeira cena em Direct3D 11 no perfil isolado. Os registros foram `ADMIN_WINDOWS_OK` e `ADMIN_PLAYER_BOOT_OK`.
+
+O indexador de busca do Unity Editor registrou uma exceção na cópia de teste. O ensaio terminou com sucesso.
+
+## Roteiro manual
+
+1. Abra **Administracao**, feche a introdução e leia as estações do controle da rede e do relatório no Presente. Confira o percurso da entrada pelos dois lados do projetor.
+2. Troque para o Passado e leia a ordem na mesa do escritório. Abra o diário com **J**.
+3. Volte ao Presente. No quadro, teste uma ordem incorreta e depois escolha a ordem de recolhimento, o controle da rede e o relatório. Teste as setas, **Enter**, a pausa e os cliques.
+4. Espere a gaveta abrir. Aproxime-se pela faixa à direita e mire para baixo na cópia. Leia com **E** e confirme o avanço ao **Arquivo Fechado**.
+
+O percurso completo com teclado e mouse e a escuta em jogo seguem para conferência manual.

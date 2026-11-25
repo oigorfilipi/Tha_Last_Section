@@ -316,6 +316,8 @@ O depoimento é guardado em **Memórias**. O próximo destino é a Administraç�
 
 O depoimento de Marta leva Lia ao escritório. A ordem assinada antes da sessão fica sobre a mesa no passado. No presente, o controle da rede e o relatório de encerramento contam versões incompatíveis da interrupção. O painel **Documentos consultados** reúne as leituras e pode ser aberto com **J**.
 
+Na v1.99, a recepção leva ao salão dos dois documentos do Presente. No Passado, a mesa do escritório guarda a ordem de recolhimento. O quadro orienta a consulta e o pórtico leva ao gabinete de protocolos. [Administração ampliada](../Docs/VALIDACAO_7_ADMINISTRACAO.md)
+
 #### Percurso da Administração
 
 | Trecho | Orientação e função |
