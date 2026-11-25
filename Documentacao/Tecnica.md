@@ -242,7 +242,7 @@ O prefab **Placa de orientação** usa Canvas em World Space, Image e Text com L
 
 ## Arquivo Fechado
 
-Em `ArquivoFechado.unity`, as duas **Estantes laterais** contêm os coroamentos e as placas de matrizes e cópias. Em **Passado**, a faixa aponta para **Ficha de Helena**, que contém o cabeçalho do catálogo. **Armário antigo** e **Armário fechado** têm as mesmas posições numeradas. Os porta-rolos continuam usando seus prefabs de símbolos. Em **Presente**, o leitor tem faixa e cabeçalho próprios. A faixa e a placa de coleta são filhas de **Rolo B** e aparecem quando o evento `RevealContents` ativa o objeto. Edite as instâncias de **Placa de orientação** e as malhas pelo Inspector. Consulte o [roteiro do mapa do Arquivo Fechado](../Docs/VALIDACAO_3I_ARQUIVO.md) para os estados da tampa e da coleta.
+Em `ArquivoFechado.unity`, **Estrutura do arquivo** reúne a chegada, a bancada do catálogo, os acervos laterais e a galeria de conferência. Os seis FBX têm prefabs com materiais Toon e colisores de mobiliário. A moldura acompanha os armários do Passado e do Presente. A faixa de acesso ao leitor fica à esquerda. A faixa e a placa de coleta são filhas de **Rolo B** e aparecem quando o evento `RevealContents` ativa o objeto. [Arquivo Fechado ampliado](../Docs/VALIDACAO_7_ARQUIVO.md)
 
 A cena **ArquivoFechado** reutiliza o jogador e o projetor. **Versões do arquivo → Passado** contém a ficha e os porta-rolos interativos. **Presente** contém o armário espelhado, o leitor e o compartimento.
 

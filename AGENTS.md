@@ -1,6 +1,8 @@
 # Continuidade do projeto — Passado e Presente / The Last Section
 
 ## Escopo e autorização
+- A v1.100 amplia o Arquivo Fechado para 17,20 × 20,40 m, com catálogo, corredores de acervo e estação de conservação. O [roteiro do Arquivo Fechado](Docs/VALIDACAO_7_ARQUIVO.md) registra a troca dos símbolos, a abertura da tampa e o avanço com o rolo B.
+
 - A v1.99 amplia a Administração para 16,20 × 19,00 m, com seis modelos Blender, recepção, consulta e arquivo interno. O [roteiro da Administração](Docs/VALIDACAO_7_ADMINISTRACAO.md) registra a navegação do quadro pelo teclado virtual, a gaveta e o avanço ao Arquivo Fechado.
 - A v1.98 amplia a Sala 2 para 17,60 × 20,40 m. A consulta fica à direita, o console à esquerda e a tela de 7,04 m tem a área de observação marcada. O [roteiro da Sala 2](Docs/VALIDACAO_7_SALA2.md) registra os modelos, os rolos e a progressão ao Saguão.
 - A v1.97 amplia o Corredor de Serviço para cerca de 33 m no eixo até o registro. A cena usa cinco modelos Blender e anima a luz de emergência. O [roteiro do Corredor](Docs/VALIDACAO_7_CORREDOR.md) registra o ajuste dos raios, o feixe nas duas qualidades, a travessia da grade e o avanço à Sala 2.

@@ -354,6 +354,8 @@ O protocolo fica em **Memórias**. A anotação de Inês direciona Lia ao Arquiv
 
 A anotação de Inês leva Lia ao arquivo. No passado, a ficha de Helena ainda está na bancada à esquerda. Ela explica a disposição dos porta-rolos, identificados por três símbolos.
 
+Na v1.100, Lia passa pelos fichários e encontra a ficha de Helena na mesa a oeste. As latas de matrizes e os estojos das cópias identificam os dois acervos. A estação de conservação ao fundo preserva o material separado por Inês. [Arquivo Fechado ampliado](../Docs/VALIDACAO_7_ARQUIVO.md)
+
 #### Percurso do Arquivo Fechado
 
 | Trecho | Orientação e função |

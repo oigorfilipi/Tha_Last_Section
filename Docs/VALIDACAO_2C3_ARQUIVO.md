@@ -27,3 +27,5 @@ Abra **MenuPrincipal** na Unity 6000.6.6f1. Entre no Arquivo Fechado pelo result
 | Conclusão | Mire no rolo B e pressione **E**. O resultado deve destacar **Próxima fase**, e **Enter** deve carregar **A Última Sessão**. Confira **Memórias** depois de reabrir o jogo. Em outra tentativa, use **Jogar novamente** e confirme que a ficha e os símbolos voltam ao estado inicial. |
 
 A [revisão de A Última Sessão](VALIDACAO_2C3_ULTIMA_SESSAO.md) foi concluída em código e configuração. Os casos do Arquivo Fechado ainda aguardam Play Mode.
+
+A ampliação da v1.100 e o ensaio nativo da coleta e da progressão estão no [roteiro atual do Arquivo Fechado](VALIDACAO_7_ARQUIVO.md).

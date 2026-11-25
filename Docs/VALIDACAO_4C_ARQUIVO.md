@@ -21,3 +21,5 @@ O Play Mode segue pendente. A sessão anterior registrou erro de licenciamento e
 4. Pela faixa à direita, mire na lata e use **E**. Confira se **Próxima fase** abre **A Última Sessão**. Repita a leitura nas qualidades **Padrão** e **Econômica**, com e sem os efeitos opcionais.
 
 O [roteiro do mapa](VALIDACAO_3I_ARQUIVO.md) inclui cancelamento de seleção, pausa e repetição.
+
+A ampliação da v1.100 e o ensaio nativo da coleta e da progressão estão no [roteiro atual do Arquivo Fechado](VALIDACAO_7_ARQUIVO.md).

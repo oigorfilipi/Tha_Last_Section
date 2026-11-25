@@ -4,6 +4,10 @@ The Last Section é um quebra-cabeça 3D em primeira pessoa. Num cinema abandona
 
 O projeto é desenvolvido para a V2 de Projeto de Jogos Digitais II da UNITRI. O alvo é Windows e a direção visual é low poly.
 
+## Arquivo Fechado ampliado — v1.100
+
+A nona fase tem 17,20 × 20,40 m, com catálogo a oeste, corredores de matrizes e cópias e uma estação de conservação ao fundo. Recuperar o rolo B libera A Última Sessão. [Arquivo Fechado](Docs/VALIDACAO_7_ARQUIVO.md)
+
 ## Administração ampliada — v1.99
 
 A Administração tem 16,20 × 19,00 m, com recepção, pupitres de consulta, escritório e arquivo. O quadro reúne a ordem, o controle da rede e o relatório. A cópia do protocolo libera o Arquivo Fechado. [Administração](Docs/VALIDACAO_7_ADMINISTRACAO.md)
@@ -357,6 +361,7 @@ Unity 6000.6.6f1, C#, URP 17.6.0, Input System 1.20.0 e Unity UI 2.6.0.
 | `v1.96` | [Depósito ampliado](Docs/VALIDACAO_7_DEPOSITO.md). |
 | `v1.97` | [Corredor de Serviço ampliado](Docs/VALIDACAO_7_CORREDOR.md). |
 | `v1.98` | [Sala 2 ampliada](Docs/VALIDACAO_7_SALA2.md). |
+| `v1.100` | [Arquivo Fechado ampliado](Docs/VALIDACAO_7_ARQUIVO.md). |
 | `v1.99` | [Administração ampliada](Docs/VALIDACAO_7_ADMINISTRACAO.md). |
 | `v1.93` | [Bomboniere aberta no Saguão](Docs/VALIDACAO_7_BOMBONIERE.md). |
 | `v1.92` | [Saguão ampliado e Bomboniere planejada](Docs/VALIDACAO_7_SAGUAO.md). |

@@ -33,3 +33,5 @@ Abra `Assets/TheLastSection/Scenes/MenuPrincipal.unity` e selecione **Arquivo Fe
 O [roteiro da v1.52](VALIDACAO_2C3_ARQUIVO.md) detalha o cancelamento, a pausa e a troca de época durante a abertura.
 
 A revisão seguinte está no [roteiro do mapa de A Última Sessão](VALIDACAO_3J_ULTIMA_SESSAO.md).
+
+A ampliação da v1.100 e o ensaio nativo da coleta e da progressão estão no [roteiro atual do Arquivo Fechado](VALIDACAO_7_ARQUIVO.md).
