@@ -24,6 +24,8 @@ Na v1.96, os vínculos de DepotCrateBay conservam as duas versões de cada caixa
 
 Na v1.97, PlayerInteraction e PlayerFlashlight consultam PlayerRaycast. A consulta ignora o jogador e seus filhos e preserva a menor distância do primeiro colisor do cenário. A luminária anima o campo **Intensity** do componente Light por um clip de 4,50 s em loop. [Corredor ampliado](../Docs/VALIDACAO_7_CORREDOR.md)
 
+Na v1.98, o Animator Override Controller do projetor amplia o clip do obturador com rotações nos pivôs dos dois rolos. O Canvas da tela permanece em 16:9, e o evento **CompleteReveal** continua vinculado ao clip de revelação que ativa o registro. [Sala 2 ampliada](../Docs/VALIDACAO_7_SALA2.md)
+
 ## Auditoria técnica v1.38 — 17/11/2026
 
 Esta versão documenta a base de código `098c42d` / aplicativo `1.37.1`. Não altera scripts, cenas, prefabs, shaders, pacotes ou PlayerSettings. A [auditoria](../Docs/AUDITORIA.md) concentra os achados e a matriz de validação; [STATUS](../Docs/STATUS.md) define a retomada.

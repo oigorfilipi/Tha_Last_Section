@@ -32,3 +32,5 @@ Abra `Assets/TheLastSection/Scenes/MenuPrincipal.unity`. Selecione **Sala 2** co
 O [roteiro da v1.49](VALIDACAO_2C3_SALA2.md) detalha a ficha obrigatória, a pausa e a mudança de época durante a revelação.
 
 A revisão seguinte está no [roteiro do mapa do Saguão](VALIDACAO_3G_SAGUAO.md).
+
+Na v1.98, a nova planta passou na [validação de circulação, enquadramento e progressão](VALIDACAO_7_SALA2.md).

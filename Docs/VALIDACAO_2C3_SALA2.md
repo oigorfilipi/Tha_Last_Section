@@ -29,3 +29,5 @@ Abra **MenuPrincipal** na Unity 6000.6.6f1. Avance pelo resultado do Corredor de
 | Registro e avanço | Leia o registro e confirme o fotograma de Helena e Inês no resultado. **Próxima fase** abre o **Saguão**. Confira o item ilustrado em **Memórias** depois de reabrir o jogo. **Jogar novamente** restaura 35 mm, fotograma 12, ficha pendente e registro oculto. |
 
 A [revisão do Saguão](VALIDACAO_2C3_SAGUAO.md) foi autorizada e concluída em código e configuração. Os casos da Sala 2 ainda aguardam Play Mode.
+
+Na v1.98, o [ensaio em Play Mode da Sala 2 ampliada](VALIDACAO_7_SALA2.md) confirmou a ficha obrigatória, as nove combinações, a pausa, a troca de época, a liberação pelo Animator e a progressão ao Saguão.

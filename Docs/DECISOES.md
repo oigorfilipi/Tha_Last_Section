@@ -88,6 +88,7 @@ Atualizado em 19/11/2026. O usuário autorizou a revisão gráfica 2D e as revis
 | D-082 | 24/11/2026 | Organizar a Manutenção em bancada oeste, consulta leste e galeria do quadro. | A bancada e o ponto de consulta ancoram as pistas do Passado. No Presente, o conduíte guia do circuito ao registro. [Manutenção ampliada](VALIDACAO_7_MANUTENCAO.md) |
 | D-083 | 24/11/2026 | Separar a triagem, os corredores de estantes e as fileiras de manobra no Depósito. | Os símbolos orientam cada deslocamento. A passagem do Presente mantém o vão de 2 m e só fica livre com as duas caixas encaixadas. [Depósito ampliado](VALIDACAO_7_DEPOSITO.md) |
 | D-084 | 24/11/2026 | Manter o Corredor de Serviço estreito e alongar o trajeto até a Sala 2. | O posto, a luz de emergência, a curva e o vestíbulo orientam a passagem. O feixe e a mira ignoram o colisor do próprio jogador e preservam a obstrução pelo cenário. [Corredor ampliado](VALIDACAO_7_CORREDOR.md) |
+| D-085 | 24/11/2026 | Posicionar o console da Sala 2 à esquerda e liberar o corredor central para observar a tela. | A consulta fica à direita. A área marcada enquadra a projeção inteira em 16:9. Os rolos usam a mesma ação que abre o obturador. [Sala 2 ampliada](VALIDACAO_7_SALA2.md) |
 
 ## Propostas que ainda precisam de decisão
 

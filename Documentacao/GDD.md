@@ -235,6 +235,8 @@ A leitura salva o registro no arquivo de memórias. Lia passa a procurar a image
 
 Lia chega à sala pela pista deixada na saída lateral. O projetor da entrada alterna as épocas. No passado, Helena deixou na bancada uma ficha com os ajustes usados para conferir o rolo.
 
+Na v1.98, Lia encontra a ficha no posto de consulta à direita. Ao entrar no auditório, o console fica a oeste e a passadeira central leva ao melhor ponto para ver a tela inteira. O registro da entrega fica à direita da tela. [Sala 2 ampliada](../Docs/VALIDACAO_7_SALA2.md)
+
 #### Percurso da Sala 2
 
 | Trecho | Orientação e função |

@@ -4,6 +4,10 @@ The Last Section é um quebra-cabeça 3D em primeira pessoa. Num cinema abandona
 
 O projeto é desenvolvido para a V2 de Projeto de Jogos Digitais II da UNITRI. O alvo é Windows e a direção visual é low poly.
 
+## Sala 2 ampliada — v1.98
+
+A Sala 2 tem 17,60 × 20,40 m, consulta à direita, console à esquerda e três fileiras de poltronas. Os rolos do projetor se movem junto do obturador. A leitura do fotograma revelado libera o Saguão. [Sala 2](Docs/VALIDACAO_7_SALA2.md)
+
 ## Corredor de Serviço ampliado — v1.97
 
 A rota até o registro tem cerca de 33 m. A luz de emergência oscila na entrada e a lanterna revela as marcas no rodapé. A porta lateral dá acesso ao vestíbulo da Sala 2. [Corredor de Serviço](Docs/VALIDACAO_7_CORREDOR.md)
@@ -348,6 +352,7 @@ Unity 6000.6.6f1, C#, URP 17.6.0, Input System 1.20.0 e Unity UI 2.6.0.
 | `v1.95` | [Manutenção ampliada](Docs/VALIDACAO_7_MANUTENCAO.md). |
 | `v1.96` | [Depósito ampliado](Docs/VALIDACAO_7_DEPOSITO.md). |
 | `v1.97` | [Corredor de Serviço ampliado](Docs/VALIDACAO_7_CORREDOR.md). |
+| `v1.98` | [Sala 2 ampliada](Docs/VALIDACAO_7_SALA2.md). |
 | `v1.93` | [Bomboniere aberta no Saguão](Docs/VALIDACAO_7_BOMBONIERE.md). |
 | `v1.92` | [Saguão ampliado e Bomboniere planejada](Docs/VALIDACAO_7_SAGUAO.md). |
 | `v1.91` | [Cabine ampliada na campanha](Docs/VALIDACAO_7_CABINE.md#cabine-ampliada-na-campanha). |
