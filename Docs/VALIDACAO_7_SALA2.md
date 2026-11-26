@@ -2,6 +2,8 @@
 
 A v1.98 amplia a sexta fase em `Assets/TheLastSection/Scenes/Sala2.unity`. A planta passou de **12,90 × 15,35 m** para **17,60 × 20,40 m**, de cerca de **198 m² para 359 m²**, com **5,55 m** de pé-direito.
 
+A v1.107 revisa a ficha, as tabelas e o HUD. Para jogar a revisão atual, use o [roteiro de pistas e dicas da Sala 2](VALIDACAO_8_DICAS_SALA2.md).
+
 ## Percurso e projeção
 
 | Área | Função |

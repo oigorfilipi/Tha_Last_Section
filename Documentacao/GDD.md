@@ -236,9 +236,9 @@ Lia consulta a **Ficha de ronda · Inês** com **J** depois da primeira leitura.
 
 A leitura salva o registro no arquivo de memórias. Lia passa a procurar a imagem da entrega na segunda sala de exibição.
 
-### Fase 6 · Sala 2 e o fotograma da entrega na v1.8
+### Fase 6 · Sala 2 e o fotograma da entrega
 
-Lia chega à sala pela pista deixada na saída lateral. O projetor da entrada alterna as épocas. No passado, Helena deixou na bancada uma ficha com os ajustes usados para conferir o rolo.
+Lia chega à sala pela pista deixada na saída lateral. No Passado, a ficha de Helena registra quando a entrega aconteceu em relação à saída de Inês e o tipo de lente usado na conferência. No Presente, as duas tabelas do console permitem deduzir os ajustes. [Pistas e dicas da Sala 2](../Docs/VALIDACAO_8_DICAS_SALA2.md)
 
 Na v1.98, Lia encontra a ficha no posto de consulta à direita. Ao entrar no auditório, o console fica a oeste e a passadeira central leva ao melhor ponto para ver a tela inteira. O registro da entrega fica à direita da tela. [Sala 2 ampliada](../Docs/VALIDACAO_7_SALA2.md)
 
@@ -246,8 +246,8 @@ Na v1.98, Lia encontra a ficha no posto de consulta à direita. Ao entrar no aud
 
 | Trecho | Orientação e função |
 |---|---|
-| Consulta | No Passado, a faixa à direita da entrada leva à mesa de Helena. Lia lê a ficha para descobrir os ajustes do console. |
-| Console | No Presente, três placas nomeiam lente, disparador e fotograma. Lia pode comparar o efeito de cada combinação na tela antes de seguir entre as fileiras. |
+| Consulta | No Passado, a faixa à direita da entrada leva à mesa de Helena. Lia lê a ficha e pode reabri-la com **J** junto ao console. |
+| Console | No Presente, a tabela de lentes associa os nomes aos valores em milímetros. O índice do rolo relaciona os horários aos fotogramas. Os três comandos testam a combinação na tela. |
 | Inspeção | A área mais larga no corredor central dá um ponto para observar a imagem. Após a revelação correta, a faixa e a placa do registro aparecem à direita. A leitura revela a testemunha que Lia deve procurar no Saguão. |
 
 **Sala 2 · O último rolo**
@@ -256,14 +256,11 @@ Na v1.98, Lia encontra a ficha no posto de consulta à direita. Ao entrar no aud
 
 **Ficha de projeção de Helena**
 
-> Cine Aurora · Sala 2
+> A entrega ficou no rolo dois minutos antes da saída de Inês, registrada às 22h19.
 >
-> Lente: 50 mm
-> Fotograma de conferência: 17
->
-> Confira o quadro antes de recolher a lata.
+> Usei a lente de conferência para rever a imagem. As tabelas do console registram as lentes e o índice do rolo.
 
-No presente, Lia usa o console para escolher a lente e o fotograma. Um fotograma incorreto mostra o corredor vazio. A lente incorreta deixa o fotograma da entrega desfocado. O obturador abre ao projetar. Com a combinação da ficha, a imagem aparece aos poucos na tela. O objetivo pede que Lia aguarde. Na conclusão da revelação, o registro fica disponível à direita da tela. O fotograma mostra Helena passando a lata a Inês, com o relógio marcado às 22h17. Pela janela da porta, uma espectadora de casaco claro olha na direção da cabine.
+No Presente, Lia cruza a ficha com as duas tabelas. Um fotograma incorreto mostra o corredor vazio. Com o fotograma da entrega e a lente incorreta, a imagem fica desfocada. **H** oferece ajuda a pedido. Os rolos e o obturador se movem ao projetar. Com a combinação correta, a imagem aparece aos poucos. Na conclusão da revelação, o registro fica disponível à direita da tela. O fotograma mostra Helena passando a lata a Inês, com o relógio marcado às 22h17. Pela janela da porta, uma espectadora de casaco claro olha na direção da cabine.
 
 **Fotograma 17 · 22h17**
 

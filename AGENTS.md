@@ -1,6 +1,8 @@
 # Continuidade do projeto — Passado e Presente / The Last Section
 
 ## Escopo e autorização
+- A v1.107 revisa a Sala 2. A ficha de Helena informa o intervalo da entrega e o tipo de lente, e as tabelas do console traduzem as pistas em ajustes. Consulte o [roteiro da Sala 2](Docs/VALIDACAO_8_DICAS_SALA2.md).
+
 - A v1.106 revisa o Corredor de Serviço. A ficha no Passado informa a ordem dos símbolos que a lanterna revela no Presente. H oferece ajuda opcional. Consulte o [roteiro do Corredor](Docs/VALIDACAO_8_DICAS_CORREDOR.md).
 
 - A v1.105 revisa o Depósito. O mapa relaciona os símbolos das caixas aos códigos das placas. H oferece três níveis opcionais. Consulte o [roteiro do Depósito](Docs/VALIDACAO_8_DICAS_DEPOSITO.md).

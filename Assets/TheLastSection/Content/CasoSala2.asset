@@ -15,7 +15,7 @@ MonoBehaviour:
   openingTitle: "Sala 2 · O último rolo"
   openingBody: "Inês entrou aqui com a lata lacrada. O último rolo ainda está no projetor, mas a lente e o fotograma foram trocados. Vou procurar no passado a ficha de ajuste que Helena usava."
   cueTitle: "Ficha de projeção de Helena"
-  cueBody: "Cine Aurora · Sala 2\n\nLente: 50 mm\nFotograma de conferência: 17\n\nConfira o quadro antes de recolher a lata."
+  cueBody: "A entrega ficou no rolo dois minutos antes da saída de Inês, registrada às 22h19.\n\nUsei a lente de conferência para rever a imagem. As tabelas do console registram as lentes e o índice do rolo."
   recordTitle: "Fotograma 17 · 22h17"
   recordBody: "Helena entrega a lata lacrada a Inês antes da interrupção registrada. Ao fundo, uma espectadora de casaco claro olha para a cabine. Talvez alguém no saguão se lembre do que passou na tela depois da troca."
   requiredLens: 50
@@ -23,3 +23,31 @@ MonoBehaviour:
   alternateImage: {fileID: 2800000, guid: cfeb1cba3b45918d666b75f30669863a, type: 3}
   blurredImage: {fileID: 2800000, guid: 616e6202857069877ba55f77351ade7d, type: 3}
   deliveryImage: {fileID: 2800000, guid: a32297d62b0f55d11e698f15646850af, type: 3}
+  guidance:
+  - goal: 0
+    objective: "Descubra como recuperar a imagem"
+    subtleHint: "Helena registrava o que precisava rever nas sessões."
+    specificHint: "No Passado, procure a ficha de Helena no posto de consulta."
+    directHint: "Use E no projetor temporal. No Passado, vá à bancada à direita da entrada e leia a ficha de Helena com E."
+  - goal: 1
+    objective: "Recupere o fotograma da entrega"
+    subtleHint: "A ficha descreve a lente e o momento da entrega. O console usa valores do equipamento."
+    specificHint: "Consulte a ficha com J. No Presente, cruze o horário da entrega com o índice do rolo e o tipo de lente com a tabela de lentes."
+    directHint: "A entrega ocorreu às 22h17. No console do Presente, selecione 50 mm e fotograma 17 e use E no botão central."
+  - goal: 2
+    objective: "Compare a projeção com a ficha"
+    subtleHint: "Uma imagem pode estar nítida e mostrar outro momento."
+    specificHint: "O corredor vazio aponta para outro trecho. Refaça a conta do horário e compare com o índice do rolo no console."
+    directHint: "Dois minutos antes de 22h19 são 22h17. No console, avance o seletor de fotograma até 17 e projete novamente."
+  - goal: 3
+    objective: "Compare a projeção com a ficha"
+    subtleHint: "Observe o contorno das pessoas a partir da marca na passadeira."
+    specificHint: "Quando a cena da entrega aparece sem nitidez, confira o tipo de lente da ficha e a tabela de lentes."
+    directHint: "A lente de conferência tem 50 mm. Selecione 50 mm e projete novamente."
+  - goal: 4
+    objective: "Aguarde a revelação da imagem"
+  - goal: 5
+    objective: "Recupere o registro da entrega"
+    subtleHint: "A imagem da tela guarda a próxima pista."
+    specificHint: "No Presente, veja o quadro a partir da marca na passadeira e procure a sinalização ao lado da tela."
+    directHint: "No Presente, percorra a passadeira até a tela. Leia o registro à direita com E."

@@ -193,14 +193,14 @@ A cena **Sala2** contém a estrutura da sala, as fileiras de poltronas e o proje
 
 | Componente | Responsabilidade |
 |---|---|
-| `ScreeningCase` | Armazena textos, lente correta, fotograma correto e as três texturas no asset CasoSala2. |
+| `ScreeningCase` | Armazena ficha, dicas, ajustes da solução e as três texturas no asset CasoSala2. |
 | `ScreeningProjection` | Controla os seletores e escolhe a textura. Aciona os Animators e disponibiliza o registro pelo evento do clipe. |
 | `ScreeningRun` | Coordena leituras, consulta com J, restrições de época e conclusão. |
 | `ScreeningStation` | Liga o BoxCollider da ficha, de cada controle ou do registro à ação correspondente. |
-| `ScreeningHud` | Exibe ajustes, objetivo e resultado com a imagem recuperada. |
+| `ScreeningHud` | Exibe ajustes, objetivo, ajuda opcional e a imagem recuperada no resultado. |
 | `ScreeningProgress` | Salva a descoberta em `TheLastSection.Sala2.Record`. |
 
-Para mudar a solução, ajuste **Required Lens** e **Required Frame** no Inspector de **CasoSala2**. Atualize a ficha e o GDD junto com a solução. Os três PNGs em **Textures → Sala2** são texturas da projeção. A textura da entrega também alimenta o resultado e a página ilustrada no arquivo de memórias.
+Para mudar a solução, ajuste **Required Lens** e **Required Frame** em **CasoSala2** e sincronize a ficha, as dicas diretas e as duas instâncias de **Placa de orientação** no **Console de projeção**. Os três PNGs em **Textures → Sala2** alimentam as respostas da projeção. A textura da entrega também aparece no resultado e em **Memórias**. [Pistas e dicas da Sala 2](../Docs/VALIDACAO_8_DICAS_SALA2.md)
 
 No prefab **Projetor de fotogramas**, abra **Window → Animation → Animation** e selecione **AbrirObturador**. A trilha **Folha → Position.y** tem os quadros 0, 15 e 51, com posições locais 0,22, 0,31 e 0,56. O controlador **Obturador** recebe o estado **Abrir** a cada projeção.
 

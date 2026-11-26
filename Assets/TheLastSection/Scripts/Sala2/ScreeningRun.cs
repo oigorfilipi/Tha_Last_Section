@@ -2,7 +2,7 @@ using UnityEngine;
 
 namespace TheLastSection
 {
-    public enum ScreeningDocument { None, Opening, Cue, Record }
+    public enum ScreeningDocument { None, Opening, Cue, Record, Hint }
     public enum ScreeningAction { Cue, Lens, Frame, Project, Record }
 
     public sealed class ScreeningRun : MonoBehaviour
@@ -75,8 +75,17 @@ namespace TheLastSection
 
         public void CloseDocument()
         {
-            if (Document == ScreeningDocument.Opening || Document == ScreeningDocument.Cue)
+            if (Document != ScreeningDocument.None && Document != ScreeningDocument.Record)
                 Show(ScreeningDocument.None);
+        }
+
+        public bool TryShowHint()
+        {
+            if (Document != ScreeningDocument.None || IsRevealing)
+                return false;
+
+            Show(ScreeningDocument.Hint);
+            return true;
         }
 
         private void Show(ScreeningDocument document)

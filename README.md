@@ -4,6 +4,10 @@ The Last Section é um quebra-cabeça 3D em primeira pessoa. Num cinema abandona
 
 O projeto é desenvolvido para a V2 de Projeto de Jogos Digitais II da UNITRI. O alvo é Windows e a direção visual é low poly.
 
+## Pistas e dicas da Sala 2 — v1.107
+
+Leia a ficha de Helena no Passado. No Presente, use a tabela de lentes e o índice do rolo para recuperar a imagem da entrega. **J** consulta a ficha lida e **H** abre ajuda opcional. [Pistas e dicas da Sala 2](Docs/VALIDACAO_8_DICAS_SALA2.md)
+
 ## Pistas e dicas do Corredor de Serviço — v1.106
 
 Leia a ficha de ronda no posto do Passado e ilumine os símbolos do rodapé no Presente. Registre-os na ordem anotada por Inês. **J** consulta a ficha lida e **H** abre ajuda opcional. [Pistas e dicas do Corredor de Serviço](Docs/VALIDACAO_8_DICAS_CORREDOR.md)
@@ -331,7 +335,7 @@ A direção futura é Low-Poly Stylized com Cel Shading, Presente azul acolhedor
 
 1. Com o registro da saída lateral salvo, abra **Sala 2** no menu.
 2. Use **E** no projetor da entrada para ir ao Passado. Procure a placa **Ficha de Helena** na bancada à direita, leia a ficha com **E** e reabra com **J**.
-3. No Presente, use **E** nos seletores **Lente** e **Fotograma**. O botão central **Projetar** envia a combinação para a tela e o HUD indica o ajuste pendente.
+3. No Presente, cruze a ficha de Helena com a **Tabela de lentes** e o **Índice do rolo** no console. Use **E** nos seletores **Lente** e **Fotograma** e no botão central **Projetar**. Confira na tela o efeito dos ajustes. Use **H** se quiser ajuda.
 4. Na área mais larga da passadeira, observe a imagem da entrega. Assim que a revelação terminar, siga a faixa à direita da tela e leia o **Registro** com **E**. Use **Próxima fase** para abrir o Saguão. O fotograma e o registro ficam disponíveis em **Memórias**.
 
 ## Fase 7 · Saguão
@@ -385,6 +389,7 @@ Unity 6000.6.6f1, C#, URP 17.6.0, Input System 1.20.0 e Unity UI 2.6.0.
 | `v1.96` | [Depósito ampliado](Docs/VALIDACAO_7_DEPOSITO.md). |
 | `v1.97` | [Corredor de Serviço ampliado](Docs/VALIDACAO_7_CORREDOR.md). |
 | `v1.98` | [Sala 2 ampliada](Docs/VALIDACAO_7_SALA2.md). |
+| `v1.107` | [Pistas e dicas da Sala 2](Docs/VALIDACAO_8_DICAS_SALA2.md). |
 | `v1.106` | [Pistas e dicas do Corredor de Serviço](Docs/VALIDACAO_8_DICAS_CORREDOR.md). |
 | `v1.105` | [Pistas e dicas do Depósito](Docs/VALIDACAO_8_DICAS_DEPOSITO.md). |
 | `v1.104` | [Pistas e dicas da Manutenção](Docs/VALIDACAO_8_DICAS_MANUTENCAO.md). |

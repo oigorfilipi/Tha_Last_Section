@@ -4,7 +4,9 @@ Atualizado em **26/11/2026**. Projeto: `I:/1 - Projetos Pessoais/Jogos/ProvaGabr
 
 ## Ponto exato de retomada
 
-- **Pistas e dicas do Corredor de Serviço · v1.106.** A ficha de ronda no Passado orienta a leitura dos símbolos revelados pela lanterna no Presente. H oferece três níveis de ajuda. As duas partidas abriram a Sala 2, e a build Windows abriu o menu. A próxima revisão de puzzles começa na Sala 2. [Roteiro do Corredor](VALIDACAO_8_DICAS_CORREDOR.md)
+- **Pistas e dicas da Sala 2 · v1.107.** A ficha de Helena e as duas tabelas do console orientam a dedução da lente e do fotograma. H oferece ajuda em três níveis. As nove combinações passaram, as duas partidas chegaram ao Saguão e a build Windows abriu o menu. A próxima revisão de puzzles começa no Saguão. [Roteiro da Sala 2](VALIDACAO_8_DICAS_SALA2.md)
+
+- **Pistas e dicas do Corredor de Serviço · v1.106.** A ficha de ronda no Passado orienta a leitura dos símbolos revelados pela lanterna no Presente. H oferece três níveis de ajuda. As duas partidas abriram a Sala 2, e a build Windows abriu o menu. [Roteiro do Corredor](VALIDACAO_8_DICAS_CORREDOR.md)
 
 - **Pistas e dicas do Depósito · v1.105.** O mapa relaciona os símbolos das caixas aos códigos nas placas das vagas. H oferece ajuda em três níveis. As duas ordens passaram com a física da Unity, e a build Windows abriu o menu. [Roteiro do Depósito](VALIDACAO_8_DICAS_DEPOSITO.md)
 
@@ -422,7 +424,7 @@ Estimativas de escopo restante, a partir dos critérios de cada etapa do [Roadma
 | Manutenção | 10% | Fazer o percurso com teclado e mouse no executável, conferir a leitura das legendas do quadro e ouvir o teste e a tampa. |
 | Bilheteria | 10% | Conferir a fase no executável com teclado e mouse, incluindo a leitura das etiquetas e a escuta da gaveta. |
 | Bomboniere | 15% | Fazer percurso manual, ajustar som e efeitos dos equipamentos e conferir a área na build Windows. |
-| Puzzles e dicas | 46% | Revisar os puzzles e a ajuda opcional nas cinco fases seguintes, a partir da Sala 2, e testar a curva da campanha. |
+| Puzzles e dicas | 38% | Revisar os puzzles e a ajuda opcional nas quatro fases seguintes, a partir do Saguão, e testar a curva da campanha. |
 | Modelagem e animações | 57% | Produzir personagens, rigs, clips e as demais fontes Blender. |
 | Iluminação, terror e efeitos | 76% | Estender a iluminação dinâmica e a penumbra às áreas previstas e validar a atmosfera em jogo. |
 | NPCs e interações opcionais | 95% | Adicionar personagens, diálogos, gestos e uso de mobiliário. |
