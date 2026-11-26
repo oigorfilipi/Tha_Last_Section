@@ -13,10 +13,46 @@ MonoBehaviour:
   m_Name: CasoManutencao
   m_EditorClassIdentifier:
   openingTitle: "Quadro da manutenção"
-  openingBody: "O registro de Inês marca 22h17. Vou recuperar um módulo no passado, alimentar o quadro do presente e conferir o que a cabine comandou naquele horário."
+  openingBody: "O registro de Inês marca 22h17. Preciso reconstituir o que passou pelo quadro de serviço naquele horário. A oficina ainda pode ter deixado vestígios daquele turno."
   diagramTitle: "Diagrama do circuito de serviço"
-  diagramBody: "Use o módulo reserva da bancada para alimentar o quadro.\n\nOrigem · Cabine\nDestino · Corredor\n\nAjuste os dois seletores e execute o teste de continuidade."
+  diagramBody: "Ensaios de continuidade · Entrada → Saída\n\n22h26 · E3 → S3\n22h12 · E2 → S1\n22h17 · E2 → S3\n\n«Os nomes dos circuitos estão nas placas do quadro.»"
   recordTitle: "Registro de continuidade · 22h17"
   recordBody: "Alimentação estável às 22h17. Um comando da cabine liberou o acesso de serviço ao depósito. Lia agora pode seguir o caminho que Inês usou para retirar a lata."
   requiredSource: 1
   requiredDestination: 2
+  guidance:
+  - goal: 0
+    objective: Reconstrua o circuito das 22h17
+    subtleHint: "A oficina guardava peças e anotações do turno."
+    specificHint: "No Passado, procure o equipamento de reserva e o diagrama da oficina."
+    directHint: "Use E no projetor para ir ao Passado. Entre na oficina e examine o módulo na bancada à esquerda e o diagrama na consulta à direita."
+  - goal: 1
+    objective: Recupere uma peça para alimentar o quadro
+    subtleHint: "Havia uma reserva para quando o quadro ficasse sem alimentação."
+    specificHint: "O módulo reserva ficou na bancada técnica do Passado."
+    directHint: "No Passado, vá à bancada à esquerda do pórtico da oficina. Mire no módulo e use E para levá-lo ao Presente."
+  - goal: 2
+    objective: Descubra o que foi testado naquele turno
+    subtleHint: "As verificações do turno foram anotadas antes de a oficina fechar."
+    specificHint: "O diagrama da área de consulta guarda os horários e os códigos de entrada e saída."
+    directHint: "No Passado, use E no diagrama na área de consulta à direita. Procure a anotação das 22h17. Você poderá revê-la com J."
+  - goal: 3
+    objective: Devolva a alimentação ao quadro
+    subtleHint: "Compare o formato do módulo com os componentes do quadro."
+    specificHint: "O quadro do Presente tem um encaixe vazio para o módulo reserva."
+    directHint: "No Presente, siga até o quadro no fundo da galeria. Mire no encaixe à esquerda dos seletores e use E."
+  - goal: 4
+    objective: Restabeleça a ligação das 22h17
+    subtleHint: "O horário anotado por Inês distingue um ensaio dos outros."
+    specificHint: "Use J para achar a linha das 22h17. As placas do quadro traduzem o código de entrada para Origem e o código de saída para Destino."
+    directHint: "A linha das 22h17 é E2 → S3. No quadro, ajuste Origem para Cabine e Destino para Corredor. Depois acione o teste com E."
+  - goal: 5
+    objective: Aguarde a abertura do compartimento
+    subtleHint:
+    specificHint:
+    directHint:
+  - goal: 6
+    objective: Recupere o registro de continuidade
+    subtleHint: "O circuito ativo libera uma parte do quadro que estava fechada."
+    specificHint: "No Presente, procure o compartimento ligado ao quadro pelo conduíte."
+    directHint: "Aproxime-se do compartimento à direita do quadro. Com a tampa aberta, mire na folha e use E para ler o registro."

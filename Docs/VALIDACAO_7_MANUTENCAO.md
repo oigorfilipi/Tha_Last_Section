@@ -38,3 +38,5 @@ O indexador de busca do Unity Editor registrou uma exceção na cópia de teste.
 4. Abra o **Depósito** pelo botão **Próxima fase**. Repita a Manutenção pelo seletor e confira o estado inicial e a descoberta em **Memórias**.
 
 O percurso completo com teclado e mouse e a escuta em jogo seguem para validação manual.
+
+A v1.104 reorganiza as pistas do circuito em três ensaios no diagrama e duas placas de códigos no quadro. Consulte o [roteiro atual da Manutenção](VALIDACAO_8_DICAS_MANUTENCAO.md).

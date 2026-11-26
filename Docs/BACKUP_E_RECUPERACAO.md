@@ -79,3 +79,7 @@ Em 25/11/2026, a cópia física `I:\1 - Projetos Pessoais\Jogos\ProvaGabriel-V2\
 ## Restauração antes da revisão dos puzzles da Bilheteria
 
 Em 26/11/2026, a cópia física `I:\1 - Projetos Pessoais\Jogos\ProvaGabriel-V2\TheLastSection-Restore-v1.102-Pre-Bilheteria-Puzzles` guardou a revisão `0f334ad` (`v1.102`), o histórico Git e três ajustes locais. A cópia tem 5.051 arquivos e soma 107.890.705 bytes. A comparação SHA-256 dos 1.214 arquivos do projeto e `git fsck --full --no-dangling` passaram. Duplique a pasta antes de abrir na Unity 6000.6.6f1.
+
+## Restauração antes da revisão dos puzzles da Manutenção
+
+Em 26/11/2026, a cópia física `I:\1 - Projetos Pessoais\Jogos\ProvaGabriel-V2\TheLastSection-Restore-v1.103-Pre-Manutencao-Puzzles` preservou a revisão `b46920f` (`v1.103`), o histórico Git e três ajustes locais. A cópia tem 5.096 arquivos e soma 108.696.800 bytes. A comparação SHA-256 dos 1.219 arquivos do projeto e `git fsck --full --no-dangling` passaram. Duplique a pasta antes de abrir na Unity 6000.6.6f1.

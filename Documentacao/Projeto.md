@@ -30,6 +30,8 @@ A v1.97 amplia o Corredor de Serviço, integra cinco modelos Blender e anima a l
 
 A v1.98 amplia a Sala 2, integra cinco modelos Blender numa cena editável e anima os rolos do projetor. Em Play Mode, as nove combinações deram os resultados esperados e o registro levou ao Saguão. [Sala 2 ampliada](../Docs/VALIDACAO_7_SALA2.md)
 
+A v1.104 cruza o horário das 22h17, os códigos anotados no Passado e as placas de entrada e saída do quadro. A Manutenção recebeu três níveis de ajuda por objetivo. O Depósito é a próxima revisão. [Pistas e dicas da Manutenção](../Docs/VALIDACAO_8_DICAS_MANUTENCAO.md)
+
 A v1.103 revisa as pistas da Bilheteria. O canhoto fornece o assento, o mapa informa a série e a etiqueta identifica a gaveta. A Manutenção é a próxima revisão. [Pistas e dicas da Bilheteria](../Docs/VALIDACAO_8_DICAS_BILHETERIA.md)
 
 A v1.102 inicia a graduação dos puzzles pela Cabine. A fase cruza as marcas do programa com a placa do painel e permite solicitar três níveis de ajuda por objetivo. A Bilheteria é a próxima revisão. [Puzzles e dicas da Cabine](../Docs/VALIDACAO_8_DICAS_CABINE.md)

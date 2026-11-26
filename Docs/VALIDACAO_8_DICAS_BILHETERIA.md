@@ -41,3 +41,5 @@ A build Windows x64 empacotou **11 cenas** com **zero erros** e gerou 126.438.30
 4. Abra a gaveta correta, pause durante o movimento e retome. Leia o registro, avance à Manutenção e confira o reinício da investigação e a memória gravada.
 
 A conferência com teclado e mouse no executável e a escuta da gaveta permanecem no roteiro manual.
+
+O [roteiro da Manutenção](VALIDACAO_8_DICAS_MANUTENCAO.md) registra a continuação da revisão dos puzzles a partir do horário encontrado na Bilheteria.

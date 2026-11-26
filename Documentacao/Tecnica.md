@@ -135,10 +135,10 @@ A cena **Manutencao** usa o jogador e o projetor existentes. O prefab **Módulo 
 | `MaintenanceCase` | Define os textos e a origem e o destino corretos no asset CasoManutencao. |
 | `MaintenanceRun` | Controla a peça, os seletores e o teste. Ao energizar o quadro, abre o compartimento. A conclusão exige que `CompartmentRelease` tenha revelado o registro. |
 | `MaintenanceStation` | Vincula cada collider interativo à ação configurada no Inspector. |
-| `MaintenanceHud` | Exibe o objetivo, os seletores e a leitura do diagrama com J. |
+| `MaintenanceHud` | Exibe a meta, os seletores, o resultado da continuidade, o diagrama com J e as dicas com H. |
 | `MaintenanceProgress` | Salva a descoberta uma vez na chave `TheLastSection.Manutencao.Record`. |
 
-`SceneFlow` habilita Manutenção a partir do registro salvo da Bilheteria. Para ajustar a solução, edite **Required Source** e **Required Destination** em CasoManutencao e atualize o diagrama e o GDD.
+`SceneFlow` habilita Manutenção a partir do registro salvo da Bilheteria. Para ajustar a solução, sincronize **Required Source**, **Required Destination**, a linha do horário no diagrama e as placas **Entradas** e **Saídas**. Os textos de ajuda ficam em **Guidance**, no mesmo asset. [Pistas e dicas da Manutenção](../Docs/VALIDACAO_8_DICAS_MANUTENCAO.md)
 
 ## Depósito
 

@@ -459,3 +459,5 @@ A v1.76 estendeu o kit e o contraste temporal a A Última Sessão. As dez fases 
 **Reestruturação 8 · Puzzles e dicas na Cabine — v1.102.** O programa identifica as marcas fora de ordem e a placa do painel indica a ordem de operação. O HUD informa metas e H abre ajuda opcional. [Roteiro e curva da campanha](VALIDACAO_8_DICAS_CABINE.md)
 
 **Reestruturação 8 · Pistas e dicas da Bilheteria — v1.103.** A dedução cruza assento, série e etiqueta. Os testes conferiram as duas ordens de leitura, as gavetas, o registro e o avanço à Manutenção. [Roteiro](VALIDACAO_8_DICAS_BILHETERIA.md)
+
+**Reestruturação 8 · Pistas e dicas da Manutenção — v1.104.** A investigação cruza o horário de Inês com o diagrama do Passado e as placas do quadro no Presente. O ensaio conferiu a instalação, as nove combinações e o avanço ao Depósito. [Roteiro](VALIDACAO_8_DICAS_MANUTENCAO.md)

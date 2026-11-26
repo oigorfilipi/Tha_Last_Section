@@ -26,7 +26,7 @@ Em `Assets/TheLastSection/Content/OrientacaoCabine.asset`, o Inspector permite e
 |---|---|
 | Cabine | Relacionar dois registros do mesmo equipamento em épocas diferentes. |
 | Bilheteria | Cruzar o assento do canhoto com a série do mapa e localizar a etiqueta correspondente. |
-| Manutenção | Combinar a peça encontrada, o diagrama e a leitura dos seletores para estabelecer continuidade. |
+| Manutenção | Instalar o módulo, localizar o horário de Inês no diagrama e traduzir os códigos nas placas do quadro. |
 | Depósito | Prever como as posições das duas caixas alteram a passagem na outra época. |
 | Corredor de Serviço | Reconhecer e ordenar as marcas de Inês usando a lanterna e as referências no ambiente. |
 | Sala 2 | Relacionar fotograma, foco e ponto de observação do resultado. |

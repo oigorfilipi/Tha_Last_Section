@@ -4,6 +4,10 @@ The Last Section é um quebra-cabeça 3D em primeira pessoa. Num cinema abandona
 
 O projeto é desenvolvido para a V2 de Projeto de Jogos Digitais II da UNITRI. O alvo é Windows e a direção visual é low poly.
 
+## Pistas e dicas da Manutenção — v1.104
+
+O horário do registro de Inês identifica a linha correta no diagrama. No Presente, as placas do quadro traduzem os códigos para os seletores de origem e destino. **J** consulta o diagrama lido e **H** abre ajuda opcional. [Pistas e dicas da Manutenção](Docs/VALIDACAO_8_DICAS_MANUTENCAO.md)
+
 ## Pistas e dicas da Bilheteria — v1.103
 
 Relacione o assento do canhoto à série do mapa e procure a etiqueta no arquivo do Presente. **J** reúne as pistas lidas. **H** abre até três níveis de ajuda para o objetivo atual. [Pistas e dicas da Bilheteria](Docs/VALIDACAO_8_DICAS_BILHETERIA.md)
@@ -298,7 +302,7 @@ A direção futura é Low-Poly Stylized com Cel Shading, Presente azul acolhedor
 
 1. Com o registro da Bilheteria salvo, abra **Manutenção** no menu.
 2. No Passado, siga as marcas até o **Diagrama** à direita e pegue o **Módulo reserva** na bancada à esquerda com **E**. A peça aparece em mãos e acompanha a troca de época.
-3. No Presente, instale o módulo no **Encaixe** e use **E** em **Origem** e **Destino**. Consulte o diagrama com **J** e use **Teste** para verificar a continuidade.
+3. No Presente, instale o módulo no **Encaixe** e use **E** em **Origem** e **Destino**. Consulte o diagrama com **J**, localize o horário do registro e traduza os códigos pelas placas do quadro. Use **Teste** para verificar a continuidade.
 4. Quando aparecer **Linha ativa**, siga o conduíte até o compartimento. Aguarde a tampa subir e leia o **Registro**. Use **Próxima fase** para abrir o Depósito ou consulte a nova página em **Memórias** no menu.
 
 ## Fase 4 · Depósito
@@ -373,6 +377,7 @@ Unity 6000.6.6f1, C#, URP 17.6.0, Input System 1.20.0 e Unity UI 2.6.0.
 | `v1.96` | [Depósito ampliado](Docs/VALIDACAO_7_DEPOSITO.md). |
 | `v1.97` | [Corredor de Serviço ampliado](Docs/VALIDACAO_7_CORREDOR.md). |
 | `v1.98` | [Sala 2 ampliada](Docs/VALIDACAO_7_SALA2.md). |
+| `v1.104` | [Pistas e dicas da Manutenção](Docs/VALIDACAO_8_DICAS_MANUTENCAO.md). |
 | `v1.103` | [Pistas e dicas da Bilheteria](Docs/VALIDACAO_8_DICAS_BILHETERIA.md). |
 | `v1.102` | [Puzzles e dicas da Cabine](Docs/VALIDACAO_8_DICAS_CABINE.md). |
 | `v1.101` | [A Última Sessão ampliada](Docs/VALIDACAO_7_ULTIMA_SESSAO.md). |

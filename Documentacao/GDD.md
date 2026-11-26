@@ -155,6 +155,8 @@ Na v1.95, a entrada de serviço leva à bancada no lado oeste e à consulta no l
 
 O registro de 22h17 confirma que a linha de serviço recebeu o comando da cabine. Lia guarda a confirmação e segue para o Depósito.
 
+Na v1.104, Lia usa o horário das 22h17 para selecionar um ensaio do diagrama. As placas do quadro traduzem os códigos para os comandos. Os trechos de abertura e diagrama abaixo registram a versão original. [Pistas e dicas da Manutenção](../Docs/VALIDACAO_8_DICAS_MANUTENCAO.md)
+
 **Quadro da manutenção**
 
 > O registro de Inês marca 22h17. Vou recuperar um módulo no passado, alimentar o quadro do presente e conferir o que a cabine comandou naquele horário.

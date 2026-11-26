@@ -2,7 +2,7 @@ using UnityEngine;
 
 namespace TheLastSection
 {
-    public enum MaintenanceDocument { None, Opening, Diagram, Record }
+    public enum MaintenanceDocument { None, Opening, Diagram, Record, Hint }
     public enum MaintenanceAction { Diagram, CarryModule, InstallModule, Source, Destination, Test, Record }
     public enum CircuitSource { Sala, Cabine, Fachada }
     public enum CircuitDestination { Arquivo, Saguão, Corredor }
@@ -84,6 +84,15 @@ namespace TheLastSection
         {
             if (HasDiagram && Document == MaintenanceDocument.None)
                 Present(MaintenanceDocument.Diagram);
+        }
+
+        internal bool TryShowHint()
+        {
+            if (Document != MaintenanceDocument.None || IsComplete)
+                return false;
+
+            Present(MaintenanceDocument.Hint);
+            return true;
         }
 
         public void CloseDocument()
