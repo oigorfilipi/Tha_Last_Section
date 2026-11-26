@@ -30,7 +30,9 @@ A v1.97 amplia o Corredor de Serviço, integra cinco modelos Blender e anima a l
 
 A v1.98 amplia a Sala 2, integra cinco modelos Blender numa cena editável e anima os rolos do projetor. Em Play Mode, as nove combinações deram os resultados esperados e o registro levou ao Saguão. [Sala 2 ampliada](../Docs/VALIDACAO_7_SALA2.md)
 
-A v1.104 cruza o horário das 22h17, os códigos anotados no Passado e as placas de entrada e saída do quadro. A Manutenção recebeu três níveis de ajuda por objetivo. O Depósito é a próxima revisão. [Pistas e dicas da Manutenção](../Docs/VALIDACAO_8_DICAS_MANUTENCAO.md)
+A v1.105 relaciona os símbolos das caixas aos códigos das vagas pelo mapa da triagem. Após os dois encaixes no Passado, a transferência fica livre no Presente. O Corredor de Serviço é a próxima revisão. [Pistas e dicas do Depósito](../Docs/VALIDACAO_8_DICAS_DEPOSITO.md)
+
+A v1.104 cruza o horário das 22h17, os códigos anotados no Passado e as placas de entrada e saída do quadro. A Manutenção recebeu três níveis de ajuda por objetivo. [Pistas e dicas da Manutenção](../Docs/VALIDACAO_8_DICAS_MANUTENCAO.md)
 
 A v1.103 revisa as pistas da Bilheteria. O canhoto fornece o assento, o mapa informa a série e a etiqueta identifica a gaveta. A Manutenção é a próxima revisão. [Pistas e dicas da Bilheteria](../Docs/VALIDACAO_8_DICAS_BILHETERIA.md)
 
@@ -790,7 +792,7 @@ Siga, no README, o percurso da Sala 2 a A Última Sessão. Tente uma combinaçã
 
 Durante o teste em Play Mode, o carrinho da Cabine deixou de responder ao empurrão. A implementação dependia da direção retornada pelo contato do `CharacterController` e aplicava uma força fixa a cada chamada, tornando o empurrão sensível à frequência dos quadros. O controlador agora fornece a direção horizontal da entrada. O componente aplica um impulso proporcional ao tempo do quadro e contabiliza cada corpo uma vez por movimento.
 
-Para validar na Cabine, abra a porta técnica com a chave no Presente. Fique entre o carrinho e a parede direita, vire para a placa dourada e caminhe contra ele. Ao alcançar a placa, a grade deve abrir e o cronômetro deve começar. No Depósito, empurre cada caixa para a vaga da sua cor no Passado e confira o reposicionamento no Presente.
+Para validar na Cabine, abra a porta técnica com a chave no Presente. Fique entre o carrinho e a parede direita, vire para a placa dourada e caminhe contra ele. Ao alcançar a placa, a grade deve abrir e o cronômetro deve começar. No Depósito, cruze os símbolos das caixas com os códigos do mapa e das placas, faça os encaixes no Passado e confira o reposicionamento no Presente.
 
 ## Checklist da V2
 

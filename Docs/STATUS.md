@@ -4,6 +4,8 @@ Atualizado em **26/11/2026**. Projeto: `I:/1 - Projetos Pessoais/Jogos/ProvaGabr
 
 ## Ponto exato de retomada
 
+- **Pistas e dicas do Depósito · v1.105.** O mapa relaciona os símbolos das caixas aos códigos nas placas das vagas. H oferece ajuda em três níveis. As duas ordens passaram com a física da Unity, e a build Windows abriu o menu. A próxima revisão de puzzles começa no Corredor de Serviço. [Roteiro do Depósito](VALIDACAO_8_DICAS_DEPOSITO.md)
+
 - **Pistas e dicas da Manutenção · v1.104.** Os ensaios do diagrama têm horários e códigos. As placas do quadro traduzem entrada e saída, e H abre ajuda opcional. A Manutenção passou nas duas ordens de descoberta, recusou as oito combinações incorretas e avançou ao Depósito. A build Windows abriu o menu. [Roteiro da Manutenção](VALIDACAO_8_DICAS_MANUTENCAO.md)
 
 - **Pistas e dicas da Bilheteria · v1.103.** O canhoto, o mapa e as etiquetas orientam a dedução. A fase aceita as duas ordens de leitura, e H abre a ajuda do objetivo atual. Passaram os ensaios com e sem ajuda até a Manutenção. A build Windows abriu o menu. [Roteiro da Bilheteria](VALIDACAO_8_DICAS_BILHETERIA.md)
@@ -418,7 +420,7 @@ Estimativas de escopo restante, a partir dos critérios de cada etapa do [Roadma
 | Manutenção | 10% | Fazer o percurso com teclado e mouse no executável, conferir a leitura das legendas do quadro e ouvir o teste e a tampa. |
 | Bilheteria | 10% | Conferir a fase no executável com teclado e mouse, incluindo a leitura das etiquetas e a escuta da gaveta. |
 | Bomboniere | 15% | Fazer percurso manual, ajustar som e efeitos dos equipamentos e conferir a área na build Windows. |
-| Puzzles e dicas | 61% | Revisar os puzzles e a ajuda opcional nas fases seguintes, a partir do Depósito, e testar a curva da campanha. |
+| Puzzles e dicas | 54% | Revisar os puzzles e a ajuda opcional nas seis fases seguintes, a partir do Corredor de Serviço, e testar a curva da campanha. |
 | Modelagem e animações | 57% | Produzir personagens, rigs, clips e as demais fontes Blender. |
 | Iluminação, terror e efeitos | 76% | Estender a iluminação dinâmica e a penumbra às áreas previstas e validar a atmosfera em jogo. |
 | NPCs e interações opcionais | 95% | Adicionar personagens, diálogos, gestos e uso de mobiliário. |

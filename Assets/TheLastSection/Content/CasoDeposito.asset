@@ -14,7 +14,33 @@ MonoBehaviour:
   m_EditorClassIdentifier:
   openingTitle: "Depósito do Cine Aurora"
   openingBody: "O quadro da manutenção indica que a cabine liberou o acesso ao depósito às 22h17. Vou seguir a rota de Inês e procurar a marca que ela deixou junto das caixas."
-  diagramTitle: "Mapa de armazenamento"
-  diagramBody: "Combine os símbolos na mesma fileira.\n\nCaixa com quadrado · vaga à esquerda\nCaixa com círculo · vaga à direita\n\nPosicione as duas no passado e confira o corredor no presente."
+  diagramTitle: "Mapa de carga da triagem"
+  diagramBody: "Caixa com círculo · Vaga D-07\nCaixa com quadrado · Vaga D-12\n\nAs placas indicam onde a carga era guardada. Depois de acomodar as duas caixas, confira a passagem no Presente."
   recordTitle: "Etiqueta de transferência · 22h17"
   recordBody: "Lata lacrada encaminhada pela passagem de serviço. Inês marcou a rota com duas faixas no rodapé. A próxima pista está no corredor de serviço."
+  guidance:
+  - goal: 0
+    objective: "Identifique o destino das caixas"
+    subtleHint: "A triagem guardava o destino das cargas."
+    specificHint: "No Passado, procure o mapa de carga junto ao balcão da triagem."
+    directHint: "Use o projetor com E para ir ao Passado. No balcão da triagem, à esquerda da chegada, leia o mapa com E."
+  - goal: 1
+    objective: "Libere a passagem de transferência"
+    subtleHint: "A passagem de outra época depende de onde as caixas ficaram guardadas."
+    specificHint: "Consulte o mapa com J. Cruze o símbolo da caixa com o código na placa da vaga."
+    directHint: "No Passado, empurre a caixa com quadrado até D-12 e a caixa com círculo até D-07. Volte ao Presente depois dos dois encaixes."
+  - goal: 2
+    objective: "A vaga está obstruída"
+    subtleHint: "A caixa precisa de espaço para assentar na vaga."
+    specificHint: "Veja se a outra caixa ou Lia ocupa parte da vaga e libere esse espaço."
+    directHint: "Afaste Lia e a caixa que bloqueia o encaixe. Se precisar recomeçar a manobra, use a Reposição no balcão da triagem."
+  - goal: 3
+    objective: "A vaga recusou essa caixa. Confira o código."
+    subtleHint: "Cada placa identifica o destino de uma carga."
+    specificHint: "Consulte o mapa na triagem ou com J se já o leu. Compare o símbolo da caixa com o código da placa."
+    directHint: "O quadrado pertence à D-12 e o círculo à D-07. Use a Reposição no balcão da triagem se a caixa errada ficou presa."
+  - goal: 4
+    objective: "Recupere a etiqueta de transferência"
+    subtleHint: "A mudança na fileira altera a circulação em outra época."
+    specificHint: "No Presente, percorra a passagem que se abriu entre as caixas."
+    directHint: "Se ainda estiver no Passado, use o projetor com E. Atravesse a passagem de transferência e leia a etiqueta com E."

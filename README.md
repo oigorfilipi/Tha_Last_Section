@@ -4,6 +4,10 @@ The Last Section é um quebra-cabeça 3D em primeira pessoa. Num cinema abandona
 
 O projeto é desenvolvido para a V2 de Projeto de Jogos Digitais II da UNITRI. O alvo é Windows e a direção visual é low poly.
 
+## Pistas e dicas do Depósito — v1.105
+
+Cruzando o mapa da triagem com as placas das vagas, Lia descobre onde guardar as duas caixas no Passado. Cada encaixe altera a passagem no Presente. **J** consulta o mapa já lido e **H** abre até três níveis opcionais de ajuda. [Pistas e dicas do Depósito](Docs/VALIDACAO_8_DICAS_DEPOSITO.md)
+
 ## Pistas e dicas da Manutenção — v1.104
 
 O horário do registro de Inês identifica a linha correta no diagrama. No Presente, as placas do quadro traduzem os códigos para os seletores de origem e destino. **J** consulta o diagrama lido e **H** abre ajuda opcional. [Pistas e dicas da Manutenção](Docs/VALIDACAO_8_DICAS_MANUTENCAO.md)
@@ -148,7 +152,7 @@ No **Posto de vigia**, a placa **Lanterna** indica a bancada no Passado. No Pres
 
 ## Mapa do Depósito — v1.58
 
-Na **Triagem**, o mapa e o comando de reposição ficam à esquerda. No Passado, as faixas e as placas de quadrado e círculo indicam para onde empurrar cada caixa. No Presente, siga a **Passagem** até a etiqueta de transferência. Consulte o [roteiro do mapa do Depósito](Docs/VALIDACAO_3D_DEPOSITO.md).
+Na **Triagem**, o mapa e o comando de reposição ficam à esquerda. No Passado, as placas identificam as vagas por código. No Presente, siga a **Passagem** até a etiqueta de transferência. [Roteiro atualizado do Depósito](Docs/VALIDACAO_8_DICAS_DEPOSITO.md)
 
 ## Mapa da Manutenção — v1.57
 
@@ -309,7 +313,7 @@ A direção futura é Low-Poly Stylized com Cel Shading, Presente azul acolhedor
 
 1. Com o registro da Manutenção salvo, abra **Depósito** no menu e leia a abertura.
 2. No Passado, vá à **Triagem** à esquerda da entrada e consulte o **Mapa de carga** com **E**. Depois da leitura, **J** reabre o mapa.
-3. Empurre a caixa com **quadrado** para a vaga à esquerda da sua fileira e a caixa com **círculo** para a vaga à direita. Siga as faixas das fileiras e as placas acima das vagas, que repetem os símbolos das caixas. Se a caixa não tiver espaço para encaixar, libere a vaga ou use o comando de reposição à esquerda da entrada no passado.
+3. Consulte o mapa com **J** e localize nas placas as vagas correspondentes aos símbolos das caixas. Empurre as duas caixas no Passado. Se uma vaga estiver obstruída, desocupe o espaço ou use a **Reposição** na triagem. Use **H** se quiser ajuda.
 4. Com `2/2` no HUD, volte ao projetor e troque para o Presente. Atravesse a **Passagem**, siga as marcas de Inês e leia a etiqueta de **Transferência** com **E**. Use **Próxima fase** para abrir o Corredor de Serviço ou consulte a etiqueta em **Memórias**.
 
 ## Fase 5 · Corredor de Serviço
@@ -377,6 +381,7 @@ Unity 6000.6.6f1, C#, URP 17.6.0, Input System 1.20.0 e Unity UI 2.6.0.
 | `v1.96` | [Depósito ampliado](Docs/VALIDACAO_7_DEPOSITO.md). |
 | `v1.97` | [Corredor de Serviço ampliado](Docs/VALIDACAO_7_CORREDOR.md). |
 | `v1.98` | [Sala 2 ampliada](Docs/VALIDACAO_7_SALA2.md). |
+| `v1.105` | [Pistas e dicas do Depósito](Docs/VALIDACAO_8_DICAS_DEPOSITO.md). |
 | `v1.104` | [Pistas e dicas da Manutenção](Docs/VALIDACAO_8_DICAS_MANUTENCAO.md). |
 | `v1.103` | [Pistas e dicas da Bilheteria](Docs/VALIDACAO_8_DICAS_BILHETERIA.md). |
 | `v1.102` | [Puzzles e dicas da Cabine](Docs/VALIDACAO_8_DICAS_CABINE.md). |

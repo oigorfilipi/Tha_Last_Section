@@ -176,9 +176,9 @@ Na v1.104, Lia usa o horário das 22h17 para selecionar um ensaio do diagrama. A
 
 A leitura confirma a descoberta e salva o registro no arquivo de memórias. O texto aponta para o depósito como próximo ambiente da investigação.
 
-### Fase 4 · Depósito e etiqueta de transferência na v1.6
+### Fase 4 · Depósito e etiqueta de transferência
 
-O registro da manutenção leva Lia ao depósito. No presente, duas caixas bloqueiam a passagem de serviço. No passado, a sala ainda tem espaço para manobrar e o mapa indica onde guardar cada caixa. Lia combina o quadrado com a vaga à esquerda da própria fileira e o círculo com a vaga à direita. O HUD conta as duas vagas, que ficam verdes ao receber a caixa correta. Ele aponta o símbolo restante a partir do primeiro encaixe. Uma vaga obstruída pede espaço livre ou a reposição das caixas.
+O registro da Manutenção leva Lia ao depósito. No Presente, duas caixas bloqueiam a passagem de serviço. No Passado, Lia lê o mapa da triagem e cruza os símbolos das caixas com os códigos nas placas das vagas. O HUD conta as caixas posicionadas e distingue uma caixa incompatível de uma obstrução no encaixe. A reposição traz as duas caixas de volta ao ponto de partida. **H** oferece ajuda opcional para a meta atual. [Pistas e dicas do Depósito](../Docs/VALIDACAO_8_DICAS_DEPOSITO.md)
 
 Na v1.96, a triagem a oeste concentra o mapa e a reposição. As estantes numeradas guardam latas de filme aos lados da área de manobra. No Presente, a passagem de transferência conduz às marcas de Inês. [Depósito ampliado](../Docs/VALIDACAO_7_DEPOSITO.md)
 
@@ -187,21 +187,20 @@ Na v1.96, a triagem a oeste concentra o mapa e a reposição. As estantes numera
 | Trecho | Orientação e função |
 |---|---|
 | Triagem | Ao lado da chegada, o piso marca a área do mapa e da reposição. As duas estações ficam disponíveis no Passado. |
-| Manobra e estoque | As faixas transversais marcam as duas fileiras. Lia observa os símbolos nas caixas e nas vagas, com rótulos elevados junto às estantes. |
+| Manobra e estoque | As faixas transversais marcam as duas fileiras. Lia observa os símbolos nas caixas e lê os códigos nas placas elevadas junto às estantes. |
 | Passagem de serviço | No Presente, a entrada leva às duas marcas de Inês e à etiqueta. As caixas bloqueiam o percurso até Lia estacionar as duas no Passado. |
 
 **Depósito do Cine Aurora**
 
 > O quadro da manutenção indica que a cabine liberou o acesso ao depósito às 22h17. Vou seguir a rota de Inês e procurar a marca que ela deixou junto das caixas.
 
-**Mapa de armazenamento**
+**Mapa de carga da triagem**
 
-> Combine os símbolos na mesma fileira.
+> Caixa com círculo · Vaga D-07
 >
-> Caixa com quadrado · vaga à esquerda
-> Caixa com círculo · vaga à direita
+> Caixa com quadrado · Vaga D-12
 >
-> Posicione as duas no passado e confira o corredor no presente.
+> As placas indicam onde a carga era guardada. Depois de acomodar as duas caixas, confira a passagem no Presente.
 
 **Etiqueta de transferência · 22h17**
 
@@ -475,7 +474,7 @@ Na Bilheteria, o cartaz e as duas poltronas identificam a área de espera junto 
 
 Na Manutenção, o pórtico e as faixas no piso levam à bifurcação entre a bancada e o diagrama. O cartaz na parede direita identifica a área de equipamentos. A rebobinadeira aparece ao lado do módulo na bancada do Passado, e o quadro de continuidade recebe luz fria no Presente.
 
-No Depósito, o cartaz marca a entrada e a rebobinadeira sobre a estante esquerda reforça o uso antigo do espaço para guardar rolos. No Passado em preto e branco, quadrado e círculo orientam a manobra. No Presente, o pórtico marca o começo da passagem para a etiqueta de transferência.
+No Depósito, o cartaz marca a entrada e a rebobinadeira sobre a estante esquerda reforça o uso antigo do espaço para guardar rolos. No Passado em preto e branco, quadrado e círculo identificam as caixas e as placas codificam as vagas. No Presente, o pórtico marca o começo da passagem para a etiqueta de transferência.
 
 No Corredor de Serviço, o cartaz marca a entrada e a rebobinadeira situa a bancada do vigia no Passado. No Presente, as luzes frias acompanham a curva e o pórtico enquadra a saída lateral. As marcas junto ao piso continuam reveladas pela lanterna.
 

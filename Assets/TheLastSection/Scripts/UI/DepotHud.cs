@@ -1,4 +1,5 @@
 using UnityEngine;
+using UnityEngine.EventSystems;
 using UnityEngine.InputSystem;
 using UnityEngine.UI;
 
@@ -20,7 +21,9 @@ namespace TheLastSection
         [SerializeField] private Text body;
         [SerializeField] private GameObject closeButton;
         [SerializeField] private GameObject resultButtons;
+        [SerializeField] private Button nextHintButton;
 
+        private readonly PuzzleHintProgress<DepotCase.Step> hints = new();
         private DepotDocument shownDocument;
 
         private void Update()
@@ -32,25 +35,48 @@ namespace TheLastSection
             if (keyboard == null)
                 return;
 
-            if (keyboard.enterKey.wasPressedThisFrame)
-                run.CloseDocument();
-
-            if (!keyboard.jKey.wasPressedThisFrame)
+            if (run.Document == DepotDocument.Hint)
+            {
+                if (keyboard.hKey.wasPressedThisFrame)
+                    RevealNextHint();
+                else if (keyboard.enterKey.wasPressedThisFrame &&
+                    EventSystem.current?.currentSelectedGameObject != nextHintButton.gameObject)
+                    run.CloseDocument();
                 return;
+            }
 
-            if (run.Document == DepotDocument.Diagram)
+            if (keyboard.enterKey.wasPressedThisFrame)
+            {
                 run.CloseDocument();
-            else
-                run.ShowDiagram();
+                return;
+            }
+
+            if (keyboard.jKey.wasPressedThisFrame)
+            {
+                if (run.Document == DepotDocument.Diagram)
+                    run.CloseDocument();
+                else
+                    run.ShowDiagram();
+            }
+            else if (keyboard.hKey.wasPressedThisFrame)
+            {
+                var step = caseData.GuidanceFor(CurrentGoal());
+                if (step?.HasHints == true && nextHintButton != null && run.TryShowHint())
+                    hints.Open(step);
+            }
         }
 
         private void LateUpdate()
         {
             var inPast = projector.CurrentEra == CinemaEra.Past;
+            var step = caseData.GuidanceFor(CurrentGoal());
             eraLabel.text = inPast ? "PASSADO" : "PRESENTE";
-            objectiveLabel.text = Objective(inPast);
+            objectiveLabel.text = step?.Objective ?? "Identifique o destino das caixas";
+            clueLabel.text = run.HasDiagram ? "[J] Consultar mapa" : "Mapa pendente";
+            if (run.Document == DepotDocument.None && !PauseMenu.IsPaused &&
+                nextHintButton != null && step?.HasHints == true)
+                clueLabel.text += "   [H] Dicas";
             crateLabel.text = $"Caixas posicionadas  {run.ParkedCount}/2";
-            clueLabel.text = run.HasDiagram ? "[J] Consultar mapa de armazenamento" : "Mapa na entrada do passado";
             interactionLabel.text = playerInteraction.Prompt;
             interactionLabel.enabled = run.Document == DepotDocument.None &&
                 !string.IsNullOrEmpty(playerInteraction.Prompt);
@@ -58,6 +84,8 @@ namespace TheLastSection
             if (shownDocument == run.Document)
                 return;
 
+            if (shownDocument == DepotDocument.Hint)
+                CloseHint();
             shownDocument = run.Document;
             ShowDocument(shownDocument);
         }
@@ -70,37 +98,56 @@ namespace TheLastSection
                 return;
             }
 
+            var showingHint = document == DepotDocument.Hint;
+            if (nextHintButton != null)
+                nextHintButton.gameObject.SetActive(showingHint && hints.HasMore);
+
             (heading.text, body.text) = document switch
             {
                 DepotDocument.Diagram => (caseData.DiagramTitle, caseData.DiagramBody),
                 DepotDocument.Record => (caseData.RecordTitle, caseData.RecordBody),
+                DepotDocument.Hint => (hints.Heading, hints.Current.HintAt(hints.Level)),
                 _ => (caseData.OpeningTitle, caseData.OpeningBody)
             };
             closeButton.SetActive(!run.IsComplete);
             resultButtons.SetActive(run.IsComplete);
             overlay.SetActive(true);
+            if (showingHint)
+                EventSystem.current?.SetSelectedGameObject(closeButton);
         }
 
-        private string Objective(bool inPast)
+        public void RevealNextHint()
+        {
+            if (run.Document != DepotDocument.Hint || PauseMenu.BlocksGameplayInput || !hints.RevealNext())
+                return;
+
+            heading.text = hints.Heading;
+            body.text = hints.Current.HintAt(hints.Level);
+            if (!hints.HasMore && EventSystem.current?.currentSelectedGameObject == nextHintButton.gameObject)
+                EventSystem.current.SetSelectedGameObject(closeButton);
+            nextHintButton.gameObject.SetActive(hints.HasMore);
+        }
+
+        private void CloseHint()
+        {
+            hints.Close();
+            nextHintButton.gameObject.SetActive(false);
+            var events = EventSystem.current;
+            if (events != null && events.currentSelectedGameObject != null &&
+                events.currentSelectedGameObject.transform.IsChildOf(overlay.transform))
+                events.SetSelectedGameObject(null);
+        }
+
+        private DepotGoal CurrentGoal()
         {
             if (run.IsRouteOpen)
-                return inPast ? "Volte ao presente e atravesse a passagem" : "Siga a passagem e leia a etiqueta de Inês";
-
-            if (!inPast)
-                return "Troque para o passado e libere a passagem";
-
+                return DepotGoal.Transfer;
             if (run.HasBlockedBay)
-                return "Desobstrua a vaga ou reponha as caixas na entrada";
+                return DepotGoal.ClearBay;
+            if (run.HasWrongBay)
+                return DepotGoal.CheckCode;
 
-            if (run.IsLeftBayParked)
-                return "Empurre a caixa com círculo para a vaga direita";
-
-            if (run.IsRightBayParked)
-                return "Empurre a caixa com quadrado para a vaga esquerda";
-
-            return run.HasDiagram
-                ? "Empurre cada caixa para a vaga com o mesmo símbolo"
-                : "Leia o mapa ou combine os símbolos das caixas e vagas";
+            return run.HasDiagram ? DepotGoal.ParkCrates : DepotGoal.FindPlan;
         }
     }
 }

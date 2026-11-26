@@ -1,6 +1,8 @@
 # Continuidade do projeto — Passado e Presente / The Last Section
 
 ## Escopo e autorização
+- A v1.105 revisa o Depósito. O mapa relaciona os símbolos das caixas aos códigos das placas. H oferece três níveis opcionais. Consulte o [roteiro do Depósito](Docs/VALIDACAO_8_DICAS_DEPOSITO.md).
+
 - A v1.104 cruza o horário do registro de Inês, os códigos do diagrama e as placas do quadro na Manutenção. H abre três níveis opcionais de ajuda. Consulte o [roteiro da Manutenção](Docs/VALIDACAO_8_DICAS_MANUTENCAO.md).
 
 - A v1.103 revisa as pistas da Bilheteria. O canhoto dá o assento, o mapa dá a série e a etiqueta identifica a gaveta. H abre três níveis opcionais de ajuda. Consulte o [roteiro da Bilheteria](Docs/VALIDACAO_8_DICAS_BILHETERIA.md).

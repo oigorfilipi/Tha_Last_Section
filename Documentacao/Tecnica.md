@@ -142,6 +142,8 @@ A cena **Manutencao** usa o jogador e o projetor existentes. O prefab **Módulo 
 
 ## Depósito
 
+Na v1.105, `CasoDeposito` define o mapa e três dicas para cada uma das cinco metas. `DepotHud` oferece **H** durante a exploração, **J** para consultar o mapa lido e um botão nativo para solicitar o próximo nível. No grupo **Passado**, edite **Placa · VAGA D-12** e **Placa · VAGA D-07** em conjunto com as correspondências do mapa. Os símbolos ativos ficam nas frentes e nos tampos das caixas. [Pistas e dicas do Depósito](../Docs/VALIDACAO_8_DICAS_DEPOSITO.md)
+
 Em `Deposito.unity`, selecione **Estrutura do depósito** para editar a marca no piso e a placa da triagem. Em **Passado**, as faixas acompanham o eixo de cada vaga, as duas placas ficam nas faces internas das estantes e os cabeçalhos são filhos do mapa e da reposição. Em **Presente**, a verga, a faixa da passagem e a placa **Transferência** antecedem a etiqueta. Cada placa é uma instância de **Placa de orientação**. Ajuste seu texto no componente Text e a posição no Rect Transform. Os sete elementos adicionais são malhas sem Collider e o texto tem Raycast Target desmarcado. O [roteiro do mapa do Depósito](../Docs/VALIDACAO_3D_DEPOSITO.md) cobre as duas ordens de encaixe, a reposição e a transição.
 
 **Deposito** reutiliza os prefabs **Jogador**, **Projetor** e os materiais URP. Na Hierarchy, **Estrutura do depósito** agrupa piso, teto e paredes compartilhadas. **Versões do depósito → Passado** contém o mapa, a reposição, duas caixas móveis e suas vagas. **Presente** contém a passagem, as caixas com colisão estática e a etiqueta.

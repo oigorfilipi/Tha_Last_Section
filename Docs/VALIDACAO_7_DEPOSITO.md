@@ -2,6 +2,8 @@
 
 A v1.96 amplia a quarta fase da campanha em `Assets/TheLastSection/Scenes/Deposito.unity`. A planta passou de **13,42 × 13,34 m** para **18,40 × 20,00 m**, de aproximadamente **179 m² a 368 m²**, com **4,65 m** de pé-direito.
 
+A v1.105 atualiza a sinalização, o mapa e a ajuda. Para jogar a revisão atual, use o [roteiro de pistas e dicas do Depósito](VALIDACAO_8_DICAS_DEPOSITO.md).
+
 ## Circulação e investigação
 
 | Área | Função |

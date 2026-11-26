@@ -27,7 +27,7 @@ Em `Assets/TheLastSection/Content/OrientacaoCabine.asset`, o Inspector permite e
 | Cabine | Relacionar dois registros do mesmo equipamento em épocas diferentes. |
 | Bilheteria | Cruzar o assento do canhoto com a série do mapa e localizar a etiqueta correspondente. |
 | Manutenção | Instalar o módulo, localizar o horário de Inês no diagrama e traduzir os códigos nas placas do quadro. |
-| Depósito | Prever como as posições das duas caixas alteram a passagem na outra época. |
+| Depósito | Cruzar os símbolos das caixas e os códigos das vagas e prever como os encaixes alteram a passagem na outra época. |
 | Corredor de Serviço | Reconhecer e ordenar as marcas de Inês usando a lanterna e as referências no ambiente. |
 | Sala 2 | Relacionar fotograma, foco e ponto de observação do resultado. |
 | Saguão | Comparar a versão oficial e o testemunho para identificar o que aconteceu com o filme. |
@@ -35,7 +35,7 @@ Em `Assets/TheLastSection/Content/OrientacaoCabine.asset`, o Inspector permite e
 | Arquivo Fechado | Traduzir a ficha em uma configuração, testá-la na outra época e corrigir a permuta. |
 | A Última Sessão | Reunir a consequência do Arquivo, a preparação do Passado e a ordem dos dois rolos. |
 
-A Cabine recebeu a primeira revisão. O cruzamento de pistas da segunda fase está no [roteiro da Bilheteria](VALIDACAO_8_DICAS_BILHETERIA.md).
+A Cabine recebeu a primeira revisão. As três fases seguintes receberam revisões próprias de pistas e ajuda opcional. [Bilheteria](VALIDACAO_8_DICAS_BILHETERIA.md) · [Manutenção](VALIDACAO_8_DICAS_MANUTENCAO.md) · [Depósito](VALIDACAO_8_DICAS_DEPOSITO.md)
 
 ## Verificação na Unity
 

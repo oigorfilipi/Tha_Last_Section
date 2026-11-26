@@ -2,7 +2,7 @@ using UnityEngine;
 
 namespace TheLastSection
 {
-    public enum DepotDocument { None, Opening, Diagram, Record }
+    public enum DepotDocument { None, Opening, Diagram, Record, Hint }
     public enum DepotAction { Diagram, Reset, Record }
 
     public sealed class DepotRun : MonoBehaviour
@@ -18,6 +18,7 @@ namespace TheLastSection
         public bool IsLeftBayParked => leftBay.IsParked;
         public bool IsRightBayParked => rightBay.IsParked;
         public bool HasBlockedBay => leftBay.IsBlocked || rightBay.IsBlocked;
+        public bool HasWrongBay => leftBay.ContainsCrateFrom(rightBay) || rightBay.ContainsCrateFrom(leftBay);
         public int ParkedCount => (IsLeftBayParked ? 1 : 0) + (IsRightBayParked ? 1 : 0);
         public bool IsRouteOpen => ParkedCount == 2;
         public DepotDocument Document { get; private set; }
@@ -54,6 +55,15 @@ namespace TheLastSection
         {
             if (HasDiagram && Document == DepotDocument.None)
                 Present(DepotDocument.Diagram);
+        }
+
+        public bool TryShowHint()
+        {
+            if (Document != DepotDocument.None || IsComplete)
+                return false;
+
+            Present(DepotDocument.Hint);
+            return true;
         }
 
         public void CloseDocument()

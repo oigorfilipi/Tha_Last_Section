@@ -461,3 +461,5 @@ A v1.76 estendeu o kit e o contraste temporal a A Última Sessão. As dez fases 
 **Reestruturação 8 · Pistas e dicas da Bilheteria — v1.103.** A dedução cruza assento, série e etiqueta. Os testes conferiram as duas ordens de leitura, as gavetas, o registro e o avanço à Manutenção. [Roteiro](VALIDACAO_8_DICAS_BILHETERIA.md)
 
 **Reestruturação 8 · Pistas e dicas da Manutenção — v1.104.** A investigação cruza o horário de Inês com o diagrama do Passado e as placas do quadro no Presente. O ensaio conferiu a instalação, as nove combinações e o avanço ao Depósito. [Roteiro](VALIDACAO_8_DICAS_MANUTENCAO.md)
+
+**Reestruturação 8 · Pistas e dicas do Depósito — v1.105.** O ensaio cruzou os símbolos das caixas com o mapa e as placas. Passaram as duas ordens de encaixe com a física da Unity, a solução sem ajuda, a reposição, a abertura da passagem e o avanço ao Corredor de Serviço. [Roteiro](VALIDACAO_8_DICAS_DEPOSITO.md)

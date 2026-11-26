@@ -95,6 +95,7 @@ Atualizado em 19/11/2026. O usuário autorizou a revisão gráfica 2D e as revis
 | D-089 | 25/11/2026 | Separar as marcas da sessão da ordem de operação na Cabine e oferecer ajuda com H. | O jogador cruza pistas de duas épocas. Cada nível adicional depende de uma solicitação e a leitura usa a pausa de cronômetro já existente. [Puzzles e dicas da Cabine](VALIDACAO_8_DICAS_CABINE.md) |
 | D-090 | 26/11/2026 | Usar a série de canhotos para relacionar o assento à gaveta na Bilheteria. | O mapa vincula assentos a séries e as etiquetas identificam as gavetas no Presente. Os níveis de ajuda seguem a meta atual. [Pistas e dicas da Bilheteria](VALIDACAO_8_DICAS_BILHETERIA.md) |
 | D-091 | 26/11/2026 | Relacionar o horário de Inês aos bornes do diagrama e aos nomes do quadro na Manutenção. | O módulo alimenta o circuito. As placas traduzem os códigos e as dicas opcionais acompanham a exploração. [Pistas e dicas da Manutenção](VALIDACAO_8_DICAS_MANUTENCAO.md) |
+| D-092 | 26/11/2026 | Identificar caixas por símbolo e vagas por código no Depósito. | O mapa da triagem relaciona essas duas fontes, e a posição das caixas no Passado altera a passagem do Presente. O HUD informa a incompatibilidade e a obstrução com mensagens próprias. [Pistas e dicas do Depósito](VALIDACAO_8_DICAS_DEPOSITO.md) |
 
 ## Propostas que ainda precisam de decisão
 

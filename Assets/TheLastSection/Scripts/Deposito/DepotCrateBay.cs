@@ -28,6 +28,11 @@ namespace TheLastSection
             initialPresent = new Pose(presentCrate.position, presentCrate.rotation);
         }
 
+        internal bool ContainsCrateFrom(DepotCrateBay other)
+        {
+            return isActiveAndEnabled && !IsParked && bay.bounds.Contains(other.crate.worldCenterOfMass);
+        }
+
         private void OnTriggerStay(Collider other)
         {
             if (IsParked || other.attachedRigidbody != crate)
