@@ -95,3 +95,7 @@ Em 26/11/2026, a cópia física `I:\1 - Projetos Pessoais\Jogos\ProvaGabriel-V2\
 ## Restauração antes da revisão de puzzles da Sala 2
 
 Em 26/11/2026, a cópia física `I:\1 - Projetos Pessoais\Jogos\ProvaGabriel-V2\TheLastSection-Restore-v1.106-Pre-Sala2-Puzzles` preservou a revisão `2751493` (`v1.106`), o histórico Git e três ajustes locais. A cópia tem 5.220 arquivos e soma 112.392.894 bytes. A comparação SHA-256 dos 1.226 arquivos das pastas do projeto e `git fsck --full --no-dangling` passaram. Duplique a pasta antes de abrir na Unity 6000.6.6f1.
+
+## Restauração antes da revisão de puzzles do Saguão
+
+Em 26/11/2026, a cópia física `I:\1 - Projetos Pessoais\Jogos\ProvaGabriel-V2\TheLastSection-Restore-v1.107-Pre-Saguao-Puzzles` preservou a revisão `c39df44` (`v1.107`), o histórico Git e três ajustes locais. A cópia tem 5.260 arquivos e soma 114.476.288 bytes. A comparação SHA-256 dos 1.231 arquivos das pastas do projeto e `git fsck --full --no-dangling` passaram. Duplique a pasta antes de abrir na Unity 6000.6.6f1.

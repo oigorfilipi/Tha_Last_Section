@@ -2,6 +2,8 @@
 
 A v1.92 amplia a sétima fase em `Assets/TheLastSection/Scenes/Saguao.unity`. A planta passa de 13,20 × 14,20 m para **18,40 × 20,00 m**, cerca de 96% a mais de área de piso. O salão tem **6,00 m de pé-direito central**, com forros rebaixados nas galerias laterais. [Planta da fase e da expansão proposta](Planta_Saguao_Bomboniere.png)
 
+Para jogar a v1.108, use o [roteiro atualizado de pistas e dicas do Saguão](VALIDACAO_8_DICAS_SAGUAO.md). A revisão acrescenta o programa como terceira fonte.
+
 ## Percurso do Saguão
 
 | Setor | Composição e função |

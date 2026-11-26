@@ -22,7 +22,7 @@ Cada equipamento tem seu Animator Controller. Para editar uma curva, selecione o
 
 ## Leitura opcional no Passado
 
-A segunda via do caixa registra a reabertura do balcão após o retorno da projeção. Ela menciona uma cliente que procurava as entrevistas, complementando o depoimento de Marta. A leitura reutiliza o painel de investigação e pode ser fechada com **Enter**. O relatório e o depoimento continuam sendo as duas fontes que liberam a comparação.
+A segunda via do caixa registra a reabertura do balcão após o retorno da projeção. Ela menciona uma cliente que procurava as entrevistas, complementando o depoimento de Marta. A leitura reutiliza o painel de investigação e pode ser fechada com **Enter**. A comparação da v1.108 usa o programa, o relatório e o depoimento. [Pistas e dicas do Saguão](VALIDACAO_8_DICAS_SAGUAO.md)
 
 ## Verificações executadas
 

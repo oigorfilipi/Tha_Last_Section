@@ -4,6 +4,10 @@ The Last Section é um quebra-cabeça 3D em primeira pessoa. Num cinema abandona
 
 O projeto é desenvolvido para a V2 de Projeto de Jogos Digitais II da UNITRI. O alvo é Windows e a direção visual é low poly.
 
+## Pistas e dicas do Saguão — v1.108
+
+Leia a programação no totem, o relatório no Presente e o depoimento de Marta no Passado. Compare a imagem descrita por Marta com a abertura de cada filme. **J** consulta o fotograma da Sala 2. **H** abre a ajuda durante a exploração e na mesa de comparação. [Pistas e dicas do Saguão](Docs/VALIDACAO_8_DICAS_SAGUAO.md)
+
 ## Pistas e dicas da Sala 2 — v1.107
 
 Leia a ficha de Helena no Passado. No Presente, use a tabela de lentes e o índice do rolo para recuperar a imagem da entrega. **J** consulta a ficha lida e **H** abre ajuda opcional. [Pistas e dicas da Sala 2](Docs/VALIDACAO_8_DICAS_SALA2.md)
@@ -340,10 +344,10 @@ A direção futura é Low-Poly Stylized com Cel Shading, Presente azul acolhedor
 
 ## Fase 7 · Saguão
 
-1. Com a memória da Sala 2 salva, abra **Saguão** no menu. Use **J** para consultar o fotograma.
+1. Com a memória da Sala 2 salva, abra **Saguão** no menu. Use **J** para consultar o fotograma. Leia a programação com **E** no totem perto da recepção em qualquer época.
 2. No Presente, siga a faixa à direita até o mural sinalizado **Relatório** e leia com **E**. Troque de época no projetor da entrada.
 3. No Passado, siga a faixa à esquerda até os bancos de **Espera**. Encontre Marta, a espectadora de casaco claro, e use **E** para conversar.
-4. Volte ao Presente e use **E** na mesa de **Comparação** ao fundo. Compare o relatório com o depoimento. Escolha uma conclusão com as setas e **Enter** ou clique nela. A conclusão correta salva o depoimento em **Memórias**. Selecione **Próxima fase** para abrir a Administração.
+4. Volte ao Presente e use **E** na mesa de **Comparação** ao fundo. Cruze a programação, o relatório e o depoimento. Escolha uma conclusão com as setas e **Enter** ou clique nela. Use **H** se quiser ajuda. A conclusão salva o depoimento em **Memórias** e libera o avanço à Administração.
 
 ## Fase 8 · Administração
 
@@ -389,6 +393,7 @@ Unity 6000.6.6f1, C#, URP 17.6.0, Input System 1.20.0 e Unity UI 2.6.0.
 | `v1.96` | [Depósito ampliado](Docs/VALIDACAO_7_DEPOSITO.md). |
 | `v1.97` | [Corredor de Serviço ampliado](Docs/VALIDACAO_7_CORREDOR.md). |
 | `v1.98` | [Sala 2 ampliada](Docs/VALIDACAO_7_SALA2.md). |
+| `v1.108` | [Pistas e dicas do Saguão](Docs/VALIDACAO_8_DICAS_SAGUAO.md). |
 | `v1.107` | [Pistas e dicas da Sala 2](Docs/VALIDACAO_8_DICAS_SALA2.md). |
 | `v1.106` | [Pistas e dicas do Corredor de Serviço](Docs/VALIDACAO_8_DICAS_CORREDOR.md). |
 | `v1.105` | [Pistas e dicas do Depósito](Docs/VALIDACAO_8_DICAS_DEPOSITO.md). |

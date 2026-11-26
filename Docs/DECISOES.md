@@ -98,6 +98,7 @@ Atualizado em 19/11/2026. O usuário autorizou a revisão gráfica 2D e as revis
 | D-092 | 26/11/2026 | Identificar caixas por símbolo e vagas por código no Depósito. | O mapa da triagem relaciona essas duas fontes, e a posição das caixas no Passado altera a passagem do Presente. O HUD informa a incompatibilidade e a obstrução com mensagens próprias. [Pistas e dicas do Depósito](VALIDACAO_8_DICAS_DEPOSITO.md) |
 | D-093 | 26/11/2026 | Registrar a ordem da ronda numa ficha do Passado e distinguir as marcas reveladas pela lanterna no Presente. | A ordem pede retornar a uma marca anterior no espaço. Uma tentativa fora de ordem recebe retorno sem apagar as confirmações. [Pistas e dicas do Corredor](VALIDACAO_8_DICAS_CORREDOR.md) |
 | D-094 | 26/11/2026 | Distribuir a dedução da lente e do fotograma entre a ficha do Passado e duas tabelas no Presente. | O jogador deduz o horário da entrega, interpreta os valores no console e observa a imagem projetada para revisar os ajustes. [Pistas e dicas da Sala 2](VALIDACAO_8_DICAS_SALA2.md) |
+| D-095 | 26/11/2026 | Usar o programa do totem para interpretar a imagem de abertura descrita por Marta. | A comparação cruza programa, relatório e depoimento. A ajuda pode ser consultada na mesa e devolve o foco à escolha anterior. [Pistas e dicas do Saguão](VALIDACAO_8_DICAS_SAGUAO.md) |
 
 ## Propostas que ainda precisam de decisão
 

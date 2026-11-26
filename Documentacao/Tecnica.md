@@ -212,19 +212,19 @@ No objeto **Fotograma projetado**, selecione **Window → Animation → Animatio
 
 Em `Saguao.unity`, **Arquitetura do saguão** contém o prefab **Balcão de recepção**, os pisos das duas áreas de espera e o grupo **Acesso administrativo**. Edite os materiais e os Box Colliders do corpo e do tampo no prefab. As seis placas são instâncias de **Placa de orientação**. No **Presente**, o cabeçalho e a placa do mural pertencem a **Mural do relatório**, e o painel e a placa da mesa pertencem a **Mesa de comparação**. No **Passado**, a faixa à esquerda se une ao piso da espera. O fundo administrativo usa a parede existente. A troca para a cena seguinte usa **Próxima fase** no resultado. Consulte o [roteiro do mapa do Saguão](../Docs/VALIDACAO_3G_SAGUAO.md).
 
-A cena **Saguao** reutiliza o jogador, o projetor e o fotograma da Sala 2. **Versões do saguão → Passado** contém Marta. **Presente** contém o relatório e a mesa. Os BoxColliders das três estações recebem as interações com **E**.
+A cena **Saguao** reutiliza o jogador, o projetor e o fotograma da Sala 2. **Versões do saguão → Passado** contém Marta. **Presente** contém o relatório e a mesa. O **Totem de programação** tem um **Lobby Station** ligado ao BoxCollider do prefab compartilhado pelas duas épocas. [Pistas e dicas do Saguão](../Docs/VALIDACAO_8_DICAS_SAGUAO.md)
 
 | Componente | Responsabilidade |
 |---|---|
-| `LobbyCase` | Guarda a abertura, as duas fontes e a conclusão no asset CasoSaguao. Referencia CasoSala2 para consultar o fotograma. |
+| `LobbyCase` | Guarda a abertura, as três fontes, o recibo, os textos de ajuda e a conclusão em CasoSaguao. Referencia CasoSala2 para consultar o fotograma. |
 | `LobbyRun` | Registra as leituras, verifica a época, habilita a comparação e valida a opção escolhida. |
-| `LobbyStation` | Encaminha as ações do mural, de Marta e da mesa. |
-| `LobbyHud` | Exibe o objetivo, a consulta com J e as escolhas. Restaura o foco na comparação e no resultado. |
+| `LobbyStation` | Encaminha as ações do mural, de Marta, do totem, do recibo e da mesa. |
+| `LobbyHud` | Exibe o objetivo, a consulta com J, as escolhas e a ajuda com H. Restaura a seleção ao retornar da ajuda para a comparação. |
 | `LobbyProgress` | Salva o depoimento em `TheLastSection.Saguao.Record`. |
 
 No prefab **Espectadora Marta**, o Animator **Marta** executa o clip **GestoMarta** em loop. Em **Window → Animation → Animation**, a trilha **Punho → Mao → Position.y** mostra os quadros 0, 78 e 156. A animação move a mão que segura o ingresso.
 
-Os botões de **Comparação de fontes** passam os valores 0, 1 e 2 a **SelectConclusion**. O valor 2 corresponde a **Replacement** em `LobbyConclusion`. A navegação explícita do Inspector conecta as três respostas e Voltar. O HUD referencia o primeiro botão, Próxima fase e Jogar novamente. O menu de pausa recebe o foco enquanto a exploração está suspensa. O registro da Sala 2 habilita a fase no menu. A conclusão inclui uma página textual em **Memórias**, depois da página ilustrada da Sala 2.
+Os botões de **Comparação de fontes** passam os valores 0, 1 e 2 a **SelectConclusion**. O valor 2 corresponde a **Replacement** em `LobbyConclusion`. A navegação explícita conecta as três respostas, **Dicas** e **Voltar**. O menu de pausa recebe o foco enquanto a exploração está suspensa. O registro da Sala 2 habilita a fase no menu. A conclusão inclui uma página textual em **Memórias**, depois da página ilustrada da Sala 2.
 
 ## Administração
 

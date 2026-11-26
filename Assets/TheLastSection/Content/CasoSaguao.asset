@@ -13,16 +13,49 @@ MonoBehaviour:
   m_Name: CasoSaguao
   m_EditorClassIdentifier:
   openingTitle: "Saguão · Duas versões"
-  openingBody: "No fotograma da Sala 2, uma mulher de casaco claro olha pela janela. Vou procurar o relatório exposto no saguão e conversar com ela para descobrir o que voltou à tela."
+  openingBody: "No fotograma da Sala 2, uma mulher de casaco claro olha pela janela. Ela pode lembrar o que voltou à tela depois da interrupção. O saguão guarda os registros daquela sessão."
   reportTitle: "Relatório ao público"
-  reportBody: "A sessão foi interrompida por falha elétrica. Depois do reparo, o mesmo filme voltou ao ponto em que havia parado."
+  reportBody: "A projeção voltou após uma falha elétrica. O documentário anunciado prosseguiu."
   witnessTitle: "Marta · Espectadora da Sala 2"
-  witnessBody: "Reconheci a música quando a luz voltou, mas o filme era outro. Antes do corte, funcionários e frequentadores falavam do Aurora e do fechamento do cinema. Depois, a tela mostrou um curta sem aquelas entrevistas."
+  witnessBody: "A música voltou igual. Na primeira imagem depois da pausa, vi poltronas vazias sob a luz de emergência."
+  programTitle: "Programa do Cine Aurora"
+  programBody: "Vozes do Aurora · entrevistas sobre o fechamento.\nLuzes do Aurora · curta que abre com a sala vazia sob a luz de emergência."
   photoTitle: "Fotograma da Sala 2"
   photoCaption: "A testemunha de casaco claro aparece na janela à direita."
   comparisonTitle: "O que voltou à tela?"
   recordTitle: "Depoimento de Marta · A troca de filme"
-  recordBody: "O relatório afirma que o mesmo filme voltou. Marta viu as entrevistas sobre o fechamento sumirem da tela. O fotograma mostra a lata passando para Inês antes da interrupção. Na Administração, vou procurar a ordem de recolhimento."
+  recordBody: "Marta descreveu a abertura de Luzes do Aurora. O relatório dizia que o documentário continuou. O fotograma mostra a lata passando para Inês antes da interrupção. Na Administração, vou procurar a ordem de recolhimento."
   receiptTitle: "Bomboniere · Segunda via do caixa"
   receiptBody: "Vendas suspensas durante a interrupção. Reabrimos quando a projeção voltou. Anotação a lápis: «Uma cliente voltou ao balcão e perguntou em que sessão passariam as entrevistas»."
   screeningCase: {fileID: 11400000, guid: 4f2487e864d54b43d9046d3a7efa14fd, type: 2}
+  guidance:
+  - goal: 0
+    objective: "Investigue o que voltou à tela"
+    subtleHint: "O que a sala viu e o que o cinema registrou podem apontar para versões diferentes."
+    specificHint: "Consulte o fotograma com J para reconhecer a testemunha. O mural registra a versão pública."
+    directHint: "Leia o relatório no mural a leste no Presente e converse com Marta na espera a oeste no Passado. Consulte também o totem na chegada."
+  - goal: 1
+    objective: "Identifique os filmes da sessão"
+    subtleHint: "O programa associa cada filme ao que o público esperava ver."
+    specificHint: "O totem perto da recepção reúne a programação da sala."
+    directHint: "Use E no totem de programação, à direita da entrada. Ele pode ser lido nas duas épocas."
+  - goal: 2
+    objective: "Confira a versão divulgada ao público"
+    subtleHint: "O cinema deixou um aviso sobre o que aconteceu depois da pausa."
+    specificHint: "No Presente, o relatório está exposto na galeria ao lado da Bomboniere."
+    directHint: "Use E no projetor para ir ao Presente. Siga a faixa da direita até o mural Relatório e leia com E."
+  - goal: 3
+    objective: "Encontre quem assistiu à sessão"
+    subtleHint: "O fotograma mostra alguém que viu a entrega da lata."
+    specificHint: "Abra o fotograma com J e procure o casaco claro na área da espera no Passado."
+    directHint: "No Passado, siga a faixa à esquerda e fale com Marta perto dos bancos com E."
+  - goal: 4
+    objective: "Confronte as três fontes"
+    subtleHint: "A imagem que Marta descreve pode identificar o filme que voltou à tela."
+    specificHint: "Na mesa de comparação do Presente, associe a imagem de abertura descrita por Marta ao filme que abre assim no programa."
+    directHint: "A sala vazia identifica Luzes do Aurora. Na mesa do Presente, escolha a conclusão em que o curta toma o lugar do documentário."
+  - goal: 5
+    objective: "Reveja a conclusão"
+    subtleHint: "A mesma música pode acompanhar imagens diferentes."
+    specificHint: "Compare as poltronas sob a luz de emergência com as descrições do programa. Marta ficou após a retomada."
+    directHint: "Luzes do Aurora começou após a pausa. Escolha que o curta tomou o lugar do documentário."

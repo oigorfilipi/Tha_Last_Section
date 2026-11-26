@@ -4,7 +4,9 @@ Atualizado em **26/11/2026**. Projeto: `I:/1 - Projetos Pessoais/Jogos/ProvaGabr
 
 ## Ponto exato de retomada
 
-- **Pistas e dicas da Sala 2 · v1.107.** A ficha de Helena e as duas tabelas do console orientam a dedução da lente e do fotograma. H oferece ajuda em três níveis. As nove combinações passaram, as duas partidas chegaram ao Saguão e a build Windows abriu o menu. A próxima revisão de puzzles começa no Saguão. [Roteiro da Sala 2](VALIDACAO_8_DICAS_SALA2.md)
+- **Pistas e dicas do Saguão · v1.108.** O programa do totem associa a descrição de Marta ao filme que voltou à tela. A comparação reúne as três fontes e permite pedir ajuda. As duas partidas chegaram à Administração, e a build Windows abriu o menu. A próxima revisão de puzzles começa na Administração. [Roteiro do Saguão](VALIDACAO_8_DICAS_SAGUAO.md)
+
+- **Pistas e dicas da Sala 2 · v1.107.** A ficha de Helena e as duas tabelas do console orientam a dedução da lente e do fotograma. H oferece ajuda em três níveis. As nove combinações passaram, as duas partidas chegaram ao Saguão e a build Windows abriu o menu. [Roteiro da Sala 2](VALIDACAO_8_DICAS_SALA2.md)
 
 - **Pistas e dicas do Corredor de Serviço · v1.106.** A ficha de ronda no Passado orienta a leitura dos símbolos revelados pela lanterna no Presente. H oferece três níveis de ajuda. As duas partidas abriram a Sala 2, e a build Windows abriu o menu. [Roteiro do Corredor](VALIDACAO_8_DICAS_CORREDOR.md)
 
@@ -418,13 +420,14 @@ Estimativas de escopo restante, a partir dos critérios de cada etapa do [Roadma
 | A Última Sessão | 10% | Percorrer a fase no executável com teclado e mouse, conferir a escuta, as legendas e os comandos do epílogo. |
 | Arquivo Fechado | 10% | Percorrer a fase no executável com teclado e mouse e conferir a leitura das etiquetas, a ambiência e o som do compartimento. |
 | Administração | 10% | Percorrer a fase no executável com teclado e mouse, conferir os cliques do quadro e ouvir a gaveta. |
+| Saguão | 10% | Jogar no executável com teclado e mouse e conferir a leitura do totem, a comparação e a ambiência. |
 | Sala 2 | 10% | Jogar a fase inteira no executável com teclado e mouse e conferir a leitura do fotograma e o áudio da projeção. |
 | Corredor de Serviço | 10% | Jogar a fase inteira no executável com teclado e mouse e conferir a leitura e a ambiência. |
 | Depósito | 10% | Jogar a fase inteira no executável com teclado e mouse, conferir a leitura das placas e acompanhar o áudio durante a manobra. |
 | Manutenção | 10% | Fazer o percurso com teclado e mouse no executável, conferir a leitura das legendas do quadro e ouvir o teste e a tampa. |
 | Bilheteria | 10% | Conferir a fase no executável com teclado e mouse, incluindo a leitura das etiquetas e a escuta da gaveta. |
 | Bomboniere | 15% | Fazer percurso manual, ajustar som e efeitos dos equipamentos e conferir a área na build Windows. |
-| Puzzles e dicas | 38% | Revisar os puzzles e a ajuda opcional nas quatro fases seguintes, a partir do Saguão, e testar a curva da campanha. |
+| Puzzles e dicas | 30% | Revisar os puzzles e a ajuda opcional nas três fases seguintes, a partir da Administração, e testar a curva da campanha. |
 | Modelagem e animações | 57% | Produzir personagens, rigs, clips e as demais fontes Blender. |
 | Iluminação, terror e efeitos | 76% | Estender a iluminação dinâmica e a penumbra às áreas previstas e validar a atmosfera em jogo. |
 | NPCs e interações opcionais | 95% | Adicionar personagens, diálogos, gestos e uso de mobiliário. |

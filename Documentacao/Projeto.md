@@ -30,7 +30,9 @@ A v1.97 amplia o Corredor de Serviço, integra cinco modelos Blender e anima a l
 
 A v1.98 amplia a Sala 2, integra cinco modelos Blender numa cena editável e anima os rolos do projetor. Em Play Mode, as nove combinações deram os resultados esperados e o registro levou ao Saguão. [Sala 2 ampliada](../Docs/VALIDACAO_7_SALA2.md)
 
-A v1.107 distribui as pistas da Sala 2 entre a ficha de Helena e as tabelas de lente e fotograma. O Saguão é a próxima revisão. [Pistas e dicas da Sala 2](../Docs/VALIDACAO_8_DICAS_SALA2.md)
+A v1.108 usa a programação do totem para identificar a imagem descrita por Marta na comparação do Saguão. A Administração é a próxima revisão. [Pistas e dicas do Saguão](../Docs/VALIDACAO_8_DICAS_SAGUAO.md)
+
+A v1.107 distribui as pistas da Sala 2 entre a ficha de Helena e as tabelas de lente e fotograma. [Pistas e dicas da Sala 2](../Docs/VALIDACAO_8_DICAS_SALA2.md)
 
 A v1.106 usa a ficha de ronda do Passado para interpretar os símbolos revelados pela lanterna no Presente. [Pistas e dicas do Corredor](../Docs/VALIDACAO_8_DICAS_CORREDOR.md)
 
@@ -781,7 +783,7 @@ A revisão cobriu as fases 6 a 10. Os arquivos das cenas confirmaram os vínculo
 | Fase | Caso verificado na simulação |
 |---|---|
 | Sala 2 | A ficha habilita o teste. O console distingue fotograma incorreto de falta de foco. A lente de 50 mm e o fotograma 17 revelam a imagem. Ler o registro libera o Saguão. |
-| Saguão | A comparação exige o relato de Marta e o relatório. A conclusão de que houve substituição salva o depoimento e libera a Administração. |
+| Saguão | A comparação exige o programa, o relato de Marta e o relatório. Identificar a substituição salva o depoimento e libera a Administração. |
 | Administração | Documentos repetidos contam uma vez. Errar a ordem zera o quadro. A ordem de recolhimento, o controle da rede e o relatório abrem a gaveta. Ler o protocolo libera o Arquivo Fechado. |
 | Arquivo Fechado | Selecionar duas vezes o mesmo porta-rolos cancela a seleção. A ordem Triângulo, Círculo e Barra é aceita no Presente. Recolher o rolo B libera A Última Sessão. |
 | A Última Sessão | A projeção exige alinhamento e os dois rolos montados. A pausa suspende a troca de depoimentos. A conclusão é salva uma vez após o quarto trecho. |

@@ -27,8 +27,11 @@ namespace TheLastSection
         [SerializeField] private Button firstComparisonButton;
         [SerializeField] private Button nextPhaseButton;
         [SerializeField] private Button replayButton;
+        [SerializeField] private Button nextHintButton;
 
+        private readonly PuzzleHintProgress<LobbyCase.Step> hints = new();
         private LobbyDocument shownDocument;
+        private GameObject comparisonSelection;
 
         private void Update()
         {
@@ -39,23 +42,41 @@ namespace TheLastSection
             if (keyboard == null)
                 return;
 
+            if (run.Document == LobbyDocument.Hint)
+            {
+                // Submit can open the hint before this Update runs.
+                if (shownDocument != LobbyDocument.Hint)
+                    return;
+
+                if (keyboard.hKey.wasPressedThisFrame)
+                    RevealNextHint();
+                else if (keyboard.enterKey.wasPressedThisFrame &&
+                    EventSystem.current?.currentSelectedGameObject != nextHintButton.gameObject)
+                    run.CloseDocument();
+                return;
+            }
+
             if (keyboard.enterKey.wasPressedThisFrame && run.Document != LobbyDocument.Comparison)
                 run.CloseDocument();
-            if (keyboard.jKey.wasPressedThisFrame)
+            else if (keyboard.jKey.wasPressedThisFrame)
                 run.ConsultPhoto();
+            else if (keyboard.hKey.wasPressedThisFrame)
+                ShowHint();
         }
 
         private void LateUpdate()
         {
             eraLabel.text = run.InPast ? "PASSADO" : "PRESENTE";
-            objectiveLabel.text = Objective();
-            evidenceLabel.text = $"Fontes consultadas  {(run.HasReport ? 1 : 0) + (run.HasWitness ? 1 : 0)}/2";
+            objectiveLabel.text = caseData.GuidanceFor(CurrentGoal())?.Objective ?? "Investigue o que voltou à tela";
+            evidenceLabel.text = $"Fontes consultadas  {run.SourceCount}/{LobbyRun.RequiredSources}";
             interactionLabel.text = playerInteraction.Prompt;
             interactionLabel.enabled = run.Document == LobbyDocument.None &&
                 !string.IsNullOrEmpty(playerInteraction.Prompt);
 
             if (shownDocument != run.Document)
             {
+                if (shownDocument == LobbyDocument.Hint)
+                    hints.Close();
                 shownDocument = run.Document;
                 ShowDocument(shownDocument);
             }
@@ -75,6 +96,7 @@ namespace TheLastSection
             {
                 LobbyDocument.Comparison => comparison,
                 LobbyDocument.Record => resultButtons,
+                LobbyDocument.Hint => overlay,
                 _ => null
             };
             var events = EventSystem.current;
@@ -88,21 +110,55 @@ namespace TheLastSection
             var button = firstComparisonButton;
             if (shownDocument == LobbyDocument.Record)
                 button = nextPhaseButton.IsInteractable() ? nextPhaseButton : replayButton;
+            else if (shownDocument == LobbyDocument.Hint)
+                button = closeButton.GetComponent<Button>();
 
             events.SetSelectedGameObject(button.gameObject);
         }
 
-        private string Objective()
+        private LobbyGoal CurrentGoal()
         {
             if (run.CanCompare)
-                return run.InPast ? "Volte ao presente com o depoimento" : "Compare as duas versões na mesa ao fundo";
-            if (run.InPast)
-                return run.HasWitness ? "Volte ao presente e leia o relatório" : "Encontre a mulher de casaco claro à esquerda";
-            return run.HasReport ? "Volte ao passado para encontrar a testemunha" : "Leia o relatório ao público no mural à direita";
+                return run.IncorrectChoice ? LobbyGoal.Review : LobbyGoal.Compare;
+            if (!run.HasReport && !run.HasWitness)
+                return LobbyGoal.FindSources;
+            if (!run.HasProgram)
+                return LobbyGoal.FindProgram;
+
+            return run.HasReport ? LobbyGoal.FindWitness : LobbyGoal.FindReport;
+        }
+
+        public void ShowHint()
+        {
+            if (PauseMenu.BlocksGameplayInput || nextHintButton == null)
+                return;
+
+            var step = caseData.GuidanceFor(CurrentGoal());
+            var wasComparing = run.Document == LobbyDocument.Comparison;
+            if (step?.HasHints != true || !run.TryShowHint())
+                return;
+
+            comparisonSelection = wasComparing ? EventSystem.current?.currentSelectedGameObject : null;
+            hints.Open(step);
+        }
+
+        public void RevealNextHint()
+        {
+            if (run.Document != LobbyDocument.Hint || PauseMenu.BlocksGameplayInput || !hints.RevealNext())
+                return;
+
+            heading.text = hints.Heading;
+            body.text = hints.Current.HintAt(hints.Level);
+            if (!hints.HasMore && EventSystem.current?.currentSelectedGameObject == nextHintButton.gameObject)
+                EventSystem.current.SetSelectedGameObject(closeButton);
+            nextHintButton.gameObject.SetActive(hints.HasMore);
         }
 
         private void ShowDocument(LobbyDocument document)
         {
+            var showingHint = document == LobbyDocument.Hint;
+            if (nextHintButton != null)
+                nextHintButton.gameObject.SetActive(showingHint && hints.HasMore);
             overlay.SetActive(document != LobbyDocument.None);
             if (document == LobbyDocument.None)
             {
@@ -121,6 +177,8 @@ namespace TheLastSection
                 LobbyDocument.Comparison => (caseData.ComparisonTitle, string.Empty),
                 LobbyDocument.Record => (caseData.RecordTitle, caseData.RecordBody),
                 LobbyDocument.Receipt => (caseData.ReceiptTitle, caseData.ReceiptBody),
+                LobbyDocument.Program => (caseData.ProgramTitle, caseData.ProgramBody),
+                LobbyDocument.Hint => (hints.Heading, hints.Current.HintAt(hints.Level)),
                 _ => (caseData.OpeningTitle, caseData.OpeningBody)
             };
 
@@ -135,9 +193,19 @@ namespace TheLastSection
             comparison.SetActive(comparing);
             comparisonBody.enabled = comparing;
             if (comparing)
-                comparisonBody.text = $"{caseData.ReportTitle}\n{caseData.ReportBody}\n\n{caseData.WitnessTitle}\n{caseData.WitnessBody}";
+                comparisonBody.text = $"<b>{caseData.ReportTitle}</b>\n{caseData.ReportBody}\n\n" +
+                    $"<b>{caseData.WitnessTitle}</b>\n{caseData.WitnessBody}\n\n" +
+                    $"<b>{caseData.ProgramTitle}</b>\n{caseData.ProgramBody}";
             closeButton.SetActive(!showingRecord && !comparing);
             resultButtons.SetActive(showingRecord);
+
+            if (showingHint)
+                EventSystem.current?.SetSelectedGameObject(closeButton);
+            else if (comparing && comparisonSelection != null)
+            {
+                EventSystem.current?.SetSelectedGameObject(comparisonSelection);
+                comparisonSelection = null;
+            }
         }
     }
 }

@@ -2,8 +2,8 @@ using UnityEngine;
 
 namespace TheLastSection
 {
-    public enum LobbyDocument { None, Opening, Report, Witness, Photo, Comparison, Record, Receipt }
-    public enum LobbyAction { Report, Witness, Compare, Receipt }
+    public enum LobbyDocument { None, Opening, Report, Witness, Photo, Comparison, Record, Receipt, Program, Hint }
+    public enum LobbyAction { Report, Witness, Compare, Receipt, Program }
     public enum LobbyConclusion { Continuation, Cancellation, Replacement }
 
     public sealed class LobbyRun : MonoBehaviour
@@ -12,12 +12,17 @@ namespace TheLastSection
         [SerializeField] private PlayerInteraction playerInteraction;
         [SerializeField] private CinemaProjector projector;
 
+        internal const int RequiredSources = 3;
+        private LobbyDocument hintReturn;
+
         public LobbyDocument Document { get; private set; }
         public bool HasReport { get; private set; }
         public bool HasWitness { get; private set; }
+        public bool HasProgram { get; private set; }
         public bool IncorrectChoice { get; private set; }
         public bool InPast => projector.CurrentEra == CinemaEra.Past;
-        public bool CanCompare => HasReport && HasWitness;
+        public int SourceCount => (HasReport ? 1 : 0) + (HasWitness ? 1 : 0) + (HasProgram ? 1 : 0);
+        public bool CanCompare => SourceCount == RequiredSources;
 
         private void Start()
         {
@@ -41,6 +46,10 @@ namespace TheLastSection
                     break;
                 case LobbyAction.Receipt when InPast:
                     Show(LobbyDocument.Receipt);
+                    break;
+                case LobbyAction.Program:
+                    HasProgram = true;
+                    Show(LobbyDocument.Program);
                     break;
                 case LobbyAction.Compare when !InPast && CanCompare:
                     IncorrectChoice = false;
@@ -75,8 +84,20 @@ namespace TheLastSection
 
         public void CloseDocument()
         {
-            if (Document != LobbyDocument.None && Document != LobbyDocument.Record)
+            if (Document == LobbyDocument.Hint)
+                Show(hintReturn);
+            else if (Document != LobbyDocument.None && Document != LobbyDocument.Record)
                 Show(LobbyDocument.None);
+        }
+
+        public bool TryShowHint()
+        {
+            if (Document != LobbyDocument.None && Document != LobbyDocument.Comparison)
+                return false;
+
+            hintReturn = Document;
+            Show(LobbyDocument.Hint);
+            return true;
         }
 
         private void Show(LobbyDocument document)

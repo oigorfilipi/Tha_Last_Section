@@ -268,25 +268,25 @@ No Presente, Lia cruza a ficha com as duas tabelas. Um fotograma incorreto mostr
 
 A imagem e a leitura são guardadas juntas em **Memórias**. A espectadora vista no fotograma orienta a próxima busca de Lia, no saguão.
 
-### Fase 7 · Saguão e depoimento de Marta na v1.9
+### Fase 7 · Saguão e depoimento de Marta
 
-Lia segue a pista da Sala 2 até o saguão. O relatório exposto no presente registra a versão comunicada ao público. No passado, Marta, a espectadora de casaco claro, está perto dos bancos. O fotograma pode ser consultado com **J**.
+Lia segue a pista da Sala 2 até o Saguão. A programação descreve os filmes. O relatório no Presente registra a versão comunicada ao público. No Passado, Marta, a espectadora de casaco claro, está perto dos bancos. O fotograma pode ser consultado com **J**. [Pistas e dicas do Saguão](../Docs/VALIDACAO_8_DICAS_SAGUAO.md)
 
 Na v1.92, o salão de 18,40 × 20,00 m separa a espera de Marta a oeste e a galeria do relatório a leste. A comparação fica no eixo central antes do acesso administrativo. A Bomboniere tem fachada na galeria leste. Sua área de atendimento é proposta como complemento opcional à investigação, com um registro da retomada do atendimento após a troca do filme. [Saguão e Bomboniere](../Docs/VALIDACAO_7_SAGUAO.md)
 
-Na v1.93, Lia pode cruzar a Bomboniere pelas duas passagens da galeria leste. No Passado, a segunda via da caixa menciona uma cliente que procurava as entrevistas após o reinício da projeção. A conclusão da fase continua pela comparação do relatório com o depoimento de Marta. [Bomboniere jogável](../Docs/VALIDACAO_7_BOMBONIERE.md)
+Na v1.93, Lia pode cruzar a Bomboniere pelas duas passagens da galeria leste. No Passado, a segunda via da caixa menciona uma cliente que procurava as entrevistas após o reinício da projeção. Essa leitura complementa a investigação. [Bomboniere jogável](../Docs/VALIDACAO_7_BOMBONIERE.md)
 
 #### Percurso do Saguão
 
 | Trecho | Orientação e função |
 |---|---|
-| Recepção | O balcão à esquerda marca a chegada ao saguão. A passadeira central liga o projetor às áreas de consulta. |
+| Recepção | O balcão à esquerda marca a chegada. O totem à direita apresenta os filmes nas duas épocas. A passadeira central liga o projetor às áreas de consulta. |
 | Mural e espera | No Presente, uma faixa sai para o mural, do lado direito. No Passado, a faixa à esquerda leva aos bancos e a Marta. A foto ainda permite reconhecer o casaco claro. |
 | Comparação e Administração | A mesa fica no eixo central, diante do acesso reservado. A porta identifica o setor. Depois de arquivar a contradição entre as fontes, Lia avança para lá pelo resultado. |
 
 **Saguão · Duas versões**
 
-> No fotograma da Sala 2, uma mulher de casaco claro olha pela janela. Vou procurar o relatório exposto no saguão e conversar com ela para descobrir o que voltou à tela.
+> No fotograma da Sala 2, uma mulher de casaco claro olha pela janela. Ela pode lembrar o que voltou à tela depois da interrupção. O saguão guarda os registros daquela sessão.
 
 **Fotograma da Sala 2**
 
@@ -294,23 +294,23 @@ Na v1.93, Lia pode cruzar a Bomboniere pelas duas passagens da galeria leste. No
 
 **Relatório ao público**
 
-> A sessão foi interrompida por falha elétrica. Depois do reparo, o mesmo filme voltou ao ponto em que havia parado.
+> A projeção voltou após uma falha elétrica. O documentário anunciado prosseguiu.
 
 **Marta · Espectadora da Sala 2**
 
-> Reconheci a música quando a luz voltou, mas o filme era outro. Antes do corte, funcionários e frequentadores falavam do Aurora e do fechamento do cinema. Depois, a tela mostrou um curta sem aquelas entrevistas.
+> A música voltou igual. Na primeira imagem depois da pausa, vi poltronas vazias sob a luz de emergência.
 
-Na mesa do presente, Lia compara as duas fontes consultadas. O relatório diz que o mesmo filme voltou. A testemunha reconhece a música e lembra da troca das imagens. O quadro **O que voltou à tela?** apresenta três conclusões.
+**Programa do Cine Aurora**
 
-- O mesmo filme continuou do ponto em que parou
-- A sessão terminou quando a projeção parou
-- Outro filme entrou no lugar dos depoimentos
+> Vozes do Aurora · entrevistas sobre o fechamento.
+>
+> Luzes do Aurora · curta que abre com a sala vazia sob a luz de emergência.
 
-A terceira opção conclui a investigação. Uma escolha incorreta permite reler as fontes e tentar de novo. O jogador escolhe uma resposta ou volta da comparação pelas setas e pelo Enter ou usa o mouse.
+Na mesa do Presente, Lia cruza as três fontes e decide se o documentário continuou, a projeção terminou ou o curta entrou em seu lugar. Uma escolha incorreta permite reler as fontes e tentar de novo. **H** oferece ajuda opcional na mesa e durante a exploração.
 
 **Depoimento de Marta · A troca de filme**
 
-> O relatório afirma que o mesmo filme voltou. Marta viu as entrevistas sobre o fechamento sumirem da tela. O fotograma mostra a lata passando para Inês antes da interrupção. Na Administração, vou procurar a ordem de recolhimento.
+> Marta descreveu a abertura de Luzes do Aurora. O relatório dizia que o documentário continuou. O fotograma mostra a lata passando para Inês antes da interrupção. Na Administração, vou procurar a ordem de recolhimento.
 
 O depoimento é guardado em **Memórias**. O próximo destino é a Administração, onde Lia poderá procurar a instrução de recolhimento do rolo.
 

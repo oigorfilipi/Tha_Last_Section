@@ -10,7 +10,7 @@ namespace TheLastSection
         [SerializeField] private string interactionPrompt;
 
         public override string Prompt => action == LobbyAction.Compare && !run.CanCompare
-            ? "Encontre o relatório e o depoimento para comparar"
+            ? "Reúna o programa, o relatório e o depoimento"
             : interactionPrompt;
 
         public override void Interact()
