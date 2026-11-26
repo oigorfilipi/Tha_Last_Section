@@ -463,3 +463,5 @@ A v1.76 estendeu o kit e o contraste temporal a A Última Sessão. As dez fases 
 **Reestruturação 8 · Pistas e dicas da Manutenção — v1.104.** A investigação cruza o horário de Inês com o diagrama do Passado e as placas do quadro no Presente. O ensaio conferiu a instalação, as nove combinações e o avanço ao Depósito. [Roteiro](VALIDACAO_8_DICAS_MANUTENCAO.md)
 
 **Reestruturação 8 · Pistas e dicas do Depósito — v1.105.** O ensaio cruzou os símbolos das caixas com o mapa e as placas. Passaram as duas ordens de encaixe com a física da Unity, a solução sem ajuda, a reposição, a abertura da passagem e o avanço ao Corredor de Serviço. [Roteiro](VALIDACAO_8_DICAS_DEPOSITO.md)
+
+**Reestruturação 8 · Pistas e dicas do Corredor de Serviço — v1.106.** A ficha de ronda orientou a leitura de três símbolos sob a lanterna. O ensaio conferiu o feixe em Padrão e Econômica, a rejeição fora de ordem, a grade e o avanço à Sala 2. [Roteiro](VALIDACAO_8_DICAS_CORREDOR.md)

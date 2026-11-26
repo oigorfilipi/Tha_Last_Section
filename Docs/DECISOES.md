@@ -96,6 +96,7 @@ Atualizado em 19/11/2026. O usuário autorizou a revisão gráfica 2D e as revis
 | D-090 | 26/11/2026 | Usar a série de canhotos para relacionar o assento à gaveta na Bilheteria. | O mapa vincula assentos a séries e as etiquetas identificam as gavetas no Presente. Os níveis de ajuda seguem a meta atual. [Pistas e dicas da Bilheteria](VALIDACAO_8_DICAS_BILHETERIA.md) |
 | D-091 | 26/11/2026 | Relacionar o horário de Inês aos bornes do diagrama e aos nomes do quadro na Manutenção. | O módulo alimenta o circuito. As placas traduzem os códigos e as dicas opcionais acompanham a exploração. [Pistas e dicas da Manutenção](VALIDACAO_8_DICAS_MANUTENCAO.md) |
 | D-092 | 26/11/2026 | Identificar caixas por símbolo e vagas por código no Depósito. | O mapa da triagem relaciona essas duas fontes, e a posição das caixas no Passado altera a passagem do Presente. O HUD informa a incompatibilidade e a obstrução com mensagens próprias. [Pistas e dicas do Depósito](VALIDACAO_8_DICAS_DEPOSITO.md) |
+| D-093 | 26/11/2026 | Registrar a ordem da ronda numa ficha do Passado e distinguir as marcas reveladas pela lanterna no Presente. | A ordem pede retornar a uma marca anterior no espaço. Uma tentativa fora de ordem recebe retorno sem apagar as confirmações. [Pistas e dicas do Corredor](VALIDACAO_8_DICAS_CORREDOR.md) |
 
 ## Propostas que ainda precisam de decisão
 

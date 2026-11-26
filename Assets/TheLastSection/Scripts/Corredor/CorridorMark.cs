@@ -9,12 +9,10 @@ namespace TheLastSection
         [SerializeField] private PlayerFlashlight flashlight;
         [SerializeField] private GameObject revealedPaint;
         [SerializeField] private GameObject confirmedPaint;
-        [SerializeField] private string searchHint;
 
         private BoxCollider target;
 
         public bool IsLit => flashlight.Illuminates(target);
-        public string SearchHint => searchHint;
 
         public override string Prompt
         {
@@ -25,7 +23,9 @@ namespace TheLastSection
                 if (!IsLit)
                     return null;
 
-                return run.IsNext(this) ? "[E] Registrar marca de Inês" : "Siga a ordem indicada no objetivo";
+                return run.RejectedMark == this
+                    ? "Fora de ordem. Confira a ficha de ronda."
+                    : "[E] Registrar marca de Inês";
             }
         }
 

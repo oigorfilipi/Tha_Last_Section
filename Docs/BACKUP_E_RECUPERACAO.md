@@ -87,3 +87,7 @@ Em 26/11/2026, a cópia física `I:\1 - Projetos Pessoais\Jogos\ProvaGabriel-V2\
 ## Restauração antes da revisão de puzzles do Depósito
 
 Em 26/11/2026, a cópia física `I:\1 - Projetos Pessoais\Jogos\ProvaGabriel-V2\TheLastSection-Restore-v1.104-Pre-Deposito-Puzzles` preservou a revisão `5f86de5` (`v1.104`), o histórico Git e três ajustes locais. A cópia tem 5.137 arquivos e soma 110.104.005 bytes. A comparação SHA-256 dos 1.217 arquivos das pastas do projeto e `git fsck --full --no-dangling` passaram. Duplique a pasta antes de abrir na Unity 6000.6.6f1.
+
+## Restauração antes da revisão de puzzles do Corredor de Serviço
+
+Em 26/11/2026, a cópia física `I:\1 - Projetos Pessoais\Jogos\ProvaGabriel-V2\TheLastSection-Restore-v1.105-Pre-Corredor-Puzzles` preservou a revisão `21a19db` (`v1.105`), o histórico Git e três ajustes locais. A cópia tem 5.177 arquivos e soma 111.077.078 bytes. A comparação SHA-256 dos 1.221 arquivos das pastas do projeto e `git fsck --full --no-dangling` passaram. Duplique a pasta antes de abrir na Unity 6000.6.6f1.

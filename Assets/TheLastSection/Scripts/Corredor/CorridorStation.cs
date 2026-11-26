@@ -8,9 +8,12 @@ namespace TheLastSection
         [SerializeField] private CorridorRun run;
         [SerializeField] private CorridorStationAction action;
 
-        public override string Prompt => action == CorridorStationAction.Flashlight
-            ? "[E] Pegar lanterna"
-            : "[E] Ler registro da saída lateral";
+        public override string Prompt => action switch
+        {
+            CorridorStationAction.Flashlight => "[E] Pegar lanterna",
+            CorridorStationAction.RouteNote => "[E] Ler ficha de ronda",
+            _ => "[E] Ler registro da saída lateral"
+        };
 
         private void Start()
         {
@@ -20,10 +23,18 @@ namespace TheLastSection
 
         public override void Interact()
         {
-            if (action == CorridorStationAction.Record)
-                run.ReadRecord();
-            else if (run.CollectFlashlight())
-                gameObject.SetActive(false);
+            switch (action)
+            {
+                case CorridorStationAction.Record:
+                    run.ReadRecord();
+                    break;
+                case CorridorStationAction.RouteNote:
+                    run.ReadRouteNote();
+                    break;
+                case CorridorStationAction.Flashlight when run.CollectFlashlight():
+                    gameObject.SetActive(false);
+                    break;
+            }
         }
     }
 }

@@ -1,6 +1,8 @@
 # Continuidade do projeto — Passado e Presente / The Last Section
 
 ## Escopo e autorização
+- A v1.106 revisa o Corredor de Serviço. A ficha no Passado informa a ordem dos símbolos que a lanterna revela no Presente. H oferece ajuda opcional. Consulte o [roteiro do Corredor](Docs/VALIDACAO_8_DICAS_CORREDOR.md).
+
 - A v1.105 revisa o Depósito. O mapa relaciona os símbolos das caixas aos códigos das placas. H oferece três níveis opcionais. Consulte o [roteiro do Depósito](Docs/VALIDACAO_8_DICAS_DEPOSITO.md).
 
 - A v1.104 cruza o horário do registro de Inês, os códigos do diagrama e as placas do quadro na Manutenção. H abre três níveis opcionais de ajuda. Consulte o [roteiro da Manutenção](Docs/VALIDACAO_8_DICAS_MANUTENCAO.md).

@@ -2,6 +2,8 @@
 
 A v1.97 amplia a quinta fase em `Assets/TheLastSection/Scenes/CorredorServico.unity`. O trajeto de referência pelo eixo, da chegada ao registro, passou de cerca de **19 m para 33 m**. O trecho principal mede **2,66 m entre paredes**, com o teto a **2,68 m** do piso. O vestíbulo depois da grade abre espaço para consultar o registro e reconhecer a porta da **Sala 2**.
 
+A v1.106 revisa a ordem, os símbolos e a sinalização da ficha de ronda. Para jogar a revisão atual, use o [roteiro de pistas e dicas do Corredor](VALIDACAO_8_DICAS_CORREDOR.md).
+
 ## Percurso e luz
 
 | Trecho | Função |

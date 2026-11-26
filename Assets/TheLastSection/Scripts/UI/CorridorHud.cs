@@ -1,4 +1,5 @@
 using UnityEngine;
+using UnityEngine.EventSystems;
 using UnityEngine.InputSystem;
 using UnityEngine.UI;
 
@@ -21,7 +22,9 @@ namespace TheLastSection
         [SerializeField] private Text body;
         [SerializeField] private GameObject closeButton;
         [SerializeField] private GameObject resultButtons;
+        [SerializeField] private Button nextHintButton;
 
+        private readonly PuzzleHintProgress<CorridorCase.Step> hints = new();
         private CorridorDocument shownDocument;
 
         private void Update()
@@ -33,57 +36,123 @@ namespace TheLastSection
             if (keyboard == null)
                 return;
 
+            if (run.Document == CorridorDocument.Hint)
+            {
+                if (keyboard.hKey.wasPressedThisFrame)
+                    RevealNextHint();
+                else if (keyboard.enterKey.wasPressedThisFrame &&
+                    EventSystem.current?.currentSelectedGameObject != nextHintButton.gameObject)
+                    run.CloseDocument();
+                return;
+            }
+
             if (keyboard.enterKey.wasPressedThisFrame)
-                run.CloseOpening();
+            {
+                run.CloseDocument();
+                return;
+            }
+
+            if (keyboard.jKey.wasPressedThisFrame)
+            {
+                if (run.Document == CorridorDocument.RouteNote)
+                    run.CloseDocument();
+                else
+                    run.ShowRouteNote();
+            }
+            else if (keyboard.hKey.wasPressedThisFrame)
+            {
+                var step = caseData.GuidanceFor(CurrentGoal());
+                if (step?.HasHints == true && nextHintButton != null && run.TryShowHint())
+                    hints.Open(step);
+            }
         }
 
         private void LateUpdate()
         {
             var inPast = projector.CurrentEra == CinemaEra.Past;
+            var step = caseData.GuidanceFor(CurrentGoal());
             eraLabel.text = inPast ? "PASSADO" : "PRESENTE";
-            objectiveLabel.text = Objective(inPast);
-            marksLabel.text = $"Marcas registradas  {run.MarksRead}/{run.MarkCount}";
+            objectiveLabel.text = step?.Objective ?? "Descubra como Inês indicou a rota";
             flashlightLabel.text = flashlight.IsHeld
                 ? (flashlight.IsOn ? "[F] Desligar lanterna" : "[F] Ligar lanterna")
-                : run.HasFlashlight ? "[1] Equipar lanterna" : "Lanterna no posto de vigia do passado";
+                : run.HasFlashlight ? "[1] Equipar lanterna" : "Lanterna pendente";
+            if (run.HasRouteNote)
+                flashlightLabel.text += "   [J] Ficha";
+            if (run.Document == CorridorDocument.None && !PauseMenu.IsPaused &&
+                nextHintButton != null && step?.HasHints == true)
+                flashlightLabel.text += "   [H] Dicas";
+            marksLabel.text = $"Marcas registradas  {run.MarksRead}/{run.MarkCount}";
             interactionLabel.text = playerInteraction.Prompt;
             interactionLabel.enabled = run.Document == CorridorDocument.None &&
                 !string.IsNullOrEmpty(playerInteraction.Prompt);
 
-            if (shownDocument != run.Document)
-            {
-                shownDocument = run.Document;
-                ShowDocument(shownDocument);
-            }
+            if (shownDocument == run.Document)
+                return;
+
+            if (shownDocument == CorridorDocument.Hint)
+                CloseHint();
+            shownDocument = run.Document;
+            ShowDocument(shownDocument);
         }
 
         private void ShowDocument(CorridorDocument document)
         {
-            overlay.SetActive(document != CorridorDocument.None);
             if (document == CorridorDocument.None)
+            {
+                overlay.SetActive(false);
                 return;
+            }
 
+            var showingHint = document == CorridorDocument.Hint;
+            if (nextHintButton != null)
+                nextHintButton.gameObject.SetActive(showingHint && hints.HasMore);
+
+            (heading.text, body.text) = document switch
+            {
+                CorridorDocument.RouteNote => (caseData.RouteNoteTitle, caseData.RouteNoteBody),
+                CorridorDocument.Record => (caseData.RecordTitle, caseData.RecordBody),
+                CorridorDocument.Hint => (hints.Heading, hints.Current.HintAt(hints.Level)),
+                _ => (caseData.OpeningTitle,
+                    run.HasFlashlight ? caseData.OpeningBodyWithFlashlight : caseData.OpeningBody)
+            };
             var result = document == CorridorDocument.Record;
-            heading.text = result ? caseData.RecordTitle : caseData.OpeningTitle;
-            body.text = result ? caseData.RecordBody :
-                (run.HasFlashlight ? caseData.OpeningBodyWithFlashlight : caseData.OpeningBody);
             closeButton.SetActive(!result);
             resultButtons.SetActive(result);
+            overlay.SetActive(true);
+            if (showingHint)
+                EventSystem.current?.SetSelectedGameObject(closeButton);
         }
 
-        private string Objective(bool inPast)
+        public void RevealNextHint()
         {
-            if (!run.HasFlashlight)
-                return inPast ? "Pegue a lanterna na bancada do posto de vigia" : "Troque para o passado e procure a lanterna";
-            if (inPast)
-                return "Volte ao presente com a lanterna";
+            if (run.Document != CorridorDocument.Hint || PauseMenu.BlocksGameplayInput || !hints.RevealNext())
+                return;
+
+            heading.text = hints.Heading;
+            body.text = hints.Current.HintAt(hints.Level);
+            if (!hints.HasMore && EventSystem.current?.currentSelectedGameObject == nextHintButton.gameObject)
+                EventSystem.current.SetSelectedGameObject(closeButton);
+            nextHintButton.gameObject.SetActive(hints.HasMore);
+        }
+
+        private void CloseHint()
+        {
+            hints.Close();
+            nextHintButton.gameObject.SetActive(false);
+            var events = EventSystem.current;
+            if (events != null && events.currentSelectedGameObject != null &&
+                events.currentSelectedGameObject.transform.IsChildOf(overlay.transform))
+                events.SetSelectedGameObject(null);
+        }
+
+        private CorridorGoal CurrentGoal()
+        {
             if (run.IsRouteOpen)
-                return "Atravesse a grade e leia o registro da saída lateral";
-            if (!flashlight.IsHeld)
-                return "Equipe a lanterna com 1 e ilumine o rodapé";
-            return flashlight.IsOn
-                ? $"{run.NextMarkHint} · Mire e use [E]"
-                : "Ligue a lanterna com F e ilumine o rodapé";
+                return CorridorGoal.ReadRecord;
+            if (!run.HasFlashlight)
+                return CorridorGoal.FindFlashlight;
+
+            return run.HasRouteNote ? CorridorGoal.FollowRoute : CorridorGoal.FindNote;
         }
     }
 }

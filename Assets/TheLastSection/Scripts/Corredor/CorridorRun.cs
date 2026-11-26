@@ -2,8 +2,8 @@ using UnityEngine;
 
 namespace TheLastSection
 {
-    public enum CorridorDocument { None, Opening, Record }
-    public enum CorridorStationAction { Flashlight, Record }
+    public enum CorridorDocument { None, Opening, Record, RouteNote, Hint }
+    public enum CorridorStationAction { Flashlight, Record, RouteNote }
 
     public sealed class CorridorRun : MonoBehaviour
     {
@@ -15,12 +15,13 @@ namespace TheLastSection
         [SerializeField] private CorridorMark[] route;
 
         public CorridorDocument Document { get; private set; }
+        public CorridorMark RejectedMark { get; private set; }
+        public bool HasRouteNote { get; private set; }
         public int MarksRead { get; private set; }
         public int MarkCount => route.Length;
         public bool IsRouteOpen => MarksRead == MarkCount;
         public bool HasFlashlight => flashlight.IsOwned;
         public bool CanCollect => projector.CurrentEra == CinemaEra.Past && !HasFlashlight;
-        public string NextMarkHint => IsRouteOpen ? string.Empty : route[MarksRead].SearchHint;
 
         private void Start()
         {
@@ -41,17 +42,19 @@ namespace TheLastSection
             return false;
         }
 
-        public bool IsNext(CorridorMark mark)
-        {
-            return !IsRouteOpen && route[MarksRead] == mark;
-        }
-
         public void ConfirmMark(CorridorMark mark)
         {
             if (Document != CorridorDocument.None || projector.CurrentEra != CinemaEra.Present ||
-                !IsNext(mark) || !mark.IsLit)
+                IsRouteOpen || mark == null || IsConfirmed(mark) || !mark.IsLit)
                 return;
 
+            if (route[MarksRead] != mark)
+            {
+                RejectedMark = mark;
+                return;
+            }
+
+            RejectedMark = null;
             MarksRead++;
             if (IsRouteOpen)
                 exitGate.Play("Abrir", 0, 0f);
@@ -66,9 +69,33 @@ namespace TheLastSection
             Present(CorridorDocument.Record);
         }
 
-        public void CloseOpening()
+        public void ReadRouteNote()
         {
-            if (Document == CorridorDocument.Opening)
+            if (Document != CorridorDocument.None || projector.CurrentEra != CinemaEra.Past)
+                return;
+
+            HasRouteNote = true;
+            Present(CorridorDocument.RouteNote);
+        }
+
+        public void ShowRouteNote()
+        {
+            if (HasRouteNote && Document == CorridorDocument.None)
+                Present(CorridorDocument.RouteNote);
+        }
+
+        public bool TryShowHint()
+        {
+            if (Document != CorridorDocument.None)
+                return false;
+
+            Present(CorridorDocument.Hint);
+            return true;
+        }
+
+        public void CloseDocument()
+        {
+            if (Document != CorridorDocument.None && Document != CorridorDocument.Record)
                 Present(CorridorDocument.None);
         }
 

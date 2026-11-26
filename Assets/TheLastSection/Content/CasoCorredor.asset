@@ -13,7 +13,30 @@ MonoBehaviour:
   m_Name: CasoCorredor
   m_EditorClassIdentifier:
   openingTitle: "Corredor de Serviço"
-  openingBody: "A etiqueta de Inês menciona duas faixas no rodapé. No presente, a luz do corredor quase não alcança o chão. Vou procurar a lanterna no antigo posto de vigia e seguir as marcas até a saída lateral."
-  openingBodyWithFlashlight: "A etiqueta de Inês fala de marcas no rodapé. Já estou com a lanterna. Preciso voltar ao presente, iluminar as marcas na ordem e abrir caminho até a saída lateral."
+  openingBody: "A etiqueta de Inês menciona duas faixas no rodapé. A luz do corredor mal alcança o chão. Se ela deixou um caminho para a saída lateral, preciso descobrir como enxergá-lo."
+  openingBodyWithFlashlight: "A etiqueta de Inês menciona duas faixas no rodapé. Já tenho a lanterna. Resta descobrir como ela marcou o caminho para a saída lateral."
+  routeNoteTitle: "Ficha de ronda · Inês"
+  routeNoteBody: "Anotei a volta na ordem em que passei por cada marca.\n\n1. Duas faixas\n2. Cruz\n3. V\n\nA tinta aparece com a lanterna. A ficha fica no posto para o próximo turno."
   recordTitle: "Registro da saída lateral · 22h19"
   recordBody: "Saída principal interditada. Inês saiu pela grade lateral com a lata lacrada e entrou pela porta de serviço da Sala 2. O último rolo daquela sala ainda pode guardar uma imagem da entrega."
+  guidance:
+  - goal: 0
+    objective: "Encontre uma forma de iluminar o corredor"
+    subtleHint: "O vigia precisava enxergar mesmo quando a luz falhava."
+    specificHint: "Procure a lanterna no antigo posto de vigia, no Passado."
+    directHint: "Use E no projetor para ir ao Passado. Pegue a lanterna com E sobre a bancada do posto, à esquerda da chegada."
+  - goal: 1
+    objective: "Descubra como Inês indicou a rota"
+    subtleHint: "Alguém anotava a ordem das rondas para quem vinha no turno seguinte."
+    specificHint: "A ficha de ronda está no posto de vigia do Passado, perto da bancada."
+    directHint: "No Passado, procure a placa FICHA DE RONDA acima da bancada. Use E quando mirar na ficha. Depois, consulte com J de qualquer época."
+  - goal: 2
+    objective: "Registre a rota de Inês"
+    subtleHint: "A ordem da ronda pode diferir da ordem em que você encontra os símbolos."
+    specificHint: "Consulte a ficha com J. No Presente, equipe a lanterna com 1, ligue com F e ilumine o rodapé para comparar os símbolos."
+    directHint: "No Presente, registre com E as duas faixas no rodapé direito antes da curva, a cruz no rodapé esquerdo perto do posto e o V depois da curva."
+  - goal: 3
+    objective: "Recupere o registro da saída lateral"
+    subtleHint: "O fim da ronda deixa um rastro no vestíbulo."
+    specificHint: "No Presente, espere a grade abrir e atravesse para o vestíbulo iluminado."
+    directHint: "No Presente, siga até o vestíbulo depois da grade e use E no registro ao lado da porta da Sala 2."

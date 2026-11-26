@@ -170,12 +170,12 @@ A cena **CorredorServico** tem um posto de vigia, um corredor principal e a saí
 | Componente | Responsabilidade |
 |---|---|
 | `PlayerFlashlight` | Acompanha o item selecionado no inventário, ativa o modelo em mãos e controla o Spot Light que é filho da câmera. Verifica alcance, ângulo e o primeiro collider atingido pelo feixe. |
-| `CorridorMark` | Revela as faixas sob o feixe e troca para o indicador verde quando a marca é registrada. |
-| `CorridorRun` | Verifica a época, a coleta, a ordem das marcas e a conclusão. Aciona o Animator ao registrar a última marca. |
-| `CorridorStation` | Associa os colliders da bancada e do registro final às ações de interação. |
-| `CorridorCase`, `CorridorHud` e `CorridorProgress` | Fornecem os textos de CasoCorredor, mostram o objetivo e salvam o registro em `TheLastSection.Corredor.Record`. |
+| `CorridorMark` | Revela o símbolo sob o feixe e troca para o indicador verde quando a marca é registrada. |
+| `CorridorRun` | Verifica a época, a ordem e os estados de leitura. Aciona o Animator ao registrar a última marca. |
+| `CorridorStation` | Associa os colliders da lanterna, da ficha de ronda e do registro final às ações de interação. |
+| `CorridorCase`, `CorridorHud` e `CorridorProgress` | Fornecem os textos de CasoCorredor, exibem objetivos e ajuda opcional e salvam o registro em `TheLastSection.Corredor.Record`. |
 
-O prefab **Lanterna** contém o modelo low poly usado na bancada e em mãos. No prefab **Jogador**, em **Câmera → Equipamento da lanterna → Feixe da lanterna**, ajuste alcance, intensidade e abertura do componente **Light**. Em **Investigação do corredor**, ajuste a ordem na lista **Route**. Cada marca tem o próprio collider, a localização **Search Hint** e dois grupos de faixas editáveis. Com a lanterna ligada no Presente, `CorridorHud` combina a localização atual com o comando E.
+O prefab **Lanterna** contém o modelo low poly usado na bancada e em mãos. No prefab **Jogador**, em **Câmera → Equipamento da lanterna → Feixe da lanterna**, ajuste alcance, intensidade e abertura do componente **Light**. Em **Investigação do corredor**, a lista **Route** segue a ordem da ficha no asset **CasoCorredor**. Cada marca tem o próprio collider e as duas versões editáveis do símbolo. **J** consulta a ficha lida, e **H** abre três níveis de ajuda para cada meta. [Pistas e dicas do Corredor](../Docs/VALIDACAO_8_DICAS_CORREDOR.md)
 
 ### Inventário da campanha
 

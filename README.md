@@ -4,6 +4,10 @@ The Last Section é um quebra-cabeça 3D em primeira pessoa. Num cinema abandona
 
 O projeto é desenvolvido para a V2 de Projeto de Jogos Digitais II da UNITRI. O alvo é Windows e a direção visual é low poly.
 
+## Pistas e dicas do Corredor de Serviço — v1.106
+
+Leia a ficha de ronda no posto do Passado e ilumine os símbolos do rodapé no Presente. Registre-os na ordem anotada por Inês. **J** consulta a ficha lida e **H** abre ajuda opcional. [Pistas e dicas do Corredor de Serviço](Docs/VALIDACAO_8_DICAS_CORREDOR.md)
+
 ## Pistas e dicas do Depósito — v1.105
 
 Cruzando o mapa da triagem com as placas das vagas, Lia descobre onde guardar as duas caixas no Passado. Cada encaixe altera a passagem no Presente. **J** consulta o mapa já lido e **H** abre até três níveis opcionais de ajuda. [Pistas e dicas do Depósito](Docs/VALIDACAO_8_DICAS_DEPOSITO.md)
@@ -319,8 +323,8 @@ A direção futura é Low-Poly Stylized com Cel Shading, Presente azul acolhedor
 ## Fase 5 · Corredor de Serviço
 
 1. Com a etiqueta do Depósito salva, abra **Corredor de Serviço** no menu e leia a abertura.
-2. Na primeira visita, troque para o Passado com **E** no projetor. Procure a placa **Lanterna** no posto de vigia à esquerda e pegue o equipamento com **E**. Se a lanterna já estiver na barra, use **1** para equipá-la. Use **F** para ligar ou desligar a luz.
-3. Volte ao Presente. Ilumine o rodapé e use **E** em cada par de marcas na ordem do objetivo. Procure primeiro à esquerda, depois à direita antes da curva e, por fim, à esquerda no corredor lateral. A faixa do piso indica onde virar.
+2. Troque para o Passado com **E** no projetor e leia a **Ficha de ronda** no posto de vigia. Pegue a lanterna na bancada se ainda precisar dela. Se a lanterna já estiver na barra, equipe com **1**. Use **F** para ligar ou desligar a luz.
+3. No Presente, consulte a ficha com **J**, ilumine o rodapé e use **E** para registrar cada símbolo na ordem da ronda. A faixa do piso indica onde virar. Use **H** se quiser ajuda.
 4. Com três marcas registradas, aguarde a grade da **Saída lateral** subir. Atravesse e leia o **Registro** com **E**. Use **Próxima fase** para abrir a Sala 2 ou consulte a descoberta em **Memórias**.
 
 ## Fase 6 · Sala 2
@@ -381,6 +385,7 @@ Unity 6000.6.6f1, C#, URP 17.6.0, Input System 1.20.0 e Unity UI 2.6.0.
 | `v1.96` | [Depósito ampliado](Docs/VALIDACAO_7_DEPOSITO.md). |
 | `v1.97` | [Corredor de Serviço ampliado](Docs/VALIDACAO_7_CORREDOR.md). |
 | `v1.98` | [Sala 2 ampliada](Docs/VALIDACAO_7_SALA2.md). |
+| `v1.106` | [Pistas e dicas do Corredor de Serviço](Docs/VALIDACAO_8_DICAS_CORREDOR.md). |
 | `v1.105` | [Pistas e dicas do Depósito](Docs/VALIDACAO_8_DICAS_DEPOSITO.md). |
 | `v1.104` | [Pistas e dicas da Manutenção](Docs/VALIDACAO_8_DICAS_MANUTENCAO.md). |
 | `v1.103` | [Pistas e dicas da Bilheteria](Docs/VALIDACAO_8_DICAS_BILHETERIA.md). |

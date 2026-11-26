@@ -30,7 +30,9 @@ A v1.97 amplia o Corredor de Serviço, integra cinco modelos Blender e anima a l
 
 A v1.98 amplia a Sala 2, integra cinco modelos Blender numa cena editável e anima os rolos do projetor. Em Play Mode, as nove combinações deram os resultados esperados e o registro levou ao Saguão. [Sala 2 ampliada](../Docs/VALIDACAO_7_SALA2.md)
 
-A v1.105 relaciona os símbolos das caixas aos códigos das vagas pelo mapa da triagem. Após os dois encaixes no Passado, a transferência fica livre no Presente. O Corredor de Serviço é a próxima revisão. [Pistas e dicas do Depósito](../Docs/VALIDACAO_8_DICAS_DEPOSITO.md)
+A v1.106 usa a ficha de ronda do Passado para interpretar os símbolos revelados pela lanterna no Presente. A Sala 2 é a próxima revisão. [Pistas e dicas do Corredor](../Docs/VALIDACAO_8_DICAS_CORREDOR.md)
+
+A v1.105 relaciona os símbolos das caixas aos códigos das vagas pelo mapa da triagem. Após os dois encaixes no Passado, a transferência fica livre no Presente. [Pistas e dicas do Depósito](../Docs/VALIDACAO_8_DICAS_DEPOSITO.md)
 
 A v1.104 cruza o horário das 22h17, os códigos anotados no Passado e as placas de entrada e saída do quadro. A Manutenção recebeu três níveis de ajuda por objetivo. [Pistas e dicas da Manutenção](../Docs/VALIDACAO_8_DICAS_MANUTENCAO.md)
 

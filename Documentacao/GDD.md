@@ -208,9 +208,9 @@ Na v1.96, a triagem a oeste concentra o mapa e a reposição. As estantes numera
 
 As caixas estacionadas no passado assumem as mesmas posições no presente. Quando as duas saem da passagem, Lia encontra as faixas no rodapé e lê a etiqueta ao fundo. A leitura salva a memória do depósito e dá a Lia um ponto de partida para investigar o corredor de serviço.
 
-### Fase 5 · Corredor de Serviço e registro da saída lateral na v1.7
+### Fase 5 · Corredor de Serviço e registro da saída lateral
 
-A etiqueta do Depósito leva Lia ao corredor. No passado, o posto de vigia ainda guarda uma lanterna, e a porta do corredor está fechada. Lia pega a lanterna na bancada e retorna ao presente com ela.
+A etiqueta do Depósito leva Lia ao corredor. No Passado, o posto de vigia guarda a lanterna e a ficha com a ordem da ronda. A porta principal está fechada. Lia leva a informação e a lanterna para o Presente. [Pistas e dicas do Corredor](../Docs/VALIDACAO_8_DICAS_CORREDOR.md)
 
 A partir dessa descoberta, a lanterna acompanha Lia nas fases seguintes. O primeiro dos cinco slots é reservado à ferramenta. Lia começa cada fase de mãos vazias e pode equipar a lanterna quando precisar investigar um lugar escuro. Os rodapés do corredor apresentam esse uso antes de liberar a saída para a Sala 2.
 
@@ -220,15 +220,15 @@ Na v1.97, o posto de vigia antecede dois trechos em penumbra. A luz de emergênc
 
 | Trecho | Orientação e função |
 |---|---|
-| Posto de vigia | Um piso distinto marca a bancada à esquerda da chegada. A placa Lanterna aparece no Passado, junto ao equipamento que Lia leva para o Presente. |
-| Curva de serviço | No Presente, a faixa no piso faz a curva à direita. As placas identificam a curva e a saída principal interditada. Para localizar as marcas de Inês, Lia segue o objetivo e aponta a lanterna para os rodapés. |
+| Posto de vigia | Um piso distinto marca a bancada à esquerda da chegada. As placas **Lanterna** e **Ficha de ronda** indicam as duas interações no Passado. |
+| Curva de serviço | No Presente, a faixa faz a curva à direita. As placas identificam a curva e a saída principal interditada. Lia ilumina os rodapés e compara os símbolos com a ficha. |
 | Saída lateral | A grade abre após registrar as três marcas. Atrás dela, Lia encontra o registro que indica a porta de serviço da Sala 2. |
 
 **Corredor de Serviço**
 
-> A etiqueta de Inês menciona duas faixas no rodapé. No presente, a luz do corredor quase não alcança o chão. Vou procurar a lanterna no antigo posto de vigia e seguir as marcas até a saída lateral.
+> A etiqueta de Inês menciona duas faixas no rodapé. A luz do corredor mal alcança o chão. Se ela deixou um caminho para a saída lateral, preciso descobrir como enxergá-lo.
 
-Lia ilumina as marcas duplas de Inês, mira nelas e usa **E** para registrar o caminho na ordem em que foi percorrido. O objetivo indica a localização da marca atual e o comando de registro. A primeira marca fica no rodapé esquerdo após o posto, a segunda no lado direito antes da curva e a terceira no rodapé esquerdo da saída lateral. A luz revela as faixas douradas. As marcas registradas ficam verdes. A terceira marca abre a grade.
+Lia consulta a **Ficha de ronda · Inês** com **J** depois da primeira leitura. A ordem anotada é duas faixas, cruz e V. O registro começa no rodapé direito antes da curva, retorna ao rodapé esquerdo perto do posto e termina depois da curva. A lanterna destaca os símbolos dourados no Presente e **E** registra a marca iluminada. As confirmações ficam verdes. A terceira abre a grade. **H** oferece ajuda opcional.
 
 **Registro da saída lateral · 22h19**
 
