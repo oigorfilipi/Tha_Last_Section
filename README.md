@@ -4,6 +4,10 @@ The Last Section é um quebra-cabeça 3D em primeira pessoa. Num cinema abandona
 
 O projeto é desenvolvido para a V2 de Projeto de Jogos Digitais II da UNITRI. O alvo é Windows e a direção visual é low poly.
 
+## Progressão da campanha — v1.112 documental
+
+Duas passagens na versão jogável **1.111.0** chegaram da Cabine ao epílogo com e sem ajuda. Passaram o reinício por derrota, Continuar e Memórias 10/10 após reabrir a Unity. [Validação das dez fases](Docs/VALIDACAO_8_PROGRESSAO_CAMPANHA.md)
+
 ## Pistas e dicas de A Última Sessão — v1.111
 
 Compare o formato indicado na mesa do Presente com as máscaras do seletor no Passado. Monte os rolos na ordem da anotação de Helena. **J** consulta a anotação e **H** oferece ajuda opcional. [Pistas e dicas de A Última Sessão](Docs/VALIDACAO_8_DICAS_ULTIMA_SESSAO.md)
@@ -405,6 +409,7 @@ Unity 6000.6.6f1, C#, URP 17.6.0, Input System 1.20.0 e Unity UI 2.6.0.
 | `v1.96` | [Depósito ampliado](Docs/VALIDACAO_7_DEPOSITO.md). |
 | `v1.97` | [Corredor de Serviço ampliado](Docs/VALIDACAO_7_CORREDOR.md). |
 | `v1.98` | [Sala 2 ampliada](Docs/VALIDACAO_7_SALA2.md). |
+| `v1.112` | [Validação da progressão da campanha](Docs/VALIDACAO_8_PROGRESSAO_CAMPANHA.md). |
 | `v1.111` | [Pistas e dicas de A Última Sessão](Docs/VALIDACAO_8_DICAS_ULTIMA_SESSAO.md). |
 | `v1.110` | [Pistas e dicas do Arquivo Fechado](Docs/VALIDACAO_8_DICAS_ARQUIVO.md). |
 | `v1.109` | [Pistas e dicas da Administração](Docs/VALIDACAO_8_DICAS_ADMINISTRACAO.md). |

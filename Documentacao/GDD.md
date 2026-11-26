@@ -443,6 +443,8 @@ A pontuação sobe uma vez por fragmento. Na fase de teste, ajustar o painel e r
 
 Na `v0.3`, a cabine do passado contém a chave e o primeiro fragmento. A chave permanece com o jogador ao voltar ao presente e abre o acesso alternativo ao corredor. O carrinho e a saída estão no presente. O cronômetro começa em três minutos para acomodar a ida e a volta ao projetor.
 
+A curva vai do cruzamento de pistas da Cabine até a comparação de fontes da Administração. O Arquivo pede uma dedução espacial, e A Última Sessão combina a preparação temporal com a montagem dos rolos. Os percursos em Play Mode passaram com e sem ajuda. [Curva e progressão das dez fases](../Docs/VALIDACAO_8_PROGRESSAO_CAMPANHA.md)
+
 ## Controles e interface
 
 O progresso persistente registra conclusões e memórias. No menu principal, Continuar abre a primeira fase pendente pelo início, conforme o aviso exibido desde a v1.42. A seleção de fases exige a sequência anterior completa. Uma tentativa abandonada recomeça com seus objetos e pistas iniciais. A ficha opcional da Cabine já recuperada permanece nas memórias ao repetir a fase. O jogador pode avançar a partir do resultado de vitória, repetir a fase ou voltar ao menu. A Última Sessão encerra a investigação no epílogo já apresentado depois da projeção. Checkpoints dentro da fase serão avaliados após definir a duração dos mapas ampliados.

@@ -2,6 +2,8 @@
 
 **Unity 6000.6.6f1 · v1.76.1 · commit `9a1a227`.** Em 23/11/2026, o jogador confirmou que, após o ajuste, o carrinho da Cabine se moveu e acionou a abertura da grade. [Roteiro do carrinho](VALIDACAO_2A.md#retorno-da-cabine-em-v1761)
 
+A campanha revisada foi testada novamente na versão 1.111.0. Consulte o [registro da etapa 8](VALIDACAO_8_PROGRESSAO_CAMPANHA.md).
+
 ## Sessão em Play Mode
 
 No projeto principal, o Editor registrou a importação do material do carrinho e entrou em Play Mode. Na mesma sessão, `Logs/Editor.log` registrou **Bilheteria → Manutenção → Depósito → Corredor de Serviço → Sala 2 → Saguão → Administração → Arquivo Fechado → A Última Sessão → Menu Principal**. No trecho, a busca por exceções de referência, erros de compilação, erros de shader e falhas de carregamento de cena ficou sem ocorrências.

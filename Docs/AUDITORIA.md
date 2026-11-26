@@ -475,3 +475,5 @@ A v1.76 estendeu o kit e o contraste temporal a A Última Sessão. As dez fases 
 **Reestruturação 8 · Pistas e dicas do Arquivo Fechado — v1.110.** O ensaio combinou as relações da ficha de Helena com a ordem de leitura da estação. As duas partidas conferiram as trocas no Passado, a recusa no Presente, a abertura completa da tampa e a chegada a A Última Sessão com o Rolo B. [Roteiro](VALIDACAO_8_DICAS_ARQUIVO.md)
 
 **Reestruturação 8 · Pistas e dicas de A Última Sessão — v1.111.** O ensaio relacionou o formato indicado no Presente a uma das três máscaras disponíveis no Passado. Passaram as recusas com os rolos montados, a configuração correta, a pausa de cada depoimento e o encerramento com Memórias 10/10. [Roteiro](VALIDACAO_8_DICAS_ULTIMA_SESSAO.md)
+
+**Reestruturação 8 · Progressão da campanha — v1.112 documental.** Em Play Mode na versão 1.111.0, duas partidas atravessaram as dez fases com e sem ajuda. Passaram a derrota e a reposição na Cabine, o destino de Continuar, a passagem da lanterna e do rolo B, o epílogo e a verificação das dez memórias em outro processo. [Roteiro e curva de dificuldade](VALIDACAO_8_PROGRESSAO_CAMPANHA.md)

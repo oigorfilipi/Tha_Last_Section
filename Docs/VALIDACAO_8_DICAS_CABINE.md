@@ -35,7 +35,7 @@ Em `Assets/TheLastSection/Content/OrientacaoCabine.asset`, o Inspector permite e
 | Arquivo Fechado | Deduzir a sequência dos símbolos, relacioná-la à ordem das posições do leitor e testar a permuta na outra época. |
 | A Última Sessão | Deduzir a máscara pelo formato da mesa e montar as duas partes na ordem indicada pela anotação recuperada no Arquivo. |
 
-As dez fases receberam pistas revisadas e ajuda opcional. A conferência da curva com as fases em sequência segue pendente. [Bilheteria](VALIDACAO_8_DICAS_BILHETERIA.md) · [Manutenção](VALIDACAO_8_DICAS_MANUTENCAO.md) · [Depósito](VALIDACAO_8_DICAS_DEPOSITO.md) · [Corredor](VALIDACAO_8_DICAS_CORREDOR.md) · [Sala 2](VALIDACAO_8_DICAS_SALA2.md) · [Saguão](VALIDACAO_8_DICAS_SAGUAO.md) · [Administração](VALIDACAO_8_DICAS_ADMINISTRACAO.md) · [Arquivo Fechado](VALIDACAO_8_DICAS_ARQUIVO.md) · [A Última Sessão](VALIDACAO_8_DICAS_ULTIMA_SESSAO.md)
+As dez fases receberam pistas revisadas e ajuda opcional. A conferência técnica da curva passou nas dez fases em sequência. [Progressão da campanha](VALIDACAO_8_PROGRESSAO_CAMPANHA.md). [Bilheteria](VALIDACAO_8_DICAS_BILHETERIA.md) · [Manutenção](VALIDACAO_8_DICAS_MANUTENCAO.md) · [Depósito](VALIDACAO_8_DICAS_DEPOSITO.md) · [Corredor](VALIDACAO_8_DICAS_CORREDOR.md) · [Sala 2](VALIDACAO_8_DICAS_SALA2.md) · [Saguão](VALIDACAO_8_DICAS_SAGUAO.md) · [Administração](VALIDACAO_8_DICAS_ADMINISTRACAO.md) · [Arquivo Fechado](VALIDACAO_8_DICAS_ARQUIVO.md) · [A Última Sessão](VALIDACAO_8_DICAS_ULTIMA_SESSAO.md)
 
 ## Verificação na Unity
 
