@@ -1,7 +1,8 @@
 # Continuidade do projeto — Passado e Presente / The Last Section
 
 ## Escopo e autorização
-- A v1.112 fecha a validação técnica da etapa 8 sobre a versão jogável 1.111.0. Duas passagens completas chegaram ao epílogo, e o perfil reaberto conservou Memórias 10/10. Consulte o [roteiro da campanha](Docs/VALIDACAO_8_PROGRESSAO_CAMPANHA.md). A próxima etapa é a produção artística e as animações.
+- A v1.113 integra o corpo com rig de Lia, antebraços de primeira pessoa e empunhadura da lanterna em Jogador.prefab. A fonte e o clipe de prova estão no [roteiro de Lia](Docs/VALIDACAO_9_LIA.md). A próxima entrega é a locomoção e suas transições.
+- A v1.112 fecha a validação técnica da etapa 8 sobre a versão jogável 1.111.0. Duas passagens completas chegaram ao epílogo, e o perfil reaberto conservou Memórias 10/10. Consulte o [roteiro da campanha](Docs/VALIDACAO_8_PROGRESSAO_CAMPANHA.md).
 - A v1.111 revisa A Última Sessão. A mesa do Presente indica o formato e o seletor do Passado escolhe a máscara. A montagem e os quatro depoimentos são conferidos no [roteiro de A Última Sessão](Docs/VALIDACAO_8_DICAS_ULTIMA_SESSAO.md).
 - A v1.110 revisa o Arquivo Fechado. A ficha de Helena dá relações entre os símbolos. O leitor do Presente informa a sequência das posições. Consulte o [roteiro do Arquivo Fechado](Docs/VALIDACAO_8_DICAS_ARQUIVO.md).
 

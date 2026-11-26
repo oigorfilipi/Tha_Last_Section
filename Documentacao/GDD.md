@@ -463,6 +463,10 @@ A reestruturação prevê uma Bomboniere com circulação própria, a ampliar ju
 
 Na v1.91, Lia chega por um hall com a ficha de ocorrência no balcão. O projetor fica junto à última fileira da sala de 24 poltronas. O acesso esquerdo do Passado leva ao programa, à chave e ao primeiro fragmento. O acesso direito do Presente leva ao carrinho. A grade separa a área de manobra do painel e do compartimento de Helena. [Cabine ampliada na campanha](../Docs/VALIDACAO_7_CABINE.md#cabine-ampliada-na-campanha)
 
+### Lia
+
+Lia usa jaqueta terracota com um emblema de latão, calça azul-ardósia e botas de trabalho. O cabelo curto assimétrico e a gola de malha definem a silhueta. Em primeira pessoa, os punhos da jaqueta e as mãos identificam a personagem junto aos objetos que ela manipula. [Ficha visual e modelo](../Docs/VALIDACAO_9_LIA.md)
+
 ### Direção implementada
 
 Na Cabine da v1.65, o Presente usa azuis luminosos com detalhes claros nos controles. O Passado usa tons de cinza, sombras bem definidas e névoa mais próxima. O cartão de entrada do Passado acompanha essa paleta. Os dois períodos usam cel shading com três faixas. A chave e os fragmentos se distinguem pelas formas e pelos tons. Estrela, círculo e lua continuam sendo os símbolos do painel. A prova visual usa o percurso e os acontecimentos já escritos para Lia.

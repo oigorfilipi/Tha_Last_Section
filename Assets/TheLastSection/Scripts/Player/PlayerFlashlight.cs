@@ -6,6 +6,7 @@ namespace TheLastSection
     {
         [SerializeField] private InventoryItem item;
         [SerializeField] private GameObject heldModel;
+        [SerializeField] private GameObject freeRightHand;
         [SerializeField] private Light beam;
 
         private PlayerInventory inventory;
@@ -33,6 +34,8 @@ namespace TheLastSection
         {
             inventory.Changed -= RefreshEquipment;
             heldModel.SetActive(false);
+            if (freeRightHand != null)
+                freeRightHand.SetActive(true);
             beam.enabled = false;
         }
 
@@ -41,6 +44,8 @@ namespace TheLastSection
         private void RefreshEquipment()
         {
             var held = IsHeld;
+            if (freeRightHand != null)
+                freeRightHand.SetActive(!held);
             if (heldModel.activeSelf == held)
                 return;
             heldModel.SetActive(held);

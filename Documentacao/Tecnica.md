@@ -519,3 +519,9 @@ Abra `MenuPrincipal` e use **Play**. O [README](../README.md#instalação-e-exec
 Para compilar, abra **File → Build Profiles**, selecione **Windows** e a arquitetura **Intel 64-bit**. Confira a ordem das cenas `MenuPrincipal`, `CinemaPrototipo`, `Bilheteria`, `Manutencao`, `Deposito`, `CorredorServico`, `Sala2`, `Saguao`, `Administracao`, `ArquivoFechado` e `UltimaSessao`. Use **Build And Run** e salve em `Builds/Windows/TheLastSection.exe`. Mantenha a pasta de saída completa da Unity e confira o percurso, os áudios e os reinícios no executável.
 
 O projeto-fonte da apresentação inclui `Assets`, `Packages`, `ProjectSettings`, os `.meta`, o README e os três documentos. A pasta de saída da build fica separada do código-fonte.
+
+## Modelo da personagem jogável
+
+Em **Jogador.prefab**, **Lia · Corpo** traz o Avatar Humanoid e quatro malhas com skin. A camada **CorpoLia** fica fora da máscara de renderização da câmera do jogador. A câmera tem dois antebraços com rigs próprios. **PlayerFlashlight** usa o vínculo opcional **Free Right Hand** para trocar a mão livre pela empunhadura como parte do estado de equipamento do inventário.
+
+O FBX do corpo inclui o clipe **Lia_Prova_Deformacao**. Abra **Rig → Configure** no Inspector para conferir o mapeamento. A fonte Blender guarda a malha em escala métrica, os pesos e a Action em três quadros. [Modelo, fonte e ensaios](../Docs/VALIDACAO_9_LIA.md)

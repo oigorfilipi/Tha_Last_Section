@@ -30,6 +30,8 @@ A v1.97 amplia o Corredor de Serviço, integra cinco modelos Blender e anima a l
 
 A v1.98 amplia a Sala 2, integra cinco modelos Blender numa cena editável e anima os rolos do projetor. Em Play Mode, as nove combinações deram os resultados esperados e o registro levou ao Saguão. [Sala 2 ampliada](../Docs/VALIDACAO_7_SALA2.md)
 
+A v1.113 inicia a produção artística da personagem jogável. Lia tem uma fonte Blender, corpo completo com 51 ossos e mãos próprias para primeira pessoa. A mesma instância de Jogador dá acesso a esses recursos nas dez fases. [Modelo e rig de Lia](../Docs/VALIDACAO_9_LIA.md)
+
 A v1.112 reúne a análise da curva e a validação da progressão completa na versão jogável 1.111.0. Duas passagens em Play Mode concluíram as dez fases, com e sem ajuda. A persistência das memórias passou após reabrir o perfil de teste. [Progressão da campanha](../Docs/VALIDACAO_8_PROGRESSAO_CAMPANHA.md)
 
 A v1.111 faz o formato da mesa do Presente orientar a seleção da máscara no Passado. As dez fases receberam pistas revisadas e ajuda opcional. [Pistas e dicas de A Última Sessão](../Docs/VALIDACAO_8_DICAS_ULTIMA_SESSAO.md)

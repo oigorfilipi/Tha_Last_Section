@@ -4,7 +4,9 @@ Atualizado em **26/11/2026**. Projeto: `I:/1 - Projetos Pessoais/Jogos/ProvaGabr
 
 ## Ponto exato de retomada
 
-- **Progressão e curva da campanha · v1.112 documental.** Duas passagens em Play Mode na versão 1.111.0 avançaram da Cabine ao epílogo, com e sem dicas. O ensaio conferiu derrota e reinício, Continuar na Bilheteria, lanterna, transferência do Rolo B e Memórias 10/10 em outro processo. A próxima etapa é produção artística e animações. [Roteiro da campanha](VALIDACAO_8_PROGRESSAO_CAMPANHA.md)
+- **Lia · Corpo e rig · v1.113.** O corpo low-poly de 1,755 m usa Avatar Humanoid. As mãos em primeira pessoa e a empunhadura da lanterna estão no prefab das dez fases. Passaram a prova de deformação, o enquadramento em primeira pessoa, a lanterna, a regressão da campanha e a abertura do menu Windows. O próximo trabalho é a locomoção. [Fonte, clipe e validação](VALIDACAO_9_LIA.md)
+
+- **Progressão e curva da campanha · v1.112 documental.** Duas passagens em Play Mode na versão 1.111.0 avançaram da Cabine ao epílogo, com e sem dicas. O ensaio conferiu derrota e reinício, Continuar na Bilheteria, lanterna, transferência do Rolo B e Memórias 10/10 em outro processo. [Roteiro da campanha](VALIDACAO_8_PROGRESSAO_CAMPANHA.md)
 
 - **Pistas e dicas de A Última Sessão · v1.111.** A mesa do Presente indica o formato dos depoimentos, e o seletor do Passado permite ajustar a máscara. H oferece ajuda progressiva. O Play Mode confirmou as duas recusas, os quatro depoimentos e Memórias 10/10. A build Windows abriu o menu. [Roteiro de A Última Sessão](VALIDACAO_8_DICAS_ULTIMA_SESSAO.md)
 
@@ -63,7 +65,7 @@ Atualizado em **26/11/2026**. Projeto: `I:/1 - Projetos Pessoais/Jogos/ProvaGabr
 - **4C · Kit e contraste temporal integrados na Bilheteria em v1.68.** Geometria, circulação e mira passaram na inspeção. A renderização e o percurso em Play Mode seguem pendentes. [Roteiro da Bilheteria](VALIDACAO_4C_BILHETERIA.md)
 - **4C · Kit integrado na Cabine em v1.67.** Doze poltronas, pórtico no Passado, rebobinadeira no Presente e cartaz compartilhado. [Roteiro da Cabine](VALIDACAO_4C_CABINE.md)
 - Na 4A, os 95 scripts e 20 estágios HLSL compilaram. Passaram a inspeção da cena e dos dois renderers, 36 ensaios isolados da Cabine e a regressão da campanha. O [roteiro da prova visual](VALIDACAO_4A_CABINE.md) reúne os testes em jogo, a medição de desempenho e o aceite visual pendentes.
-- Base auditada `098c42d` (`v1.37.1`). Auditoria `0bd7360` (`v1.38`). Versão jogável `6548b49` (`v1.111`). A campanha completa foi testada em Play Mode na **1.111.0**. O teste com jogador registrado corresponde à **1.76.1**.
+- Base auditada `098c42d` (`v1.37.1`). Auditoria `0bd7360` (`v1.38`). Versão jogável **1.113.0**. A campanha completa foi testada em Play Mode na **1.111.0**. O teste com jogador registrado corresponde à **1.76.1**.
 - **Ensaio de Novo Jogo e Continuar.** Os eventos gravados na cena e 19 verificações isoladas confirmaram cancelamento, reinício da campanha e retomada na Bilheteria com uma memória. A execução na Unity segue pendente. [Ensaio curto](VALIDACAO_CAMPANHA_V1_76.md#ensaio-curto-de-novo-jogo-e-continuar)
 - **Áudio e legibilidade da Cabine.** Conferidos os 18 WAV, os vínculos do mixer, 52 medidas de interface e o filtro monocromático nos dois níveis de qualidade. Testes de escuta e renderização pendentes. [Ensaio da Cabine](VALIDACAO_CAMPANHA_V1_76.md#ensaio-de-áudio-e-legibilidade-na-cabine)
 - **Entrega documental v1.77.** Reúne o teste de campanha e o roteiro acadêmico. A versão jogável testada foi a **1.76.1**.
@@ -436,7 +438,8 @@ Estimativas de escopo restante, a partir dos critérios de cada etapa do [Roadma
 | Bilheteria | 10% | Conferir a fase no executável com teclado e mouse, incluindo a leitura das etiquetas e a escuta da gaveta. |
 | Bomboniere | 15% | Fazer percurso manual, ajustar som e efeitos dos equipamentos e conferir a área na build Windows. |
 | Puzzles e dicas | 0% | Revisões e validação técnica concluídas. A dificuldade percebida entra no teste manual da campanha. |
-| Modelagem e animações | 57% | Produzir personagens, rigs, clips e as demais fontes Blender. |
+| Modelagem e animações | 52% | Produzir a locomoção e os gestos de Lia, remodelar NPCs e completar os clips e fontes Blender previstos. |
+| Lia · Personagem jogável | 60% | Criar clips e transições de locomoção, gestos de interação e uso de ferramentas e conferir o movimento no jogo. |
 | Iluminação, terror e efeitos | 76% | Estender a iluminação dinâmica e a penumbra às áreas previstas e validar a atmosfera em jogo. |
 | NPCs e interações opcionais | 95% | Adicionar personagens, diálogos, gestos e uso de mobiliário. |
 | Narrativa e cutscenes | 90% | Implementar introdução, Timeline e narrativa ambiental. |

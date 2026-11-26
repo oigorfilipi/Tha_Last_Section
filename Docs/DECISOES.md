@@ -103,6 +103,7 @@ Atualizado em 19/11/2026. O usuário autorizou a revisão gráfica 2D e as revis
 | D-097 | 26/11/2026 | Separar a sequência dos símbolos da ordem das posições que o leitor percorre no Arquivo Fechado. | A ficha do Passado informa as relações entre os símbolos. A placa do Presente exibe a sequência configurada no mesmo asset usado pelo leitor. [Pistas e dicas do Arquivo Fechado](VALIDACAO_8_DICAS_ARQUIVO.md) |
 | D-098 | 26/11/2026 | Pedir a dedução da máscara de projeção em A Última Sessão. | A mesa do Presente informa o formato dos depoimentos e o seletor do Passado traduz o formato em uma posição. Uma recusa conserva os rolos montados. [Pistas e dicas de A Última Sessão](VALIDACAO_8_DICAS_ULTIMA_SESSAO.md) |
 | D-099 | 26/11/2026 | Conferir a progressão das dez fases em duas passagens contínuas, com e sem ajuda. | O ensaio valida pistas, respostas, desbloqueios e memórias. O teste humano registra tempo, releitura e pedidos de ajuda para avaliar a dificuldade percebida. [Progressão da campanha](VALIDACAO_8_PROGRESSAO_CAMPANHA.md) |
+| D-100 | 26/11/2026 | Usar um corpo Humanoid completo e antebraços próprios para a câmera de Lia. | A camada do corpo evita corte de cabeça na câmera local. A lanterna troca a mão direita livre por uma empunhadura na posição do equipamento. [Modelo e rig de Lia](VALIDACAO_9_LIA.md) |
 
 ## Propostas que ainda precisam de decisão
 

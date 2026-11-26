@@ -4,6 +4,10 @@ The Last Section é um quebra-cabeça 3D em primeira pessoa. Num cinema abandona
 
 O projeto é desenvolvido para a V2 de Projeto de Jogos Digitais II da UNITRI. O alvo é Windows e a direção visual é low poly.
 
+## Lia, modelo e rig — v1.113
+
+O prefab do jogador recebeu o corpo low-poly de Lia com Avatar Humanoid, antebraços para primeira pessoa e uma empunhadura para a lanterna. O arquivo Blender e a prova de deformação estão disponíveis para edição. [Fonte e validação](Docs/VALIDACAO_9_LIA.md)
+
 ## Progressão da campanha — v1.112 documental
 
 Duas passagens na versão jogável **1.111.0** chegaram da Cabine ao epílogo com e sem ajuda. Passaram o reinício por derrota, Continuar e Memórias 10/10 após reabrir a Unity. [Validação das dez fases](Docs/VALIDACAO_8_PROGRESSAO_CAMPANHA.md)
@@ -390,7 +394,7 @@ A direção futura é Low-Poly Stylized com Cel Shading, Presente azul acolhedor
 
 Na Unity, abra **File → Build Profiles**, selecione **Windows** com arquitetura **Intel 64-bit** e confira a ordem `MenuPrincipal`, `CinemaPrototipo`, `Bilheteria`, `Manutencao`, `Deposito`, `CorredorServico`, `Sala2`, `Saguao`, `Administracao`, `ArquivoFechado` e `UltimaSessao`. Use **Build And Run** e escolha `Builds/Windows/TheLastSection.exe` como destino. Ao mover o jogo, leve a pasta de saída inteira.
 
-O executável usa o nome **The Last Section**, versão `1.111.0` e exibição padrão de **1920 × 1080** em tela cheia sem bordas. A demonstração também pode ser feita no Play Mode do Editor.
+O executável usa o nome **The Last Section**, versão `1.113.0` e exibição padrão de **1920 × 1080** em tela cheia sem bordas. A demonstração também pode ser feita no Play Mode do Editor.
 
 ## Tecnologias e documentos
 
@@ -409,6 +413,7 @@ Unity 6000.6.6f1, C#, URP 17.6.0, Input System 1.20.0 e Unity UI 2.6.0.
 | `v1.96` | [Depósito ampliado](Docs/VALIDACAO_7_DEPOSITO.md). |
 | `v1.97` | [Corredor de Serviço ampliado](Docs/VALIDACAO_7_CORREDOR.md). |
 | `v1.98` | [Sala 2 ampliada](Docs/VALIDACAO_7_SALA2.md). |
+| `v1.113` | [Lia, modelo e rig](Docs/VALIDACAO_9_LIA.md). |
 | `v1.112` | [Validação da progressão da campanha](Docs/VALIDACAO_8_PROGRESSAO_CAMPANHA.md). |
 | `v1.111` | [Pistas e dicas de A Última Sessão](Docs/VALIDACAO_8_DICAS_ULTIMA_SESSAO.md). |
 | `v1.110` | [Pistas e dicas do Arquivo Fechado](Docs/VALIDACAO_8_DICAS_ARQUIVO.md). |
