@@ -275,11 +275,11 @@ A cena **UltimaSessao** reutiliza os prefabs **Jogador**, **Projetor** e **Proje
 
 | Componente | Responsabilidade |
 |---|---|
-| `FinaleCase` | Guarda textos, fotogramas, legendas e durações em CasoUltimaSessao. Reutiliza a anotação de CasoArquivo. |
-| `FinaleRun` | Controla a coleta do rolo A, o alinhamento, a montagem A → B, a reprodução e o encerramento. |
+| `FinaleCase` | Guarda a máscara exigida, a orientação, os fotogramas, as legendas e as durações em CasoUltimaSessao. Reutiliza a anotação de CasoArquivo. |
+| `FinaleRun` | Controla a coleta do rolo A, as três máscaras, a montagem A → B, a conferência e o encerramento. |
 | `FinaleStation` | Associa cada BoxCollider a uma ação de investigação. |
 | `FinaleScreening` | Troca para a câmera da tela, aciona o obturador e a entrada do primeiro fotograma e percorre a sequência do asset. |
-| `FinaleHud` | Exibe os objetivos, a anotação e o resultado. Alterna o HUD de investigação com as legendas e recupera o foco do epílogo fora da pausa. |
+| `FinaleHud` | Exibe a máscara atual, a anotação, a ajuda e o resultado. Inicializa as duas placas a partir do asset, alterna o HUD de investigação com as legendas e restaura o foco após a pausa. |
 | `FinaleProgress` | Salva a memória final em `TheLastSection.UltimaSessao.Record` após a última imagem. |
 
 Em **CasoUltimaSessao**, a lista **Shots** determina a ordem, a textura, a identificação, a legenda e o tempo de cada depoimento. A última textura é usada no arquivo de memórias. Para editar a abertura do obturador, selecione o projetor de fotogramas e abra o clip **AbrirObturador** na janela **Animation**.

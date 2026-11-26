@@ -2,7 +2,7 @@ using UnityEngine;
 
 namespace TheLastSection
 {
-    public enum FinaleView { None, Opening, Cue, Screening, Ending }
+    public enum FinaleView { None, Opening, Cue, Screening, Ending, Hint }
     public enum FinaleAction { Collect, Align, MountA, MountB, Start }
 
     public sealed class FinaleRun : MonoBehaviour
@@ -11,6 +11,7 @@ namespace TheLastSection
         [SerializeField] private PlayerInteraction playerInteraction;
         [SerializeField] private CinemaProjector projector;
         [SerializeField] private FinaleScreening screening;
+        [SerializeField] private FinaleCase caseData;
         [SerializeField] private GameObject storedReel;
         [SerializeField] private GameObject pastAlignmentIndicator;
         [SerializeField] private GameObject presentAlignmentIndicator;
@@ -20,7 +21,9 @@ namespace TheLastSection
         public FinaleView View { get; private set; }
         public bool HasReelA { get; private set; }
         public bool HasReelB => ArchiveProgress.HasRecord;
-        public bool IsAligned { get; private set; }
+        internal FinaleMask Mask { get; private set; }
+        public bool IsAligned => caseData.MatchesMask(Mask);
+        public bool ProjectionRejected { get; private set; }
         public bool HasMountedA { get; private set; }
         public bool HasMountedB { get; private set; }
         public bool InPast => projector.CurrentEra == CinemaEra.Past;
@@ -42,10 +45,11 @@ namespace TheLastSection
                     HasReelA = true;
                     storedReel.SetActive(false);
                     break;
-                case FinaleAction.Align when InPast && !IsAligned:
-                    IsAligned = true;
+                case FinaleAction.Align when InPast:
+                    Mask = Mask == FinaleMask.Widescreen ? FinaleMask.Standard : Mask + 1;
+                    ProjectionRejected = false;
                     pastAlignmentIndicator.SetActive(true);
-                    presentAlignmentIndicator.SetActive(true);
+                    presentAlignmentIndicator.SetActive(IsAligned);
                     break;
                 case FinaleAction.MountA when !InPast && HasReelA && !HasMountedA:
                     HasMountedA = true;
@@ -55,9 +59,13 @@ namespace TheLastSection
                     HasMountedB = true;
                     mountedB.SetActive(true);
                     break;
-                case FinaleAction.Start when !InPast && CanScreen:
-                    Show(FinaleView.Screening);
-                    screening.Begin();
+                case FinaleAction.Start when !InPast && HasMountedA && HasMountedB:
+                    ProjectionRejected = !IsAligned;
+                    if (CanScreen)
+                    {
+                        Show(FinaleView.Screening);
+                        screening.Begin();
+                    }
                     break;
             }
         }
@@ -72,8 +80,17 @@ namespace TheLastSection
 
         public void CloseDocument()
         {
-            if (View == FinaleView.Opening || View == FinaleView.Cue)
+            if (View == FinaleView.Opening || View == FinaleView.Cue || View == FinaleView.Hint)
                 Show(FinaleView.None);
+        }
+
+        internal bool TryShowHint()
+        {
+            if (View != FinaleView.None)
+                return false;
+
+            Show(FinaleView.Hint);
+            return true;
         }
 
         public void CompleteScreening()

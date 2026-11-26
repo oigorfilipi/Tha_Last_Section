@@ -4,6 +4,10 @@ The Last Section é um quebra-cabeça 3D em primeira pessoa. Num cinema abandona
 
 O projeto é desenvolvido para a V2 de Projeto de Jogos Digitais II da UNITRI. O alvo é Windows e a direção visual é low poly.
 
+## Pistas e dicas de A Última Sessão — v1.111
+
+Compare o formato indicado na mesa do Presente com as máscaras do seletor no Passado. Monte os rolos na ordem da anotação de Helena. **J** consulta a anotação e **H** oferece ajuda opcional. [Pistas e dicas de A Última Sessão](Docs/VALIDACAO_8_DICAS_ULTIMA_SESSAO.md)
+
 ## Pistas e dicas do Arquivo Fechado — v1.110
 
 Cruze as relações da ficha de Helena no Passado com a ordem mostrada na placa do leitor no Presente. Troque os porta-rolos no Passado e teste a disposição no leitor. **J** consulta a ficha e **H** oferece ajuda opcional. [Pistas e dicas do Arquivo Fechado](Docs/VALIDACAO_8_DICAS_ARQUIVO.md)
@@ -374,15 +378,15 @@ A direção futura é Low-Poly Stylized com Cel Shading, Presente azul acolhedor
 ## Fase 10 · A Última Sessão
 
 1. Com o rolo B recuperado no Arquivo Fechado, abra **A Última Sessão** no menu.
-2. Use **E** no projetor para ir ao Passado. Atravesse o pórtico, recolha o **Rolo A** à direita e use **E** no **Alinhamento** à esquerda.
-3. Volte ao Presente. Na mesa, use **E** no encaixe **Rolo A** à esquerda e depois no encaixe **Rolo B** à direita. **J** reabre a anotação de Helena.
+2. Confira o formato na placa **Exibir** no Presente. No Passado, recolha o **Rolo A** à direita e use **E** no seletor à esquerda até escolher a máscara correspondente.
+3. Volte ao Presente. Na mesa, use **E** no encaixe **Rolo A** à esquerda e depois no encaixe **Rolo B** à direita. **J** reabre a anotação de Helena e **H** oferece ajuda opcional.
 4. Use **E** no botão central **Exibir** e acompanhe os quatro depoimentos legendados. No epílogo, pressione **Enter** em **Encerrar campanha** para voltar ao menu. Abra **Memórias** para ver o registro final.
 
 ## Build para Windows
 
 Na Unity, abra **File → Build Profiles**, selecione **Windows** com arquitetura **Intel 64-bit** e confira a ordem `MenuPrincipal`, `CinemaPrototipo`, `Bilheteria`, `Manutencao`, `Deposito`, `CorredorServico`, `Sala2`, `Saguao`, `Administracao`, `ArquivoFechado` e `UltimaSessao`. Use **Build And Run** e escolha `Builds/Windows/TheLastSection.exe` como destino. Ao mover o jogo, leve a pasta de saída inteira.
 
-O executável usa o nome **The Last Section**, versão `1.76.1` e exibição padrão de **1920 × 1080** em tela cheia sem bordas. A demonstração também pode ser feita no Play Mode do Editor.
+O executável usa o nome **The Last Section**, versão `1.111.0` e exibição padrão de **1920 × 1080** em tela cheia sem bordas. A demonstração também pode ser feita no Play Mode do Editor.
 
 ## Tecnologias e documentos
 
@@ -401,6 +405,7 @@ Unity 6000.6.6f1, C#, URP 17.6.0, Input System 1.20.0 e Unity UI 2.6.0.
 | `v1.96` | [Depósito ampliado](Docs/VALIDACAO_7_DEPOSITO.md). |
 | `v1.97` | [Corredor de Serviço ampliado](Docs/VALIDACAO_7_CORREDOR.md). |
 | `v1.98` | [Sala 2 ampliada](Docs/VALIDACAO_7_SALA2.md). |
+| `v1.111` | [Pistas e dicas de A Última Sessão](Docs/VALIDACAO_8_DICAS_ULTIMA_SESSAO.md). |
 | `v1.110` | [Pistas e dicas do Arquivo Fechado](Docs/VALIDACAO_8_DICAS_ARQUIVO.md). |
 | `v1.109` | [Pistas e dicas da Administração](Docs/VALIDACAO_8_DICAS_ADMINISTRACAO.md). |
 | `v1.108` | [Pistas e dicas do Saguão](Docs/VALIDACAO_8_DICAS_SAGUAO.md). |

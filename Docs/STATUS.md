@@ -4,7 +4,9 @@ Atualizado em **26/11/2026**. Projeto: `I:/1 - Projetos Pessoais/Jogos/ProvaGabr
 
 ## Ponto exato de retomada
 
-- **Pistas e dicas do Arquivo Fechado · v1.110.** A ficha de Helena orienta a sequência dos símbolos, e a placa do leitor mostra a ordem em que ele percorre as posições. H oferece ajuda opcional. Duas partidas chegaram a A Última Sessão com o Rolo B e a build Windows abriu o menu. A próxima revisão de puzzles começa em A Última Sessão. [Roteiro do Arquivo Fechado](VALIDACAO_8_DICAS_ARQUIVO.md)
+- **Pistas e dicas de A Última Sessão · v1.111.** A mesa do Presente indica o formato dos depoimentos, e o seletor do Passado permite ajustar a máscara. H oferece ajuda progressiva. O Play Mode confirmou as duas recusas, os quatro depoimentos e Memórias 10/10. A build Windows abriu o menu. A próxima entrega testa a curva das dez fases. [Roteiro de A Última Sessão](VALIDACAO_8_DICAS_ULTIMA_SESSAO.md)
+
+- **Pistas e dicas do Arquivo Fechado · v1.110.** A ficha de Helena orienta a sequência dos símbolos, e a placa do leitor mostra a ordem em que ele percorre as posições. H oferece ajuda opcional. Duas partidas chegaram a A Última Sessão com o Rolo B e a build Windows abriu o menu. [Roteiro do Arquivo Fechado](VALIDACAO_8_DICAS_ARQUIVO.md)
 
 - **Pistas e dicas da Administração · v1.109.** O quadro pede uma cronologia e uma conclusão. A hora de impressão do extrato é distinta do período medido. J e H funcionam no quadro. As duas partidas chegaram ao Arquivo Fechado, e a build Windows abriu o menu. [Roteiro da Administração](VALIDACAO_8_DICAS_ADMINISTRACAO.md)
 
@@ -59,7 +61,7 @@ Atualizado em **26/11/2026**. Projeto: `I:/1 - Projetos Pessoais/Jogos/ProvaGabr
 - **4C · Kit e contraste temporal integrados na Bilheteria em v1.68.** Geometria, circulação e mira passaram na inspeção. A renderização e o percurso em Play Mode seguem pendentes. [Roteiro da Bilheteria](VALIDACAO_4C_BILHETERIA.md)
 - **4C · Kit integrado na Cabine em v1.67.** Doze poltronas, pórtico no Passado, rebobinadeira no Presente e cartaz compartilhado. [Roteiro da Cabine](VALIDACAO_4C_CABINE.md)
 - Na 4A, os 95 scripts e 20 estágios HLSL compilaram. Passaram a inspeção da cena e dos dois renderers, 36 ensaios isolados da Cabine e a regressão da campanha. O [roteiro da prova visual](VALIDACAO_4A_CABINE.md) reúne os testes em jogo, a medição de desempenho e o aceite visual pendentes.
-- Base auditada `098c42d` (`v1.37.1`). Auditoria `0bd7360` (`v1.38`). Entrega anterior `7f6b6f0` (`v1.109`). Versão do aplicativo **1.110.0**. A campanha completa foi testada em Play Mode na **1.76.1**.
+- Base auditada `098c42d` (`v1.37.1`). Auditoria `0bd7360` (`v1.38`). Entrega anterior `453a1e8` (`v1.110`). Versão do aplicativo **1.111.0**. A campanha completa foi testada em Play Mode na **1.76.1**.
 - **Ensaio de Novo Jogo e Continuar.** Os eventos gravados na cena e 19 verificações isoladas confirmaram cancelamento, reinício da campanha e retomada na Bilheteria com uma memória. A execução na Unity segue pendente. [Ensaio curto](VALIDACAO_CAMPANHA_V1_76.md#ensaio-curto-de-novo-jogo-e-continuar)
 - **Áudio e legibilidade da Cabine.** Conferidos os 18 WAV, os vínculos do mixer, 52 medidas de interface e o filtro monocromático nos dois níveis de qualidade. Testes de escuta e renderização pendentes. [Ensaio da Cabine](VALIDACAO_CAMPANHA_V1_76.md#ensaio-de-áudio-e-legibilidade-na-cabine)
 - **Entrega documental v1.77.** Reúne o teste de campanha e o roteiro acadêmico. A versão jogável testada foi a **1.76.1**.
@@ -431,7 +433,7 @@ Estimativas de escopo restante, a partir dos critérios de cada etapa do [Roadma
 | Manutenção | 10% | Fazer o percurso com teclado e mouse no executável, conferir a leitura das legendas do quadro e ouvir o teste e a tampa. |
 | Bilheteria | 10% | Conferir a fase no executável com teclado e mouse, incluindo a leitura das etiquetas e a escuta da gaveta. |
 | Bomboniere | 15% | Fazer percurso manual, ajustar som e efeitos dos equipamentos e conferir a área na build Windows. |
-| Puzzles e dicas | 14% | Revisar os puzzles e a ajuda opcional de A Última Sessão e testar a curva da campanha. |
+| Puzzles e dicas | 6% | Testar a curva de dificuldade e a progressão das dez fases em sequência na versão revisada. |
 | Modelagem e animações | 57% | Produzir personagens, rigs, clips e as demais fontes Blender. |
 | Iluminação, terror e efeitos | 76% | Estender a iluminação dinâmica e a penumbra às áreas previstas e validar a atmosfera em jogo. |
 | NPCs e interações opcionais | 95% | Adicionar personagens, diálogos, gestos e uso de mobiliário. |

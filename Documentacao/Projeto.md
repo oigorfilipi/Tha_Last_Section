@@ -30,7 +30,9 @@ A v1.97 amplia o Corredor de Serviço, integra cinco modelos Blender e anima a l
 
 A v1.98 amplia a Sala 2, integra cinco modelos Blender numa cena editável e anima os rolos do projetor. Em Play Mode, as nove combinações deram os resultados esperados e o registro levou ao Saguão. [Sala 2 ampliada](../Docs/VALIDACAO_7_SALA2.md)
 
-A v1.110 separa as relações descritas na ficha de Helena da sequência das posições conferidas pelo leitor. A Última Sessão é a próxima revisão. [Pistas e dicas do Arquivo Fechado](../Docs/VALIDACAO_8_DICAS_ARQUIVO.md)
+A v1.111 faz o formato da mesa do Presente orientar a seleção da máscara no Passado. As dez fases receberam pistas revisadas e ajuda opcional. [Pistas e dicas de A Última Sessão](../Docs/VALIDACAO_8_DICAS_ULTIMA_SESSAO.md)
+
+A v1.110 separa as relações descritas na ficha de Helena da sequência das posições conferidas pelo leitor. [Pistas e dicas do Arquivo Fechado](../Docs/VALIDACAO_8_DICAS_ARQUIVO.md)
 
 A v1.109 pede uma cronologia e uma conclusão sobre a retirada e a rede antes da abertura da gaveta. [Pistas e dicas da Administração](../Docs/VALIDACAO_8_DICAS_ADMINISTRACAO.md)
 
@@ -790,7 +792,7 @@ A revisão cobriu as fases 6 a 10. Os arquivos das cenas confirmaram os vínculo
 | Saguão | A comparação exige o programa, o relato de Marta e o relatório. Identificar a substituição salva o depoimento e libera a Administração. |
 | Administração | Documentos repetidos contam uma vez. Errar a ordem zera a cronologia. Uma conclusão compatível com as três fontes inicia a abertura da gaveta. Ler o protocolo libera o Arquivo Fechado. |
 | Arquivo Fechado | Selecionar duas vezes o mesmo porta-rolos cancela a seleção. A ficha define a sequência dos símbolos, e a placa informa em que ordem se leem as posições. Recolher o rolo B libera A Última Sessão. |
-| A Última Sessão | A projeção exige alinhamento e os dois rolos montados. A pausa suspende a troca de depoimentos. A conclusão é salva uma vez após o quarto trecho. |
+| A Última Sessão | A projeção exige a máscara correspondente ao formato e os dois rolos montados. Uma recusa preserva a montagem. A pausa suspende a troca de depoimentos, e a conclusão é salva após o quarto trecho. |
 
 A simulação verificou que cada reinício restaura o estado da tentativa. Depois do final, **Continuar** fica desativado com o texto **Campanha concluída**, a Última Sessão pode ser jogada novamente e **Memórias** apresenta dez páginas. A Sala 2 e o encerramento usam páginas ilustradas.
 

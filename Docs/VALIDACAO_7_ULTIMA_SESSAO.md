@@ -2,6 +2,8 @@
 
 A v1.101 amplia a décima fase em `Assets/TheLastSection/Scenes/UltimaSessao.unity`. A planta passou de **13,10 × 15,42 m** para **20,80 × 29,40 m**, de cerca de **202 m² a 612 m²**, com **6,68 m** de pé-direito.
 
+Para a máscara de projeção e a ajuda introduzidas na v1.111, consulte o [roteiro atualizado](VALIDACAO_8_DICAS_ULTIMA_SESSAO.md).
+
 ## Percurso
 
 | Área | Referência no jogo |

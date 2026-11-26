@@ -13,8 +13,10 @@ MonoBehaviour:
   m_Name: CasoUltimaSessao
   m_EditorClassIdentifier:
   openingTitle: "A Última Sessão · Cine Aurora"
-  openingBody: "O rolo B está comigo. Vou buscar no passado o começo que Helena guardou na cabine e direcionar a luz para a tela. No presente, posso montar a projeção na ordem que ela deixou."
+  openingBody: "Os depoimentos do Cine Aurora ficaram divididos em dois rolos. Preciso recuperar o começo e preparar a projeção. Helena deixou uma anotação com a metade guardada no Arquivo Fechado."
   cueTitle: "Anotação de Helena"
+  projectionCue: "«Para o quadro sair inteiro, ajuste a máscara pelo formato anotado na mesa de exibição.» — Helena"
+  screeningMask: 3
   endingTitle: "A Última Sessão · Projeção restaurada"
   endingBody: "O Aurora voltou a ouvir quem trabalhava e frequentava o cinema. Helena e Inês separaram o filme para salvá-lo. Lia reuniu as duas partes e exibiu os depoimentos até o fim."
   archiveCase: {fileID: 11400000, guid: f99241d6532a2ac09d5bc9c29dac908f, type: 2}
@@ -35,3 +37,34 @@ MonoBehaviour:
     title: "Rolo B · Helena, projecionista"
     line: "«Deixei o rolo de reserva rodando enquanto Inês levava a lata. A sessão de hoje termina com as vozes de vocês.»"
     seconds: 6
+  guidance:
+  - goal: 0
+    objective: "Recupere o começo do filme"
+    subtleHint: "O equipamento antigo ajuda a encontrar o que Helena deixou."
+    specificHint: "A praça de preparação tem uma bancada do rolo A no Passado."
+    directHint: "Use E no projetor temporal para ir ao Passado. Passe pelo pórtico, vá à bancada da direita e recolha o rolo A com E."
+  - goal: 1
+    objective: "Prepare a projeção"
+    subtleHint: "O formato da exibição determina o preparo da luz."
+    specificHint: "Compare a placa da mesa de exibição no Presente com a tabela de máscaras no Passado."
+    directHint: "No Passado, use E no seletor da esquerda até aparecer Máscara {mascara}. Depois volte ao Presente."
+  - goal: 2
+    objective: "Reúna as duas partes do filme"
+    subtleHint: "As duas partes do filme formam um depoimento contínuo."
+    specificHint: "Use J para reler a anotação de Helena, se o rolo B estiver registrado. As placas identificam os encaixes."
+    directHint: "Na mesa do Presente, encaixe primeiro o rolo A à esquerda e depois o rolo B à direita."
+  - goal: 3
+    objective: "Recupere a outra metade do filme"
+    subtleHint: "A segunda parte ficou em outra fase do cinema."
+    specificHint: "Inês guardou o rolo B no compartimento da estação de conservação do Arquivo Fechado."
+    directHint: "Volte ao menu e abra Arquivo Fechado. Libere o compartimento e recolha o rolo B, depois avance para A Última Sessão."
+  - goal: 4
+    objective: "Confira o quadro da exibição"
+    subtleHint: "O projetor precisa do filme montado e de um quadro inteiro."
+    specificHint: "Confira o formato ao lado de Exibir. A tabela do Passado permite ajustar a máscara."
+    directHint: "Selecione a máscara {mascara} no Passado e use E no botão Exibir do Presente com os dois rolos montados."
+  - goal: 5
+    objective: "A exibição precisa de outro ajuste"
+    subtleHint: "O enquadramento depende do ajuste feito na outra época."
+    specificHint: "O formato dos depoimentos aparece na placa Exibir. Procure o mesmo formato na tabela de máscaras."
+    directHint: "Volte ao Passado e use E no seletor até chegar à máscara {mascara}. Os rolos ficam montados. Retorne ao Presente e teste Exibir."

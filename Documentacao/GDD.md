@@ -386,7 +386,7 @@ A coleta registra o rolo B e a anotação de Helena em **Memórias**. A ordem do
 
 ### Fase 10 · A Última Sessão na v1.12
 
-A última fase começa na sala principal do Aurora. Lia já tem o rolo B guardado no Arquivo Fechado. A anotação de Helena, consultável com **J**, indica que o rolo A deve ser exibido primeiro. No passado, Lia recolhe o rolo A na bancada e usa o painel à esquerda para direcionar a luz para a tela. No presente, instala os dois rolos e inicia a projeção.
+A última fase começa na sala principal do Aurora. Lia já tem o rolo B guardado no Arquivo Fechado. A anotação de Helena, consultável com **J**, indica que o rolo A deve ser exibido primeiro. No Passado, Lia recolhe o rolo A na bancada e escolhe a máscara que corresponde ao formato indicado no Presente. Em seguida instala os dois rolos e inicia a projeção. [Pistas e dicas de A Última Sessão](../Docs/VALIDACAO_8_DICAS_ULTIMA_SESSAO.md)
 
 Na v1.101, o vestíbulo separa a chegada da preparação dos rolos. A passadeira, as cinco fileiras e os balizadores levam ao palco com cortinas e ao letreiro que identifica o cinema durante os depoimentos. [A Última Sessão ampliada](../Docs/VALIDACAO_7_ULTIMA_SESSAO.md)
 
@@ -395,12 +395,12 @@ Na v1.101, o vestíbulo separa a chegada da preparação dos rolos. A passadeira
 | Trecho | Orientação e função |
 |---|---|
 | Entrada da sala principal | O pórtico marca a passagem do projetor temporal para a área de preparação. A passadeira segue até a tela do Cine Aurora. Os corredores laterais permitem contornar a mesa e chegar à frente da sala. |
-| Preparação no Passado | As faixas levam ao painel de alinhamento à esquerda e à bancada do rolo A à direita. Lia recupera o início do filme e deixa o feixe pronto para a exibição. |
-| Montagem no Presente | A mesa identifica as duas posições e o comando de exibição. A anotação de Helena dá a ordem A e B. O letreiro acima da tela identifica o cinema durante a exibição dos depoimentos recuperados. |
+| Preparação no Passado | As faixas levam ao painel de alinhamento à esquerda e à bancada do rolo A à direita. Lia recupera o início do filme e usa a tabela de máscaras para configurar o feixe. |
+| Montagem no Presente | A mesa identifica os encaixes, o comando de exibição e o formato dos depoimentos. A anotação de Helena dá a ordem A e B. O letreiro acima da tela identifica o cinema durante a exibição dos depoimentos recuperados. |
 
 **A Última Sessão · Cine Aurora**
 
-> O rolo B está comigo. Vou buscar no passado o começo que Helena guardou na cabine e direcionar a luz para a tela. No presente, posso montar a projeção na ordem que ela deixou.
+> Os depoimentos do Cine Aurora ficaram divididos em dois rolos. Preciso recuperar o começo e preparar a projeção. Helena deixou uma anotação com a metade guardada no Arquivo Fechado.
 
 A exibição dura 23 segundos e apresenta quatro fotogramas low poly com legendas. A câmera permanece voltada para a tela durante a sequência. A imagem de Orlando aparece aos poucos enquanto o obturador abre. Os cortes seguintes marcam a passagem de um depoimento para o outro.
 

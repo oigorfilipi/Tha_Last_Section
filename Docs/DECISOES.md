@@ -101,6 +101,7 @@ Atualizado em 19/11/2026. O usuário autorizou a revisão gráfica 2D e as revis
 | D-095 | 26/11/2026 | Usar o programa do totem para interpretar a imagem de abertura descrita por Marta. | A comparação cruza programa, relatório e depoimento. A ajuda pode ser consultada na mesa e devolve o foco à escolha anterior. [Pistas e dicas do Saguão](VALIDACAO_8_DICAS_SAGUAO.md) |
 | D-096 | 26/11/2026 | Ordenar os acontecimentos dos documentos e pedir uma conclusão antes de abrir a gaveta da Administração. | O controle de rede tem período de medição e hora de impressão. O diário e a ajuda podem ser consultados no quadro, com retorno à seleção anterior. [Pistas e dicas da Administração](VALIDACAO_8_DICAS_ADMINISTRACAO.md) |
 | D-097 | 26/11/2026 | Separar a sequência dos símbolos da ordem das posições que o leitor percorre no Arquivo Fechado. | A ficha do Passado informa as relações entre os símbolos. A placa do Presente exibe a sequência configurada no mesmo asset usado pelo leitor. [Pistas e dicas do Arquivo Fechado](VALIDACAO_8_DICAS_ARQUIVO.md) |
+| D-098 | 26/11/2026 | Pedir a dedução da máscara de projeção em A Última Sessão. | A mesa do Presente informa o formato dos depoimentos e o seletor do Passado traduz o formato em uma posição. Uma recusa conserva os rolos montados. [Pistas e dicas de A Última Sessão](VALIDACAO_8_DICAS_ULTIMA_SESSAO.md) |
 
 ## Propostas que ainda precisam de decisão
 

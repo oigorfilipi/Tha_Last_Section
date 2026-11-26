@@ -473,3 +473,5 @@ A v1.76 estendeu o kit e o contraste temporal a A Última Sessão. As dez fases 
 **Reestruturação 8 · Pistas e dicas da Administração — v1.109.** O ensaio cruzou a assinatura, a medição e o envio. Passaram a ordenação, a rejeição das hipóteses incompatíveis, a consulta e a ajuda no quadro, a espera pela gaveta e o avanço ao Arquivo Fechado. [Roteiro](VALIDACAO_8_DICAS_ADMINISTRACAO.md)
 
 **Reestruturação 8 · Pistas e dicas do Arquivo Fechado — v1.110.** O ensaio combinou as relações da ficha de Helena com a ordem de leitura da estação. As duas partidas conferiram as trocas no Passado, a recusa no Presente, a abertura completa da tampa e a chegada a A Última Sessão com o Rolo B. [Roteiro](VALIDACAO_8_DICAS_ARQUIVO.md)
+
+**Reestruturação 8 · Pistas e dicas de A Última Sessão — v1.111.** O ensaio relacionou o formato indicado no Presente a uma das três máscaras disponíveis no Passado. Passaram as recusas com os rolos montados, a configuração correta, a pausa de cada depoimento e o encerramento com Memórias 10/10. [Roteiro](VALIDACAO_8_DICAS_ULTIMA_SESSAO.md)

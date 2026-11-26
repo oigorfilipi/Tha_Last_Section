@@ -33,9 +33,9 @@ Em `Assets/TheLastSection/Content/OrientacaoCabine.asset`, o Inspector permite e
 | Saguão | Associar a imagem descrita por Marta a um filme do programa e confrontar o resultado com a versão oficial. |
 | Administração | Distinguir os horários dos acontecimentos e da impressão, montar a cronologia e identificar qual conclusão os documentos sustentam. |
 | Arquivo Fechado | Deduzir a sequência dos símbolos, relacioná-la à ordem das posições do leitor e testar a permuta na outra época. |
-| A Última Sessão | Reunir a consequência do Arquivo, a preparação do Passado e a ordem dos dois rolos. |
+| A Última Sessão | Deduzir a máscara pelo formato da mesa e montar as duas partes na ordem indicada pela anotação recuperada no Arquivo. |
 
-A Cabine recebeu a primeira revisão. As oito fases seguintes receberam revisões próprias de pistas e ajuda opcional. [Bilheteria](VALIDACAO_8_DICAS_BILHETERIA.md) · [Manutenção](VALIDACAO_8_DICAS_MANUTENCAO.md) · [Depósito](VALIDACAO_8_DICAS_DEPOSITO.md) · [Corredor](VALIDACAO_8_DICAS_CORREDOR.md) · [Sala 2](VALIDACAO_8_DICAS_SALA2.md) · [Saguão](VALIDACAO_8_DICAS_SAGUAO.md) · [Administração](VALIDACAO_8_DICAS_ADMINISTRACAO.md) · [Arquivo Fechado](VALIDACAO_8_DICAS_ARQUIVO.md)
+As dez fases receberam pistas revisadas e ajuda opcional. A conferência da curva com as fases em sequência segue pendente. [Bilheteria](VALIDACAO_8_DICAS_BILHETERIA.md) · [Manutenção](VALIDACAO_8_DICAS_MANUTENCAO.md) · [Depósito](VALIDACAO_8_DICAS_DEPOSITO.md) · [Corredor](VALIDACAO_8_DICAS_CORREDOR.md) · [Sala 2](VALIDACAO_8_DICAS_SALA2.md) · [Saguão](VALIDACAO_8_DICAS_SAGUAO.md) · [Administração](VALIDACAO_8_DICAS_ADMINISTRACAO.md) · [Arquivo Fechado](VALIDACAO_8_DICAS_ARQUIVO.md) · [A Última Sessão](VALIDACAO_8_DICAS_ULTIMA_SESSAO.md)
 
 ## Verificação na Unity
 

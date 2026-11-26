@@ -11,14 +11,14 @@ namespace TheLastSection
 
         public override string Prompt => action switch
         {
-            FinaleAction.Align when run.IsAligned => "Projeção alinhada com a tela",
+            FinaleAction.Align when run.Mask != FinaleMask.None => $"[E] Trocar máscara · {(int)run.Mask}/3",
             FinaleAction.MountA when run.HasMountedA => "Rolo A montado",
             FinaleAction.MountA when !run.HasReelA => "Busque o rolo A na cabine do passado",
             FinaleAction.MountB when run.HasMountedB => "Rolo B montado",
             FinaleAction.MountB when !run.HasReelB => "Recupere o rolo B no Arquivo Fechado",
             FinaleAction.MountB when !run.HasMountedA => "Monte primeiro o rolo A",
-            FinaleAction.Start when !run.IsAligned => "Alinhe a projeção no passado",
-            FinaleAction.Start when !run.CanScreen => "Monte os dois rolos",
+            FinaleAction.Start when !run.HasMountedA || !run.HasMountedB => "Monte os dois rolos",
+            FinaleAction.Start when run.ProjectionRejected => "Confira a máscara no Passado",
             _ => interactionPrompt
         };
 
