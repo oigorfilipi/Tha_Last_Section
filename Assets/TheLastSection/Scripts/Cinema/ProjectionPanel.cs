@@ -28,10 +28,12 @@ namespace TheLastSection
         public bool IsSolved => run.HasRestoredProjection;
         public bool IsCompartmentOpen => compartment.IsOpen;
 
-        public void Submit(ProjectionSymbol symbol)
+        public void Submit(ProjectionSymbol symbol) => TrySubmit(symbol);
+
+        internal bool TrySubmit(ProjectionSymbol symbol)
         {
             if (!run.CanUseProjectionPanel)
-                return;
+                return false;
 
             var expected = AcceptedSymbols switch
             {
@@ -45,15 +47,16 @@ namespace TheLastSection
             {
                 AcceptedSymbols = 0;
                 SequenceRejected?.Invoke();
-                return;
+                return true;
             }
 
             AcceptedSymbols++;
             if (AcceptedSymbols != SequenceLength || !run.TryRestoreProjection())
-                return;
+                return true;
 
             compartment.Open();
             ProjectionRestored?.Invoke();
+            return true;
         }
     }
 }

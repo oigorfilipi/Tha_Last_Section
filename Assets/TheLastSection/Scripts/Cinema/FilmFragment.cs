@@ -20,6 +20,7 @@ namespace TheLastSection
 
             IsCollected = true;
             gameObject.SetActive(false);
+            other.GetComponent<LiaGestures>()?.CollectItem();
         }
     }
 }

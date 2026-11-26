@@ -11,9 +11,9 @@ namespace TheLastSection
 
         public override string Prompt => panel.IsSolved ? "Painel ajustado" : "[E] " + symbolName;
 
-        public override void Interact()
-        {
-            panel.Submit(symbol);
-        }
+        public override void Interact() => panel.Submit(symbol);
+
+        internal override LiaGesture? InteractWithGesture() =>
+            panel.TrySubmit(symbol) ? LiaGesture.Press : null;
     }
 }

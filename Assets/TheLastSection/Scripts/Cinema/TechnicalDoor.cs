@@ -15,13 +15,16 @@ namespace TheLastSection
         public override string Prompt => IsOpen ? "Porta técnica destrancada" :
             run.HasKey ? "[E] Usar chave" : "A porta precisa da chave da cabine";
 
-        public override void Interact()
+        public override void Interact() => InteractWithGesture();
+
+        internal override LiaGesture? InteractWithGesture()
         {
             if (IsOpen || !run.HasKey || run.Result != RunResult.Playing)
-                return;
+                return null;
 
             IsOpen = true;
             animator.Play(OpenState, 0, 0f);
+            return LiaGesture.Reach;
         }
     }
 }

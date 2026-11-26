@@ -531,3 +531,9 @@ O FBX do corpo inclui o clipe **Lia_Prova_Deformacao**. Abra **Rig → Configure
 **LiaLocomotion** lê a velocidade planar do CharacterController depois do movimento, a postura de **FirstPersonController** e o contato com o chão. Envia **Velocidade**, **Agachada** e **NoChao** aos dois Animator Controllers. O sentido medido orienta o corpo. A câmera usa as curvas das âncoras dos antebraços e da empunhadura.
 
 Os clipes nativos vinculam as transformações do rig. O Avatar Humanoid continua no FBX para edição e reaproveitamento. Na instância do jogador, o Animator do corpo lê as curvas diretas de posição e rotação. A cápsula conduz o movimento com Root Motion desligado. [Locomoção e transições](../Docs/VALIDACAO_9_LOCOMOCAO_LIA.md)
+
+### Gestos e equipamento
+
+**PlayerInteraction** executa a ação do objeto pelo mesmo caminho da mira. Os mecanismos com gesto informam alcance, toque ou coleta depois de processar a ação. Os gatilhos de chave e fragmento e o evento de coleta do inventário informam as coletas confirmadas. **PushRigidbody** mantém o apoio dos braços enquanto há contato de empurrão, com uma tolerância de 110 ms entre contatos.
+
+A camada **Gestos** existe nos Animators do corpo e das mãos. A camada **Lanterna** anima o modelo visível. O feixe é controlado pelo estado lógico em **PlayerFlashlight**. Ao guardar, o clipe baixa a representação antes de trocar para a mão direita livre. Reequipar, abrir um documento ou trocar de época resolve a representação pendente pelo estado atual do inventário. [Clipes e validação](../Docs/VALIDACAO_9_GESTOS_LIA.md)

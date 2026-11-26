@@ -37,10 +37,15 @@ namespace TheLastSection
                 run.RevealRecord(drawer);
         }
 
-        public override void Interact()
+        public override void Interact() => InteractWithGesture();
+
+        internal override LiaGesture? InteractWithGesture()
         {
-            if (run.TryOpenDrawer(drawer))
-                animator.Play(OpenState, 0, 0f);
+            if (!run.TryOpenDrawer(drawer))
+                return null;
+
+            animator.Play(OpenState, 0, 0f);
+            return LiaGesture.Reach;
         }
     }
 }

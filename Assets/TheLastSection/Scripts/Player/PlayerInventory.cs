@@ -17,6 +17,7 @@ namespace TheLastSection
         private readonly InventoryItem[] slots = new InventoryItem[SlotCount];
 
         public event Action Changed;
+        internal event Action Collected;
         public int SelectedSlot { get; private set; } = EmptyHands;
         public InventoryItem SelectedItem => GetItem(SelectedSlot);
 
@@ -60,6 +61,7 @@ namespace TheLastSection
             SelectedSlot = slot;
             Save();
             Changed?.Invoke();
+            Collected?.Invoke();
             return true;
         }
 

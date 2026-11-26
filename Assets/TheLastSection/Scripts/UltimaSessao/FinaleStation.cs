@@ -22,9 +22,8 @@ namespace TheLastSection
             _ => interactionPrompt
         };
 
-        public override void Interact()
-        {
-            run.Interact(action);
-        }
+        public override void Interact() => run.Interact(action);
+
+        internal override LiaGesture? InteractWithGesture() => run.InteractWithGesture(action);
     }
 }

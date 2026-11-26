@@ -481,3 +481,5 @@ A v1.76 estendeu o kit e o contraste temporal a A Última Sessão. As dez fases 
 **Reestruturação 9 · Corpo e rig de Lia — v1.113.** A fonte Blender reabriu com 51 ossos e pesos normalizados. A Unity reconheceu o Avatar Humanoid e conferiu o clipe, a câmera e a troca de mão livre pela empunhadura. Uma passagem automatizada concluiu a campanha com o prefab novo. [Fonte, capturas e validação](VALIDACAO_9_LIA.md)
 
 **Reestruturação 9 · Locomoção de Lia — v1.114.** O ensaio conferiu a mistura dos clipes pela velocidade da cápsula, a mudança de pose ao agachar, saltar e aterrissar e a resposta ao bloqueio de movimento. A mira e o feixe permaneceram livres, e a campanha voltou a chegar ao epílogo e a Memórias 10/10. [Clipes e validação](VALIDACAO_9_LOCOMOCAO_LIA.md)
+
+**Reestruturação 9 · Gestos e ferramentas de Lia — v1.115.** O ensaio conferiu respostas da porta e do projetor, coletas físicas, empurrão até a placa e o retorno das mãos ao vencer. Passaram a guarda da lanterna com feixe desligado, a pausa, a troca de época e o reequipamento. Duas passagens completas chegaram a Memórias 10/10. [Clipes e demonstração](VALIDACAO_9_GESTOS_LIA.md)

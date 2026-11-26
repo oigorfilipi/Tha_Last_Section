@@ -37,4 +37,4 @@ A build Windows x64 incluiu **11 cenas**, registrou **zero erros** e gerou **127
 3. No **Corredor de Serviço**, equipe a lanterna, caminhe e corra com o feixe sobre uma marca. Use **1** para guardar e confira a volta da mão direita livre.
 4. Para ver o corpo fora da primeira pessoa, abra os clipes **Corpo_** na janela **Animation** com o modelo selecionado. Confira a passada, o apoio dos pés e a postura agachada.
 
-A próxima entrega da personagem cobre os gestos de interação, coleta, manipulação e equipamento.
+A v1.115 acrescenta os gestos de interação, coleta, empurrão e equipamento. [Clipes e conferência](VALIDACAO_9_GESTOS_LIA.md).

@@ -41,9 +41,9 @@ namespace TheLastSection
             confirmedPaint.SetActive(confirmed);
         }
 
-        public override void Interact()
-        {
-            run.ConfirmMark(this);
-        }
+        public override void Interact() => run.ConfirmMark(this);
+
+        internal override LiaGesture? InteractWithGesture() =>
+            run.TryConfirmMark(this) ? LiaGesture.Press : null;
     }
 }

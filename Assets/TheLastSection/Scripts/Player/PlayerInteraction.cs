@@ -12,6 +12,7 @@ namespace TheLastSection
 
         private InputAction interact;
         private PlayerRaycast playerRaycast;
+        private LiaGestures gestures;
 
         public string Prompt { get; private set; }
 
@@ -19,6 +20,7 @@ namespace TheLastSection
         {
             playerRaycast = new PlayerRaycast(transform);
             interact = GetComponent<PlayerInput>().actions.FindAction("Player/Interact", true);
+            TryGetComponent(out gestures);
         }
 
         private void Update()
@@ -37,7 +39,13 @@ namespace TheLastSection
 
             Prompt = target.Prompt;
             if (interact.WasPressedThisFrame())
-                target.Interact();
+                Use(target);
+        }
+
+        private void Use(CinemaInteractable target)
+        {
+            if (target.InteractWithGesture() is LiaGesture gesture)
+                gestures?.Play(gesture);
         }
 
         private CinemaInteractable GetExtraTarget(Ray ray, float maxDistance)

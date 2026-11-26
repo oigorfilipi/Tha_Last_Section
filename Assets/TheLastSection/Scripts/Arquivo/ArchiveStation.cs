@@ -38,9 +38,8 @@ namespace TheLastSection
             }
         }
 
-        public override void Interact()
-        {
-            run.Interact(action, slot);
-        }
+        public override void Interact() => run.Interact(action, slot);
+
+        internal override LiaGesture? InteractWithGesture() => run.InteractWithGesture(action, slot);
     }
 }

@@ -28,10 +28,12 @@ namespace TheLastSection
             Present(DepotDocument.Opening);
         }
 
-        public void Interact(DepotAction action)
+        public void Interact(DepotAction action) => InteractWithGesture(action);
+
+        internal LiaGesture? InteractWithGesture(DepotAction action)
         {
             if (Document != DepotDocument.None || IsComplete)
-                return;
+                return null;
 
             switch (action)
             {
@@ -42,13 +44,14 @@ namespace TheLastSection
                 case DepotAction.Reset when projector.CurrentEra == CinemaEra.Past:
                     leftBay.ResetCrate();
                     rightBay.ResetCrate();
-                    break;
+                    return LiaGesture.Reach;
                 case DepotAction.Record when IsRouteOpen && projector.CurrentEra == CinemaEra.Present:
                     IsComplete = true;
                     DepotProgress.RecordDiscovery();
                     Present(DepotDocument.Record);
                     break;
             }
+            return null;
         }
 
         public void ShowDiagram()

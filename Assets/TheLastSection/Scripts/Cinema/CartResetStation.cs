@@ -36,15 +36,17 @@ namespace TheLastSection
                 Mathf.Abs(scale.x), Mathf.Abs(scale.y), Mathf.Abs(scale.z))) * 0.5f;
         }
 
-        public override void Interact()
+        public override void Interact() => InteractWithGesture();
+
+        internal override LiaGesture? InteractWithGesture()
         {
             if (!CanReset)
-                return;
+                return null;
 
             if (IsInitialSpaceOccupied())
             {
                 blockedUntil = Time.unscaledTime + FeedbackSeconds;
-                return;
+                return null;
             }
 
             cart.position = initialPosition;
@@ -53,6 +55,7 @@ namespace TheLastSection
             cart.angularVelocity = Vector3.zero;
             cart.WakeUp();
             blockedUntil = 0f;
+            return LiaGesture.Reach;
         }
 
         private bool IsInitialSpaceOccupied()

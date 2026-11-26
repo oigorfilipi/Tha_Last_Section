@@ -42,22 +42,25 @@ namespace TheLastSection
             return false;
         }
 
-        public void ConfirmMark(CorridorMark mark)
+        public void ConfirmMark(CorridorMark mark) => TryConfirmMark(mark);
+
+        internal bool TryConfirmMark(CorridorMark mark)
         {
             if (Document != CorridorDocument.None || projector.CurrentEra != CinemaEra.Present ||
                 IsRouteOpen || mark == null || IsConfirmed(mark) || !mark.IsLit)
-                return;
+                return false;
 
             if (route[MarksRead] != mark)
             {
                 RejectedMark = mark;
-                return;
+                return true;
             }
 
             RejectedMark = null;
             MarksRead++;
             if (IsRouteOpen)
                 exitGate.Play("Abrir", 0, 0f);
+            return true;
         }
 
         public void ReadRecord()

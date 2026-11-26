@@ -23,10 +23,12 @@ namespace TheLastSection
             Show(ScreeningDocument.Opening);
         }
 
-        public void Interact(ScreeningAction action)
+        public void Interact(ScreeningAction action) => InteractWithGesture(action);
+
+        internal LiaGesture? InteractWithGesture(ScreeningAction action)
         {
             if (Document != ScreeningDocument.None)
-                return;
+                return null;
 
             if (InPast)
             {
@@ -35,11 +37,11 @@ namespace TheLastSection
                     HasCue = true;
                     Show(ScreeningDocument.Cue);
                 }
-                return;
+                return null;
             }
 
             if (IsRevealing)
-                return;
+                return null;
 
             if (HasImage)
             {
@@ -48,20 +50,22 @@ namespace TheLastSection
                     ScreeningProgress.RecordDiscovery();
                     Show(ScreeningDocument.Record);
                 }
-                return;
+                return null;
             }
 
             switch (action)
             {
                 case ScreeningAction.Lens:
                     projection.StepLens();
-                    break;
+                    return LiaGesture.Press;
                 case ScreeningAction.Frame:
                     projection.StepFrame();
-                    break;
+                    return LiaGesture.Press;
                 case ScreeningAction.Project when HasCue:
                     projection.Project();
-                    break;
+                    return LiaGesture.Press;
+                default:
+                    return null;
             }
         }
 

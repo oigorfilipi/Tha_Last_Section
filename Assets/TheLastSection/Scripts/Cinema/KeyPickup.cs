@@ -9,8 +9,11 @@ namespace TheLastSection
 
         private void OnTriggerEnter(Collider other)
         {
-            if (other.TryGetComponent<FirstPersonController>(out _) && run.TryCollectKey())
-                gameObject.SetActive(false);
+            if (!other.TryGetComponent<FirstPersonController>(out _) || !run.TryCollectKey())
+                return;
+
+            gameObject.SetActive(false);
+            other.GetComponent<LiaGestures>()?.CollectItem();
         }
     }
 }

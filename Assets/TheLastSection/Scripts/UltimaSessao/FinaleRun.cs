@@ -34,39 +34,43 @@ namespace TheLastSection
             Show(FinaleView.Opening);
         }
 
-        public void Interact(FinaleAction action)
+        public void Interact(FinaleAction action) => InteractWithGesture(action);
+
+        internal LiaGesture? InteractWithGesture(FinaleAction action)
         {
             if (View != FinaleView.None)
-                return;
+                return null;
 
             switch (action)
             {
                 case FinaleAction.Collect when InPast && !HasReelA:
                     HasReelA = true;
                     storedReel.SetActive(false);
-                    break;
+                    return LiaGesture.Collect;
                 case FinaleAction.Align when InPast:
                     Mask = Mask == FinaleMask.Widescreen ? FinaleMask.Standard : Mask + 1;
                     ProjectionRejected = false;
                     pastAlignmentIndicator.SetActive(true);
                     presentAlignmentIndicator.SetActive(IsAligned);
-                    break;
+                    return LiaGesture.Press;
                 case FinaleAction.MountA when !InPast && HasReelA && !HasMountedA:
                     HasMountedA = true;
                     mountedA.SetActive(true);
-                    break;
+                    return LiaGesture.Reach;
                 case FinaleAction.MountB when !InPast && HasMountedA && HasReelB && !HasMountedB:
                     HasMountedB = true;
                     mountedB.SetActive(true);
-                    break;
+                    return LiaGesture.Reach;
                 case FinaleAction.Start when !InPast && HasMountedA && HasMountedB:
                     ProjectionRejected = !IsAligned;
-                    if (CanScreen)
-                    {
-                        Show(FinaleView.Screening);
-                        screening.Begin();
-                    }
-                    break;
+                    if (!CanScreen)
+                        return LiaGesture.Press;
+
+                    Show(FinaleView.Screening);
+                    screening.Begin();
+                    return null;
+                default:
+                    return null;
             }
         }
 

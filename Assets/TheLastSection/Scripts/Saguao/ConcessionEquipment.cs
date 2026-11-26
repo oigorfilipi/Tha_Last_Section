@@ -35,20 +35,23 @@ namespace TheLastSection
             }
         }
 
-        public override void Interact()
+        public override void Interact() => InteractWithGesture();
+
+        internal override LiaGesture? InteractWithGesture()
         {
             if (IsMoving)
-                return;
+                return null;
 
             lastInteractionFrame = Time.frameCount;
             if (returnsAutomatically)
             {
                 animator.Play(Operate, 0, 0f);
-                return;
+                return LiaGesture.Press;
             }
 
             isOpen = !isOpen;
             animator.Play(isOpen ? Open : Close, 0, 0f);
+            return LiaGesture.Reach;
         }
     }
 }

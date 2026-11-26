@@ -7,5 +7,11 @@ namespace TheLastSection
         public abstract string Prompt { get; }
 
         public abstract void Interact();
+
+        internal virtual LiaGesture? InteractWithGesture()
+        {
+            Interact();
+            return null;
+        }
     }
 }

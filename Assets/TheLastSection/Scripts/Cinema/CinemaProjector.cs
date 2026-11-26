@@ -26,17 +26,19 @@ namespace TheLastSection
             ? "Sem espaço na outra época. Afaste-se e tente novamente."
             : "[E] Trocar rolo";
 
-        public override void Interact()
-        {
-            SwitchEra();
-        }
+        public override void Interact() => SwitchEra();
+
+        internal override LiaGesture? InteractWithGesture() =>
+            TrySwitchEra() ? LiaGesture.Reach : null;
 
         private void Awake()
         {
             SetEra(initialEra);
         }
 
-        public void SwitchEra()
+        public void SwitchEra() => TrySwitchEra();
+
+        private bool TrySwitchEra()
         {
             var next = CurrentEra == CinemaEra.Present ? CinemaEra.Past : CinemaEra.Present;
             var destination = next == CinemaEra.Past ? pastSet : presentSet;
@@ -46,13 +48,14 @@ namespace TheLastSection
             if (player == null || !EraCollisionCheck.HasSpace(player, destination))
             {
                 blockedUntil = Time.unscaledTime + 2f;
-                return;
+                return false;
             }
 
             blockedUntil = 0f;
             SetEra(next);
             switchSound.Play();
             EraChanged?.Invoke(CurrentEra);
+            return true;
         }
 
         private void SetEra(CinemaEra era)

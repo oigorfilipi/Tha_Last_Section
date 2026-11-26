@@ -11,6 +11,11 @@ namespace TheLastSection
 
         private readonly HashSet<Rigidbody> pushedBodies = new HashSet<Rigidbody>();
         private Vector3 direction;
+        private float lastContact = float.NegativeInfinity;
+
+        internal bool HasPushContact => Time.time - lastContact < .11f;
+
+        internal void ClearPushContact() => lastContact = float.NegativeInfinity;
 
         internal void BeginMove(Vector3 horizontalVelocity)
         {
@@ -24,6 +29,7 @@ namespace TheLastSection
             if (!isActiveAndEnabled || body == null || body.isKinematic || Vector3.Dot(direction, hit.normal) >= -0.1f)
                 return;
 
+            lastContact = Time.time;
             var speedAvailable = maxPushSpeed - Vector3.Dot(body.linearVelocity, direction);
             if (speedAvailable <= 0f || !pushedBodies.Add(body))
                 return;

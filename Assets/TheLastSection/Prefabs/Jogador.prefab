@@ -19,6 +19,7 @@ GameObject:
   - component: {fileID: 1040}
   - component: {fileID: 1041}
   - component: {fileID: 4233849264002954731}
+  - component: {fileID: 1183568970419420846}
   m_Layer: 0
   m_Name: "Jogador"
   m_TagString: Player
@@ -1473,3 +1474,18 @@ Animator:
   m_CorrespondingSourceObject: {fileID: 5866666021909216657, guid: d086f131f9595da44affe783f65c3f43, type: 3}
   m_PrefabInstance: {fileID: 6072925399107757027}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &1183568970419420846
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1001}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4a15b49c5c404f84996f96e7666aedfe, type: 3}
+  m_Name:
+  m_EditorClassIdentifier: Assembly-CSharp::TheLastSection.LiaGestures
+  body: {fileID: 373175141741583986}
+  hands: {fileID: 2602807294978513026}
+  flashlight: {fileID: 2214}

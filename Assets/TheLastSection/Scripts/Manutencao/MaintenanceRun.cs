@@ -40,43 +40,47 @@ namespace TheLastSection
             Present(MaintenanceDocument.Opening);
         }
 
-        public void Interact(MaintenanceAction action)
+        public void Interact(MaintenanceAction action) => InteractWithGesture(action);
+
+        internal LiaGesture? InteractWithGesture(MaintenanceAction action)
         {
             if (Document != MaintenanceDocument.None || IsComplete)
-                return;
+                return null;
 
             switch (action)
             {
                 case MaintenanceAction.Diagram:
                     HasDiagram = true;
                     Present(MaintenanceDocument.Diagram);
-                    break;
+                    return null;
                 case MaintenanceAction.CarryModule when !HasModule:
                     module = ModuleState.Carried;
                     spareModule.SetActive(false);
                     heldModule.SetActive(true);
-                    break;
+                    return LiaGesture.Collect;
                 case MaintenanceAction.InstallModule when module == ModuleState.Carried:
                     module = ModuleState.Installed;
                     heldModule.SetActive(false);
                     installedModule.SetActive(true);
-                    break;
+                    return LiaGesture.Reach;
                 case MaintenanceAction.Source when IsModuleInstalled && !IsPowered:
                     Source = (CircuitSource)(((int)Source + 1) % 3);
                     TestFailed = false;
-                    break;
+                    return LiaGesture.Press;
                 case MaintenanceAction.Destination when IsModuleInstalled && !IsPowered:
                     Destination = (CircuitDestination)(((int)Destination + 1) % 3);
                     TestFailed = false;
-                    break;
+                    return LiaGesture.Press;
                 case MaintenanceAction.Test when IsModuleInstalled && HasDiagram && !IsPowered:
                     TestCircuit();
-                    break;
+                    return LiaGesture.Press;
                 case MaintenanceAction.Record when IsRecordAvailable:
                     IsComplete = true;
                     MaintenanceProgress.RecordDiscovery();
                     Present(MaintenanceDocument.Record);
-                    break;
+                    return null;
+                default:
+                    return null;
             }
         }
 

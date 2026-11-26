@@ -35,10 +35,12 @@ namespace TheLastSection
             Show(ArchiveView.Opening);
         }
 
-        public void Interact(ArchiveAction action, int slot)
+        public void Interact(ArchiveAction action, int slot) => InteractWithGesture(action, slot);
+
+        internal LiaGesture? InteractWithGesture(ArchiveAction action, int slot)
         {
             if (View != ArchiveView.None)
-                return;
+                return null;
 
             switch (action)
             {
@@ -48,15 +50,16 @@ namespace TheLastSection
                     break;
                 case ArchiveAction.Slot when InPast && !layoutAccepted && slot >= 0 && slot < layout.Length:
                     ChooseSlot(slot);
-                    break;
+                    return LiaGesture.Reach;
                 case ArchiveAction.Reader when !InPast && HasChart && !layoutAccepted:
                     CheckLayout();
-                    break;
+                    return LiaGesture.Press;
                 case ArchiveAction.Record when !InPast && IsOpen:
                     ArchiveProgress.RecordDiscovery();
                     Show(ArchiveView.Record);
                     break;
             }
+            return null;
         }
 
         public void ConsultChart()

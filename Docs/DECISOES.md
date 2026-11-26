@@ -105,6 +105,7 @@ Atualizado em 19/11/2026. O usuário autorizou a revisão gráfica 2D e as revis
 | D-099 | 26/11/2026 | Conferir a progressão das dez fases em duas passagens contínuas, com e sem ajuda. | O ensaio valida pistas, respostas, desbloqueios e memórias. O teste humano registra tempo, releitura e pedidos de ajuda para avaliar a dificuldade percebida. [Progressão da campanha](VALIDACAO_8_PROGRESSAO_CAMPANHA.md) |
 | D-100 | 26/11/2026 | Usar um corpo Humanoid completo e antebraços próprios para a câmera de Lia. | A camada do corpo evita corte de cabeça na câmera local. A lanterna troca a mão direita livre por uma empunhadura na posição do equipamento. [Modelo e rig de Lia](VALIDACAO_9_LIA.md) |
 | D-101 | 26/11/2026 | Misturar a locomoção de Lia pela velocidade medida e pelo contato da cápsula. | Os clipes do corpo animam o rig e os das mãos animam as âncoras visuais. A câmera e a origem do feixe ficam fora das curvas. [Locomoção de Lia](VALIDACAO_9_LOCOMOCAO_LIA.md) |
+| D-102 | 26/11/2026 | Acionar gestos após a confirmação da ação e manter o feixe separado do modelo da ferramenta. | O mecanismo responde na mesma chamada. A guarda baixa a lanterna visível depois de apagar o feixe, e o reequipamento interrompe a descida. [Gestos de Lia](VALIDACAO_9_GESTOS_LIA.md) |
 
 ## Propostas que ainda precisam de decisão
 
