@@ -4,6 +4,10 @@ The Last Section é um quebra-cabeça 3D em primeira pessoa. Num cinema abandona
 
 O projeto é desenvolvido para a V2 de Projeto de Jogos Digitais II da UNITRI. O alvo é Windows e a direção visual é low poly.
 
+## Pistas e dicas do Arquivo Fechado — v1.110
+
+Cruze as relações da ficha de Helena no Passado com a ordem mostrada na placa do leitor no Presente. Troque os porta-rolos no Passado e teste a disposição no leitor. **J** consulta a ficha e **H** oferece ajuda opcional. [Pistas e dicas do Arquivo Fechado](Docs/VALIDACAO_8_DICAS_ARQUIVO.md)
+
 ## Pistas e dicas da Administração — v1.109
 
 Compare a ordem de recolhimento, o controle da rede e o relatório de encerramento. A hora de impressão do extrato difere do intervalo medido. O quadro pede uma cronologia e uma conclusão antes de liberar o protocolo. **J** consulta as leituras e **H** oferece ajuda. [Pistas e dicas da Administração](Docs/VALIDACAO_8_DICAS_ADMINISTRACAO.md)
@@ -364,7 +368,7 @@ A direção futura é Low-Poly Stylized com Cel Shading, Presente azul acolhedor
 
 1. Com o protocolo da Administração salvo, abra **Arquivo Fechado** no menu.
 2. Use **E** no projetor para ir ao Passado. Siga a faixa à esquerda até a ficha do **Catálogo** e leia com **E**. **J** reabre a pista.
-3. No armário, use **E** em dois porta-rolos para trocar os símbolos entre as posições numeradas. Pressione **E** no mesmo porta-rolos para cancelar a seleção.
+3. No Presente, consulte a placa do leitor e cruze a ordem numerada com a ficha de Helena. No Passado, use **E** em dois porta-rolos para trocá-los. Use **E** no mesmo porta-rolos para cancelar a seleção ou **H** para pedir ajuda.
 4. Volte ao Presente e siga a faixa à esquerda até o **Leitor**. Use **E** para conferir a disposição. Quando a tampa subir e a faixa à direita aparecer, recolha o **Rolo B** com **E**. Confira a mensagem em **Memórias** e use **Próxima fase** para abrir **A Última Sessão**.
 
 ## Fase 10 · A Última Sessão
@@ -397,6 +401,7 @@ Unity 6000.6.6f1, C#, URP 17.6.0, Input System 1.20.0 e Unity UI 2.6.0.
 | `v1.96` | [Depósito ampliado](Docs/VALIDACAO_7_DEPOSITO.md). |
 | `v1.97` | [Corredor de Serviço ampliado](Docs/VALIDACAO_7_CORREDOR.md). |
 | `v1.98` | [Sala 2 ampliada](Docs/VALIDACAO_7_SALA2.md). |
+| `v1.110` | [Pistas e dicas do Arquivo Fechado](Docs/VALIDACAO_8_DICAS_ARQUIVO.md). |
 | `v1.109` | [Pistas e dicas da Administração](Docs/VALIDACAO_8_DICAS_ADMINISTRACAO.md). |
 | `v1.108` | [Pistas e dicas do Saguão](Docs/VALIDACAO_8_DICAS_SAGUAO.md). |
 | `v1.107` | [Pistas e dicas da Sala 2](Docs/VALIDACAO_8_DICAS_SALA2.md). |

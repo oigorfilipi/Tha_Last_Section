@@ -22,8 +22,17 @@ namespace TheLastSection
         [SerializeField] private GameObject resultButtons;
         [SerializeField] private Button nextPhaseButton;
         [SerializeField] private Button replayButton;
+        [SerializeField] private Button nextHintButton;
+        [SerializeField] private Text readerOrderLabel;
 
+        private readonly PuzzleHintProgress<ArchiveCase.Step> hints = new();
         private ArchiveView shownView;
+
+        private void Awake()
+        {
+            if (readerOrderLabel != null)
+                readerOrderLabel.text = caseData.ReaderOrder;
+        }
 
         private void Update()
         {
@@ -34,83 +43,137 @@ namespace TheLastSection
             if (keyboard == null)
                 return;
 
+            if (run.View == ArchiveView.Hint)
+            {
+                if (shownView != ArchiveView.Hint)
+                    return;
+
+                if (keyboard.hKey.wasPressedThisFrame)
+                    RevealNextHint();
+                else if (keyboard.enterKey.wasPressedThisFrame &&
+                    EventSystem.current?.currentSelectedGameObject != nextHintButton.gameObject)
+                    run.CloseDocument();
+                return;
+            }
+
             if (keyboard.enterKey.wasPressedThisFrame)
                 run.CloseDocument();
-            if (keyboard.jKey.wasPressedThisFrame)
+            else if (keyboard.jKey.wasPressedThisFrame)
                 run.ConsultChart();
+            else if (keyboard.hKey.wasPressedThisFrame)
+            {
+                var step = caseData.GuidanceFor(CurrentGoal());
+                if (step?.HasHints == true && nextHintButton != null && run.TryShowHint())
+                    hints.Open(step);
+            }
         }
 
         private void LateUpdate()
         {
             eraLabel.text = run.InPast ? "PASSADO" : "PRESENTE";
-            objectiveLabel.text = Objective();
-            arrangementLabel.text = $"{NameAt(0)}  /  {NameAt(1)}  /  {NameAt(2)}";
-            chartLabel.text = run.HasChart ? "[J] Consultar ficha de Helena" : "Ficha na bancada do passado";
+            var step = caseData.GuidanceFor(CurrentGoal());
+            objectiveLabel.text = run.InPast && run.HasSelection
+                ? "Escolha o segundo porta-rolos"
+                : step?.Objective ?? "Descubra como liberar o armário";
+            arrangementLabel.text = $"1 {NameAt(0)}  ·  2 {NameAt(1)}  ·  3 {NameAt(2)}";
+            chartLabel.text = run.HasChart ? "[J] Consultar ficha" : "Ficha pendente";
+            if (run.View == ArchiveView.None && !PauseMenu.IsPaused && nextHintButton != null && step?.HasHints == true)
+                chartLabel.text += "   [H] Dicas";
             interactionLabel.text = playerInteraction.Prompt;
             interactionLabel.enabled = run.View == ArchiveView.None &&
                 !string.IsNullOrEmpty(playerInteraction.Prompt);
 
             if (shownView != run.View)
             {
+                if (shownView == ArchiveView.Hint)
+                    hints.Close();
                 shownView = run.View;
                 ShowView(shownView);
             }
 
-            if (shownView == ArchiveView.Record && !PauseMenu.BlocksGameplayInput)
-                RestoreResultFocus();
+            if (!PauseMenu.BlocksGameplayInput)
+                RestorePanelFocus();
         }
 
-        private void RestoreResultFocus()
+        private void RestorePanelFocus()
         {
+            var panel = shownView switch
+            {
+                ArchiveView.Hint => overlay,
+                ArchiveView.Record => resultButtons,
+                _ => null
+            };
             var events = EventSystem.current;
-            if (events == null)
+            if (panel == null || events == null)
                 return;
 
             var selected = events.currentSelectedGameObject;
-            if (selected != null && selected.activeInHierarchy && selected.transform.IsChildOf(resultButtons.transform) &&
+            if (selected != null && selected.activeInHierarchy && selected.transform.IsChildOf(panel.transform) &&
                 selected.GetComponent<Button>()?.IsInteractable() == true)
                 return;
 
-            var button = nextPhaseButton.IsInteractable() ? nextPhaseButton : replayButton;
+            var button = shownView == ArchiveView.Hint
+                ? closeButton.GetComponent<Button>()
+                : nextPhaseButton.IsInteractable() ? nextPhaseButton : replayButton;
             events.SetSelectedGameObject(button.gameObject);
         }
 
         private string NameAt(int index) => ArchiveCase.NameOf(run.MarkerAt(index));
 
-        private string Objective()
+        private ArchiveGoal CurrentGoal()
         {
             if (run.IsOpen)
-                return run.InPast ? "Volte ao presente para recolher o rolo B" : "Recolha o rolo B no compartimento aberto";
+                return ArchiveGoal.CollectReel;
             if (run.IsOpening)
-                return run.InPast ? "Volte ao presente para conferir o compartimento" : "Aguarde a abertura do compartimento";
-            if (run.InPast)
-            {
-                if (!run.HasChart)
-                    return "Leia a ficha na bancada à esquerda";
-                return run.HasSelection ? "Escolha o destino. O mesmo porta-rolos cancela." : "Troque as posições e teste o leitor no presente";
-            }
-
+                return ArchiveGoal.WaitForHatch;
             if (!run.HasChart)
-                return "Troque para o passado e procure a ficha";
-            return run.ReaderRejected ? "O leitor recusou a ordem. Confira a ficha com J." : "Acione o leitor à esquerda do armário";
+                return ArchiveGoal.FindChart;
+            if (run.ReaderRejected)
+                return ArchiveGoal.Retry;
+
+            return run.InPast ? ArchiveGoal.Arrange : ArchiveGoal.CheckReader;
+        }
+
+        public void RevealNextHint()
+        {
+            if (run.View != ArchiveView.Hint || PauseMenu.BlocksGameplayInput || !hints.RevealNext())
+                return;
+
+            heading.text = hints.Heading;
+            body.text = hints.Current.HintAt(hints.Level);
+            if (!hints.HasMore && EventSystem.current?.currentSelectedGameObject == nextHintButton.gameObject)
+                EventSystem.current.SetSelectedGameObject(closeButton);
+            nextHintButton.gameObject.SetActive(hints.HasMore);
         }
 
         private void ShowView(ArchiveView view)
         {
+            var showingHint = view == ArchiveView.Hint;
+            if (nextHintButton != null)
+                nextHintButton.gameObject.SetActive(showingHint && hints.HasMore);
             overlay.SetActive(view != ArchiveView.None);
             if (view == ArchiveView.None)
+            {
+                var events = EventSystem.current;
+                var selected = events?.currentSelectedGameObject;
+                if (selected != null && selected.transform.IsChildOf(overlay.transform))
+                    events.SetSelectedGameObject(null);
                 return;
+            }
 
             (heading.text, body.text) = view switch
             {
                 ArchiveView.Chart => (caseData.ChartTitle, caseData.ChartBody),
                 ArchiveView.Record => (caseData.RecordTitle, caseData.RecordBody),
+                ArchiveView.Hint => (hints.Heading, hints.Current.HintAt(hints.Level)),
                 _ => (caseData.OpeningTitle, caseData.OpeningBody)
             };
 
             var showingRecord = view == ArchiveView.Record;
             closeButton.SetActive(!showingRecord);
             resultButtons.SetActive(showingRecord);
+            if (showingHint)
+                EventSystem.current?.SetSelectedGameObject(closeButton);
         }
     }
 }

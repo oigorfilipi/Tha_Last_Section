@@ -1,6 +1,8 @@
 # Continuidade do projeto — Passado e Presente / The Last Section
 
 ## Escopo e autorização
+- A v1.110 revisa o Arquivo Fechado. A ficha de Helena dá relações entre os símbolos. O leitor do Presente informa a sequência das posições. Consulte o [roteiro do Arquivo Fechado](Docs/VALIDACAO_8_DICAS_ARQUIVO.md).
+
 - A v1.109 revisa a Administração. O quadro pede a cronologia e uma conclusão sobre os documentos antes de abrir a gaveta. J consulta os documentos e H abre ajuda. Consulte o [roteiro da Administração](Docs/VALIDACAO_8_DICAS_ADMINISTRACAO.md).
 
 - A v1.108 revisa o Saguão. A comparação reúne o programa, o relatório e o depoimento de Marta. H oferece ajuda opcional durante a exploração e na mesa. Consulte o [roteiro do Saguão](Docs/VALIDACAO_8_DICAS_SAGUAO.md).

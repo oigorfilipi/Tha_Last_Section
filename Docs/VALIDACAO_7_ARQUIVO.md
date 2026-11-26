@@ -2,6 +2,8 @@
 
 A v1.100 amplia a nona fase da campanha em `Assets/TheLastSection/Scenes/ArquivoFechado.unity`. A planta passou de **11,80 × 13,70 m** para **17,20 × 20,40 m**, de cerca de **162 m² a 351 m²**, com **4,56 m** de pé-direito. O menor corredor entre estantes mede **3,07 m**.
 
+A v1.110 revisa a ficha, as placas e a sequência do leitor. Para jogar a revisão atual, use o [roteiro de pistas e dicas do Arquivo Fechado](VALIDACAO_8_DICAS_ARQUIVO.md).
+
 ## Percurso
 
 | Área | Referência no jogo |

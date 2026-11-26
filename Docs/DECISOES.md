@@ -100,6 +100,7 @@ Atualizado em 19/11/2026. O usuário autorizou a revisão gráfica 2D e as revis
 | D-094 | 26/11/2026 | Distribuir a dedução da lente e do fotograma entre a ficha do Passado e duas tabelas no Presente. | O jogador deduz o horário da entrega, interpreta os valores no console e observa a imagem projetada para revisar os ajustes. [Pistas e dicas da Sala 2](VALIDACAO_8_DICAS_SALA2.md) |
 | D-095 | 26/11/2026 | Usar o programa do totem para interpretar a imagem de abertura descrita por Marta. | A comparação cruza programa, relatório e depoimento. A ajuda pode ser consultada na mesa e devolve o foco à escolha anterior. [Pistas e dicas do Saguão](VALIDACAO_8_DICAS_SAGUAO.md) |
 | D-096 | 26/11/2026 | Ordenar os acontecimentos dos documentos e pedir uma conclusão antes de abrir a gaveta da Administração. | O controle de rede tem período de medição e hora de impressão. O diário e a ajuda podem ser consultados no quadro, com retorno à seleção anterior. [Pistas e dicas da Administração](VALIDACAO_8_DICAS_ADMINISTRACAO.md) |
+| D-097 | 26/11/2026 | Separar a sequência dos símbolos da ordem das posições que o leitor percorre no Arquivo Fechado. | A ficha do Passado informa as relações entre os símbolos. A placa do Presente exibe a sequência configurada no mesmo asset usado pelo leitor. [Pistas e dicas do Arquivo Fechado](VALIDACAO_8_DICAS_ARQUIVO.md) |
 
 ## Propostas que ainda precisam de decisão
 

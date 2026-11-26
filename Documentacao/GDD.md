@@ -352,9 +352,9 @@ No quadro **O que aconteceu primeiro?**, Lia distingue o período medido do hor�
 
 O protocolo fica em **Memórias**. A anotação de Inês direciona Lia ao Arquivo Fechado.
 
-### Fase 9 · Arquivo Fechado e a metade guardada na v1.11
+### Fase 9 · Arquivo Fechado e a metade guardada
 
-A anotação de Inês leva Lia ao arquivo. No passado, a ficha de Helena ainda está na bancada à esquerda. Ela explica a disposição dos porta-rolos, identificados por três símbolos.
+A anotação de Inês leva Lia ao arquivo. No Passado, a ficha de Helena na bancada à esquerda descreve relações entre os símbolos. No Presente, o leitor mostra a sequência das posições numeradas. [Pistas e dicas do Arquivo Fechado](../Docs/VALIDACAO_8_DICAS_ARQUIVO.md)
 
 Na v1.100, Lia passa pelos fichários e encontra a ficha de Helena na mesa a oeste. As latas de matrizes e os estojos das cópias identificam os dois acervos. A estação de conservação ao fundo preserva o material separado por Inês. [Arquivo Fechado ampliado](../Docs/VALIDACAO_7_ARQUIVO.md)
 
@@ -368,13 +368,15 @@ Na v1.100, Lia passa pelos fichários e encontra a ficha de Helena na mesa a oes
 
 **Arquivo Fechado · A metade guardada**
 
-> Inês deixou a outra parte do filme no Arquivo Fechado. As etiquetas do armário se soltaram com o tempo. Vou procurar no passado a ficha que Helena usava para identificar os porta-rolos.
+> Inês deixou a outra parte do filme no Arquivo Fechado. Helena conhecia o procedimento de conferência do armário. Uma anotação dela pode explicar como liberar o compartimento.
 
 **Ficha do armário · Anotação de Helena**
 
-> Da esquerda para a direita: Triângulo, Círculo, Barra. Selecione dois porta-rolos para trocar suas posições. O leitor do armário confere a mesma disposição no presente.
+> Na leitura do armário, a barra fica entre as outras duas marcas. O círculo é lido antes do triângulo.
+>
+> Veja na placa do leitor em que ordem ele percorre as posições numeradas.
 
-No passado, Lia seleciona dois porta-rolos para trocá-los de posição. Uma luz verde indica o primeiro escolhido. A ação exibida na mira permite cancelar pressionando E novamente sobre ele. A disposição fica visível nas duas épocas. No presente, o leitor verifica se a ordem é Triângulo, Círculo e Barra. Com a ordem correta, a tampa sobe. Lia espera a abertura ficar livre antes de recolher o rolo B.
+No Passado, Lia seleciona dois porta-rolos para trocá-los de posição. Uma luz verde indica a primeira seleção, que pode ser cancelada com **E** sobre o mesmo porta-rolos. A disposição aparece nas duas épocas. No Presente, o leitor verifica as posições **2, 3 e 1**. A leitura aceita **Círculo, Barra e Triângulo** nessa sequência. Depois da abertura da tampa, Lia recolhe o rolo B.
 
 **Rolo B · A outra metade**
 

@@ -256,14 +256,14 @@ A cena **ArquivoFechado** reutiliza o jogador e o projetor. **Versões do arquiv
 
 | Componente | Responsabilidade |
 |---|---|
-| `ArchiveCase` | Guarda os textos e a ordem esperada no asset CasoArquivo. |
+| `ArchiveCase` | Guarda a ficha, as dicas, a sequência das posições e a sequência esperada de símbolos em CasoArquivo. |
 | `ArchiveRun` | Aplica as trocas, mantém a disposição nas duas épocas, valida o leitor e impede novas trocas depois da aceitação. Quando o compartimento libera o rolo B, permite a coleta no Presente. |
 | `ArchiveSlotDisplay` | Mostra o símbolo e o indicador de seleção no prefab Porta-rolos de arquivo. |
 | `ArchiveStation` | Liga cada BoxCollider à sua ação e ao índice do porta-rolos no Inspector. |
 | `ArchiveHud` | Exibe a disposição, a ficha e o progresso da abertura. Restaura o foco dos botões de resultado fora da pausa. |
 | `ArchiveProgress` | Salva a coleta em `TheLastSection.Arquivo.Record`. |
 
-Em **Investigação do arquivo**, as listas **Past Slots** e **Present Slots** seguem a ordem da esquerda para a direita. Ajuste **Required Left**, **Required Middle** e **Required Right** em **CasoArquivo** para mudar a solução. Use cada símbolo uma vez e sincronize a ficha e o GDD.
+Em **Investigação do arquivo**, as listas **Past Slots** e **Present Slots** seguem a ordem física das posições 1, 2 e 3. Em **CasoArquivo**, os campos **First/Second/Third Position** configuram a sequência do leitor e **First/Second/Third Marker** definem o símbolo esperado em cada leitura. Use cada posição e cada símbolo uma vez e atualize a ficha, as dicas diretas e o GDD. **Reader Order Label**, no HUD, recebe do mesmo asset o texto da placa. [Pistas e dicas do Arquivo Fechado](../Docs/VALIDACAO_8_DICAS_ARQUIVO.md)
 
 No objeto **Compartimento do rolo B**, o Animator **Arquivo** aciona o clip **AbrirArquivo**. Na janela **Animation**, a trilha **Folha → Position.y** tem keyframes nos quadros 0, 9 e 36, com alturas locais 0, 0,15 e 0,89. O BoxCollider acompanha a tampa. No quadro 35, o evento **RevealContents** do clipe invoca o **CompartmentRelease** no mesmo objeto do Animator. O campo **Contents** aponta para **Rolo B**, inicialmente inativo. O Animator conserva o estado ao desativar o Presente.
 

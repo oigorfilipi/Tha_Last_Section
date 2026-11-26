@@ -13,11 +13,42 @@ MonoBehaviour:
   m_Name: CasoArquivo
   m_EditorClassIdentifier:
   openingTitle: "Arquivo Fechado · A metade guardada"
-  openingBody: "Inês deixou a outra parte do filme no Arquivo Fechado. As etiquetas do armário se soltaram com o tempo. Vou procurar no passado a ficha que Helena usava para identificar os porta-rolos."
+  openingBody: "Inês deixou a outra parte do filme no Arquivo Fechado. Helena conhecia o procedimento de conferência do armário. Uma anotação dela pode explicar como liberar o compartimento."
   chartTitle: "Ficha do armário · Anotação de Helena"
-  chartBody: "Da esquerda para a direita: Triângulo, Círculo, Barra. Selecione dois porta-rolos para trocar suas posições. O leitor do armário confere a mesma disposição no presente."
+  chartBody: "Na leitura do armário, a barra fica entre as outras duas marcas. O círculo é lido antes do triângulo.\n\nVeja na placa do leitor em que ordem ele percorre as posições numeradas."
   recordTitle: "Rolo B · A outra metade"
   recordBody: "«Lia, deixei o começo na cabine e Inês guardou aqui o resto. Juntos, os dois trechos devolvem a fala a quem estava na tela. Na última sessão, passe primeiro o rolo da cabine e depois este.» — Helena"
-  requiredLeft: 0
-  requiredMiddle: 1
-  requiredRight: 2
+  firstPosition: 1
+  secondPosition: 2
+  thirdPosition: 0
+  firstMarker: 1
+  secondMarker: 2
+  thirdMarker: 0
+  guidance:
+  - goal: 0
+    objective: "Descubra como liberar o armário"
+    subtleHint: "Helena anotava o procedimento junto ao acervo."
+    specificHint: "No Passado, confira a mesa do catálogo perto da chegada."
+    directHint: "Use E no projetor para ir ao Passado. Siga a faixa à esquerda e leia a ficha de Helena na bancada com E."
+  - goal: 1
+    objective: "Prepare os porta-rolos para a conferência"
+    subtleHint: "A posição física de um rolo e seu lugar na leitura podem diferir."
+    specificHint: "No Presente, anote a ordem dos números na placa do leitor. Cruze com a ficha de Helena, disponível em J, e faça as trocas no Passado."
+    directHint: "O leitor verifica 2, 3 e 1. No Passado, deixe o triângulo na posição 1, o círculo na 2 e a barra na 3."
+  - goal: 2
+    objective: "Confira a disposição no leitor"
+    subtleHint: "O armário mostra a posição dos rolos nas duas épocas."
+    specificHint: "Compare a ordem indicada na placa do leitor com a anotação de Helena. A faixa leva ao leitor no lado esquerdo do armário."
+    directHint: "Confirme triângulo na posição 1, círculo na 2 e barra na 3. No Presente, mire no leitor e use E."
+  - goal: 3
+    objective: "O leitor recusou a disposição"
+    subtleHint: "Releia os símbolos seguindo as setas do leitor."
+    specificHint: "Na ordem de leitura, a barra fica entre o círculo e o triângulo. Use os números da placa para encontrar as posições."
+    directHint: "Volte ao Passado. Organize triângulo na posição 1, círculo na 2 e barra na 3, depois volte ao Presente e teste o leitor com E."
+  - goal: 4
+    objective: "Aguarde a abertura do compartimento"
+  - goal: 5
+    objective: "Recupere o rolo B"
+    subtleHint: "A conferência liberou o acesso à metade guardada."
+    specificHint: "No Presente, a faixa à direita leva ao compartimento aberto."
+    directHint: "Siga a faixa à direita do armário no Presente. Mire na lata após a abertura da tampa e use E."

@@ -2,7 +2,7 @@ using UnityEngine;
 
 namespace TheLastSection
 {
-    public enum ArchiveView { None, Opening, Chart, Record }
+    public enum ArchiveView { None, Opening, Chart, Record, Hint }
     public enum ArchiveAction { Chart, Slot, Reader, Record }
 
     public sealed class ArchiveRun : MonoBehaviour
@@ -69,8 +69,17 @@ namespace TheLastSection
 
         public void CloseDocument()
         {
-            if (View == ArchiveView.Opening || View == ArchiveView.Chart)
+            if (View != ArchiveView.None && View != ArchiveView.Record)
                 Show(ArchiveView.None);
+        }
+
+        public bool TryShowHint()
+        {
+            if (View != ArchiveView.None || IsOpening)
+                return false;
+
+            Show(ArchiveView.Hint);
+            return true;
         }
 
         private void ChooseSlot(int slot)
