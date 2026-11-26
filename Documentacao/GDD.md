@@ -465,7 +465,7 @@ Na v1.91, Lia chega por um hall com a ficha de ocorrência no balcão. O projeto
 
 ### Lia
 
-Lia usa jaqueta terracota com um emblema de latão, calça azul-ardósia e botas de trabalho. O cabelo curto assimétrico e a gola de malha definem a silhueta. Em primeira pessoa, os punhos da jaqueta e as mãos identificam a personagem junto aos objetos que ela manipula. [Ficha visual e modelo](../Docs/VALIDACAO_9_LIA.md)
+Lia usa jaqueta terracota com um emblema de latão, calça azul-ardósia e botas de trabalho. O cabelo curto assimétrico e a gola de malha definem a silhueta. Em primeira pessoa, os punhos da jaqueta e as mãos identificam a personagem junto aos objetos que ela manipula. A oscilação acompanha a marcha e diminui em repouso. A mão que segura a lanterna tem amplitude menor. [Locomoção de Lia](../Docs/VALIDACAO_9_LOCOMOCAO_LIA.md). [Ficha visual e modelo](../Docs/VALIDACAO_9_LIA.md)
 
 ### Direção implementada
 

@@ -119,3 +119,7 @@ Em 26/11/2026, a cópia física `I:\1 - Projetos Pessoais\Jogos\ProvaGabriel-V2\
 ## Restauração antes do modelo de Lia
 
 Em 26/11/2026, a cópia física `I:\1 - Projetos Pessoais\Jogos\ProvaGabriel-V2\TheLastSection-Restore-v1.112-Pre-Lia` preservou a revisão `2bed5bc` (`v1.112`), o histórico Git e três ajustes locais. A cópia tem 5.450 arquivos e soma 121.670.437 bytes. A comparação SHA-256 dos 1.252 arquivos das pastas do projeto e a verificação completa do Git passaram. Duplique a pasta antes de abrir na Unity 6000.6.6f1.
+
+## Restauração antes da locomoção de Lia
+
+Em 26/11/2026, a cópia física `I:\1 - Projetos Pessoais\Jogos\ProvaGabriel-V2\TheLastSection-Restore-v1.113-Pre-Locomocao` preservou a revisão `a6f7c64` (`v1.113`), o histórico Git e três ajustes locais. A cópia tem 5.594 arquivos e soma 130.067.070 bytes. A comparação SHA-256 dos 1.308 arquivos das pastas do projeto e a verificação completa do Git passaram. Duplique a pasta antes de abrir na Unity 6000.6.6f1.

@@ -525,3 +525,9 @@ O projeto-fonte da apresentação inclui `Assets`, `Packages`, `ProjectSettings`
 Em **Jogador.prefab**, **Lia · Corpo** traz o Avatar Humanoid e quatro malhas com skin. A camada **CorpoLia** fica fora da máscara de renderização da câmera do jogador. A câmera tem dois antebraços com rigs próprios. **PlayerFlashlight** usa o vínculo opcional **Free Right Hand** para trocar a mão livre pela empunhadura como parte do estado de equipamento do inventário.
 
 O FBX do corpo inclui o clipe **Lia_Prova_Deformacao**. Abra **Rig → Configure** no Inspector para conferir o mapeamento. A fonte Blender guarda a malha em escala métrica, os pesos e a Action em três quadros. [Modelo, fonte e ensaios](../Docs/VALIDACAO_9_LIA.md)
+
+### Locomoção
+
+**LiaLocomotion** lê a velocidade planar do CharacterController depois do movimento, a postura de **FirstPersonController** e o contato com o chão. Envia **Velocidade**, **Agachada** e **NoChao** aos dois Animator Controllers. O sentido medido orienta o corpo. A câmera usa as curvas das âncoras dos antebraços e da empunhadura.
+
+Os clipes nativos vinculam as transformações do rig. O Avatar Humanoid continua no FBX para edição e reaproveitamento. Na instância do jogador, o Animator do corpo lê as curvas diretas de posição e rotação. A cápsula conduz o movimento com Root Motion desligado. [Locomoção e transições](../Docs/VALIDACAO_9_LOCOMOCAO_LIA.md)

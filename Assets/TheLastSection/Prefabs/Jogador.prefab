@@ -18,6 +18,7 @@ GameObject:
   - component: {fileID: 1033}
   - component: {fileID: 1040}
   - component: {fileID: 1041}
+  - component: {fileID: 4233849264002954731}
   m_Layer: 0
   m_Name: "Jogador"
   m_TagString: Player
@@ -87,6 +88,7 @@ GameObject:
   - component: {fileID: 1008}
   - component: {fileID: 1009}
   - component: {fileID: 1031}
+  - component: {fileID: 2602807294978513026}
   m_Layer: 0
   m_Name: "Câmera"
   m_TagString: MainCamera
@@ -1338,6 +1340,22 @@ PrefabInstance:
       propertyPath: m_Layer
       value: 8
       objectReference: {fileID: 0}
+    - target: {fileID: 5866666021909216657, guid: d086f131f9595da44affe783f65c3f43, type: 3}
+      propertyPath: m_Avatar
+      value:
+      objectReference: {fileID: 0}
+    - target: {fileID: 5866666021909216657, guid: d086f131f9595da44affe783f65c3f43, type: 3}
+      propertyPath: m_Controller
+      value:
+      objectReference: {fileID: 9100000, guid: c26ed6c2eb48b20408a4f58d30b91f84, type: 2}
+    - target: {fileID: 5866666021909216657, guid: d086f131f9595da44affe783f65c3f43, type: 3}
+      propertyPath: m_CullingMode
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5866666021909216657, guid: d086f131f9595da44affe783f65c3f43, type: 3}
+      propertyPath: m_ApplyRootMotion
+      value: 0
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -1413,4 +1431,45 @@ PrefabInstance:
 Transform:
   m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: 6f16262b949c3b748be1c38a0ed169ad, type: 3}
   m_PrefabInstance: {fileID: 8907537511986926975}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &4233849264002954731
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1001}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5d47c0345985454daff72fd448c409fc, type: 3}
+  m_Name:
+  m_EditorClassIdentifier: Assembly-CSharp::TheLastSection.LiaLocomotion
+  body: {fileID: 373175141741583986}
+  hands: {fileID: 2602807294978513026}
+--- !u!95 &2602807294978513026
+Animator:
+  serializedVersion: 7
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1005}
+  m_Enabled: 1
+  m_Avatar: {fileID: 0}
+  m_Controller: {fileID: 9100000, guid: 8d1d030b35779144ea742d5296f5f9d1, type: 2}
+  m_CullingMode: 0
+  m_UpdateMode: 0
+  m_ApplyRootMotion: 0
+  m_LinearVelocityBlending: 0
+  m_StabilizeFeet: 0
+  m_AnimatePhysics: 0
+  m_WarningMessage:
+  m_HasTransformHierarchy: 1
+  m_AllowConstantClipSamplingOptimization: 1
+  m_KeepAnimatorStateOnDisable: 0
+  m_WriteDefaultValuesOnDisable: 0
+--- !u!95 &373175141741583986 stripped
+Animator:
+  m_CorrespondingSourceObject: {fileID: 5866666021909216657, guid: d086f131f9595da44affe783f65c3f43, type: 3}
+  m_PrefabInstance: {fileID: 6072925399107757027}
   m_PrefabAsset: {fileID: 0}

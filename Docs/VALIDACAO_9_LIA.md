@@ -17,7 +17,7 @@ O enquadramento usa antebraços próprios, abaixo da mira, e a cabeça pertence 
 
 A Action **Lia_Prova_Deformacao** tem chaves nos quadros **1, 13 e 25** a **24 fps**. Em outro processo, o Blender reabriu a fonte, conferiu os pesos normalizados das quatro malhas e mediu **21,25 cm** de deslocamento em um vértice da manga entre o repouso e a dobra. A pose voltou ao estado inicial no último quadro.
 
-A Unity reconheceu o Avatar Humanoid e importou o clipe de **1 s**. A amostragem no Editor mediu aproximadamente **34°** de rotação no cotovelo e **16°** no joelho, com deformação da malha. O clipe serve para inspecionar o rig. A locomoção, as transições e os gestos de interação são as próximas entregas.
+A Unity reconheceu o Avatar Humanoid e importou o clipe de **1 s**. A amostragem no Editor mediu aproximadamente **34°** de rotação no cotovelo e **16°** no joelho, com deformação da malha. O clipe serve para inspecionar o rig. A v1.114 integra os clipes de locomoção. [Locomoção e transições](VALIDACAO_9_LOCOMOCAO_LIA.md). Os gestos de interação são a próxima entrega.
 
 ## Verificações em jogo
 

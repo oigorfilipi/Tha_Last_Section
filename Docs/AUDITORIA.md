@@ -479,3 +479,5 @@ A v1.76 estendeu o kit e o contraste temporal a A Última Sessão. As dez fases 
 **Reestruturação 8 · Progressão da campanha — v1.112 documental.** Em Play Mode na versão 1.111.0, duas partidas atravessaram as dez fases com e sem ajuda. Passaram a derrota e a reposição na Cabine, o destino de Continuar, a passagem da lanterna e do rolo B, o epílogo e a verificação das dez memórias em outro processo. [Roteiro e curva de dificuldade](VALIDACAO_8_PROGRESSAO_CAMPANHA.md)
 
 **Reestruturação 9 · Corpo e rig de Lia — v1.113.** A fonte Blender reabriu com 51 ossos e pesos normalizados. A Unity reconheceu o Avatar Humanoid e conferiu o clipe, a câmera e a troca de mão livre pela empunhadura. Uma passagem automatizada concluiu a campanha com o prefab novo. [Fonte, capturas e validação](VALIDACAO_9_LIA.md)
+
+**Reestruturação 9 · Locomoção de Lia — v1.114.** O ensaio conferiu a mistura dos clipes pela velocidade da cápsula, a mudança de pose ao agachar, saltar e aterrissar e a resposta ao bloqueio de movimento. A mira e o feixe permaneceram livres, e a campanha voltou a chegar ao epílogo e a Memórias 10/10. [Clipes e validação](VALIDACAO_9_LOCOMOCAO_LIA.md)
