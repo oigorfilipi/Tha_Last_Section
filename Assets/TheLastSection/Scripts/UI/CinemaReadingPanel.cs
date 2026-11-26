@@ -1,4 +1,3 @@
-using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.EventSystems;
 using UnityEngine.InputSystem;
@@ -21,9 +20,7 @@ namespace TheLastSection
         [SerializeField] private CinemaHud hud;
         [SerializeField] private Button nextHintButton;
 
-        private readonly Dictionary<CabinGuidance.Step, int> revealedLevels = new();
-        private CabinGuidance.Step currentHint;
-        private int lastHintFrame = -1;
+        private readonly PuzzleHintProgress<CabinGuidance.Step> hints = new();
 
         private void Start()
         {
@@ -50,7 +47,7 @@ namespace TheLastSection
             var clue = run.DiscoveredClue;
             if (run.IsReading)
             {
-                if (currentHint != null)
+                if (hints.Current != null)
                 {
                     if (keyboard.hKey.wasPressedThisFrame)
                         RevealNextHint();
@@ -88,7 +85,7 @@ namespace TheLastSection
                 events.currentSelectedGameObject.transform.IsChildOf(overlay.transform))
                 events.SetSelectedGameObject(null);
 
-            currentHint = null;
+            hints.Close();
             overlay.SetActive(false);
             Cursor.lockState = CursorLockMode.Locked;
             Cursor.visible = false;
@@ -96,13 +93,8 @@ namespace TheLastSection
 
         public void RevealNextHint()
         {
-            if (currentHint == null || !run.IsReading || PauseMenu.BlocksGameplayInput ||
-                lastHintFrame == Time.frameCount)
-                return;
-
-            var level = revealedLevels[currentHint];
-            if (level < CabinGuidance.Step.LastLevel)
-                DisplayHint(level + 1);
+            if (run.IsReading && !PauseMenu.BlocksGameplayInput && hints.RevealNext())
+                DisplayHint();
         }
 
         private void ShowHint()
@@ -111,19 +103,17 @@ namespace TheLastSection
             if (step?.HasHints != true || nextHintButton == null || !run.TryBeginReading())
                 return;
 
-            currentHint = step;
+            hints.Open(step);
             Show(string.Empty, string.Empty);
-            DisplayHint(revealedLevels.TryGetValue(step, out var level) ? level : 1);
+            DisplayHint();
             EventSystem.current?.SetSelectedGameObject(continueButton.gameObject);
         }
 
-        private void DisplayHint(int level)
+        private void DisplayHint()
         {
-            revealedLevels[currentHint] = level;
-            lastHintFrame = Time.frameCount;
-            heading.text = $"Dica {level}/{CabinGuidance.Step.LastLevel}";
-            body.text = currentHint.HintAt(level);
-            var hasMore = level < CabinGuidance.Step.LastLevel;
+            heading.text = hints.Heading;
+            body.text = hints.Current.HintAt(hints.Level);
+            var hasMore = hints.HasMore;
             if (!hasMore && EventSystem.current?.currentSelectedGameObject == nextHintButton.gameObject)
                 EventSystem.current.SetSelectedGameObject(continueButton.gameObject);
             nextHintButton.gameObject.SetActive(hasMore);

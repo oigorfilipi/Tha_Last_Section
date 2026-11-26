@@ -1,6 +1,8 @@
 # Continuidade do projeto — Passado e Presente / The Last Section
 
 ## Escopo e autorização
+- A v1.103 revisa as pistas da Bilheteria. O canhoto dá o assento, o mapa dá a série e a etiqueta identifica a gaveta. H abre três níveis opcionais de ajuda. Consulte o [roteiro da Bilheteria](Docs/VALIDACAO_8_DICAS_BILHETERIA.md).
+
 - A v1.102 inicia a revisão de puzzles na Cabine. O programa identifica as marcas no Passado, a placa traz a ordem no Presente e H abre três níveis opcionais de ajuda. Confira o [roteiro de puzzles e dicas](Docs/VALIDACAO_8_DICAS_CABINE.md).
 
 - A v1.101 amplia A Última Sessão para 20,80 × 29,40 m, com 40 poltronas, palco e tela de 9,60 × 5,40 m. O [roteiro da sala final](Docs/VALIDACAO_7_ULTIMA_SESSAO.md) registra a montagem, os quatro depoimentos, o epílogo e Memórias 10/10.

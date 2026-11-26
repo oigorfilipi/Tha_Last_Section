@@ -15,9 +15,35 @@ MonoBehaviour:
   openingTitle: "Bilheteria do Cine Aurora"
   openingBody: "A memória de Helena aponta para um canhoto guardado na bilheteria. Preciso descobrir em qual gaveta Inês arquivou o registro daquela noite."
   ticketTitle: "Canhoto da última sessão"
-  ticketBody: "Cine Aurora · Sessão das 22h\nFila B · Assento 04\n\nNo verso, Inês anotou «Arquivar no corredor correspondente à fila B.»"
+  ticketBody: "Cine Aurora · Sessão das 22h\nFila B · Assento 04\n\nNo verso, Inês anotou «Procure a série deste assento no mapa do turno.»"
   mapTitle: "Mapa de assentos"
-  mapBody: "Arquivo da fila B · Sessão das 22h\n\nAssentos 01 e 02 · Gaveta esquerda\nAssentos 03 e 04 · Gaveta central\nAssentos 05 e 06 · Gaveta direita"
+  mapBody: "Arquivo da fila B · Séries de canhotos\n\nAssentos 05 e 06 · Série C-26\nAssentos 01 e 02 · Série C-17\nAssentos 03 e 04 · Série C-42"
   recordTitle: "Registro de retirada"
   recordBody: "Inês recebeu uma lata lacrada da cabine às 22h17, durante a projeção. Uma anotação de Helena pede que o quadro da manutenção seja conferido nesse mesmo horário."
   solution: 1
+  guidance:
+  - goal: 0
+    objective: Identifique o ingresso da sessão
+    subtleHint: "A bilheteria ainda guarda vestígios de quem assistiu à sessão."
+    specificHint: "Procure um canhoto entre os documentos dos guichês no Presente."
+    directHint: "No Presente, examine com E o canhoto no guichê à esquerda. Ele informa a fila e o assento."
+  - goal: 1
+    objective: Descubra como o turno organizava o arquivo
+    subtleHint: "A organização do arquivo vem do turno da última sessão."
+    specificHint: "O mapa de assentos existe no Passado e relaciona os assentos às séries de canhotos."
+    directHint: "Use o projetor para ir ao Passado. No guichê à direita, examine o mapa de assentos com E."
+  - goal: 2
+    objective: Localize o registro da última sessão
+    subtleHint: "Em cada documento, procure o que o outro deixou em aberto."
+    specificHint: "Use J para comparar o assento do canhoto com as séries do mapa. Procure a etiqueta que corresponde à série no arquivo da fila B, no Presente."
+    directHint: "O assento 04 pertence à série C-42. No Presente, abra com E a gaveta etiquetada C-42 no arquivo da fila B."
+  - goal: 3
+    objective: Aguarde a abertura da gaveta
+    subtleHint:
+    specificHint:
+    directHint:
+  - goal: 4
+    objective: Recupere o registro localizado
+    subtleHint: "A gaveta aberta deixou visível um vestígio daquela noite."
+    specificHint: "No Presente, procure a folha dentro da gaveta que você abriu."
+    directHint: "Volte ao Presente se necessário. Aproxime-se da gaveta aberta, mire na folha e use E para ler o registro."

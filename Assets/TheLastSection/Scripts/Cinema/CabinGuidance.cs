@@ -23,8 +23,6 @@ namespace TheLastSection
         [Serializable]
         internal sealed class Step
         {
-            internal const int LastLevel = 3;
-
             [SerializeField] private CabinGoal goal;
             [SerializeField] private string objective;
             [SerializeField, TextArea(2, 4)] private string subtleHint;

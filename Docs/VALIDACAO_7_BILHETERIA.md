@@ -36,3 +36,5 @@ O indexador de busca do Editor registrou uma exceção na cópia temporária dur
 2. Leia o canhoto no Presente e o mapa no Passado. Use **J** depois de cada leitura e compare a informação do assento.
 3. Volte ao Presente, teste uma gaveta lateral e abra a central. Pause durante a abertura e retome. Leia o registro após o fim do movimento.
 4. Escolha **Próxima fase**. Ao reabrir a Bilheteria, confira as pistas pendentes, a gaveta fechada e a memória gravada.
+
+A v1.103 revisa a dedução do registro. O mapa passou a usar séries de canhotos, e o arquivo recebeu etiquetas com os mesmos códigos. Consulte o [roteiro atual](VALIDACAO_8_DICAS_BILHETERIA.md).

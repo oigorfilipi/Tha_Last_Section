@@ -93,6 +93,7 @@ Atualizado em 19/11/2026. O usuário autorizou a revisão gráfica 2D e as revis
 | D-087 | 24/11/2026 | Separar catálogo, acervos laterais e conferência no Arquivo Fechado. | Os corredores atendem as duas épocas. A moldura preserva as posições dos porta-rolos e a faixa da coleta depende da abertura. [Arquivo Fechado ampliado](VALIDACAO_7_ARQUIVO.md) |
 | D-088 | 25/11/2026 | Organizar A Última Sessão em vestíbulo, preparação, plateia e palco. | O palco enquadra a tela de 9,60 × 5,40 m e o letreiro. A preparação e a montagem têm zonas próprias. [A Última Sessão ampliada](VALIDACAO_7_ULTIMA_SESSAO.md) |
 | D-089 | 25/11/2026 | Separar as marcas da sessão da ordem de operação na Cabine e oferecer ajuda com H. | O jogador cruza pistas de duas épocas. Cada nível adicional depende de uma solicitação e a leitura usa a pausa de cronômetro já existente. [Puzzles e dicas da Cabine](VALIDACAO_8_DICAS_CABINE.md) |
+| D-090 | 26/11/2026 | Usar a série de canhotos para relacionar o assento à gaveta na Bilheteria. | O mapa vincula assentos a séries e as etiquetas identificam as gavetas no Presente. Os níveis de ajuda seguem a meta atual. [Pistas e dicas da Bilheteria](VALIDACAO_8_DICAS_BILHETERIA.md) |
 
 ## Propostas que ainda precisam de decisão
 

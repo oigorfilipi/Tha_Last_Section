@@ -25,7 +25,7 @@ Em `Assets/TheLastSection/Content/OrientacaoCabine.asset`, o Inspector permite e
 | Fase | O que o jogador deve deduzir |
 |---|---|
 | Cabine | Relacionar dois registros do mesmo equipamento em épocas diferentes. |
-| Bilheteria | Relacionar o código de um ingresso à posição física de uma gaveta com o mapa de outra época. |
+| Bilheteria | Cruzar o assento do canhoto com a série do mapa e localizar a etiqueta correspondente. |
 | Manutenção | Combinar a peça encontrada, o diagrama e a leitura dos seletores para estabelecer continuidade. |
 | Depósito | Prever como as posições das duas caixas alteram a passagem na outra época. |
 | Corredor de Serviço | Reconhecer e ordenar as marcas de Inês usando a lanterna e as referências no ambiente. |
@@ -35,7 +35,7 @@ Em `Assets/TheLastSection/Content/OrientacaoCabine.asset`, o Inspector permite e
 | Arquivo Fechado | Traduzir a ficha em uma configuração, testá-la na outra época e corrigir a permuta. |
 | A Última Sessão | Reunir a consequência do Arquivo, a preparação do Passado e a ordem dos dois rolos. |
 
-A Cabine é a primeira revisão implementada. A próxima é a Bilheteria, começando pelo percurso entre o canhoto, o mapa e as gavetas.
+A Cabine recebeu a primeira revisão. O cruzamento de pistas da segunda fase está no [roteiro da Bilheteria](VALIDACAO_8_DICAS_BILHETERIA.md).
 
 ## Verificação na Unity
 

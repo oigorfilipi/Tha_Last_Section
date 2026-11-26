@@ -9,7 +9,8 @@ namespace TheLastSection
         Ticket,
         Map,
         Notes,
-        Record
+        Record,
+        Hint
     }
 
     public enum DrawerPosition
@@ -70,6 +71,15 @@ namespace TheLastSection
         {
             if (Document == TicketOfficeDocument.None && (HasTicket || HasMap))
                 Present(TicketOfficeDocument.Notes);
+        }
+
+        internal bool TryShowHint()
+        {
+            if (Document != TicketOfficeDocument.None || IsComplete)
+                return false;
+
+            Present(TicketOfficeDocument.Hint);
+            return true;
         }
 
         public void CloseDocument()

@@ -457,3 +457,5 @@ A v1.76 estendeu o kit e o contraste temporal a A Última Sessão. As dez fases 
 **Reestruturação 7 · A Última Sessão ampliada — v1.101.** A Unity conferiu a circulação, o enquadramento, os requisitos dos rolos, a pausa em cada depoimento, o epílogo, o retorno ao menu e a memória final. [Roteiro](VALIDACAO_7_ULTIMA_SESSAO.md)
 
 **Reestruturação 8 · Puzzles e dicas na Cabine — v1.102.** O programa identifica as marcas fora de ordem e a placa do painel indica a ordem de operação. O HUD informa metas e H abre ajuda opcional. [Roteiro e curva da campanha](VALIDACAO_8_DICAS_CABINE.md)
+
+**Reestruturação 8 · Pistas e dicas da Bilheteria — v1.103.** A dedução cruza assento, série e etiqueta. Os testes conferiram as duas ordens de leitura, as gavetas, o registro e o avanço à Manutenção. [Roteiro](VALIDACAO_8_DICAS_BILHETERIA.md)

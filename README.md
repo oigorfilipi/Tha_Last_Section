@@ -4,6 +4,10 @@ The Last Section é um quebra-cabeça 3D em primeira pessoa. Num cinema abandona
 
 O projeto é desenvolvido para a V2 de Projeto de Jogos Digitais II da UNITRI. O alvo é Windows e a direção visual é low poly.
 
+## Pistas e dicas da Bilheteria — v1.103
+
+Relacione o assento do canhoto à série do mapa e procure a etiqueta no arquivo do Presente. **J** reúne as pistas lidas. **H** abre até três níveis de ajuda para o objetivo atual. [Pistas e dicas da Bilheteria](Docs/VALIDACAO_8_DICAS_BILHETERIA.md)
+
 ## Puzzles e dicas da Cabine — v1.102
 
 Cruze as marcas do programa do Passado com a ordem do painel no Presente. Use **H** durante a exploração se quiser uma dica para a meta atual. Solicite cada nível adicional no cartão de ajuda. **J** continua abrindo o programa depois da leitura. [Puzzles e dicas da Cabine](Docs/VALIDACAO_8_DICAS_CABINE.md)
@@ -287,7 +291,7 @@ A direção futura é Low-Poly Stylized com Cel Shading, Presente azul acolhedor
 
 1. Conclua a cabine uma vez. Se a memória já estiver salva, abra **Bilheteria** diretamente no menu.
 2. No Presente, use **E** no canhoto do **Guichê 1** à esquerda. Troque para o Passado e leia o mapa do **Guichê 2** à direita. Consulte as pistas com **J**.
-3. Volte ao Presente e siga para o **Arquivo da fila B**. Compare o assento do canhoto com as faixas do mapa e abra a gaveta correspondente com **E**. Uma escolha errada mantém a gaveta fechada e sugere consultar as pistas com **J**.
+3. Volte ao Presente e siga para o **Arquivo da fila B**. Relacione o assento do canhoto à série do mapa e abra com **E** a gaveta com a etiqueta correspondente. Uma escolha errada mantém a gaveta fechada e sugere consultar as pistas com **J**.
 4. Leia o registro em frente à gaveta aberta para concluir. Use **Próxima fase** para abrir a Manutenção ou volte ao menu para conferir a nova entrada em **Memórias**.
 
 ## Fase 3 · Manutenção
@@ -369,6 +373,7 @@ Unity 6000.6.6f1, C#, URP 17.6.0, Input System 1.20.0 e Unity UI 2.6.0.
 | `v1.96` | [Depósito ampliado](Docs/VALIDACAO_7_DEPOSITO.md). |
 | `v1.97` | [Corredor de Serviço ampliado](Docs/VALIDACAO_7_CORREDOR.md). |
 | `v1.98` | [Sala 2 ampliada](Docs/VALIDACAO_7_SALA2.md). |
+| `v1.103` | [Pistas e dicas da Bilheteria](Docs/VALIDACAO_8_DICAS_BILHETERIA.md). |
 | `v1.102` | [Puzzles e dicas da Cabine](Docs/VALIDACAO_8_DICAS_CABINE.md). |
 | `v1.101` | [A Última Sessão ampliada](Docs/VALIDACAO_7_ULTIMA_SESSAO.md). |
 | `v1.100` | [Arquivo Fechado ampliado](Docs/VALIDACAO_7_ARQUIVO.md). |

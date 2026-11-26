@@ -106,13 +106,15 @@ Na v1.94, a fila leva ao projetor num salão com guichês envidraçados. A passa
 |---|---|
 | Fila | Dois divisores demarcam a chegada e deixam espaço para alcançar o projetor e contornar o atendimento pelos dois lados. |
 | Guichês | Os guichês têm números fixos. No Presente, o guichê 1 à esquerda indica o **Canhoto**. No Passado, o guichê 2 à direita indica o **Mapa da fila B**. |
-| Arquivo da fila B | A travessa e o piso marcam a passagem para o arquivo. No Presente, as gavetas recebem os rótulos **Esquerda**, **Central** e **Direita**. Lia ainda precisa associar o assento do canhoto à posição indicada no mapa. |
+| Arquivo da fila B | A travessa e o piso marcam a passagem para o arquivo. No Presente, cada gaveta tem uma etiqueta de série. Lia associa o assento do canhoto à série do mapa e procura essa etiqueta no arquivo. |
 
 O registro de Inês revela a retirada da lata às 22h17. Encontrá-lo registra a memória e libera a Manutenção.
 
 **Bilheteria do Cine Aurora**
 
 > A memória de Helena aponta para um canhoto guardado na bilheteria. Preciso descobrir em qual gaveta Inês arquivou o registro daquela noite.
+
+**Pistas da versão atual.** A v1.103 identifica as gavetas por série. Os trechos abaixo registram o canhoto e o mapa da versão original. [Pistas e dicas da Bilheteria](../Docs/VALIDACAO_8_DICAS_BILHETERIA.md)
 
 **Canhoto da última sessão**
 

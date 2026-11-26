@@ -120,6 +120,8 @@ A cena **Bilheteria** usa os prefabs **Jogador**, **Projetor** e três instânci
 | `TicketOfficeHud` | Apresenta objetivo atual, progresso, consulta das pistas e resultado. |
 | `TicketOfficeProgress` | Salva a descoberta uma vez em `TheLastSection.Bilheteria.Record`. |
 
+Na v1.103, **CasoBilheteria** também guarda os objetivos e as dicas. Ao ajustar o caso, confira o código no mapa, a etiqueta e o nome de interação da gaveta na cena. A Cabine e a Bilheteria usam `PuzzleHintProgress` para limitar e conservar os níveis durante a tentativa. [Pistas e dicas da Bilheteria](../Docs/VALIDACAO_8_DICAS_BILHETERIA.md)
+
 No menu, `SceneFlow` usa a memória já salva da cabine para habilitar a bilheteria. A leitura do registro salva a descoberta da Fase 2, e o menu **Memórias** passa a exibi-la. Para alterar a solução, edite **CasoBilheteria** e sincronize o texto do mapa com o GDD.
 
 ## Manutenção
