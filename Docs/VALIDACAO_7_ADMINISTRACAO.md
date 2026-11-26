@@ -2,6 +2,8 @@
 
 A v1.99 amplia a oitava fase em `Assets/TheLastSection/Scenes/Administracao.unity`. A planta passou de **11,40 × 13,40 m** para **16,20 × 19,00 m**, de aproximadamente **153 m² a 308 m²**, com **4,65 m** de pé-direito.
 
+Para jogar a v1.109, use o [roteiro atualizado de pistas e dicas da Administração](VALIDACAO_8_DICAS_ADMINISTRACAO.md). A revisão acrescenta a conclusão à cronologia.
+
 ## Percurso e investigação
 
 | Área | Função |

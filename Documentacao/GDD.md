@@ -314,9 +314,9 @@ Na mesa do Presente, Lia cruza as três fontes e decide se o documentário conti
 
 O depoimento é guardado em **Memórias**. O próximo destino é a Administração, onde Lia poderá procurar a instrução de recolhimento do rolo.
 
-### Fase 8 · Administração e a ordem de recolhimento na v1.10
+### Fase 8 · Administração e a ordem de recolhimento
 
-O depoimento de Marta leva Lia ao escritório. A ordem assinada antes da sessão fica sobre a mesa no passado. No presente, o controle da rede e o relatório de encerramento contam versões incompatíveis da interrupção. O painel **Documentos consultados** reúne as leituras e pode ser aberto com **J**.
+O depoimento de Marta leva Lia ao escritório. A ordem assinada antes da sessão fica sobre a mesa no Passado. No Presente, o controle da rede e o relatório de encerramento contam versões incompatíveis da interrupção. **J** abre os documentos consultados, inclusive no quadro. [Pistas e dicas da Administração](../Docs/VALIDACAO_8_DICAS_ADMINISTRACAO.md)
 
 Na v1.99, a recepção leva ao salão dos dois documentos do Presente. No Passado, a mesa do escritório guarda a ordem de recolhimento. O quadro orienta a consulta e o pórtico leva ao gabinete de protocolos. [Administração ampliada](../Docs/VALIDACAO_7_ADMINISTRACAO.md)
 
@@ -330,21 +330,21 @@ Na v1.99, a recepção leva ao salão dos dois documentos do Presente. No Passad
 
 **Administração · A ordem de recolhimento**
 
-> Marta viu as entrevistas sumirem da tela. Vou procurar a ordem de recolhimento no escritório do passado e comparar seu horário com os documentos que ficaram no presente.
+> Marta reconheceu a abertura do curta que entrou no lugar das entrevistas. Os papéis da Administração podem esclarecer quando a retirada foi decidida e o que aconteceu com a rede elétrica.
 
-**Ordem de recolhimento · 21h40**
+**Ordem de recolhimento**
 
-> Antes da sessão das 22h, a Administração determinou a retirada do rolo original de depoimentos. A cabine deveria usar um rolo de reserva após o sinal de troca.
+> Assinada às 21h40, antes da sessão das 22h. A cabine deve retirar o rolo de depoimentos e usar o reserva após o sinal de troca.
 
-**Controle da rede · 22h17–22h19**
+**Controle da rede**
 
-> A rede permaneceu estável durante o intervalo. Às 22h17 a cabine acionou a abertura da passagem de serviço. O quadro não registrou queda de energia até a saída de Inês, às 22h19.
+> Extrato impresso às 22h31. A rede ficou estável das 22h17 às 22h19. O controle registrou a abertura da passagem de serviço às 22h17.
 
-**Relatório de encerramento · 22h26**
+**Relatório de encerramento**
 
-> A interrupção das 22h18 foi atribuída a uma falha elétrica. O relatório enviado à Administração afirma que a mesma projeção voltou após o reparo.
+> Enviado às 22h26. Atribui a interrupção das 22h18 a uma falha elétrica e afirma que a mesma projeção voltou após o reparo.
 
-No quadro **O que aconteceu primeiro?**, Lia escolhe os três documentos na sequência em que foram registrados. A ordem é 21h40 → 22h17–22h19 → 22h26. Uma escolha fora da sequência reinicia a ordenação. O quadro aceita as setas e Enter, além do mouse, e deixa disponíveis os documentos que ainda podem ser ordenados. Quando Lia conclui a sequência, a gaveta começa a abrir. O protocolo aparece após o movimento terminar.
+No quadro **O que aconteceu primeiro?**, Lia distingue o período medido do horário de impressão. A cronologia reúne a ordem assinada, a medição e o relatório enviado. Uma escolha fora da sequência reinicia a ordenação. Depois dos três acertos, **O que os documentos sustentam?** pede a conclusão. A retirada foi planejada e a rede ficou estável. Uma hipótese incompatível conserva a cronologia. A hipótese sustentada pelos documentos aciona a gaveta. O protocolo aparece após o movimento terminar. **J** consulta as fontes e **H** oferece ajuda opcional.
 
 **Cópia do protocolo · Arquivo fechado**
 

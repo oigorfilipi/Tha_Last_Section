@@ -30,15 +30,12 @@ namespace TheLastSection
         [SerializeField] private GameObject resultButtons;
         [SerializeField] private Button nextPhaseButton;
         [SerializeField] private Button replayButton;
+        [SerializeField] private Button nextHintButton;
+        [SerializeField] private Button boardBackButton;
 
+        private readonly PuzzleHintProgress<AdministrationCase.Step> hints = new();
         private AdministrationView shownView;
-
-        private void Awake()
-        {
-            directiveTitle.text = caseData.Title(AdministrationFile.Directive);
-            meterTitle.text = caseData.Title(AdministrationFile.Meter);
-            reportTitle.text = caseData.Title(AdministrationFile.Report);
-        }
+        private GameObject boardSelection;
 
         private void Update()
         {
@@ -49,16 +46,34 @@ namespace TheLastSection
             if (keyboard == null)
                 return;
 
+            if (run.View == AdministrationView.Hint)
+            {
+                if (shownView != AdministrationView.Hint)
+                    return;
+
+                if (keyboard.hKey.wasPressedThisFrame)
+                    RevealNextHint();
+                else if (keyboard.enterKey.wasPressedThisFrame &&
+                    EventSystem.current?.currentSelectedGameObject != nextHintButton.gameObject)
+                    run.CloseDocument();
+                return;
+            }
+
+            if (run.View == AdministrationView.Journal && shownView != AdministrationView.Journal)
+                return;
+
             if (keyboard.enterKey.wasPressedThisFrame && run.View != AdministrationView.Board)
                 run.CloseDocument();
-            if (keyboard.jKey.wasPressedThisFrame)
-                run.ConsultJournal();
+            else if (keyboard.jKey.wasPressedThisFrame)
+                ToggleJournal();
+            else if (keyboard.hKey.wasPressedThisFrame)
+                ShowHint();
         }
 
         private void LateUpdate()
         {
             eraLabel.text = run.InPast ? "PASSADO" : "PRESENTE";
-            objectiveLabel.text = Objective();
+            objectiveLabel.text = caseData.GuidanceFor(CurrentGoal())?.Objective ?? "Investigue a retirada do rolo";
             fileCountLabel.text = $"Documentos consultados  {run.FileCount}/3";
             interactionLabel.text = playerInteraction.Prompt;
             interactionLabel.enabled = run.View == AdministrationView.None &&
@@ -66,6 +81,8 @@ namespace TheLastSection
 
             if (shownView != run.View)
             {
+                if (shownView == AdministrationView.Hint)
+                    hints.Close();
                 shownView = run.View;
                 ShowView(shownView);
             }
@@ -85,6 +102,7 @@ namespace TheLastSection
             {
                 AdministrationView.Board => board,
                 AdministrationView.Record => resultButtons,
+                AdministrationView.Hint or AdministrationView.Journal => overlay,
                 _ => null
             };
             var events = EventSystem.current;
@@ -99,25 +117,73 @@ namespace TheLastSection
             var button = reportButton;
             if (shownView == AdministrationView.Record)
                 button = nextPhaseButton.IsInteractable() ? nextPhaseButton : replayButton;
+            else if (shownView == AdministrationView.Hint || shownView == AdministrationView.Journal)
+                button = closeButton.GetComponent<Button>();
 
             events.SetSelectedGameObject(button.gameObject);
         }
 
-        private string Objective()
+        private AdministrationGoal CurrentGoal()
         {
-            if (run.InPast)
-                return run.HasFile(AdministrationFile.Directive) ? "Volte ao presente com a ordem de recolhimento" : "Procure a ordem na mesa do escritório";
-            if (!run.HasFile(AdministrationFile.Meter) || !run.HasFile(AdministrationFile.Report))
-                return "Leia o controle da rede e o relatório de encerramento";
-            if (!run.HasFile(AdministrationFile.Directive))
-                return "Troque para o passado e procure a ordem de recolhimento";
+            if (run.IsDrawerOpen)
+                return AdministrationGoal.ReadProtocol;
             if (run.IsOpeningDrawer)
-                return "Aguarde a abertura da gaveta";
-            return run.IsDrawerOpen ? "Leia a cópia do protocolo na gaveta" : "Ordene os documentos no quadro ao fundo";
+                return AdministrationGoal.WaitForDrawer;
+            if (run.IsChoosingConclusion)
+                return AdministrationGoal.Explain;
+            if (run.HasAllFiles)
+                return AdministrationGoal.OrderFiles;
+            if (run.FileCount == 0)
+                return AdministrationGoal.FindFiles;
+            if (run.HasFile(AdministrationFile.Meter) && run.HasFile(AdministrationFile.Report))
+                return AdministrationGoal.FindDirective;
+
+            return AdministrationGoal.FindPresentFiles;
+        }
+
+        public void ToggleJournal()
+        {
+            if (PauseMenu.BlocksGameplayInput)
+                return;
+
+            RememberBoardSelection();
+            run.ConsultJournal();
+        }
+
+        public void ShowHint()
+        {
+            if (PauseMenu.BlocksGameplayInput || nextHintButton == null)
+                return;
+
+            var step = caseData.GuidanceFor(CurrentGoal());
+            RememberBoardSelection();
+            if (step?.HasHints == true && run.TryShowHint())
+                hints.Open(step);
+        }
+
+        public void RevealNextHint()
+        {
+            if (run.View != AdministrationView.Hint || PauseMenu.BlocksGameplayInput || !hints.RevealNext())
+                return;
+
+            heading.text = hints.Heading;
+            body.text = hints.Current.HintAt(hints.Level);
+            if (!hints.HasMore && EventSystem.current?.currentSelectedGameObject == nextHintButton.gameObject)
+                EventSystem.current.SetSelectedGameObject(closeButton);
+            nextHintButton.gameObject.SetActive(hints.HasMore);
+        }
+
+        private void RememberBoardSelection()
+        {
+            if (run.View == AdministrationView.Board)
+                boardSelection = EventSystem.current?.currentSelectedGameObject;
         }
 
         private void ShowView(AdministrationView view)
         {
+            var showingHint = view == AdministrationView.Hint;
+            if (nextHintButton != null)
+                nextHintButton.gameObject.SetActive(showingHint && hints.HasMore);
             overlay.SetActive(view != AdministrationView.None);
             if (view == AdministrationView.None)
             {
@@ -125,6 +191,7 @@ namespace TheLastSection
                 var selected = events?.currentSelectedGameObject;
                 if (selected != null && selected.transform.IsChildOf(overlay.transform))
                     events.SetSelectedGameObject(null);
+                boardSelection = null;
                 return;
             }
 
@@ -134,6 +201,7 @@ namespace TheLastSection
                 AdministrationView.Journal => (caseData.JournalTitle, Journal()),
                 AdministrationView.Board => (caseData.BoardTitle, string.Empty),
                 AdministrationView.Record => (caseData.RecordTitle, caseData.RecordBody),
+                AdministrationView.Hint => (hints.Heading, hints.Current.HintAt(hints.Level)),
                 _ => (caseData.OpeningTitle, caseData.OpeningBody)
             };
 
@@ -143,6 +211,14 @@ namespace TheLastSection
             board.SetActive(ordering);
             closeButton.SetActive(!showingRecord && !ordering);
             resultButtons.SetActive(showingRecord);
+
+            if (showingHint || view == AdministrationView.Journal)
+                EventSystem.current?.SetSelectedGameObject(closeButton);
+            else if (ordering && boardSelection != null)
+            {
+                EventSystem.current?.SetSelectedGameObject(boardSelection);
+                boardSelection = null;
+            }
         }
 
         private string Journal()
@@ -162,12 +238,47 @@ namespace TheLastSection
 
         private void UpdateBoard()
         {
-            directiveButton.interactable = run.PlacedCount < 1;
-            meterButton.interactable = run.PlacedCount < 2;
-            reportButton.interactable = run.PlacedCount < 3;
+            var choosingConclusion = run.IsChoosingConclusion;
+            directiveButton.interactable = choosingConclusion || run.PlacedCount < 1;
+            meterButton.interactable = choosingConclusion || run.PlacedCount < 2;
+            UpdateBoardNavigation();
+
+            if (choosingConclusion)
+            {
+                heading.text = caseData.ConclusionTitle;
+                directiveTitle.text = caseData.ConclusionText(AdministrationConclusion.PlannedRemoval);
+                meterTitle.text = caseData.ConclusionText(AdministrationConclusion.PowerFailure);
+                reportTitle.text = caseData.ConclusionText(AdministrationConclusion.ReactiveOrder);
+                boardStatus.text = run.IncorrectConclusion
+                    ? "Essa conclusão entra em conflito com os documentos."
+                    : "Escolha a conclusão que condiz com os três documentos.";
+                return;
+            }
+
+            heading.text = caseData.BoardTitle;
+            directiveTitle.text = caseData.Title(AdministrationFile.Directive);
+            meterTitle.text = caseData.Title(AdministrationFile.Meter);
+            reportTitle.text = caseData.Title(AdministrationFile.Report);
             boardStatus.text = run.IncorrectOrder
-                ? "A ordem ficou incorreta. Confira os horários e comece de novo."
-                : $"Documentos na ordem  {run.PlacedCount}/3\nSelecione do mais antigo ao mais recente.";
+                ? "A ordem ficou incorreta. Reveja o conteúdo dos documentos."
+                : $"Documentos na ordem  {run.PlacedCount}/3\nOrdene pelos acontecimentos descritos.";
+        }
+
+        private void UpdateBoardNavigation()
+        {
+            var reportNavigation = reportButton.navigation;
+            reportNavigation.selectOnDown = directiveButton.interactable
+                ? directiveButton
+                : meterButton.interactable ? meterButton : boardBackButton;
+            reportButton.navigation = reportNavigation;
+
+            var meterNavigation = meterButton.navigation;
+            meterNavigation.selectOnUp = directiveButton.interactable ? directiveButton : reportButton;
+            meterButton.navigation = meterNavigation;
+
+            var backNavigation = boardBackButton.navigation;
+            backNavigation.selectOnUp = meterButton.interactable ? meterButton : reportButton;
+            boardBackButton.navigation = backNavigation;
         }
     }
 }

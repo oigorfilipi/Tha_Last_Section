@@ -469,3 +469,5 @@ A v1.76 estendeu o kit e o contraste temporal a A Última Sessão. As dez fases 
 **Reestruturação 8 · Pistas e dicas da Sala 2 — v1.107.** A dedução usa a ficha de Helena e as duas tabelas do console. As nove combinações, a pausa, a revelação, a leitura e o avanço ao Saguão passaram. [Roteiro](VALIDACAO_8_DICAS_SALA2.md)
 
 **Reestruturação 8 · Pistas e dicas do Saguão — v1.108.** Programa, relatório e depoimento foram cruzados em duas ordens de leitura. Passaram as duas rejeições, a ajuda com retorno à mesma seleção, a passagem pela Bomboniere e o avanço à Administração. [Roteiro](VALIDACAO_8_DICAS_SAGUAO.md)
+
+**Reestruturação 8 · Pistas e dicas da Administração — v1.109.** O ensaio cruzou a assinatura, a medição e o envio. Passaram a ordenação, a rejeição das hipóteses incompatíveis, a consulta e a ajuda no quadro, a espera pela gaveta e o avanço ao Arquivo Fechado. [Roteiro](VALIDACAO_8_DICAS_ADMINISTRACAO.md)

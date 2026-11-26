@@ -4,6 +4,10 @@ The Last Section é um quebra-cabeça 3D em primeira pessoa. Num cinema abandona
 
 O projeto é desenvolvido para a V2 de Projeto de Jogos Digitais II da UNITRI. O alvo é Windows e a direção visual é low poly.
 
+## Pistas e dicas da Administração — v1.109
+
+Compare a ordem de recolhimento, o controle da rede e o relatório de encerramento. A hora de impressão do extrato difere do intervalo medido. O quadro pede uma cronologia e uma conclusão antes de liberar o protocolo. **J** consulta as leituras e **H** oferece ajuda. [Pistas e dicas da Administração](Docs/VALIDACAO_8_DICAS_ADMINISTRACAO.md)
+
 ## Pistas e dicas do Saguão — v1.108
 
 Leia a programação no totem, o relatório no Presente e o depoimento de Marta no Passado. Compare a imagem descrita por Marta com a abertura de cada filme. **J** consulta o fotograma da Sala 2. **H** abre a ajuda durante a exploração e na mesa de comparação. [Pistas e dicas do Saguão](Docs/VALIDACAO_8_DICAS_SAGUAO.md)
@@ -353,7 +357,7 @@ A direção futura é Low-Poly Stylized com Cel Shading, Presente azul acolhedor
 
 1. Com o depoimento de Marta salvo, abra **Administração** no menu.
 2. No Presente, siga as faixas para ler com **E** o **Controle da rede** à esquerda e o relatório de **Encerramento** à direita. Use **E** no projetor da entrada para ir ao Passado e siga a faixa à direita até a ordem de **Recolhimento**.
-3. Pressione **J** para consultar os documentos encontrados. No Presente, use **E** no quadro **Cronologia** ao fundo. Selecione os documentos do mais antigo ao mais recente com as setas e **Enter** ou com o mouse.
+3. No Presente, use **E** no quadro **Cronologia** ao fundo. Use **J** para comparar os acontecimentos descritos nos documentos. Organize a sequência, depois escolha a conclusão coerente com as três fontes. Use as setas e **Enter** ou o mouse. **H** abre ajuda.
 4. Espere a gaveta terminar de abrir, siga a faixa à direita até o armário **Protocolos**, mire na cópia sobre a pilha e use **E**. O registro fica em **Memórias**. Selecione **Próxima fase** para abrir o Arquivo Fechado.
 
 ## Fase 9 · Arquivo Fechado
@@ -393,6 +397,7 @@ Unity 6000.6.6f1, C#, URP 17.6.0, Input System 1.20.0 e Unity UI 2.6.0.
 | `v1.96` | [Depósito ampliado](Docs/VALIDACAO_7_DEPOSITO.md). |
 | `v1.97` | [Corredor de Serviço ampliado](Docs/VALIDACAO_7_CORREDOR.md). |
 | `v1.98` | [Sala 2 ampliada](Docs/VALIDACAO_7_SALA2.md). |
+| `v1.109` | [Pistas e dicas da Administração](Docs/VALIDACAO_8_DICAS_ADMINISTRACAO.md). |
 | `v1.108` | [Pistas e dicas do Saguão](Docs/VALIDACAO_8_DICAS_SAGUAO.md). |
 | `v1.107` | [Pistas e dicas da Sala 2](Docs/VALIDACAO_8_DICAS_SALA2.md). |
 | `v1.106` | [Pistas e dicas do Corredor de Serviço](Docs/VALIDACAO_8_DICAS_CORREDOR.md). |

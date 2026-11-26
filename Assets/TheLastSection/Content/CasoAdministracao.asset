@@ -13,17 +13,55 @@ MonoBehaviour:
   m_Name: CasoAdministracao
   m_EditorClassIdentifier:
   openingTitle: "Administração · A ordem de recolhimento"
-  openingBody: "Marta viu as entrevistas sumirem da tela. Vou procurar a ordem de recolhimento no escritório do passado e comparar seu horário com os documentos que ficaram no presente."
+  openingBody: "Marta reconheceu a abertura do curta que entrou no lugar das entrevistas. Os papéis da Administração podem esclarecer quando a retirada foi decidida e o que aconteceu com a rede elétrica."
   boardTitle: "O que aconteceu primeiro?"
+  conclusionTitle: "O que os documentos sustentam?"
+  plannedRemoval: "A retirada foi planejada, e a rede ficou estável."
+  powerFailure: "O controle confirma a falha elétrica."
+  reactiveOrder: "A retirada foi ordenada após a interrupção."
+  requiredConclusion: 0
   journalTitle: "Documentos consultados"
   recordTitle: "Cópia do protocolo · Arquivo fechado"
   recordBody: "A ordem de retirada já existia antes da sessão. A rede estava estável durante a interrupção atribuída à falha elétrica. No protocolo, Inês deixou uma anotação: «Guardei a outra parte no arquivo fechado. Helena sabe onde procurar.»"
   directive:
-    title: "Ordem de recolhimento · 21h40"
-    body: "Antes da sessão das 22h, a Administração determinou a retirada do rolo original de depoimentos. A cabine deveria usar um rolo de reserva após o sinal de troca."
+    title: "Ordem de recolhimento"
+    body: "Assinada às 21h40, antes da sessão das 22h. A cabine deve retirar o rolo de depoimentos e usar o reserva após o sinal de troca."
   meter:
-    title: "Controle da rede · 22h17–22h19"
-    body: "A rede permaneceu estável durante o intervalo. Às 22h17 a cabine acionou a abertura da passagem de serviço. O quadro não registrou queda de energia até a saída de Inês, às 22h19."
+    title: "Controle da rede"
+    body: "Extrato impresso às 22h31. A rede ficou estável das 22h17 às 22h19. O controle registrou a abertura da passagem de serviço às 22h17."
   report:
-    title: "Relatório de encerramento · 22h26"
-    body: "A interrupção das 22h18 foi atribuída a uma falha elétrica. O relatório enviado à Administração afirma que a mesma projeção voltou após o reparo."
+    title: "Relatório de encerramento"
+    body: "Enviado às 22h26. Atribui a interrupção das 22h18 a uma falha elétrica e afirma que a mesma projeção voltou após o reparo."
+  guidance:
+  - goal: 0
+    objective: "Investigue a retirada do rolo"
+    subtleHint: "A decisão, o que a rede registrou e o relato da sessão podem estar em expedientes diferentes."
+    specificHint: "No Presente, procure os dois pupitres de consulta. No Passado, confira a mesa do escritório."
+    directHint: "Leia o Controle da rede a oeste e o Encerramento a leste, no Presente. Use o projetor para ler a Ordem de recolhimento no escritório à direita, no Passado."
+  - goal: 1
+    objective: "Descubra quando a retirada foi decidida"
+    subtleHint: "Uma decisão registrada antes da sessão pode explicar o que aconteceu durante ela."
+    specificHint: "No Passado, siga a faixa que leva à mesa do escritório."
+    directHint: "No Passado, siga à direita até a placa Recolhimento. Mire na ordem sobre a mesa e use E."
+  - goal: 2
+    objective: "Confira os registros da sessão"
+    subtleHint: "O que foi medido pode diferir do que foi comunicado depois."
+    specificHint: "As duas fontes do Presente estão nos pupitres em lados opostos."
+    directHint: "No Presente, use E no Controle da rede a oeste e no Encerramento a leste. Consulte os documentos já lidos com J."
+  - goal: 3
+    objective: "Reconstrua a cronologia da retirada"
+    subtleHint: "Um extrato pode ser impresso depois do intervalo que ele registra."
+    specificHint: "Use J no quadro. Compare os horários de assinatura, de medição e de envio. Use o intervalo medido no controle da rede."
+    directHint: "No quadro do Presente, selecione Ordem de recolhimento, Controle da rede e Relatório de encerramento, nessa ordem."
+  - goal: 4
+    objective: "Confira o que a cronologia demonstra"
+    subtleHint: "Compare a hora em que a ordem foi assinada com a interrupção descrita no relatório."
+    specificHint: "A assinatura veio antes da pausa. Confira se a medição sustenta a causa indicada pelo relatório."
+    directHint: "Escolha que a retirada foi planejada e a rede ficou estável. O controle cobre o horário da interrupção."
+  - goal: 5
+    objective: "Aguarde a abertura da gaveta"
+  - goal: 6
+    objective: "Recupere a cópia do protocolo"
+    subtleHint: "A conclusão libera uma cópia no arquivo interno."
+    specificHint: "No Presente, siga a faixa à direita até o armário de protocolos."
+    directHint: "No Presente, mire na cópia por cima da frente da gaveta aberta do armário à direita e leia com E."

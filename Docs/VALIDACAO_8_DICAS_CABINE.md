@@ -31,11 +31,11 @@ Em `Assets/TheLastSection/Content/OrientacaoCabine.asset`, o Inspector permite e
 | Corredor de Serviço | Cruzar a ficha de ronda do Passado com os símbolos revelados pela lanterna no Presente e registrar a rota na ordem anotada. |
 | Sala 2 | Deduzir o horário da entrega, traduzir as duas pistas de Helena nas tabelas do console e conferir a imagem da projeção. |
 | Saguão | Associar a imagem descrita por Marta a um filme do programa e confrontar o resultado com a versão oficial. |
-| Administração | Ordenar as três evidências e explicar a divergência entre os registros. |
+| Administração | Distinguir os horários dos acontecimentos e da impressão, montar a cronologia e identificar qual conclusão os documentos sustentam. |
 | Arquivo Fechado | Traduzir a ficha em uma configuração, testá-la na outra época e corrigir a permuta. |
 | A Última Sessão | Reunir a consequência do Arquivo, a preparação do Passado e a ordem dos dois rolos. |
 
-A Cabine recebeu a primeira revisão. As seis fases seguintes receberam revisões próprias de pistas e ajuda opcional. [Bilheteria](VALIDACAO_8_DICAS_BILHETERIA.md) · [Manutenção](VALIDACAO_8_DICAS_MANUTENCAO.md) · [Depósito](VALIDACAO_8_DICAS_DEPOSITO.md) · [Corredor](VALIDACAO_8_DICAS_CORREDOR.md) · [Sala 2](VALIDACAO_8_DICAS_SALA2.md) · [Saguão](VALIDACAO_8_DICAS_SAGUAO.md)
+A Cabine recebeu a primeira revisão. As sete fases seguintes receberam revisões próprias de pistas e ajuda opcional. [Bilheteria](VALIDACAO_8_DICAS_BILHETERIA.md) · [Manutenção](VALIDACAO_8_DICAS_MANUTENCAO.md) · [Depósito](VALIDACAO_8_DICAS_DEPOSITO.md) · [Corredor](VALIDACAO_8_DICAS_CORREDOR.md) · [Sala 2](VALIDACAO_8_DICAS_SALA2.md) · [Saguão](VALIDACAO_8_DICAS_SAGUAO.md) · [Administração](VALIDACAO_8_DICAS_ADMINISTRACAO.md)
 
 ## Verificação na Unity
 

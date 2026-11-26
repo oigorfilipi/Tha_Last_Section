@@ -234,13 +234,13 @@ A cena **Administracao** reutiliza o jogador e o projetor. **Versões da adminis
 
 | Componente | Responsabilidade |
 |---|---|
-| `AdministrationCase` | Armazena os documentos, a abertura e o protocolo no asset CasoAdministracao. |
-| `AdministrationRun` | Registra as leituras por época, valida a cronologia e ativa o protocolo ao fim do estado `Base Layer.Abrir` do Animator. |
+| `AdministrationCase` | Armazena os documentos, as hipóteses, as dicas, a abertura e o protocolo em CasoAdministracao. |
+| `AdministrationRun` | Registra leituras por época, valida cronologia e conclusão e ativa o protocolo ao fim do estado `Base Layer.Abrir`. |
 | `AdministrationStation` | Liga cada collider à ação configurada no Inspector. |
-| `AdministrationHud` | Mostra a contagem, a consulta com J e as escolhas do quadro. Controla o foco do quadro e do resultado fora da pausa. |
+| `AdministrationHud` | Exibe os documentos com J, as dicas com H e as escolhas. Restaura a seleção ao retornar ao quadro. |
 | `AdministrationProgress` | Salva a conclusão em `TheLastSection.Administracao.Record`. |
 
-Os botões do quadro passam 0, 1 e 2 a **PlaceFile**, correspondentes à ordem, ao controle da rede e ao relatório. Os textos dos botões são lidos de **CasoAdministracao**. O prefab **Gaveta de protocolo** reutiliza o controlador **GavetaBilheteria** e o clip **AbrirGaveta**. Em **Window → Animation → Animation**, a trilha **Folha → Position.z** tem keyframes nos quadros 0, 12 e 33. O protocolo começa inativo na cena. O Animator mantém o estado quando o Presente é desativado pela troca de época. A navegação vertical da Unity ignora documentos já inseridos e o HUD seleciona um botão disponível se a seleção for perdida.
+Os botões passam 0, 1 e 2 a **SelectBoardOption**. Na primeira etapa correspondem à ordem, ao controle da rede e ao relatório. Na segunda correspondem às três hipóteses de **CasoAdministracao**. O prefab **Gaveta de protocolo** reutiliza o controlador **GavetaBilheteria** e o clip **AbrirGaveta**. A trilha **Folha → Position.z** tem keyframes nos quadros 0, 12 e 33. O protocolo aparece após a abertura completa. O Animator preserva o estado ao trocar de época. A navegação do quadro pula documentos já inseridos e conecta **Dicas**, **Documentos** e **Voltar**. [Pistas e dicas da Administração](../Docs/VALIDACAO_8_DICAS_ADMINISTRACAO.md)
 
 ## Cobertura e sinalização da Cabine
 

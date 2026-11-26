@@ -1,6 +1,8 @@
 # Continuidade do projeto — Passado e Presente / The Last Section
 
 ## Escopo e autorização
+- A v1.109 revisa a Administração. O quadro pede a cronologia e uma conclusão sobre os documentos antes de abrir a gaveta. J consulta os documentos e H abre ajuda. Consulte o [roteiro da Administração](Docs/VALIDACAO_8_DICAS_ADMINISTRACAO.md).
+
 - A v1.108 revisa o Saguão. A comparação reúne o programa, o relatório e o depoimento de Marta. H oferece ajuda opcional durante a exploração e na mesa. Consulte o [roteiro do Saguão](Docs/VALIDACAO_8_DICAS_SAGUAO.md).
 
 - A v1.107 revisa a Sala 2. A ficha de Helena informa o intervalo da entrega e o tipo de lente, e as tabelas do console traduzem as pistas em ajustes. Consulte o [roteiro da Sala 2](Docs/VALIDACAO_8_DICAS_SALA2.md).
