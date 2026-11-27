@@ -4,6 +4,10 @@ The Last Section é um quebra-cabeça 3D em primeira pessoa. Num cinema abandona
 
 O projeto é desenvolvido para a V2 de Projeto de Jogos Digitais II da UNITRI. O alvo é Windows e a direção visual é low poly.
 
+## Rolos do projetor temporal — v1.120
+
+Os rolos giram em sentidos opostos com aceleração e frenagem. Trocas em sequência preservam a volta em andamento e reservam uma repetição, enquanto a era muda na interação. O som espacial vem da carcaça. [Rolos e validação](Docs/VALIDACAO_9_ROLOS_PROJETOR.md)
+
 ## Gaveta da Administração — v1.119
 
 A pilha de protocolos acompanha a bandeja da gaveta. Depois de confirmar a conclusão no quadro, a gaveta percorre 46 cm com um efeito espacial. A faixa no chão indica onde se aproximar para ler após a parada. [Gaveta e protocolo](Docs/VALIDACAO_9_GAVETA_ADMINISTRACAO.md)
@@ -309,7 +313,7 @@ A direção futura é Low-Poly Stylized com Cel Shading, Presente azul acolhedor
 - Porta técnica, grade e compartimento da Cabine usam clipes do Animator. A porta e a grade têm seis keyframes e reproduzem efeitos 3D no início da subida. O compartimento usa três keyframes e libera o fragmento perto do fim do movimento.
 - A iluminação das dez fases acompanha a troca de época. O **Passado** usa luz âmbar nas áreas em uso, e o **Presente** destaca pontos de interesse com luz azul e sombras suaves. No Corredor de Serviço, as marcas ainda dependem da lanterna.
 - Vinheta e bloom por época nas dez fases, com névoa mais próxima no Presente e mais distante no Passado. Os efeitos são ajustáveis pelo Inspector.
-- Os dois rolos do projetor temporal giram em sentidos opostos a cada troca de época. A animação é compartilhada pelas dez fases e pode ser editada na janela Animation.
+- Uma troca aceita aciona os rolos do projetor temporal em sentidos opostos. O clipe de 0,95 s é compartilhado pelas dez fases e pode ser editado na janela Animation.
 - Na **Sala 2**, o fotograma correto aparece gradualmente na tela enquanto o obturador abre.
 - Em **A Última Sessão**, a imagem do primeiro depoimento aparece aos poucos enquanto o obturador abre.
 - **Continuar** no menu principal inicia a primeira fase ainda não concluída e indica seu nome. Em um jogo novo, abre a **Cabine**. Ao terminar a campanha, o botão fica desativado e as fases desbloqueadas seguem disponíveis para repetir.
@@ -437,6 +441,7 @@ Unity 6000.6.6f1, C#, URP 17.6.0, Input System 1.20.0 e Unity UI 2.6.0.
 | `v1.96` | [Depósito ampliado](Docs/VALIDACAO_7_DEPOSITO.md). |
 | `v1.97` | [Corredor de Serviço ampliado](Docs/VALIDACAO_7_CORREDOR.md). |
 | `v1.98` | [Sala 2 ampliada](Docs/VALIDACAO_7_SALA2.md). |
+| `v1.120` | [Rolos do projetor temporal](Docs/VALIDACAO_9_ROLOS_PROJETOR.md). |
 | `v1.119` | [Gaveta da Administração](Docs/VALIDACAO_9_GAVETA_ADMINISTRACAO.md). |
 | `v1.118` | [Gavetas da Bilheteria](Docs/VALIDACAO_9_GAVETAS_BILHETERIA.md). |
 | `v1.117` | [Porta técnica e grade da Cabine](Docs/VALIDACAO_9_PORTA_GRADE_CABINE.md). |

@@ -506,9 +506,9 @@ Na Cabine, os três BoxColliders sólidos estão nas folhas. O evento `RevealFra
 
 ### Rolos do projetor temporal
 
-No prefab **Projetor**, o componente `ProjectorReelAnimation` escuta `CinemaProjector.EraChanged` e reinicia o estado **Girar** do controller `RolosProjetor`. O estado inicial é **Parado**. Ao fim do clip, a transição do Animator volta para **Parado**. O clip dura 1,5 s e roda uma vez por troca. A troca de época ocorre no instante da interação.
+No prefab **Projetor**, `ProjectorReelAnimation` escuta `CinemaProjector.EraChanged` e ativa o trigger **GirarRolos**. A transição **Parado → Girar** consome o trigger. O clipe dura **0,95 s** e volta a **Parado** no fim. Se houver outra troca enquanto o giro está em curso, o trigger fica pendente até a volta terminar. `CinemaProjector` efetua a troca e toca o som espacial na carcaça ao aceitar a interação. [Rolos e validação](../Docs/VALIDACAO_9_ROLOS_PROJETOR.md)
 
-Para editar, abra o prefab **Projetor**, selecione a raiz e escolha **Window → Animation → Animation → GirarRolosProjetor**. As trilhas **Rolo esquerdo/Eixo** e **Rolo direito/Eixo** animam a rotação local **Y** nos quadros 0, 12, 36, 66 e 90, a 60 FPS. Cada rolo completa uma volta, em sentidos opostos. Os colliders ficam nos objetos **Rolo esquerdo** e **Rolo direito**, enquanto as malhas e as marcas giram nos filhos **Eixo**.
+Para editar, abra o prefab **Projetor**, selecione a raiz e escolha **Window → Animation → Animation → GirarRolosProjetor**. As trilhas **Rolo esquerdo/Eixo** e **Rolo direito/Eixo** animam a rotação local **Y** a 60 fps. O rolo esquerdo tem chaves nos quadros 0, 6, 13, 28, 43, 52 e 57. O direito usa 0, 5, 11, 25, 39, 50 e 57. Cada rolo completa uma volta, em sentidos opostos. Os colliders ficam nos objetos **Rolo esquerdo** e **Rolo direito**, enquanto as malhas e as marcas giram nos filhos **Eixo**.
 
 - [Rotação nos clips de animação da Unity](https://docs.unity3d.com/6000.0/Documentation/Manual/AnimationRotate.html)
 

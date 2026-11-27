@@ -491,3 +491,5 @@ A v1.76 estendeu o kit e o contraste temporal a A Última Sessão. As dez fases 
 **Reestruturação 9 · Gavetas da Bilheteria — v1.118.** A folha carrega frente, fundo, laterais e pasta. O fim do estado **Abrir** libera a leitura. O clipe exclusivo tem seis chaves e um evento de áudio espacial. [Gavetas da Bilheteria](VALIDACAO_9_GAVETAS_BILHETERIA.md)
 
 **Reestruturação 9 · Gaveta do protocolo da Administração — v1.119.** Quatro colisores e a pilha estão na bandeja. O clique do quadro inicia a curva e o evento de áudio acompanha a partida. A faixa e a leitura são liberadas na pose final. [Gaveta da Administração](VALIDACAO_9_GAVETA_ADMINISTRACAO.md)
+
+**Reestruturação 9 · Rolos do projetor temporal — v1.120.** O clipe tem sete chaves por rolo e 0,95 s de duração. O Animator segura a próxima volta enquanto o clipe atual termina. Um mesmo prefab leva as curvas, as marcas e a fonte na carcaça às dez fases. [Rolos do projetor](VALIDACAO_9_ROLOS_PROJETOR.md)

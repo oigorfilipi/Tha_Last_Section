@@ -6,7 +6,7 @@ namespace TheLastSection
     [RequireComponent(typeof(CinemaProjector), typeof(Animator))]
     public sealed class ProjectorReelAnimation : MonoBehaviour
     {
-        private static readonly int SpinState = Animator.StringToHash("Base Layer.Girar");
+        private static readonly int SpinTrigger = Animator.StringToHash("GirarRolos");
 
         private CinemaProjector projector;
         private Animator animator;
@@ -29,7 +29,7 @@ namespace TheLastSection
 
         private void Spin(CinemaEra era)
         {
-            animator.Play(SpinState, 0, 0f);
+            animator.SetTrigger(SpinTrigger);
         }
     }
 }

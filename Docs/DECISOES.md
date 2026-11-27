@@ -110,6 +110,7 @@ Atualizado em 19/11/2026. O usuário autorizou a revisão gráfica 2D e as revis
 | D-104 | 27/11/2026 | Medir a folga da porta e da grade pela altura da borda do colisor e aplicar um clipe exclusivo à grade da Cabine. | O cronômetro começa no contato do carrinho. O HUD informa a abertura até o vão atingir 1,82 m. O clipe do Corredor de Serviço segue vinculado ao controller original. [Porta e grade](VALIDACAO_9_PORTA_GRADE_CABINE.md) |
 | D-105 | 27/11/2026 | Montar a pasta e o ponto de leitura na folha da gaveta selecionada pela solução do caso. | Frente, fundo e laterais deslocam seus colisores juntos. O ponto de leitura fica ativo no fim do curso e exige o Presente. [Gavetas da Bilheteria](VALIDACAO_9_GAVETAS_BILHETERIA.md) |
 | D-106 | 27/11/2026 | Montar a pilha e a mira na folha móvel da Administração e manter a faixa na posição de aproximação do gabinete. | O fim do estado **Abrir**, no Presente, ativa a leitura e a faixa no chão. O clipe de 0,80 s usa o efeito da Bilheteria com afinação mais grave. [Gaveta da Administração](VALIDACAO_9_GAVETA_ADMINISTRACAO.md) |
+| D-107 | 27/11/2026 | Enfileirar uma volta dos rolos pelo trigger do Animator durante a volta em andamento. | A troca acontece na interação validada. O Animator conclui a volta antes da repetição. O áudio 3D toca a partir da carcaça a cada confirmação. [Rolos do projetor](VALIDACAO_9_ROLOS_PROJETOR.md) |
 
 ## Propostas que ainda precisam de decisão
 

@@ -21,7 +21,7 @@ As 14 curvas originais somam 54 keyframes. Os campos editáveis por eixo que rep
 | `EntradaCineAurora` | `AberturaCabine` | opacidade em raiz · 5 chaves · 1,05 s | — | Opacidade do cartão de entrada da Cabine. |
 | `ExibirEpoca` | `TransicaoEpoca` | escala em `Cartao` · 5 chaves · 1,45 s | — | Escala do cartão de época nas dez fases. A opacidade ainda é aplicada por EraTransition. |
 | `GestoMarta` | `Marta` | posição em `Punho/Mao` · 3 chaves · 2,60 s | — | Loop da versão-base. A v1.116 substituiu o clipe pelo gesto do ingresso. |
-| `GirarRolosProjetor` | `RolosProjetor` | rotação em `Rolo esquerdo/Eixo` e `Rolo direito/Eixo` · 10 chaves · 1,50 s | — | Rotação dos dois rolos em cada troca temporal. O prefab do projetor é usado nas dez fases. |
+| `GirarRolosProjetor` | `RolosProjetor` | rotação em `Rolo esquerdo/Eixo` e `Rolo direito/Eixo` · 14 chaves · 0,95 s | — | Uma volta em sentidos opostos. O prefab é compartilhado pelas dez fases. [Rolos do projetor](VALIDACAO_9_ROLOS_PROJETOR.md) |
 | `RevelarFotogramaSala2` | `ProjecaoSala2` | opacidade em raiz · 5 chaves · 0,90 s | `CompleteReveal` a 0,88 s | Opacidade da tela. O evento libera o registro revelado. |
 | `RevelarProjecaoFinal` | `ProjecaoFinal` | opacidade em raiz · 5 chaves · 1,20 s | — | Opacidade do fotograma em A Última Sessão. A ordem das imagens e as legendas vêm de FinaleScreening. |
 
@@ -42,7 +42,7 @@ O giro da câmera, a altura do agachamento e o encaixe físico das caixas variam
 ## Conferência no Unity Editor
 
 1. Abra CinemaPrototipo. Na Hierarchy, selecione **Porta técnica** ou **Grade do corredor técnico**. Abra **Window → Animation → Animation** e confira a trilha de posição da folha, as seis chaves e o evento de áudio. [Porta e grade da Cabine](VALIDACAO_9_PORTA_GRADE_CABINE.md)
-2. Selecione o **Projetor** e confira as duas curvas de rotação no clip de 1,50 s. Em **Saguão**, selecione **Espectadora Marta** e compare os clipes **Marta_Aguardar** e **GestoMarta** na janela **Animation**. Confira os vínculos no rig e a pose final.
+2. Selecione o **Projetor** e confira as duas curvas de rotação no clipe de 0,95 s e o parâmetro **GirarRolos** do Animator. Em **Saguão**, selecione **Espectadora Marta** e compare os clipes **Marta_Aguardar** e **GestoMarta** na janela **Animation**. Confira os vínculos no rig e a pose final.
 3. Abra **Bilheteria** em um perfil de teste. Leia as duas pistas e, logo após iniciar a abertura correta, mire e tente ler o registro. Compare o primeiro frame em que a interação ocorre com a posição da gaveta. Repita após abrir totalmente.
 4. Em **A Última Sessão**, pause durante a abertura e durante um depoimento. Retome e confira posição da tela, legenda e conclusão.
 
