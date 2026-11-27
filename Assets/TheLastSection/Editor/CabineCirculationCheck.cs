@@ -127,7 +127,7 @@ namespace TheLastSection.EditorTools
             Require(OverlapsTrigger(cartBox, cartFinish, pressure), "O carrinho precisa alcançar o gatilho da placa.");
 
             cart.transform.position += movement;
-            SampleOpen(gate, "AbrirGrade");
+            SampleOpen(gate, "AbrirGradeCabine");
             var panelApproach = Point(panel.transform.position.x, panel.transform.position.z + 1.15f);
             Trace("Grade aberta e acesso ao painel", capsule, solids, behindCart,
                 Point(behindCart.x, 7.12f), Point(-1.2f, 7.12f), Point(-1.2f, panelApproach.z), panelApproach);

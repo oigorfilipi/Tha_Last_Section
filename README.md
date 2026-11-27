@@ -4,6 +4,10 @@ The Last Section é um quebra-cabeça 3D em primeira pessoa. Num cinema abandona
 
 O projeto é desenvolvido para a V2 de Projeto de Jogos Digitais II da UNITRI. O alvo é Windows e a direção visual é low poly.
 
+## Porta técnica e grade da Cabine — v1.117
+
+As duas folhas sobem com aceleração e frenagem. O som começa quando a folha sai do repouso, e o HUD indica a abertura enquanto o vão estiver baixo para a cápsula em pé. [Clipes e validação](Docs/VALIDACAO_9_PORTA_GRADE_CABINE.md)
+
 ## Marta, modelo e depoimento — v1.116
 
 No Passado do Saguão, Marta ergue o ingresso dobrado ao relatar o que viu na Sala 2. O cartão de leitura fica na parte inferior e o gesto volta ao repouso enquanto o texto segue aberto. [Fonte Blender, clipes e validação](Docs/VALIDACAO_9_MARTA.md)
@@ -294,7 +298,7 @@ A direção futura é Low-Poly Stylized com Cel Shading, Presente azul acolhedor
 - Objetivo atual no HUD e programa investigável na cabine do passado. A pista permanece consultável com **J** durante a tentativa.
 - Dois fragmentos do mesmo prefab. Cada coleta soma um ponto. A chave da cabine atravessa a troca de época e libera a porta técnica no presente. A coleta da chave tem um tilintar metálico. Os dois fragmentos têm o mesmo toque curto de confirmação.
 - O carrinho aciona a placa de pressão, abre a grade e inicia o cronômetro. As marcas do programa no Passado e a ordem da placa no Presente revelam a sequência que libera o fragmento final.
-- Porta técnica, grade e compartimento com clips do Animator e três keyframes de posição em cada um. Na Cabine, a porta e a grade reproduzem efeitos 3D durante a abertura. A grade do Corredor de Serviço usa o mesmo efeito.
+- Porta técnica, grade e compartimento da Cabine usam clipes do Animator. A porta e a grade têm seis keyframes e reproduzem efeitos 3D no início da subida. O compartimento usa três keyframes e libera o fragmento perto do fim do movimento.
 - A iluminação das dez fases acompanha a troca de época. O **Passado** usa luz âmbar nas áreas em uso, e o **Presente** destaca pontos de interesse com luz azul e sombras suaves. No Corredor de Serviço, as marcas ainda dependem da lanterna.
 - Vinheta e bloom por época nas dez fases, com névoa mais próxima no Presente e mais distante no Passado. Os efeitos são ajustáveis pelo Inspector.
 - Os dois rolos do projetor temporal giram em sentidos opostos a cada troca de época. A animação é compartilhada pelas dez fases e pode ser editada na janela Animation.
@@ -425,6 +429,7 @@ Unity 6000.6.6f1, C#, URP 17.6.0, Input System 1.20.0 e Unity UI 2.6.0.
 | `v1.96` | [Depósito ampliado](Docs/VALIDACAO_7_DEPOSITO.md). |
 | `v1.97` | [Corredor de Serviço ampliado](Docs/VALIDACAO_7_CORREDOR.md). |
 | `v1.98` | [Sala 2 ampliada](Docs/VALIDACAO_7_SALA2.md). |
+| `v1.117` | [Porta técnica e grade da Cabine](Docs/VALIDACAO_9_PORTA_GRADE_CABINE.md). |
 | `v1.116` | [Modelo e gesto de Marta](Docs/VALIDACAO_9_MARTA.md). |
 | `v1.115` | [Gestos e ferramentas de Lia](Docs/VALIDACAO_9_GESTOS_LIA.md). |
 | `v1.114` | [Locomoção de Lia](Docs/VALIDACAO_9_LOCOMOCAO_LIA.md). |

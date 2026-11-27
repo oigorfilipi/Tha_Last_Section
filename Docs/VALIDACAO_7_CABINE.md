@@ -42,7 +42,7 @@ A v1.91 integra a [planta da Cabine ampliada](Planta_Cabine_Ampliada.png) à pri
 - O hall leva ao projetor, à esquerda do corredor central. A ficha de ocorrência fica no balcão da chegada. A sala tem quatro fileiras de seis poltronas.
 - No Passado, o acesso esquerdo leva ao programa, à chave e ao primeiro fragmento. O retorno ao projetor permite trocar de época.
 - No Presente, a porta à direita da tela leva à área de manobra. A folga lateral direita é de 1,93 m na posição inicial do carrinho. O deslocamento nominal até o centro da placa é de 1,90 m.
-- Depois da grade, o painel fica junto à divisória. O compartimento de Helena fica próximo, e a saída está sinalizada junto à parede do fundo. A porta, a grade e o compartimento usam os clips de abertura originais.
+- Depois da grade, o painel fica junto à divisória. O compartimento de Helena fica próximo, e a saída está sinalizada junto à parede do fundo. A v1.91 reaproveitou os clipes de abertura. A v1.117 revisou a porta e a grade com seis chaves cada. [Aberturas da Cabine](VALIDACAO_9_PORTA_GRADE_CABINE.md)
 
 ### Verificações executadas
 

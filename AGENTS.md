@@ -1,7 +1,8 @@
 # Continuidade do projeto — Passado e Presente / The Last Section
 
 ## Escopo e autorização
-- A v1.116 integra o modelo Blender e o gesto de Marta no Saguão. O depoimento abriu em um cartão inferior, com a personagem visível. A próxima entrega artística revisa a porta técnica e a grade da Cabine. [Modelo, clipes e validação](Docs/VALIDACAO_9_MARTA.md)
+- A v1.117 revisa a porta técnica e a grade da Cabine com curvas de subida, colisores nas folhas e som sincronizado. A próxima entrega artística começa pelas gavetas da Bilheteria. [Porta e grade](Docs/VALIDACAO_9_PORTA_GRADE_CABINE.md)
+- A v1.116 integra o modelo Blender e o gesto de Marta no Saguão. O depoimento abriu em um cartão inferior, com a personagem visível. [Modelo, clipes e validação](Docs/VALIDACAO_9_MARTA.md)
 - A v1.115 acrescenta à Lia gestos de interação, coleta, empurrão e manuseio da lanterna. [Clipes e validação](Docs/VALIDACAO_9_GESTOS_LIA.md)
 - A v1.114 liga a locomoção de Lia à cápsula e ao contato com o chão. O corpo e as mãos têm clipes editáveis e Blend Trees. [Clipes e validação](Docs/VALIDACAO_9_LOCOMOCAO_LIA.md)
 - A v1.113 integra o corpo com rig de Lia, antebraços de primeira pessoa e empunhadura da lanterna em Jogador.prefab. A fonte e o clipe de prova estão no [roteiro de Lia](Docs/VALIDACAO_9_LIA.md).

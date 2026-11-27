@@ -4,7 +4,9 @@ Atualizado em **27/11/2026**. Projeto: `I:/1 - Projetos Pessoais/Jogos/ProvaGabr
 
 ## Ponto exato de retomada
 
-- **Marta · Modelo e depoimento · v1.116.** Modelo low-poly com rig e ingresso dobrado. Marta ergue o ingresso durante a conversa no Passado do Saguão. O cartão fica na parte inferior. A próxima entrega artística começa pela porta técnica e pela grade da Cabine. [Modelo, clipes e validação](VALIDACAO_9_MARTA.md)
+- **Cabine · Porta técnica e grade · v1.117.** Dois clipes com seis chaves de posição, efeitos sincronizados e vão conferido com a cápsula da Lia. A próxima entrega revisa as gavetas da Bilheteria. [Clipes, percurso e validação](VALIDACAO_9_PORTA_GRADE_CABINE.md)
+
+- **Marta · Modelo e depoimento · v1.116.** Modelo low-poly com rig e ingresso dobrado. Marta ergue o ingresso durante a conversa no Passado do Saguão. O cartão fica na parte inferior. [Modelo, clipes e validação](VALIDACAO_9_MARTA.md)
 
 - **Lia · Interação, coleta e ferramentas · v1.115.** O corpo e as mãos têm 11 clipes adicionais para alcance, coleta, botões, empurrão e manuseio da lanterna. Passaram as recusas sem gesto, a coleta, o empurrão, o painel, a lanterna e duas passagens completas da campanha. A build Windows abriu o menu. [Clipes e validação](VALIDACAO_9_GESTOS_LIA.md)
 
@@ -428,11 +430,11 @@ Estimativas de escopo restante, a partir dos critérios de cada etapa do [Roadma
 | Auditoria e planejamento | 0% | Inventários e sequência registrados nas entregas v1.81 e v1.82. |
 | Auditoria de estrutura e animações | 0% | Inventário de cenas, prefabs, clips e controllers concluído. |
 | Integração Blender e Unity | 0% | Fluxo e alavanca com keyframes validados na v1.84. |
-| Gameplay fundamental | 16% | Completar os testes de controles, colisões, pausa e recuperação em jogo. |
+| Gameplay fundamental | 15% | Completar os testes manuais de controles, colisões, pausa e recuperação em jogo. |
 | Inventário e ferramentas | 17% | Refinar modelo e animações da lanterna e testar os atalhos com teclado e mouse. |
 | Direção artística e piloto | 30% | Finalizar a fonte `.blend` e aprovar a leitura da arte piloto na fase. |
 | Remodelação e Level Design | 18% | Percorrer as dez fases ampliadas com teclado e mouse e conferir circulação e leitura das placas na sequência da campanha. |
-| Cabine · puzzles e dicas | 10% | Jogar com teclado e mouse no executável, conferir a legibilidade do programa e da placa e ouvir o aviso de tentativa incorreta. |
+| Cabine · puzzles e dicas | 10% | Jogar com teclado e mouse no executável, conferir o ritmo da porta e da grade, a legibilidade do programa e da placa e o aviso de tentativa incorreta. |
 | A Última Sessão | 10% | Percorrer a fase no executável com teclado e mouse, conferir a escuta, as legendas e os comandos do epílogo. |
 | Arquivo Fechado | 10% | Percorrer a fase no executável com teclado e mouse e conferir a leitura das etiquetas, a ambiência e o som do compartimento. |
 | Administração | 10% | Percorrer a fase no executável com teclado e mouse, conferir os cliques do quadro e ouvir a gaveta. |
@@ -444,7 +446,7 @@ Estimativas de escopo restante, a partir dos critérios de cada etapa do [Roadma
 | Bilheteria | 10% | Conferir a fase no executável com teclado e mouse, incluindo a leitura das etiquetas e a escuta da gaveta. |
 | Bomboniere | 15% | Fazer percurso manual, ajustar som e efeitos dos equipamentos e conferir a área na build Windows. |
 | Puzzles e dicas | 0% | Revisões e validação técnica concluídas. A dificuldade percebida entra no teste manual da campanha. |
-| Modelagem e animações | 38% | Revisar os mecanismos, remodelar os demais personagens e concluir os clipes e fontes Blender previstos. |
+| Modelagem e animações | 35% | Revisar as gavetas e os demais mecanismos previstos, remodelar os outros personagens e concluir clipes e fontes Blender. |
 | Lia · Personagem jogável | 10% | Conferir movimento, alcance visual das mãos e encaixes das ferramentas com teclado e mouse no executável. |
 | Iluminação, terror e efeitos | 76% | Estender a iluminação dinâmica e a penumbra às áreas previstas e validar a atmosfera em jogo. |
 | NPCs e interações opcionais | 90% | Conferir a conversa de Marta no executável e adicionar os outros personagens, diálogos e gestos de mobiliário. |

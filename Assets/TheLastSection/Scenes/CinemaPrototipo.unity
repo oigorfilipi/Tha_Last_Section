@@ -3731,7 +3731,7 @@ Animator:
   m_Enabled: 1
   serializedVersion: 7
   m_Avatar: {fileID: 0}
-  m_Controller: {fileID: 9100000, guid: f86d8c6b879d2cd303b024f4eab806fd, type: 2}
+  m_Controller: {fileID: 22100000, guid: 7237803e64f4b7742b29221ebb40961b, type: 2}
   m_CullingMode: 0
   m_UpdateMode: 0
   m_ApplyRootMotion: 0
@@ -5350,6 +5350,9 @@ MonoBehaviour:
   technicalDoor: {fileID: 1230}
   boothFragment: {fileID: 1205}
   pressurePlate: {fileID: 1297}
+  doorLeaf: {fileID: 1210}
+  gateLeaf: {fileID: 1233}
+  standingClearance: 1.82
   projectionPanel: {fileID: 1343}
   guidance: {fileID: 11400000, guid: d96efbc85fcac834e801d7b80a9d8671, type: 2}
   playerInteraction: {fileID: 1190}

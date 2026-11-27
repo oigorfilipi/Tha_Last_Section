@@ -13,6 +13,9 @@ namespace TheLastSection
         [SerializeField] private ProjectionPanel projectionPanel;
         [SerializeField] private CabinGuidance guidance;
         [SerializeField] private PlayerInteraction playerInteraction;
+        [SerializeField] private BoxCollider doorLeaf;
+        [SerializeField] private BoxCollider gateLeaf;
+        [SerializeField, Min(0f)] private float standingClearance = 1.82f;
         [SerializeField] private Text eraLabel;
         [SerializeField] private Text objectiveLabel;
         [SerializeField] private Text clueLabel;
@@ -27,7 +30,25 @@ namespace TheLastSection
         [SerializeField] private Text resultDetails;
         [SerializeField] private CinemaMemory memory;
 
-        internal CabinGuidance.Step CurrentGuidance => guidance != null ? guidance.For(CurrentGoal()) : null;
+        internal CabinGuidance.Step CurrentGuidance => OpeningStatus == null && guidance != null
+            ? guidance.For(CurrentGoal()) : null;
+
+        private string OpeningStatus
+        {
+            get
+            {
+                if (projector.CurrentEra != CinemaEra.Present)
+                    return null;
+                if (technicalDoor.IsOpen && BelowStandingClearance(doorLeaf))
+                    return "Porta técnica abrindo";
+                if (pressurePlate.IsOpen && BelowStandingClearance(gateLeaf))
+                    return "Grade do corredor subindo";
+                return null;
+            }
+        }
+
+        private bool BelowStandingClearance(BoxCollider leaf) => leaf != null &&
+            leaf.bounds.min.y - leaf.transform.parent.position.y < standingClearance;
 
         private void LateUpdate()
         {
@@ -37,7 +58,7 @@ namespace TheLastSection
             var step = CurrentGuidance;
 
             eraLabel.text = inPast ? "PASSADO" : "PRESENTE";
-            objectiveLabel.text = step?.Objective ?? "Investigue o que aconteceu na cabine";
+            objectiveLabel.text = step?.Objective ?? OpeningStatus ?? "Investigue o que aconteceu na cabine";
             var clueStatus = run.DiscoveredClue != null ? "[J] Consultar programa" : "Pista pendente";
             if (run.HasReadIncident)
                 clueStatus += " · Ficha lida";

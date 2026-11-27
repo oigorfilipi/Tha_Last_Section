@@ -107,6 +107,7 @@ Atualizado em 19/11/2026. O usuário autorizou a revisão gráfica 2D e as revis
 | D-101 | 26/11/2026 | Misturar a locomoção de Lia pela velocidade medida e pelo contato da cápsula. | Os clipes do corpo animam o rig e os das mãos animam as âncoras visuais. A câmera e a origem do feixe ficam fora das curvas. [Locomoção de Lia](VALIDACAO_9_LOCOMOCAO_LIA.md) |
 | D-102 | 26/11/2026 | Acionar gestos após a confirmação da ação e manter o feixe separado do modelo da ferramenta. | O mecanismo responde na mesma chamada. A guarda baixa a lanterna visível depois de apagar o feixe, e o reequipamento interrompe a descida. [Gestos de Lia](VALIDACAO_9_GESTOS_LIA.md) |
 | D-103 | 27/11/2026 | Animar Marta quando a conversa do Passado abre o depoimento. | O cartão inferior mantém rosto e ingresso visíveis. A pista entra na hora e pode ser lida após o gesto voltar ao repouso. [Marta no Saguão](VALIDACAO_9_MARTA.md) |
+| D-104 | 27/11/2026 | Medir a folga da porta e da grade pela altura da borda do colisor e aplicar um clipe exclusivo à grade da Cabine. | O cronômetro começa no contato do carrinho. O HUD informa a abertura até o vão atingir 1,82 m. O clipe do Corredor de Serviço segue vinculado ao controller original. [Porta e grade](VALIDACAO_9_PORTA_GRADE_CABINE.md) |
 
 ## Propostas que ainda precisam de decisão
 

@@ -299,11 +299,11 @@ Peça a uma pessoa que abra o menu e jogue usando as instruções na tela. Anote
 | Chave temporal | Mostre a porta bloqueada, alterne as épocas duas vezes para repetir o som e recolha a chave e o primeiro fragmento no Passado. Use a chave no Presente e confira `1/2` no HUD. | AC-02–04, AC-11, AC-14, AC-17, AC-18 |
 | Carrinho e painel | Mostre o Rigidbody, empurre o carrinho até a placa e confira grade e cronômetro. Atravesse e use **Estrela → Círculo → Lua**. Recolha o segundo fragmento e alcance a saída. | AC-06, AC-07, AC-11, AC-18, AC-19 |
 | Resultados | Mostre a vitória e reinicie. Em outra tentativa, deixe o tempo acabar. Reinicie pelo resultado e confira `03:00`, `0/2`, posição inicial e passagens bloqueadas. | AC-12, AC-20 |
-| Inspector | Mostre as duas instâncias de **Fragmento de filme**, os grupos de época e a trilha **Folha → Position** em `AbrirPortaTecnica` e `AbrirGrade`. | AC-08, AC-15 |
+| Inspector | Mostre as duas instâncias de **Fragmento de filme**, os grupos de época e a trilha **Folha → Position** em `AbrirPortaTecnica` e `AbrirGradeCabine`. | AC-08, AC-15 |
 
 A demonstração acima cobre a [matriz de 20 critérios](../Docs/AUDITORIA.md#8-checklist-acadêmico-e-escopo-obrigatório). Na v1.76.1, o jogador confirmou o carrinho e a grade, o epílogo, **Memórias 10/10** após reabrir a Unity e **03:00** e **0/2** ao repetir a Cabine após derrota. O [registro da campanha](../Docs/VALIDACAO_CAMPANHA_V1_76.md) reúne as evidências e as verificações pendentes.
 
-Para mostrar os keyframes, selecione na Hierarchy **Porta técnica** ou **Grade do corredor técnico** e abra **Window → Animation → Animation**. Os dois clipes animam a posição do objeto filho **Folha**. A porta tem chaves em **0 s, 0,15 s e 0,65 s**. A grade tem chaves em **0 s, 0,25 s e 0,85 s**.
+Para mostrar os keyframes, selecione na Hierarchy **Porta técnica** ou **Grade do corredor técnico** e abra **Window → Animation → Animation**. Os dois clipes animam a posição do objeto filho **Folha**. A porta tem chaves nos quadros **0, 4, 12, 27, 43 e 54**. A grade tem chaves nos quadros **0, 6, 15, 31, 48 e 66**. [Porta e grade da Cabine](../Docs/VALIDACAO_9_PORTA_GRADE_CABINE.md)
 
 ### Pontos para a explicação técnica
 
@@ -845,7 +845,7 @@ Cada item corresponde a uma verificação da rubrica ou a uma obrigação de apr
 
 - [ ] Ouvir a música de fundo durante a fase.
 - [ ] Ouvir o efeito sonoro ao trocar o rolo e repetir a ação.
-- [ ] Acionar as animações da porta e da grade, inspecionar o Animator e mostrar os três keyframes de cada clip na janela Animation.
+- [ ] Acionar as animações da porta e da grade, inspecionar o Animator e mostrar os seis keyframes de cada clipe na janela Animation.
 - [ ] Distinguir personagem, obstáculos e objetos interativos durante o percurso.
 
 ### Game design e jogabilidade

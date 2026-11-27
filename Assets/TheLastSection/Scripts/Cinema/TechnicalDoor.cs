@@ -19,7 +19,7 @@ namespace TheLastSection
 
         internal override LiaGesture? InteractWithGesture()
         {
-            if (IsOpen || !run.HasKey || run.Result != RunResult.Playing)
+            if (!isActiveAndEnabled || IsOpen || !run.HasKey || run.Result != RunResult.Playing)
                 return null;
 
             IsOpen = true;

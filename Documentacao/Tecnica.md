@@ -370,7 +370,7 @@ O menu de pausa interrompe a reprodução pelo AudioListener e congela a mistura
 
 Na cena `CinemaPrototipo`, selecione **Porta técnica** ou **Grade do corredor técnico**. Na cena `CorredorServico`, selecione **Grade da saída lateral**. Os três objetos têm `Animator`, `AudioSource` 3D e `AnimationSound` no mesmo GameObject. O grupo **Efeitos** recebe as fontes, com **Min Distance** de 3 e **Max Distance** de 13 unidades para a atenuação linear. **Volume** regula cada mecanismo separadamente.
 
-Na janela **Animation**, os clipes `AbrirPortaTecnica` e `AbrirGrade` têm um Animation Event no quadro 1 (60 fps). O marcador chama `AnimationSound.PlayAnimationSound` com o AudioClip que está no campo **Object**. A batida final e o decaimento estão no próprio áudio. Se a duração do movimento mudar, ajuste o ponto de disparo na janela **Animation** e revise a duração do áudio para alinhar a batida ao fim do movimento.
+Na janela **Animation**, os clipes `AbrirPortaTecnica` e `AbrirGradeCabine` têm um Animation Event nos quadros 4 e 6, respectivamente (60 fps). O marcador chama `AnimationSound.PlayAnimationSound` com o AudioClip que está no campo **Object**. A batida final e o decaimento estão no próprio áudio. Se a duração do movimento mudar, ajuste o ponto de disparo na janela **Animation** e revise a duração do áudio para alinhar a batida ao fim do movimento.
 
 - [Animation Events na Unity](https://docs.unity.com/en-us/engine/6000.6/manual/animation-section/animation-mecanim/animation-clips/animation-editor-guide/script-animation-window-event)
 
@@ -462,7 +462,7 @@ Para ajustar uma cena, abra o grupo da época no Inspector e edite **Color**, **
 - Em **Estado da partida**, edite **Duration Seconds** e use **Required Fragments** de acordo com o número de fragmentos na fase.
 - Nas instâncias de **Fragmento de filme**, vincule **Estado da partida**. O trigger com Rigidbody cinemático detecta entrada ou permanência, com coleta única. Na instância **Fragmento final**, os overrides do BoxCollider estendem o alcance para a frente do compartimento.
 - No prefab **Carrinho de rolos**, ajuste massa e amortecimento. O BoxCollider usa o material físico **Rolagem do carrinho**, com atrito estático 0,12 e dinâmico 0,10. A força por contato fica no prefab **Jogador**.
-- Em **Placa de pressão**, confira o carrinho aceito, o Animator e a superfície da placa. O BoxCollider fica na **Folha** da grade, movida pelo clipe **AbrirGrade**.
+- Em **Placa de pressão**, confira o carrinho aceito, o Animator e a superfície da placa. O BoxCollider fica na **Folha** da grade, movida pelo clipe **AbrirGradeCabine**. O HUD lê a borda inferior do colisor e mostra a abertura até a folga chegar a 1,82 m.
 - Na instância **Chave da cabine**, vincule **Estado da partida**. Em **Porta técnica**, confira o Animator, o BoxCollider e o estado da partida.
 - Na instância **Painel de projeção**, configure **First**, **Second** e **Third**. Cruze as marcas do programa com a ordem da placa para conferir a combinação e atualize também a ajuda direta em **OrientacaoCabine**. Confira as referências do estado da partida, Animator, BoxCollider da tampa e grupo de conteúdo.
 - No prefab **Programa de sessão**, edite **Title** e **Content**. Na instância do passado, vincule **Reader** ao componente **CinemaReadingPanel** da interface.
@@ -488,12 +488,12 @@ A tentativa guarda em memória o programa descoberto, a ficha lida, o cronômetr
 
 ## Keyframes na Unity
 
-Selecione **Porta técnica**, **Grade do corredor técnico** ou **Compartimento de Helena** na Hierarchy. Abra **Window → Animation → Animation** e selecione o clip de abertura correspondente. A trilha **Folha → Position** tem três keyframes. Os clips usam 60 FPS.
+Selecione **Porta técnica**, **Grade do corredor técnico** ou **Compartimento de Helena** na Hierarchy. Abra **Window → Animation → Animation** e selecione o clip de abertura correspondente. A trilha **Folha → Position** tem seis keyframes na porta e na grade, e três no compartimento. Os clipes usam 60 fps.
 
 | Clip | Quadros | Altura local da folha |
 |---|---|---|
-| `AbrirPortaTecnica` | 0, 9 e 39 | 1,15 → 1,35 → 3,57 |
-| `AbrirGrade` | 0, 15 e 51 | 1,24 → 1,57 → 3,82 |
+| `AbrirPortaTecnica` | 0, 4, 12, 27, 43 e 54 | 1,15 → 1,15 → 1,33 → 2,70 → 3,53 → 3,57 |
+| `AbrirGradeCabine` | 0, 6, 15, 31, 48 e 66 | 1,24 → 1,24 → 1,46 → 2,65 → 3,60 → 3,82 |
 | `AbrirCompartimento` | 0, 9 e 36 | 0,67 → 0,88 → 1,83 |
 
 Na Bilheteria, selecione uma gaveta e abra o clip **AbrirGaveta** na janela Animation. A trilha **Folha → Position.z** tem os quadros 0, 12 e 33, com deslocamento de 0 até −0,46.

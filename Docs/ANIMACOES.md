@@ -11,10 +11,11 @@ As 14 curvas originais somam 54 keyframes. Os campos editáveis por eixo que rep
 | `AbrirArquivo` | `Arquivo` | posição em `Folha` · 3 chaves · 0,60 s | `RevealContents` a 0,58 s | Compartimento do rolo B em Arquivo Fechado. O evento mostra o rolo quando a tampa libera o acesso. |
 | `AbrirCompartimento` | `Compartimento` | posição em `Folha` · 3 chaves · 0,60 s | `RevealFragment` a 0,58 s | Compartimento de Helena na Cabine. O evento ativa o fragmento. |
 | `AbrirGaveta` | `GavetaBilheteria` | posição em `Folha` · 3 chaves · 0,55 s | — | Gavetas da Bilheteria e da Administração. Desde a v1.85, as duas esperam o Animator chegar ao fim antes de liberar a leitura. |
-| `AbrirGrade` | `Grade` | posição em `Folha` · 3 chaves · 0,85 s | `PlayAnimationSound` a 0,02 s | Grade da Cabine e saída lateral do Corredor de Serviço. O evento dispara áudio. |
+| `AbrirGrade` | `Grade` | posição em `Folha` · 3 chaves · 0,85 s | `PlayAnimationSound` a 0,02 s | Saída lateral do Corredor de Serviço. |
+| `AbrirGradeCabine` | `GradeCabine` | posição em `Folha` · 6 chaves · 1,10 s | `PlayAnimationSound` no quadro 6 | Variante da Cabine, aplicada pelo Animator Override Controller. |
 | `AbrirObturador` | `Obturador` | posição em `Folha` · 3 chaves · 0,85 s | — | Projetor de fotogramas da Sala 2 e de A Última Sessão. |
 | `AbrirPainelManutencao` | `PainelManutencao` | posição em `Folha` · 3 chaves · 0,60 s | `RevealContents` a 0,58 s | Compartimento do registro da Manutenção. O evento libera o conteúdo. |
-| `AbrirPortaTecnica` | `PortaTecnica` | posição em `Folha` · 3 chaves · 0,65 s | `PlayAnimationSound` a 0,02 s | Porta técnica da Cabine. O evento dispara áudio. |
+| `AbrirPortaTecnica` | `PortaTecnica` | posição em `Folha` · 6 chaves · 0,90 s | `PlayAnimationSound` no quadro 4 | Porta técnica da Cabine. As tangentes dão partida suave e frenagem. |
 | `EntradaCineAurora` | `AberturaCabine` | opacidade em raiz · 5 chaves · 1,05 s | — | Opacidade do cartão de entrada da Cabine. |
 | `ExibirEpoca` | `TransicaoEpoca` | escala em `Cartao` · 5 chaves · 1,45 s | — | Escala do cartão de época nas dez fases. A opacidade ainda é aplicada por EraTransition. |
 | `GestoMarta` | `Marta` | posição em `Punho/Mao` · 3 chaves · 2,60 s | — | Loop da versão-base. A v1.116 substituiu o clipe pelo gesto do ingresso. |
@@ -37,7 +38,7 @@ O giro da câmera, a altura do agachamento e o encaixe físico das caixas variam
 
 ## Conferência no Unity Editor
 
-1. Abra CinemaPrototipo. Na Hierarchy, selecione **Porta técnica** ou **Grade do corredor técnico**. Abra **Window → Animation → Animation** e confira a trilha de posição da folha, as três chaves e o evento de áudio.
+1. Abra CinemaPrototipo. Na Hierarchy, selecione **Porta técnica** ou **Grade do corredor técnico**. Abra **Window → Animation → Animation** e confira a trilha de posição da folha, as seis chaves e o evento de áudio. [Porta e grade da Cabine](VALIDACAO_9_PORTA_GRADE_CABINE.md)
 2. Selecione o **Projetor** e confira as duas curvas de rotação no clip de 1,50 s. Em **Saguão**, selecione **Espectadora Marta** e compare os clipes **Marta_Aguardar** e **GestoMarta** na janela **Animation**. Confira os vínculos no rig e a pose final.
 3. Abra **Bilheteria** em um perfil de teste. Leia as duas pistas e, logo após iniciar a abertura correta, mire e tente ler o registro. Compare o primeiro frame em que a interação ocorre com a posição da gaveta. Repita após abrir totalmente.
 4. Em **A Última Sessão**, pause durante a abertura e durante um depoimento. Retome e confira posição da tela, legenda e conclusão.
