@@ -493,3 +493,5 @@ A v1.76 estendeu o kit e o contraste temporal a A Última Sessão. As dez fases 
 **Reestruturação 9 · Gaveta do protocolo da Administração — v1.119.** Quatro colisores e a pilha estão na bandeja. O clique do quadro inicia a curva e o evento de áudio acompanha a partida. A faixa e a leitura são liberadas na pose final. [Gaveta da Administração](VALIDACAO_9_GAVETA_ADMINISTRACAO.md)
 
 **Reestruturação 9 · Rolos do projetor temporal — v1.120.** O clipe tem sete chaves por rolo e 0,95 s de duração. O Animator segura a próxima volta enquanto o clipe atual termina. Um mesmo prefab leva as curvas, as marcas e a fonte na carcaça às dez fases. [Rolos do projetor](VALIDACAO_9_ROLOS_PROJETOR.md)
+
+**Reestruturação 9 · Obturador da Sala 2 — v1.121.** A folha corre por duas guias, passa à frente da objetiva e mantém 34 cm de curso. A tela aparece depois de liberar o vidro nos três resultados. [Obturador e validação](VALIDACAO_9_OBTURADOR_SALA2.md)

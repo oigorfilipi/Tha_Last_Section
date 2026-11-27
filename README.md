@@ -4,6 +4,10 @@ The Last Section é um quebra-cabeça 3D em primeira pessoa. Num cinema abandona
 
 O projeto é desenvolvido para a V2 de Projeto de Jogos Digitais II da UNITRI. O alvo é Windows e a direção visual é low poly.
 
+## Obturador da Sala 2 — v1.121
+
+A folha sobe 34 cm em duas guias. A objetiva abre antes de a tela mostrar as imagens de diagnóstico e o fotograma recuperado. O registro das 22h17 aparece depois do fim do movimento quando os dois ajustes estão corretos. [Obturador e validação](Docs/VALIDACAO_9_OBTURADOR_SALA2.md)
+
 ## Rolos do projetor temporal — v1.120
 
 Os rolos giram em sentidos opostos com aceleração e frenagem. Trocas em sequência preservam a volta em andamento e reservam uma repetição, enquanto a era muda na interação. O som espacial vem da carcaça. [Rolos e validação](Docs/VALIDACAO_9_ROLOS_PROJETOR.md)
@@ -441,6 +445,7 @@ Unity 6000.6.6f1, C#, URP 17.6.0, Input System 1.20.0 e Unity UI 2.6.0.
 | `v1.96` | [Depósito ampliado](Docs/VALIDACAO_7_DEPOSITO.md). |
 | `v1.97` | [Corredor de Serviço ampliado](Docs/VALIDACAO_7_CORREDOR.md). |
 | `v1.98` | [Sala 2 ampliada](Docs/VALIDACAO_7_SALA2.md). |
+| `v1.121` | [Obturador da Sala 2](Docs/VALIDACAO_9_OBTURADOR_SALA2.md). |
 | `v1.120` | [Rolos do projetor temporal](Docs/VALIDACAO_9_ROLOS_PROJETOR.md). |
 | `v1.119` | [Gaveta da Administração](Docs/VALIDACAO_9_GAVETA_ADMINISTRACAO.md). |
 | `v1.118` | [Gavetas da Bilheteria](Docs/VALIDACAO_9_GAVETAS_BILHETERIA.md). |

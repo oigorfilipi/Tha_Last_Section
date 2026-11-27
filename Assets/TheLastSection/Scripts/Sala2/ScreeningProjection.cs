@@ -8,7 +8,7 @@ namespace TheLastSection
     public sealed class ScreeningProjection : MonoBehaviour
     {
         private static readonly int RevealState = Animator.StringToHash("Base Layer.Revelar");
-        private static readonly int VisibleState = Animator.StringToHash("Base Layer.Visivel");
+        private static readonly int OpenShutterState = Animator.StringToHash("Base Layer.Abrir");
 
         [SerializeField] private ScreeningCase caseData;
         [SerializeField] private RawImage screen;
@@ -61,11 +61,10 @@ namespace TheLastSection
                 screen.texture = caseData.DeliveryImage;
             }
 
-            var revealing = Result == ScreeningResult.Revealing;
-            screenOpacity.alpha = revealing ? 0f : 1f;
-            screenAnimator.Play(revealing ? RevealState : VisibleState, 0, 0f);
+            screenOpacity.alpha = 0f;
+            screenAnimator.Play(RevealState, 0, 0f);
             screen.enabled = true;
-            shutter.Play("Abrir", 0, 0f);
+            shutter.Play(OpenShutterState, 0, 0f);
         }
 
         // Called by RevelarFotogramaSala2 near the end of the reveal.

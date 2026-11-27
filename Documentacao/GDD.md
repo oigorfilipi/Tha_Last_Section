@@ -260,7 +260,7 @@ Na v1.98, Lia encontra a ficha no posto de consulta à direita. Ao entrar no aud
 >
 > Usei a lente de conferência para rever a imagem. As tabelas do console registram as lentes e o índice do rolo.
 
-No Presente, Lia cruza a ficha com as duas tabelas. Um fotograma incorreto mostra o corredor vazio. Com o fotograma da entrega e a lente incorreta, a imagem fica desfocada. **H** oferece ajuda a pedido. Os rolos e o obturador se movem ao projetar. Com a combinação correta, a imagem aparece aos poucos. Na conclusão da revelação, o registro fica disponível à direita da tela. O fotograma mostra Helena passando a lata a Inês, com o relógio marcado às 22h17. Pela janela da porta, uma espectadora de casaco claro olha na direção da cabine.
+No Presente, Lia cruza a ficha com as duas tabelas. Um fotograma incorreto mostra o corredor vazio. Com o fotograma da entrega e a lente incorreta, a imagem fica desfocada. **H** oferece ajuda a pedido. Os rolos giram e o obturador desliza antes de a imagem surgir. Quando os ajustes estão corretos, o registro fica disponível à direita da tela depois de completar a revelação. O fotograma mostra Helena passando a lata a Inês, com o relógio marcado às 22h17. Pela janela da porta, uma espectadora de casaco claro olha na direção da cabine.
 
 **Fotograma 17 · 22h17**
 

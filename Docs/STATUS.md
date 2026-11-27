@@ -4,7 +4,9 @@ Atualizado em **27/11/2026**. Projeto: `I:/1 - Projetos Pessoais/Jogos/ProvaGabr
 
 ## Ponto exato de retomada
 
-- **Projetor temporal · Rolos · v1.120.** Duas curvas de 0,95 s movem as marcas de referência. A passagem temporal ocorre na interação e as trocas durante o giro reservam uma volta. O efeito espacial vem da carcaça. A próxima entrega revisa o obturador do projetor de fotogramas da Sala 2. [Rolos e validação](VALIDACAO_9_ROLOS_PROJETOR.md)
+- **Sala 2 · Obturador · v1.121.** A folha percorre 34 cm e libera a objetiva antes de a tela acender. O registro aparece ao fim da revelação correta. A próxima entrega revisa a tampa do compartimento do rolo B em Arquivo Fechado. [Obturador e validação](VALIDACAO_9_OBTURADOR_SALA2.md)
+
+- **Projetor temporal · Rolos · v1.120.** Duas curvas de 0,95 s movem as marcas de referência. A passagem temporal ocorre na interação e as trocas durante o giro reservam uma volta. O efeito espacial vem da carcaça. [Rolos e validação](VALIDACAO_9_ROLOS_PROJETOR.md)
 
 - **Administração · Gaveta do protocolo · v1.119.** O curso de 46 cm anima a pilha e quatro colisores. A faixa fixa aparece no fim da abertura e indica a aproximação para ler. [Gaveta e protocolo](VALIDACAO_9_GAVETA_ADMINISTRACAO.md)
 
@@ -445,14 +447,14 @@ Estimativas de escopo restante, a partir dos critérios de cada etapa do [Roadma
 | Arquivo Fechado | 10% | Percorrer a fase no executável com teclado e mouse e conferir a leitura das etiquetas, a ambiência e o som do compartimento. |
 | Administração | 10% | Percorrer a fase no executável com teclado e mouse, conferir a aproximação pela faixa e ouvir os cliques do quadro e a gaveta. |
 | Saguão | 10% | Jogar com teclado e mouse no executável e conferir o enquadramento do depoimento, a leitura do totem, a comparação e a ambiência. |
-| Sala 2 | 10% | Jogar a fase inteira no executável com teclado e mouse e conferir a leitura do fotograma e o áudio da projeção. |
+| Sala 2 | 10% | Percorrer a fase no executável com teclado e mouse e conferir a leitura do obturador junto ao console, a imagem da passadeira e a escuta. |
 | Corredor de Serviço | 10% | Jogar a fase inteira no executável com teclado e mouse e conferir a leitura e a ambiência. |
 | Depósito | 10% | Jogar a fase inteira no executável com teclado e mouse, conferir a leitura das placas e acompanhar o áudio durante a manobra. |
 | Manutenção | 10% | Fazer o percurso com teclado e mouse no executável, conferir a leitura das legendas do quadro e ouvir o teste e a tampa. |
 | Bilheteria | 10% | Conferir a fase no executável com teclado e mouse, incluindo a mira na pasta, a leitura das etiquetas e a escuta da gaveta. |
 | Bomboniere | 15% | Fazer percurso manual, ajustar som e efeitos dos equipamentos e conferir a área na build Windows. |
 | Puzzles e dicas | 0% | Revisões e validação técnica concluídas. A dificuldade percebida entra no teste manual da campanha. |
-| Modelagem e animações | 27% | Revisar o obturador do projetor de fotogramas e os demais mecanismos previstos, remodelar os outros personagens e concluir clipes e fontes Blender. |
+| Modelagem e animações | 26% | Revisar a tampa do compartimento do rolo B e os demais mecanismos previstos, remodelar os outros personagens e concluir clipes e fontes Blender. |
 | Lia · Personagem jogável | 10% | Conferir movimento, alcance visual das mãos e encaixes das ferramentas com teclado e mouse no executável. |
 | Iluminação, terror e efeitos | 76% | Estender a iluminação dinâmica e a penumbra às áreas previstas e validar a atmosfera em jogo. |
 | NPCs e interações opcionais | 90% | Conferir a conversa de Marta no executável e adicionar os outros personagens, diálogos e gestos de mobiliário. |

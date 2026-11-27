@@ -2,6 +2,8 @@
 
 A v1.107 revisa a sexta fase. A ficha de Helena registra o intervalo entre a entrega e a saída de Inês e identifica o tipo de lente usado na conferência. No Presente, as tabelas do console traduzem as pistas em ajustes.
 
+A v1.121 sincroniza a abertura com os três resultados. A tela acende depois que o obturador libera a objetiva. [Revisão do obturador](VALIDACAO_9_OBTURADOR_SALA2.md)
+
 ## Da ficha à projeção
 
 | Fonte | Informação |

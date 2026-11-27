@@ -15,14 +15,15 @@ As 14 curvas originais somam 54 keyframes. Os campos editáveis por eixo que rep
 | `AbrirGavetaBilheteria` | `GavetasDaBilheteria` | posição em `Folha` · 6 chaves · 0,70 s | `PlayAnimationSound` no quadro 3 | Variante da Bilheteria. O fim do curso habilita a leitura da pasta. |
 | `AbrirGrade` | `Grade` | posição em `Folha` · 3 chaves · 0,85 s | `PlayAnimationSound` a 0,02 s | Saída lateral do Corredor de Serviço. |
 | `AbrirGradeCabine` | `GradeCabine` | posição em `Folha` · 6 chaves · 1,10 s | `PlayAnimationSound` no quadro 6 | Variante da Cabine, aplicada pelo Animator Override Controller. |
-| `AbrirObturador` | `Obturador` | posição em `Folha` · 3 chaves · 0,85 s | — | Projetor de fotogramas da Sala 2 e de A Última Sessão. |
+| `AbrirObturador` | `Obturador` | posição em `Folha` · 3 chaves · 0,85 s | — | Projetor de fotogramas de A Última Sessão. |
+| `ProjetarFotogramaSala2` | `Projetor Sala 2.overrideController` | posição Y em `Folha` · 7 chaves e rotação nos 2 rolos · 0,85 s | — | A folha sobe 34 cm com guias fixas no prefab da Sala 2. [Obturador](VALIDACAO_9_OBTURADOR_SALA2.md) |
 | `AbrirPainelManutencao` | `PainelManutencao` | posição em `Folha` · 3 chaves · 0,60 s | `RevealContents` a 0,58 s | Compartimento do registro da Manutenção. O evento libera o conteúdo. |
 | `AbrirPortaTecnica` | `PortaTecnica` | posição em `Folha` · 6 chaves · 0,90 s | `PlayAnimationSound` no quadro 4 | Porta técnica da Cabine. As tangentes dão partida suave e frenagem. |
 | `EntradaCineAurora` | `AberturaCabine` | opacidade em raiz · 5 chaves · 1,05 s | — | Opacidade do cartão de entrada da Cabine. |
 | `ExibirEpoca` | `TransicaoEpoca` | escala em `Cartao` · 5 chaves · 1,45 s | — | Escala do cartão de época nas dez fases. A opacidade ainda é aplicada por EraTransition. |
 | `GestoMarta` | `Marta` | posição em `Punho/Mao` · 3 chaves · 2,60 s | — | Loop da versão-base. A v1.116 substituiu o clipe pelo gesto do ingresso. |
 | `GirarRolosProjetor` | `RolosProjetor` | rotação em `Rolo esquerdo/Eixo` e `Rolo direito/Eixo` · 14 chaves · 0,95 s | — | Uma volta em sentidos opostos. O prefab é compartilhado pelas dez fases. [Rolos do projetor](VALIDACAO_9_ROLOS_PROJETOR.md) |
-| `RevelarFotogramaSala2` | `ProjecaoSala2` | opacidade em raiz · 5 chaves · 0,90 s | `CompleteReveal` a 0,88 s | Opacidade da tela. O evento libera o registro revelado. |
+| `RevelarFotogramaSala2` | `ProjecaoSala2` | opacidade em raiz · 6 chaves · 0,90 s | `CompleteReveal` no quadro 53 | A tela fica escura até liberar a lente. O evento ativa a leitura somente com os ajustes corretos. [Obturador](VALIDACAO_9_OBTURADOR_SALA2.md) |
 | `RevelarProjecaoFinal` | `ProjecaoFinal` | opacidade em raiz · 5 chaves · 1,20 s | — | Opacidade do fotograma em A Última Sessão. A ordem das imagens e as legendas vêm de FinaleScreening. |
 
 ## Comportamentos e prioridades

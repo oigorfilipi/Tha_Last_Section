@@ -30,6 +30,8 @@ A v1.97 amplia o Corredor de Serviço, integra cinco modelos Blender e anima a l
 
 A v1.98 amplia a Sala 2, integra cinco modelos Blender numa cena editável e anima os rolos do projetor. Em Play Mode, as nove combinações deram os resultados esperados e o registro levou ao Saguão. [Sala 2 ampliada](../Docs/VALIDACAO_7_SALA2.md)
 
+A v1.121 guia o movimento do obturador da Sala 2 em dois trilhos e sincroniza a imagem com a abertura da objetiva. O registro das 22h17 é liberado depois do fim do movimento na combinação correta. [Obturador](../Docs/VALIDACAO_9_OBTURADOR_SALA2.md)
+
 A v1.115 integra os gestos de interação, coleta, empurrão e lanterna à personagem jogável. A ação do mecanismo e o inventário mantêm a resposta imediata. [Gestos e ferramentas](../Docs/VALIDACAO_9_GESTOS_LIA.md)
 
 A v1.119 revisa a gaveta da Administração. A pilha acompanha a bandeja, e os 46 cm de curso terminam com a liberação do protocolo e da faixa de leitura. [Gaveta da Administração](../Docs/VALIDACAO_9_GAVETA_ADMINISTRACAO.md)
