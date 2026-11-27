@@ -6,7 +6,7 @@ A v1.118 revisa as três gavetas do arquivo da fila B no Presente. As etiquetas 
 |---|---|
 | [Prefab Gaveta de bilheteria](../Assets/TheLastSection/Prefabs/Gaveta%20de%20bilheteria.prefab) | A **Folha** leva quatro BoxColliders. A frente cobre a região do puxador, e os outros três cobrem o fundo e as laterais. |
 | [AbrirGavetaBilheteria.anim](../Assets/TheLastSection/Animations/AbrirGavetaBilheteria.anim) | Seis chaves a 60 fps nos quadros **0, 3, 10, 22, 33 e 42**. O curso de **46 cm em 0,70 s** combina partida suave, movimento contínuo e desaceleração no batente. |
-| [GavetasDaBilheteria.overrideController](../Assets/TheLastSection/Animations/GavetasDaBilheteria.overrideController) | As três instâncias usam o novo clipe. A gaveta de protocolo da Administração usa **AbrirGaveta**, de 0,55 s. |
+| [GavetasDaBilheteria.overrideController](../Assets/TheLastSection/Animations/GavetasDaBilheteria.overrideController) | As três instâncias usam o novo clipe. A Administração recebeu a própria variante na v1.119. [Gaveta da Administração](VALIDACAO_9_GAVETA_ADMINISTRACAO.md) |
 | [Gaveta da bilheteria.wav](../Assets/TheLastSection/Audio/Gaveta%20da%20bilheteria.wav) | Efeito original sintetizado, mono de 32 kHz e 0,65 s. O evento do quadro 3 aciona o áudio 3D pelo grupo **Efeitos**. O som tem destrave, atrito e batida de fim de curso. |
 
 A pasta fica inclinada e apoiada na bandeja da gaveta escolhida em **CasoBilheteria**. O ponto de leitura acompanha a pasta e se ativa quando **Abrir** chega ao fim. A troca de época conserva a posição da folha. No Passado, o HUD manda voltar ao Presente para recuperar o registro.

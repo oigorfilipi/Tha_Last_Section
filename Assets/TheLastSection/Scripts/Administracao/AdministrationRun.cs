@@ -15,6 +15,7 @@ namespace TheLastSection
         [SerializeField] private CinemaProjector projector;
         [SerializeField] private Animator drawer;
         [SerializeField] private GameObject archiveNote;
+        [SerializeField] private GameObject archiveReadingMark;
         [SerializeField] private AdministrationCase caseData;
 
         private int files;
@@ -38,14 +39,18 @@ namespace TheLastSection
             Show(AdministrationView.Opening);
         }
 
-        private void Update()
+        private void LateUpdate()
         {
-            if (InPast || !IsOpeningDrawer)
+            if (PauseMenu.IsPaused || InPast || !IsOpeningDrawer)
                 return;
 
             var state = drawer.GetCurrentAnimatorStateInfo(0);
-            if (state.fullPathHash == OpenState && state.normalizedTime >= 1f)
-                archiveNote.SetActive(true);
+            if (state.fullPathHash != OpenState || state.normalizedTime < 1f)
+                return;
+
+            archiveNote.SetActive(true);
+            if (archiveReadingMark != null)
+                archiveReadingMark.SetActive(true);
         }
 
         public bool HasFile(AdministrationFile file) => (files & (1 << (int)file)) != 0;
@@ -69,7 +74,7 @@ namespace TheLastSection
                 case AdministrationAction.Board when !InPast && HasAllFiles && !conclusionConfirmed:
                     Show(AdministrationView.Board);
                     break;
-                case AdministrationAction.Record when !InPast && IsDrawerOpen:
+                case AdministrationAction.Record when !InPast && archiveNote.activeInHierarchy:
                     AdministrationProgress.RecordDiscovery();
                     Show(AdministrationView.Record);
                     break;

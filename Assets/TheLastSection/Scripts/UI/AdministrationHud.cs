@@ -73,7 +73,9 @@ namespace TheLastSection
         private void LateUpdate()
         {
             eraLabel.text = run.InPast ? "PASSADO" : "PRESENTE";
-            objectiveLabel.text = caseData.GuidanceFor(CurrentGoal())?.Objective ?? "Investigue a retirada do rolo";
+            objectiveLabel.text = run.InPast && (run.IsOpeningDrawer || run.IsDrawerOpen)
+                ? "Volte ao Presente para ler o protocolo"
+                : caseData.GuidanceFor(CurrentGoal())?.Objective ?? "Investigue a retirada do rolo";
             fileCountLabel.text = $"Documentos consultados  {run.FileCount}/3";
             interactionLabel.text = playerInteraction.Prompt;
             interactionLabel.enabled = run.View == AdministrationView.None &&

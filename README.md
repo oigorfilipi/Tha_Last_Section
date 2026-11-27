@@ -4,6 +4,10 @@ The Last Section é um quebra-cabeça 3D em primeira pessoa. Num cinema abandona
 
 O projeto é desenvolvido para a V2 de Projeto de Jogos Digitais II da UNITRI. O alvo é Windows e a direção visual é low poly.
 
+## Gaveta da Administração — v1.119
+
+A pilha de protocolos acompanha a bandeja da gaveta. Depois de confirmar a conclusão no quadro, a gaveta percorre 46 cm com um efeito espacial. A faixa no chão indica onde se aproximar para ler após a parada. [Gaveta e protocolo](Docs/VALIDACAO_9_GAVETA_ADMINISTRACAO.md)
+
 ## Gavetas da Bilheteria — v1.118
 
 A gaveta escolhida tem um curso de 46 cm, com som espacial e frenagem no batente. A pasta acompanha a bandeja e pode ser lida ao fim do curso. [Clipes, prefab e validação](Docs/VALIDACAO_9_GAVETAS_BILHETERIA.md)
@@ -433,6 +437,7 @@ Unity 6000.6.6f1, C#, URP 17.6.0, Input System 1.20.0 e Unity UI 2.6.0.
 | `v1.96` | [Depósito ampliado](Docs/VALIDACAO_7_DEPOSITO.md). |
 | `v1.97` | [Corredor de Serviço ampliado](Docs/VALIDACAO_7_CORREDOR.md). |
 | `v1.98` | [Sala 2 ampliada](Docs/VALIDACAO_7_SALA2.md). |
+| `v1.119` | [Gaveta da Administração](Docs/VALIDACAO_9_GAVETA_ADMINISTRACAO.md). |
 | `v1.118` | [Gavetas da Bilheteria](Docs/VALIDACAO_9_GAVETAS_BILHETERIA.md). |
 | `v1.117` | [Porta técnica e grade da Cabine](Docs/VALIDACAO_9_PORTA_GRADE_CABINE.md). |
 | `v1.116` | [Modelo e gesto de Marta](Docs/VALIDACAO_9_MARTA.md). |

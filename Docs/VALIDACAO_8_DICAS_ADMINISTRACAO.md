@@ -10,7 +10,7 @@ A v1.109 revisa a oitava fase. Os horários aparecem no conteúdo dos documentos
 | Controle da rede no Presente | O intervalo observado cobre a interrupção. A hora de impressão do extrato é posterior à medição. |
 | Relatório de encerramento no Presente | Quando a versão oficial foi enviada e qual causa atribuiu à interrupção. |
 
-Depois das três leituras, abra **Cronologia** no Presente. Os botões identificam os documentos pelo nome. Ordene os acontecimentos descritos. A ordem incompatível devolve a contagem do quadro a **0/3**. A ordenação concluída habilita três hipóteses. Uma hipótese incompatível conserva a cronologia e marca o conflito. A hipótese sustentada pelas fontes aciona a gaveta. O protocolo só fica disponível com o movimento terminado.
+Depois das três leituras, abra **Cronologia** no Presente. Os botões identificam os documentos pelo nome. Ordene os acontecimentos descritos. A ordem incompatível devolve a contagem do quadro a **0/3**. A ordenação concluída habilita três hipóteses. Uma hipótese incompatível conserva a cronologia e marca o conflito. A hipótese sustentada pelas fontes aciona a gaveta. Na v1.119, a pilha acompanha a bandeja. A mira no protocolo e a faixa de leitura só ficam disponíveis quando o movimento termina. [Gaveta do protocolo](VALIDACAO_9_GAVETA_ADMINISTRACAO.md)
 
 **J** abre o diário durante a exploração ou na mesa. No quadro, **Documentos** faz a mesma consulta. **H** ou **Dicas** abre ajuda opcional. Solicite cada nível adicional pelo botão ou por **H**. **Esc** preserva o nível. Ao fechar a consulta ou a ajuda, o foco retorna à seleção anterior e o quadro conserva a etapa e os avisos.
 

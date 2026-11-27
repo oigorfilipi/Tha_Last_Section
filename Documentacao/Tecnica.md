@@ -240,7 +240,7 @@ A cena **Administracao** reutiliza o jogador e o projetor. **Versões da adminis
 | `AdministrationHud` | Exibe os documentos com J, as dicas com H e as escolhas. Restaura a seleção ao retornar ao quadro. |
 | `AdministrationProgress` | Salva a conclusão em `TheLastSection.Administracao.Record`. |
 
-Os botões passam 0, 1 e 2 a **SelectBoardOption**. Na primeira etapa correspondem à ordem, ao controle da rede e ao relatório. Na segunda correspondem às três hipóteses de **CasoAdministracao**. O prefab **Gaveta de protocolo** reutiliza o controlador **GavetaBilheteria** e o clip **AbrirGaveta**. A trilha **Folha → Position.z** tem keyframes nos quadros 0, 12 e 33. O protocolo aparece após a abertura completa. O Animator preserva o estado ao trocar de época. A navegação do quadro pula documentos já inseridos e conecta **Dicas**, **Documentos** e **Voltar**. [Pistas e dicas da Administração](../Docs/VALIDACAO_8_DICAS_ADMINISTRACAO.md)
+Os botões passam 0, 1 e 2 a **SelectBoardOption**. Na primeira etapa correspondem à ordem, ao controle da rede e ao relatório. Na segunda correspondem às três hipóteses de **CasoAdministracao**. O prefab **Gaveta de protocolo** usa **GavetaDaAdministracao** e o clipe **AbrirGavetaAdministracao**. **Folha → Position.z** tem chaves nos quadros 0, 4, 13, 27, 37 e 48. A pilha e a mira acompanham a folha. O fim do curso ativa o ponto de leitura e a faixa fixa no chão. O Animator preserva o estado ao trocar de época. [Gaveta e protocolo](../Docs/VALIDACAO_9_GAVETA_ADMINISTRACAO.md) A navegação do quadro pula documentos já inseridos e conecta **Dicas**, **Documentos** e **Voltar**. [Pistas e dicas da Administração](../Docs/VALIDACAO_8_DICAS_ADMINISTRACAO.md)
 
 ## Cobertura e sinalização da Cabine
 

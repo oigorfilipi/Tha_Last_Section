@@ -1,7 +1,8 @@
 # Continuidade do projeto — Passado e Presente / The Last Section
 
 ## Escopo e autorização
-- A v1.118 revisa as gavetas da Bilheteria. A pasta e os colisores acompanham a bandeja, e a leitura é liberada no fim do movimento. A próxima entrega revisa a gaveta da Administração. [Gavetas da Bilheteria](Docs/VALIDACAO_9_GAVETAS_BILHETERIA.md)
+- A v1.119 revisa a gaveta da Administração. A pilha e os colisores acompanham a folha, e a faixa fixa aparece quando o protocolo pode ser lido. A próxima entrega revisa os rolos do projetor temporal. [Gaveta e protocolo](Docs/VALIDACAO_9_GAVETA_ADMINISTRACAO.md)
+- A v1.118 revisa as gavetas da Bilheteria. A pasta e os colisores acompanham a bandeja, e a leitura é liberada no fim do movimento. [Gavetas da Bilheteria](Docs/VALIDACAO_9_GAVETAS_BILHETERIA.md)
 - A v1.117 revisa a porta técnica e a grade da Cabine com curvas de subida, colisores nas folhas e som sincronizado. [Porta e grade](Docs/VALIDACAO_9_PORTA_GRADE_CABINE.md)
 - A v1.116 integra o modelo Blender e o gesto de Marta no Saguão. O depoimento abriu em um cartão inferior, com a personagem visível. [Modelo, clipes e validação](Docs/VALIDACAO_9_MARTA.md)
 - A v1.115 acrescenta à Lia gestos de interação, coleta, empurrão e manuseio da lanterna. [Clipes e validação](Docs/VALIDACAO_9_GESTOS_LIA.md)

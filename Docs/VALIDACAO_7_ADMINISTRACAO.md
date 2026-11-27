@@ -19,7 +19,7 @@ A solução usa os horários **21h40 → 22h17–22h19 → 22h26**, da ordem de 
 
 A [fonte Blender](../Arte/Administracao/Administracao_Aurora.blend) contém **balcão de recepção**, **mesa administrativa**, **pupitre de consultas**, **estante de dossiês**, **gabinete de protocolos** e **painel de cronologia**. O Blender 5.2.2 reabriu a fonte e conferiu as UVs das **182 malhas**. São seis FBX sob `Assets/TheLastSection/Arte/Administracao` e seis prefabs sob `Assets/TheLastSection/Prefabs/Administracao`. [Modelos no Blender](Modelos_Administracao_Blender.png)
 
-Na Hierarchy, **Arquitetura da administração** reúne recepção, consulta, escritório e arquivo de protocolos. As fontes e os mecanismos pertencem aos grupos de época. O gabinete reaproveita os colisores da estrutura, os três keyframes do clip **AbrirGaveta** e o componente que aguarda o fim da abertura. A folha da gaveta percorre **46 cm em 0,55 s**. O conteúdo das três pistas continua no asset **CasoAdministracao**.
+Na Hierarchy, **Arquitetura da administração** reúne recepção, consulta, escritório e arquivo de protocolos. As fontes e os mecanismos pertencem aos grupos de época. Na v1.119, **AbrirGavetaAdministracao** desloca os quatro colisores e a pilha por **46 cm em 0,80 s**. O fim do curso habilita a leitura e a faixa fixa no piso. [Gaveta do protocolo](VALIDACAO_9_GAVETA_ADMINISTRACAO.md) O conteúdo das três pistas continua no asset **CasoAdministracao**.
 
 ## Verificações executadas
 

@@ -4,7 +4,9 @@ Atualizado em **27/11/2026**. Projeto: `I:/1 - Projetos Pessoais/Jogos/ProvaGabr
 
 ## Ponto exato de retomada
 
-- **Bilheteria · Gavetas e registro · v1.118.** Clipe de seis chaves, quatro colisores por gaveta, pasta apoiada na bandeja e som espacial. A próxima entrega revisa a gaveta da Administração. [Gavetas, leitura e validação](VALIDACAO_9_GAVETAS_BILHETERIA.md)
+- **Administração · Gaveta do protocolo · v1.119.** O curso de 46 cm anima a pilha e quatro colisores. A faixa fixa aparece no fim da abertura e indica a aproximação para ler. A próxima entrega revisa os rolos do projetor temporal. [Gaveta e protocolo](VALIDACAO_9_GAVETA_ADMINISTRACAO.md)
+
+- **Bilheteria · Gavetas e registro · v1.118.** Clipe de seis chaves, quatro colisores por gaveta, pasta apoiada na bandeja e som espacial. [Gavetas, leitura e validação](VALIDACAO_9_GAVETAS_BILHETERIA.md)
 
 - **Cabine · Porta técnica e grade · v1.117.** Dois clipes com seis chaves de posição, efeitos sincronizados e vão conferido com a cápsula da Lia. [Clipes, percurso e validação](VALIDACAO_9_PORTA_GRADE_CABINE.md)
 
@@ -439,7 +441,7 @@ Estimativas de escopo restante, a partir dos critérios de cada etapa do [Roadma
 | Cabine · puzzles e dicas | 10% | Jogar com teclado e mouse no executável, conferir o ritmo da porta e da grade, a legibilidade do programa e da placa e o aviso de tentativa incorreta. |
 | A Última Sessão | 10% | Percorrer a fase no executável com teclado e mouse, conferir a escuta, as legendas e os comandos do epílogo. |
 | Arquivo Fechado | 10% | Percorrer a fase no executável com teclado e mouse e conferir a leitura das etiquetas, a ambiência e o som do compartimento. |
-| Administração | 10% | Percorrer a fase no executável com teclado e mouse, conferir os cliques do quadro e ouvir a gaveta. |
+| Administração | 10% | Percorrer a fase no executável com teclado e mouse, conferir a aproximação pela faixa e ouvir os cliques do quadro e a gaveta. |
 | Saguão | 10% | Jogar com teclado e mouse no executável e conferir o enquadramento do depoimento, a leitura do totem, a comparação e a ambiência. |
 | Sala 2 | 10% | Jogar a fase inteira no executável com teclado e mouse e conferir a leitura do fotograma e o áudio da projeção. |
 | Corredor de Serviço | 10% | Jogar a fase inteira no executável com teclado e mouse e conferir a leitura e a ambiência. |
@@ -448,14 +450,14 @@ Estimativas de escopo restante, a partir dos critérios de cada etapa do [Roadma
 | Bilheteria | 10% | Conferir a fase no executável com teclado e mouse, incluindo a mira na pasta, a leitura das etiquetas e a escuta da gaveta. |
 | Bomboniere | 15% | Fazer percurso manual, ajustar som e efeitos dos equipamentos e conferir a área na build Windows. |
 | Puzzles e dicas | 0% | Revisões e validação técnica concluídas. A dificuldade percebida entra no teste manual da campanha. |
-| Modelagem e animações | 32% | Revisar a gaveta da Administração e os demais mecanismos previstos, remodelar os outros personagens e concluir clipes e fontes Blender. |
+| Modelagem e animações | 30% | Revisar os rolos do projetor temporal e os demais mecanismos previstos, remodelar os outros personagens e concluir clipes e fontes Blender. |
 | Lia · Personagem jogável | 10% | Conferir movimento, alcance visual das mãos e encaixes das ferramentas com teclado e mouse no executável. |
 | Iluminação, terror e efeitos | 76% | Estender a iluminação dinâmica e a penumbra às áreas previstas e validar a atmosfera em jogo. |
 | NPCs e interações opcionais | 90% | Conferir a conversa de Marta no executável e adicionar os outros personagens, diálogos e gestos de mobiliário. |
 | Narrativa e cutscenes | 90% | Implementar introdução, Timeline e narrativa ambiental. |
 | Segredos, relíquias e conquistas | 90% | Produzir segredos, implementar conquistas e validar persistência. |
 | Interface e apresentação | 85% | Refazer menus e HUD, animar transições e validar resoluções. |
-| Áudio e efeitos sonoros | 74% | Refinar ambiência, mixagem e transições temporais e ouvir o novo efeito da gaveta no executável. |
+| Áudio e efeitos sonoros | 73% | Refinar ambiência, mixagem e transições temporais e ouvir as gavetas no executável. |
 | Polimento, otimização e testes | 95% | Testar a campanha com jogadores, conferir a dificuldade percebida, medir desempenho e preparar a build e a apresentação. |
 | Mapa interconectado | 100% | Etapa futura com autorização específica. |
 

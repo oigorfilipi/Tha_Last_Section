@@ -139,3 +139,7 @@ Em 27/11/2026, `I:\1 - Projetos Pessoais\Jogos\ProvaGabriel-V2\TheLastSection-Re
 ## Cópia anterior à revisão das gavetas da Bilheteria
 
 Em 27/11/2026, `I:\1 - Projetos Pessoais\Jogos\ProvaGabriel-V2\TheLastSection-Restore-v1.117-Pre-Gavetas` preservou o commit `e57a32f` (`v1.117`), as referências Git e os três ajustes locais. A cópia tem 6.014 arquivos e soma 152.971.770 bytes. Foram verificados 582 hashes SHA-256 e a integridade completa do Git.
+
+## Cópia anterior à revisão da gaveta da Administração
+
+Em 27/11/2026, `I:\1 - Projetos Pessoais\Jogos\ProvaGabriel-V2\TheLastSection-Restore-v1.118-Pre-Gaveta-Administracao` preservou o commit `74ddb5f` (`v1.118`), o histórico Git e três ajustes locais. A cópia tem 6.064 arquivos e 153.662.057 bytes. Foram conferidos 587 hashes SHA-256 e a integridade completa do Git.

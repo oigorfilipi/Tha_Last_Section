@@ -346,7 +346,7 @@ Na v1.99, a recepção leva ao salão dos dois documentos do Presente. No Passad
 
 > Enviado às 22h26. Atribui a interrupção das 22h18 a uma falha elétrica e afirma que a mesma projeção voltou após o reparo.
 
-No quadro **O que aconteceu primeiro?**, Lia distingue o período medido do horário de impressão. A cronologia reúne a ordem assinada, a medição e o relatório enviado. Uma escolha fora da sequência reinicia a ordenação. Depois dos três acertos, **O que os documentos sustentam?** pede a conclusão. A retirada foi planejada e a rede ficou estável. Uma hipótese incompatível conserva a cronologia. A hipótese sustentada pelos documentos aciona a gaveta. O protocolo aparece após o movimento terminar. **J** consulta as fontes e **H** oferece ajuda opcional.
+No quadro **O que aconteceu primeiro?**, Lia distingue o período medido do horário de impressão. A cronologia reúne a ordem assinada, a medição e o relatório enviado. Uma escolha fora da sequência reinicia a ordenação. Depois dos três acertos, **O que os documentos sustentam?** pede a conclusão. A retirada foi planejada e a rede ficou estável. Uma hipótese incompatível conserva a cronologia. A hipótese sustentada pelos documentos aciona a gaveta. A pilha de protocolos se move com a bandeja. Ao fim da abertura, a faixa indica a posição de leitura. **J** consulta as fontes e **H** oferece ajuda opcional.
 
 **Cópia do protocolo · Arquivo fechado**
 
