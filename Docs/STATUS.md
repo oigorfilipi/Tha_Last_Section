@@ -1,10 +1,12 @@
 # Estado para continuidade
 
-Atualizado em **26/11/2026**. Projeto: `I:/1 - Projetos Pessoais/Jogos/ProvaGabriel-V2/My project`.
+Atualizado em **27/11/2026**. Projeto: `I:/1 - Projetos Pessoais/Jogos/ProvaGabriel-V2/My project`.
 
 ## Ponto exato de retomada
 
-- **Lia · Interação, coleta e ferramentas · v1.115.** O corpo e as mãos têm 11 clipes adicionais para alcance, coleta, botões, empurrão e manuseio da lanterna. Passaram as recusas sem gesto, a coleta, o empurrão, o painel, a lanterna e duas passagens completas da campanha. A build Windows abriu o menu. A próxima entrega começa por Marta. [Clipes e validação](VALIDACAO_9_GESTOS_LIA.md)
+- **Marta · Modelo e depoimento · v1.116.** Modelo low-poly com rig e ingresso dobrado. Marta ergue o ingresso durante a conversa no Passado do Saguão. O cartão fica na parte inferior. A próxima entrega artística começa pela porta técnica e pela grade da Cabine. [Modelo, clipes e validação](VALIDACAO_9_MARTA.md)
+
+- **Lia · Interação, coleta e ferramentas · v1.115.** O corpo e as mãos têm 11 clipes adicionais para alcance, coleta, botões, empurrão e manuseio da lanterna. Passaram as recusas sem gesto, a coleta, o empurrão, o painel, a lanterna e duas passagens completas da campanha. A build Windows abriu o menu. [Clipes e validação](VALIDACAO_9_GESTOS_LIA.md)
 
 - **Lia · Locomoção e transições · v1.114.** Os 14 clipes cobrem o corpo e as mãos em repouso, caminhada, corrida, agachada parada e em movimento, salto e aterrissagem. Passaram a mistura pela velocidade, o repouso contra a parede, a pausa, o apoio dos pés, a lanterna, a campanha completa e a abertura da build Windows. [Clipes e validação](VALIDACAO_9_LOCOMOCAO_LIA.md)
 
@@ -434,7 +436,7 @@ Estimativas de escopo restante, a partir dos critérios de cada etapa do [Roadma
 | A Última Sessão | 10% | Percorrer a fase no executável com teclado e mouse, conferir a escuta, as legendas e os comandos do epílogo. |
 | Arquivo Fechado | 10% | Percorrer a fase no executável com teclado e mouse e conferir a leitura das etiquetas, a ambiência e o som do compartimento. |
 | Administração | 10% | Percorrer a fase no executável com teclado e mouse, conferir os cliques do quadro e ouvir a gaveta. |
-| Saguão | 10% | Jogar no executável com teclado e mouse e conferir a leitura do totem, a comparação e a ambiência. |
+| Saguão | 10% | Jogar com teclado e mouse no executável e conferir o enquadramento do depoimento, a leitura do totem, a comparação e a ambiência. |
 | Sala 2 | 10% | Jogar a fase inteira no executável com teclado e mouse e conferir a leitura do fotograma e o áudio da projeção. |
 | Corredor de Serviço | 10% | Jogar a fase inteira no executável com teclado e mouse e conferir a leitura e a ambiência. |
 | Depósito | 10% | Jogar a fase inteira no executável com teclado e mouse, conferir a leitura das placas e acompanhar o áudio durante a manobra. |
@@ -442,10 +444,10 @@ Estimativas de escopo restante, a partir dos critérios de cada etapa do [Roadma
 | Bilheteria | 10% | Conferir a fase no executável com teclado e mouse, incluindo a leitura das etiquetas e a escuta da gaveta. |
 | Bomboniere | 15% | Fazer percurso manual, ajustar som e efeitos dos equipamentos e conferir a área na build Windows. |
 | Puzzles e dicas | 0% | Revisões e validação técnica concluídas. A dificuldade percebida entra no teste manual da campanha. |
-| Modelagem e animações | 42% | Remodelar Marta e os demais NPCs, revisar os mecanismos e completar os clips e fontes Blender previstos. |
+| Modelagem e animações | 38% | Revisar os mecanismos, remodelar os demais personagens e concluir os clipes e fontes Blender previstos. |
 | Lia · Personagem jogável | 10% | Conferir movimento, alcance visual das mãos e encaixes das ferramentas com teclado e mouse no executável. |
 | Iluminação, terror e efeitos | 76% | Estender a iluminação dinâmica e a penumbra às áreas previstas e validar a atmosfera em jogo. |
-| NPCs e interações opcionais | 95% | Adicionar personagens, diálogos, gestos e uso de mobiliário. |
+| NPCs e interações opcionais | 90% | Conferir a conversa de Marta no executável e adicionar os outros personagens, diálogos e gestos de mobiliário. |
 | Narrativa e cutscenes | 90% | Implementar introdução, Timeline e narrativa ambiental. |
 | Segredos, relíquias e conquistas | 90% | Produzir segredos, implementar conquistas e validar persistência. |
 | Interface e apresentação | 85% | Refazer menus e HUD, animar transições e validar resoluções. |

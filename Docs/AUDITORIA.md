@@ -483,3 +483,5 @@ A v1.76 estendeu o kit e o contraste temporal a A Última Sessão. As dez fases 
 **Reestruturação 9 · Locomoção de Lia — v1.114.** O ensaio conferiu a mistura dos clipes pela velocidade da cápsula, a mudança de pose ao agachar, saltar e aterrissar e a resposta ao bloqueio de movimento. A mira e o feixe permaneceram livres, e a campanha voltou a chegar ao epílogo e a Memórias 10/10. [Clipes e validação](VALIDACAO_9_LOCOMOCAO_LIA.md)
 
 **Reestruturação 9 · Gestos e ferramentas de Lia — v1.115.** O ensaio conferiu respostas da porta e do projetor, coletas físicas, empurrão até a placa e o retorno das mãos ao vencer. Passaram a guarda da lanterna com feixe desligado, a pausa, a troca de época e o reequipamento. Duas passagens completas chegaram a Memórias 10/10. [Clipes e demonstração](VALIDACAO_9_GESTOS_LIA.md)
+
+**Reestruturação 9 · Marta no Saguão — v1.116.** O prefab de Marta passou de formas primitivas para cinco malhas com rig. O repouso e o gesto do ingresso usam clipes nativos. A conversa preserva o colisor, a pista e a regra das três fontes. [Evidências do Saguão](VALIDACAO_9_MARTA.md)

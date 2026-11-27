@@ -296,6 +296,8 @@ Na v1.93, Lia pode cruzar a Bomboniere pelas duas passagens da galeria leste. No
 
 > A projeção voltou após uma falha elétrica. O documentário anunciado prosseguiu.
 
+No Passado do Saguão, Marta mostra o ingresso dobrado ao conversar com Lia. O casaco claro retoma a pista visual do fotograma da Sala 2. [Marta no Saguão](../Docs/VALIDACAO_9_MARTA.md)
+
 **Marta · Espectadora da Sala 2**
 
 > A música voltou igual. Na primeira imagem depois da pausa, vi poltronas vazias sob a luz de emergência.

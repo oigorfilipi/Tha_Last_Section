@@ -11,6 +11,9 @@ namespace TheLastSection
         [SerializeField] private FirstPersonController playerController;
         [SerializeField] private PlayerInteraction playerInteraction;
         [SerializeField] private CinemaProjector projector;
+        [SerializeField] private Animator witnessAnimator;
+
+        private static readonly int ShowTicket = Animator.StringToHash("MostrarIngresso");
 
         internal const int RequiredSources = 3;
         private LobbyDocument hintReturn;
@@ -42,6 +45,8 @@ namespace TheLastSection
                     break;
                 case LobbyAction.Witness when InPast:
                     HasWitness = true;
+                    if (witnessAnimator != null && witnessAnimator.isActiveAndEnabled)
+                        witnessAnimator.SetTrigger(ShowTicket);
                     Show(LobbyDocument.Witness);
                     break;
                 case LobbyAction.Receipt when InPast:

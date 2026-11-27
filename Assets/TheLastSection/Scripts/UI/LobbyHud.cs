@@ -28,6 +28,10 @@ namespace TheLastSection
         [SerializeField] private Button nextPhaseButton;
         [SerializeField] private Button replayButton;
         [SerializeField] private Button nextHintButton;
+        [SerializeField] private GameObject witnessPanel;
+        [SerializeField] private Text witnessHeading;
+        [SerializeField] private Text witnessBody;
+        [SerializeField] private Button witnessCloseButton;
 
         private readonly PuzzleHintProgress<LobbyCase.Step> hints = new();
         private LobbyDocument shownDocument;
@@ -97,6 +101,7 @@ namespace TheLastSection
                 LobbyDocument.Comparison => comparison,
                 LobbyDocument.Record => resultButtons,
                 LobbyDocument.Hint => overlay,
+                LobbyDocument.Witness => witnessPanel,
                 _ => null
             };
             var events = EventSystem.current;
@@ -112,6 +117,8 @@ namespace TheLastSection
                 button = nextPhaseButton.IsInteractable() ? nextPhaseButton : replayButton;
             else if (shownDocument == LobbyDocument.Hint)
                 button = closeButton.GetComponent<Button>();
+            else if (shownDocument == LobbyDocument.Witness)
+                button = witnessCloseButton;
 
             events.SetSelectedGameObject(button.gameObject);
         }
@@ -159,12 +166,23 @@ namespace TheLastSection
             var showingHint = document == LobbyDocument.Hint;
             if (nextHintButton != null)
                 nextHintButton.gameObject.SetActive(showingHint && hints.HasMore);
-            overlay.SetActive(document != LobbyDocument.None);
+            var showingWitness = document == LobbyDocument.Witness && witnessPanel != null;
+            if (witnessPanel != null)
+                witnessPanel.SetActive(showingWitness);
+            overlay.SetActive(document != LobbyDocument.None && !showingWitness);
+
+            if (showingWitness)
+            {
+                witnessHeading.text = caseData.WitnessTitle;
+                witnessBody.text = caseData.WitnessBody;
+                return;
+            }
             if (document == LobbyDocument.None)
             {
                 var events = EventSystem.current;
                 var selected = events?.currentSelectedGameObject;
-                if (selected != null && selected.transform.IsChildOf(overlay.transform))
+                if (selected != null && (selected.transform.IsChildOf(overlay.transform) ||
+                    (witnessPanel != null && selected.transform.IsChildOf(witnessPanel.transform))))
                     events.SetSelectedGameObject(null);
                 return;
             }

@@ -222,7 +222,7 @@ A cena **Saguao** reutiliza o jogador, o projetor e o fotograma da Sala 2. **Ver
 | `LobbyHud` | Exibe o objetivo, a consulta com J, as escolhas e a ajuda com H. Restaura a seleção ao retornar da ajuda para a comparação. |
 | `LobbyProgress` | Salva o depoimento em `TheLastSection.Saguao.Record`. |
 
-No prefab **Espectadora Marta**, o Animator **Marta** executa o clip **GestoMarta** em loop. Em **Window → Animation → Animation**, a trilha **Punho → Mao → Position.y** mostra os quadros 0, 78 e 156. A animação move a mão que segura o ingresso.
+Na v1.116, `LobbyRun` dispara **MostrarIngresso** ao aceitar o depoimento de Marta no Passado. No prefab **Espectadora Marta**, o Animator **Marta** alterna entre **Marta_Aguardar** e **GestoMarta** sobre o rig Blender. **LobbyHud** apresenta a conversa no cartão inferior. [Modelo, clipes e validação](../Docs/VALIDACAO_9_MARTA.md)
 
 Os botões de **Comparação de fontes** passam os valores 0, 1 e 2 a **SelectConclusion**. O valor 2 corresponde a **Replacement** em `LobbyConclusion`. A navegação explícita conecta as três respostas, **Dicas** e **Voltar**. O menu de pausa recebe o foco enquanto a exploração está suspensa. O registro da Sala 2 habilita a fase no menu. A conclusão inclui uma página textual em **Memórias**, depois da página ilustrada da Sala 2.
 

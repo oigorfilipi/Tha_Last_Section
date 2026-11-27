@@ -1,7 +1,8 @@
 # Continuidade do projeto — Passado e Presente / The Last Section
 
 ## Escopo e autorização
-- A v1.115 acrescenta à Lia gestos de interação, coleta, empurrão e manuseio da lanterna. A próxima entrega artística começa por Marta. [Clipes e validação](Docs/VALIDACAO_9_GESTOS_LIA.md)
+- A v1.116 integra o modelo Blender e o gesto de Marta no Saguão. O depoimento abriu em um cartão inferior, com a personagem visível. A próxima entrega artística revisa a porta técnica e a grade da Cabine. [Modelo, clipes e validação](Docs/VALIDACAO_9_MARTA.md)
+- A v1.115 acrescenta à Lia gestos de interação, coleta, empurrão e manuseio da lanterna. [Clipes e validação](Docs/VALIDACAO_9_GESTOS_LIA.md)
 - A v1.114 liga a locomoção de Lia à cápsula e ao contato com o chão. O corpo e as mãos têm clipes editáveis e Blend Trees. [Clipes e validação](Docs/VALIDACAO_9_LOCOMOCAO_LIA.md)
 - A v1.113 integra o corpo com rig de Lia, antebraços de primeira pessoa e empunhadura da lanterna em Jogador.prefab. A fonte e o clipe de prova estão no [roteiro de Lia](Docs/VALIDACAO_9_LIA.md).
 - A v1.112 fecha a validação técnica da etapa 8 sobre a versão jogável 1.111.0. Duas passagens completas chegaram ao epílogo, e o perfil reaberto conservou Memórias 10/10. Consulte o [roteiro da campanha](Docs/VALIDACAO_8_PROGRESSAO_CAMPANHA.md).

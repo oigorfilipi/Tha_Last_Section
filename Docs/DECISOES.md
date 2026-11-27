@@ -106,6 +106,7 @@ Atualizado em 19/11/2026. O usuário autorizou a revisão gráfica 2D e as revis
 | D-100 | 26/11/2026 | Usar um corpo Humanoid completo e antebraços próprios para a câmera de Lia. | A camada do corpo evita corte de cabeça na câmera local. A lanterna troca a mão direita livre por uma empunhadura na posição do equipamento. [Modelo e rig de Lia](VALIDACAO_9_LIA.md) |
 | D-101 | 26/11/2026 | Misturar a locomoção de Lia pela velocidade medida e pelo contato da cápsula. | Os clipes do corpo animam o rig e os das mãos animam as âncoras visuais. A câmera e a origem do feixe ficam fora das curvas. [Locomoção de Lia](VALIDACAO_9_LOCOMOCAO_LIA.md) |
 | D-102 | 26/11/2026 | Acionar gestos após a confirmação da ação e manter o feixe separado do modelo da ferramenta. | O mecanismo responde na mesma chamada. A guarda baixa a lanterna visível depois de apagar o feixe, e o reequipamento interrompe a descida. [Gestos de Lia](VALIDACAO_9_GESTOS_LIA.md) |
+| D-103 | 27/11/2026 | Animar Marta quando a conversa do Passado abre o depoimento. | O cartão inferior mantém rosto e ingresso visíveis. A pista entra na hora e pode ser lida após o gesto voltar ao repouso. [Marta no Saguão](VALIDACAO_9_MARTA.md) |
 
 ## Propostas que ainda precisam de decisão
 

@@ -127,3 +127,7 @@ Em 26/11/2026, a cópia física `I:\1 - Projetos Pessoais\Jogos\ProvaGabriel-V2\
 ## Restauração antes dos gestos de Lia
 
 Em 26/11/2026, a cópia física `I:\1 - Projetos Pessoais\Jogos\ProvaGabriel-V2\TheLastSection-Restore-v1.114-Pre-Gestos` preservou a revisão `3c03a24` (`v1.114`), o histórico Git e três ajustes locais. A cópia tem 5.697 arquivos e soma 136.655.901 bytes. A comparação SHA-256 dos 1.346 arquivos das pastas do projeto e a verificação completa do Git passaram. Duplique a pasta antes de abrir na Unity 6000.6.6f1.
+
+## Cópia anterior ao modelo e gesto de Marta
+
+Em 26/11/2026, `I:\1 - Projetos Pessoais\Jogos\ProvaGabriel-V2\TheLastSection-Restore-v1.115-Pre-Marta` preservou o commit `95c9bc3` (`v1.115`), o histórico e os três ajustes locais. A cópia tem 5.821 arquivos e 144.528.041 bytes. Foram conferidos 570 hashes SHA-256 e a integridade completa do Git.

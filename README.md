@@ -4,6 +4,10 @@ The Last Section é um quebra-cabeça 3D em primeira pessoa. Num cinema abandona
 
 O projeto é desenvolvido para a V2 de Projeto de Jogos Digitais II da UNITRI. O alvo é Windows e a direção visual é low poly.
 
+## Marta, modelo e depoimento — v1.116
+
+No Passado do Saguão, Marta ergue o ingresso dobrado ao relatar o que viu na Sala 2. O cartão de leitura fica na parte inferior e o gesto volta ao repouso enquanto o texto segue aberto. [Fonte Blender, clipes e validação](Docs/VALIDACAO_9_MARTA.md)
+
 ## Lia, interação e ferramentas — v1.115
 
 Lia reage ao abrir, pressionar, coletar e empurrar. A lanterna tem gestos de equipar, guardar e acionar o interruptor. [Clipes e demonstração](Docs/VALIDACAO_9_GESTOS_LIA.md)
@@ -421,6 +425,7 @@ Unity 6000.6.6f1, C#, URP 17.6.0, Input System 1.20.0 e Unity UI 2.6.0.
 | `v1.96` | [Depósito ampliado](Docs/VALIDACAO_7_DEPOSITO.md). |
 | `v1.97` | [Corredor de Serviço ampliado](Docs/VALIDACAO_7_CORREDOR.md). |
 | `v1.98` | [Sala 2 ampliada](Docs/VALIDACAO_7_SALA2.md). |
+| `v1.116` | [Modelo e gesto de Marta](Docs/VALIDACAO_9_MARTA.md). |
 | `v1.115` | [Gestos e ferramentas de Lia](Docs/VALIDACAO_9_GESTOS_LIA.md). |
 | `v1.114` | [Locomoção de Lia](Docs/VALIDACAO_9_LOCOMOCAO_LIA.md). |
 | `v1.113` | [Lia, modelo e rig](Docs/VALIDACAO_9_LIA.md). |

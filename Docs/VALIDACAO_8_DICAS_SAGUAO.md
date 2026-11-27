@@ -14,6 +14,8 @@ A v1.108 revisa a sétima fase. O jogador identifica a imagem que Marta viu depo
 
 A mesa no Presente apresenta os três textos juntos após as leituras. O jogador identifica o filme retomado pelo que aparece na abertura. Uma conclusão incompatível mantém a comparação aberta. **Voltar** devolve o controle de exploração. A conclusão correta salva a memória e permite avançar para a Administração.
 
+Na v1.116, o depoimento aparece no cartão inferior e Marta ergue o ingresso enquanto o texto está aberto. O fotograma de **J** continua acessível durante a exploração. [Modelo e gesto de Marta](VALIDACAO_9_MARTA.md)
+
 ## Ajuda opcional
 
 **H** abre uma dica para a meta atual durante a exploração. Na mesa, também é possível usar **Dicas**. Solicite o próximo nível com **H**, com um clique em **Revelar próxima dica** ou com a seta esquerda seguida de **Enter**. A seta direita volta a **Continuar**. **Esc** preserva o nível durante a pausa. Fechar a ajuda na mesa retorna à comparação na seleção anterior e conserva o aviso de uma tentativa incorreta.

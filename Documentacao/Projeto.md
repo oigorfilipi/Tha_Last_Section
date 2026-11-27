@@ -32,6 +32,8 @@ A v1.98 amplia a Sala 2, integra cinco modelos Blender numa cena editável e ani
 
 A v1.115 integra os gestos de interação, coleta, empurrão e lanterna à personagem jogável. A ação do mecanismo e o inventário mantêm a resposta imediata. [Gestos e ferramentas](../Docs/VALIDACAO_9_GESTOS_LIA.md)
 
+A v1.116 remodela Marta. A fonte Blender, o FBX e dois clipes editáveis acompanham a conversa no Passado do Saguão. O ingresso fica visível acima do depoimento. [Modelo, gesto e validação](../Docs/VALIDACAO_9_MARTA.md)
+
 A v1.114 integra a locomoção da personagem jogável. A cápsula informa a velocidade, o contato com o piso e a postura. O corpo e as mãos combinam clipes próprios para os sete movimentos. [Clipes e validação](../Docs/VALIDACAO_9_LOCOMOCAO_LIA.md)
 
 A v1.113 inicia a produção artística da personagem jogável. Lia tem uma fonte Blender, corpo completo com 51 ossos e mãos próprias para primeira pessoa. A mesma instância de Jogador dá acesso a esses recursos nas dez fases. [Modelo e rig de Lia](../Docs/VALIDACAO_9_LIA.md)
