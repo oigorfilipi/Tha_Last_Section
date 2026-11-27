@@ -16,7 +16,7 @@ Na v1.92, `Saguao.unity` usa prefabs com FBX de mobiliário, sinalização e ilu
 
 Na v1.93, `ConcessionEquipment` usa o Animator de cada prefab para abrir, fechar ou acionar o equipamento. Os movimentos ficam nos nove clips de `Animations/Bomboniere` e usam os pivôs nos FBX. O recibo usa a leitura de `LobbyHud` e tem texto editável no asset `CasoSaguao`. [Modelos, keyframes e validação da Bomboniere](../Docs/VALIDACAO_7_BOMBONIERE.md)
 
-Na v1.94, as duas pistas e as três gavetas foram reposicionadas na cena da Bilheteria. `TicketOfficeDrawer` observa o fim do estado **Abrir** do Animator para exibir o registro de retirada. Os guichês e as estantes têm colisores no prefab. O quadro de sessões usa placas Unity editáveis sobre a malha do modelo. [Bilheteria ampliada](../Docs/VALIDACAO_7_BILHETERIA.md)
+Na v1.94, as duas pistas e as três gavetas foram reposicionadas na cena da Bilheteria. Na v1.118, `TicketOfficeDrawer` verifica o fim do estado **Abrir** para liberar a leitura. A pasta e quatro colisores ficam sob a folha móvel. Os guichês e as estantes têm colisores no prefab. O quadro de sessões usa placas Unity editáveis sobre a malha do modelo. [Bilheteria ampliada](../Docs/VALIDACAO_7_BILHETERIA.md)
 
 Na v1.95, a cena Manutencao organiza a arquitetura em entrada, oficina e consulta, e galeria. O quadro, o módulo instalado, o compartimento e o registro foram movidos juntos para preservar o alinhamento do Animator e dos comandos. O evento original **RevealContents** no quadro 35 foi confirmado em Play Mode. [Manutenção ampliada](../Docs/VALIDACAO_7_MANUTENCAO.md)
 
@@ -496,7 +496,7 @@ Selecione **Porta técnica**, **Grade do corredor técnico** ou **Compartimento 
 | `AbrirGradeCabine` | 0, 6, 15, 31, 48 e 66 | 1,24 → 1,24 → 1,46 → 2,65 → 3,60 → 3,82 |
 | `AbrirCompartimento` | 0, 9 e 36 | 0,67 → 0,88 → 1,83 |
 
-Na Bilheteria, selecione uma gaveta e abra o clip **AbrirGaveta** na janela Animation. A trilha **Folha → Position.z** tem os quadros 0, 12 e 33, com deslocamento de 0 até −0,46.
+Na Bilheteria, selecione uma gaveta e abra **AbrirGavetaBilheteria** na janela Animation. **Folha → Position.z** tem chaves em 0, 3, 10, 22, 33 e 42, com curso de 0,46 m. O som usa o grupo **Efeitos** e começa no quadro 3. [Gavetas da Bilheteria](../Docs/VALIDACAO_9_GAVETAS_BILHETERIA.md)
 
 Na Manutenção, selecione **Compartimento do registro** e abra **AbrirPainelManutencao**. A trilha **Folha → Position.y** tem os quadros 0, 9 e 36, com altura local de 1,16 até 2,59. O evento `RevealContents` no quadro 35 encontra `CompartmentRelease` no mesmo GameObject do Animator e ativa o registro associado no Inspector. O Animator conserva seu estado ao desativar o grupo Presente. Ao editar os keyframes, confira que a tampa libera a abertura antes do evento.
 

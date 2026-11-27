@@ -10,7 +10,7 @@ A v1.103 revisa a segunda fase da campanha. O canhoto e o mapa passam a identifi
 | Mapa no guichê 2 do Passado | Cada faixa de assentos tem uma série. A tabela aparece em ordem diferente da disposição física das gavetas. |
 | Etiquetas do arquivo no Presente | A série identifica a gaveta. As três etiquetas aparecem tanto no móvel quanto no texto da mira. |
 
-O jogador pode começar por qualquer uma das duas pistas. **J** consulta apenas as que já foram lidas. Depois de encontrar as duas, a interação com as gavetas fica disponível. Uma tentativa incorreta indica que a gaveta ficou fechada e permite tentar de novo. O registro das 22h17 só fica acessível depois de terminar o movimento de abertura da gaveta.
+O jogador pode começar por qualquer uma das duas pistas. **J** consulta apenas as que já foram lidas. Depois de encontrar as duas, a interação com as gavetas fica disponível. Uma tentativa incorreta indica que a gaveta ficou fechada e permite tentar de novo. O registro das 22h17 só fica acessível depois de terminar o movimento de abertura. Na v1.118, mire na pasta inclinada dentro da bandeja. [Gavetas e registro](VALIDACAO_9_GAVETAS_BILHETERIA.md)
 
 ## Ajuda opcional
 

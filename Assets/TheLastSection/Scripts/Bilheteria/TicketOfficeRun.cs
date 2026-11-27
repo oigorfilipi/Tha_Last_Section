@@ -26,6 +26,7 @@ namespace TheLastSection
         [SerializeField] private FirstPersonController playerController;
         [SerializeField] private PlayerInteraction playerInteraction;
         [SerializeField] private GameObject record;
+        [SerializeField] private Transform recordDisplay;
 
         private DrawerPosition? selectedDrawer;
 
@@ -56,7 +57,7 @@ namespace TheLastSection
                 case TicketOfficeDocument.Map:
                     HasMap = true;
                     break;
-                case TicketOfficeDocument.Record when IsDrawerOpen:
+                case TicketOfficeDocument.Record when IsDrawerOpen && record.activeInHierarchy:
                     IsComplete = true;
                     TicketOfficeProgress.RecordDiscovery();
                     break;
@@ -103,6 +104,12 @@ namespace TheLastSection
 
             selectedDrawer = drawer;
             return true;
+        }
+
+        internal void AttachRecord(DrawerPosition drawer, Transform leaf)
+        {
+            if (drawer == caseData.Solution && recordDisplay != null && recordDisplay.parent != leaf)
+                recordDisplay.SetParent(leaf, false);
         }
 
         internal void RevealRecord(DrawerPosition drawer)

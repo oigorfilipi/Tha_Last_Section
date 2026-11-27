@@ -70,9 +70,12 @@ namespace TheLastSection
             var inPast = projector.CurrentEra == CinemaEra.Past;
             var step = CurrentGuidance(inPast);
             eraLabel.text = inPast ? "PASSADO" : "PRESENTE";
-            objectiveLabel.text = !inPast && run.TriedWrongDrawer
-                ? "Essa gaveta está fechada. Reveja as pistas com [J]."
-                : step?.Objective ?? "Investigue os arquivos da sessão";
+            if (inPast && (run.IsOpeningDrawer || run.IsDrawerOpen))
+                objectiveLabel.text = "Volte ao Presente para recuperar o registro";
+            else if (!inPast && run.TriedWrongDrawer)
+                objectiveLabel.text = "Essa gaveta está fechada. Reveja as pistas com [J].";
+            else
+                objectiveLabel.text = step?.Objective ?? "Investigue os arquivos da sessão";
             var found = (run.HasTicket ? 1 : 0) + (run.HasMap ? 1 : 0);
             clueLabel.text = found > 0 ? $"Pistas  {found}/2   [J] Consultar" : "Pistas  0/2";
             if (run.Document == TicketOfficeDocument.None && !PauseMenu.IsPaused &&

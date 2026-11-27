@@ -10,7 +10,8 @@ As 14 curvas originais somam 54 keyframes. Os campos editáveis por eixo que rep
 |---|---|---|---|---|
 | `AbrirArquivo` | `Arquivo` | posição em `Folha` · 3 chaves · 0,60 s | `RevealContents` a 0,58 s | Compartimento do rolo B em Arquivo Fechado. O evento mostra o rolo quando a tampa libera o acesso. |
 | `AbrirCompartimento` | `Compartimento` | posição em `Folha` · 3 chaves · 0,60 s | `RevealFragment` a 0,58 s | Compartimento de Helena na Cabine. O evento ativa o fragmento. |
-| `AbrirGaveta` | `GavetaBilheteria` | posição em `Folha` · 3 chaves · 0,55 s | — | Gavetas da Bilheteria e da Administração. Desde a v1.85, as duas esperam o Animator chegar ao fim antes de liberar a leitura. |
+| `AbrirGaveta` | `GavetaBilheteria` | posição em `Folha` · 3 chaves · 0,55 s | — | Gaveta da Administração. O fim do clipe libera o protocolo. |
+| `AbrirGavetaBilheteria` | `GavetasDaBilheteria` | posição em `Folha` · 6 chaves · 0,70 s | `PlayAnimationSound` no quadro 3 | Variante da Bilheteria. O fim do curso habilita a leitura da pasta. |
 | `AbrirGrade` | `Grade` | posição em `Folha` · 3 chaves · 0,85 s | `PlayAnimationSound` a 0,02 s | Saída lateral do Corredor de Serviço. |
 | `AbrirGradeCabine` | `GradeCabine` | posição em `Folha` · 6 chaves · 1,10 s | `PlayAnimationSound` no quadro 6 | Variante da Cabine, aplicada pelo Animator Override Controller. |
 | `AbrirObturador` | `Obturador` | posição em `Folha` · 3 chaves · 0,85 s | — | Projetor de fotogramas da Sala 2 e de A Última Sessão. |
@@ -27,7 +28,7 @@ As 14 curvas originais somam 54 keyframes. Os campos editáveis por eixo que rep
 
 | Prioridade | O que foi encontrado | Critério para a próxima implementação |
 |---|---|---|
-| Alta · Bilheteria | TicketOfficeRun ativa o registro e aceita sua interação enquanto o Animator ainda está no início do clip de 0,55 s. Um teste isolado com o código C# do projeto acionou a gaveta e registrou a vitória em progresso normalizado 0. | No Editor, reproduzir a mira durante a abertura e conferir a colisão. A v1.85 bloqueia a leitura até o fim da abertura. Os casos isolados passaram. Testar a mira e a folga na Unity. [Correção](VALIDACAO_2C3_BILHETERIA.md#sincronização-da-gaveta-na-v185) |
+| Alta · Bilheteria | A v1.118 sincroniza a frente, o fundo, as laterais e a pasta com a folha móvel. A leitura só é habilitada no fim do estado **Abrir** no Presente. | Conferir a mira e a escuta com teclado e mouse no executável. [Gavetas da Bilheteria](VALIDACAO_9_GAVETAS_BILHETERIA.md) |
 | Alta · portas, grades e tampas | A folha animada, a passagem física, o som e o estado de gameplay têm tempos próprios. Os eventos do Arquivo, Manutenção e compartimento de Helena disparam perto do último frame do clip. | Ajustar o ponto de liberação de acordo com a folga física. Testar aproximação durante a abertura, pausa, reinício, troca de época e coleta após reabrir a passagem. |
 | Alta · Lia e ferramentas | A v1.115 acrescenta 11 clipes de gesto sobre os clipes de locomoção. As camadas de interação e lanterna controlam as âncoras visuais. [Gestos de Lia](VALIDACAO_9_GESTOS_LIA.md). | Conferir manualmente o alcance das mãos e o encaixe da lanterna. |
 | Média · Marta | A v1.116 usa `Marta_Aguardar` em loop e `GestoMarta` na conversa. Os clipes a 30 fps animam tronco, cabeça e braços. | Conferir o enquadramento durante a conversa no executável. [Modelo e clipes de Marta](VALIDACAO_9_MARTA.md) |

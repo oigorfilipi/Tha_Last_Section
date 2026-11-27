@@ -11,7 +11,7 @@ A v1.94 amplia a segunda fase em `Assets/TheLastSection/Scenes/Bilheteria.unity`
 | Guichê 2 | No Passado, o mapa associa os assentos **03 e 04** à gaveta central. As grades ficam visíveis nessa época. |
 | Passagem de serviço e arquivo | O pórtico central dá acesso às estantes e às três gavetas. A leitura do registro da gaveta central grava a memória e libera a Manutenção. |
 
-O registro de retirada aparece ao terminar o clip **AbrirGaveta** de **0,55 s**. Os vínculos do Animator e do caso da Bilheteria ficam disponíveis na cena e no Inspector.
+Na v1.118, a pasta acompanha o curso de 46 cm e a leitura só é liberada ao terminar **AbrirGavetaBilheteria**, de 0,70 s. Os vínculos do Animator e do caso ficam disponíveis no Inspector. [Gavetas e registro](VALIDACAO_9_GAVETAS_BILHETERIA.md)
 
 ## Modelos editáveis
 

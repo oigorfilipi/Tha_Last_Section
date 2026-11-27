@@ -135,3 +135,7 @@ Em 26/11/2026, `I:\1 - Projetos Pessoais\Jogos\ProvaGabriel-V2\TheLastSection-Re
 ## Cópia anterior à revisão da porta e da grade da Cabine
 
 Em 27/11/2026, `I:\1 - Projetos Pessoais\Jogos\ProvaGabriel-V2\TheLastSection-Restore-v1.116-Pre-Porta-Grade` preservou o commit `4a28bf9` (`v1.116`), as referências Git e os três ajustes locais. A cópia tem 5.971 arquivos e 152.302.167 bytes. Passaram 578 verificações SHA-256 e a verificação completa do Git.
+
+## Cópia anterior à revisão das gavetas da Bilheteria
+
+Em 27/11/2026, `I:\1 - Projetos Pessoais\Jogos\ProvaGabriel-V2\TheLastSection-Restore-v1.117-Pre-Gavetas` preservou o commit `e57a32f` (`v1.117`), as referências Git e os três ajustes locais. A cópia tem 6.014 arquivos e soma 152.971.770 bytes. Foram verificados 582 hashes SHA-256 e a integridade completa do Git.

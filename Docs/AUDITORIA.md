@@ -487,3 +487,5 @@ A v1.76 estendeu o kit e o contraste temporal a A Última Sessão. As dez fases 
 **Reestruturação 9 · Marta no Saguão — v1.116.** O prefab de Marta passou de formas primitivas para cinco malhas com rig. O repouso e o gesto do ingresso usam clipes nativos. A conversa preserva o colisor, a pista e a regra das três fontes. [Evidências do Saguão](VALIDACAO_9_MARTA.md)
 
 **Reestruturação 9 · Porta técnica e grade da Cabine — v1.117.** Os clipes têm seis chaves e efeito no início da subida. O ensaio mediu o vão e confirmou bloqueio, travessia em pé, pausa, troca de época e reinício. [Porta e grade da Cabine](VALIDACAO_9_PORTA_GRADE_CABINE.md)
+
+**Reestruturação 9 · Gavetas da Bilheteria — v1.118.** A folha carrega frente, fundo, laterais e pasta. O fim do estado **Abrir** libera a leitura. O clipe exclusivo tem seis chaves e um evento de áudio espacial. [Gavetas da Bilheteria](VALIDACAO_9_GAVETAS_BILHETERIA.md)

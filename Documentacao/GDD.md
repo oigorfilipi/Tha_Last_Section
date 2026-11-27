@@ -131,7 +131,7 @@ O registro de Inês revela a retirada da lata às 22h17. Encontrá-lo registra a
 > Assentos 03 e 04 · Gaveta central
 > Assentos 05 e 06 · Gaveta direita
 
-A solução é a **gaveta central**, correspondente ao assento 04. A interação é oferecida quando Lia conhece as duas pistas. Uma escolha incorreta mantém a gaveta fechada e sugere consultar as pistas com **J**. Depois de abri-la, Lia ainda precisa ler o registro. A leitura conclui a fase e libera a entrada no arquivo de memórias.
+A série **C-42** corresponde ao assento 04 e identifica a gaveta central. A interação é oferecida quando Lia conhece as duas pistas. Uma escolha incorreta mantém a gaveta fechada e sugere consultar as pistas com **J**. Ao fim da abertura, Lia pode ler a pasta apoiada na bandeja. A leitura conclui a fase e libera a entrada no arquivo de memórias.
 
 **Registro de retirada**
 

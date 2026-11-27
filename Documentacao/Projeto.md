@@ -356,7 +356,7 @@ A entrega 1C fecha o percurso da cabine com uma memória que revela a próxima p
 
 ## Expansão v1.4 · 12/11/2026
 
-Após a validação da cabine, a Fase 2 entrou como cena própria. A memória salva da Fase 1 libera o botão **Bilheteria**. A nova investigação cruza o canhoto do presente com o mapa de assentos do passado. A gaveta correta abre com um Animation Clip de três keyframes. A leitura do registro fecha a fase e o disponibiliza no arquivo de memórias.
+Após a validação da cabine, a Fase 2 entrou como cena própria. A memória salva da Fase 1 libera o botão **Bilheteria**. A nova investigação cruza o canhoto do presente com o mapa de assentos do passado. A gaveta correta abre. Na v1.118, o clipe tem seis keyframes e a pasta acompanha a bandeja. A leitura após o fim do movimento fecha a fase e disponibiliza o registro no arquivo de memórias. [Gavetas da Bilheteria](../Docs/VALIDACAO_9_GAVETAS_BILHETERIA.md)
 
 | Verificação da Bilheteria | Resultado esperado |
 |---|---|

@@ -4,7 +4,9 @@ Atualizado em **27/11/2026**. Projeto: `I:/1 - Projetos Pessoais/Jogos/ProvaGabr
 
 ## Ponto exato de retomada
 
-- **Cabine · Porta técnica e grade · v1.117.** Dois clipes com seis chaves de posição, efeitos sincronizados e vão conferido com a cápsula da Lia. A próxima entrega revisa as gavetas da Bilheteria. [Clipes, percurso e validação](VALIDACAO_9_PORTA_GRADE_CABINE.md)
+- **Bilheteria · Gavetas e registro · v1.118.** Clipe de seis chaves, quatro colisores por gaveta, pasta apoiada na bandeja e som espacial. A próxima entrega revisa a gaveta da Administração. [Gavetas, leitura e validação](VALIDACAO_9_GAVETAS_BILHETERIA.md)
+
+- **Cabine · Porta técnica e grade · v1.117.** Dois clipes com seis chaves de posição, efeitos sincronizados e vão conferido com a cápsula da Lia. [Clipes, percurso e validação](VALIDACAO_9_PORTA_GRADE_CABINE.md)
 
 - **Marta · Modelo e depoimento · v1.116.** Modelo low-poly com rig e ingresso dobrado. Marta ergue o ingresso durante a conversa no Passado do Saguão. O cartão fica na parte inferior. [Modelo, clipes e validação](VALIDACAO_9_MARTA.md)
 
@@ -443,17 +445,17 @@ Estimativas de escopo restante, a partir dos critérios de cada etapa do [Roadma
 | Corredor de Serviço | 10% | Jogar a fase inteira no executável com teclado e mouse e conferir a leitura e a ambiência. |
 | Depósito | 10% | Jogar a fase inteira no executável com teclado e mouse, conferir a leitura das placas e acompanhar o áudio durante a manobra. |
 | Manutenção | 10% | Fazer o percurso com teclado e mouse no executável, conferir a leitura das legendas do quadro e ouvir o teste e a tampa. |
-| Bilheteria | 10% | Conferir a fase no executável com teclado e mouse, incluindo a leitura das etiquetas e a escuta da gaveta. |
+| Bilheteria | 10% | Conferir a fase no executável com teclado e mouse, incluindo a mira na pasta, a leitura das etiquetas e a escuta da gaveta. |
 | Bomboniere | 15% | Fazer percurso manual, ajustar som e efeitos dos equipamentos e conferir a área na build Windows. |
 | Puzzles e dicas | 0% | Revisões e validação técnica concluídas. A dificuldade percebida entra no teste manual da campanha. |
-| Modelagem e animações | 35% | Revisar as gavetas e os demais mecanismos previstos, remodelar os outros personagens e concluir clipes e fontes Blender. |
+| Modelagem e animações | 32% | Revisar a gaveta da Administração e os demais mecanismos previstos, remodelar os outros personagens e concluir clipes e fontes Blender. |
 | Lia · Personagem jogável | 10% | Conferir movimento, alcance visual das mãos e encaixes das ferramentas com teclado e mouse no executável. |
 | Iluminação, terror e efeitos | 76% | Estender a iluminação dinâmica e a penumbra às áreas previstas e validar a atmosfera em jogo. |
 | NPCs e interações opcionais | 90% | Conferir a conversa de Marta no executável e adicionar os outros personagens, diálogos e gestos de mobiliário. |
 | Narrativa e cutscenes | 90% | Implementar introdução, Timeline e narrativa ambiental. |
 | Segredos, relíquias e conquistas | 90% | Produzir segredos, implementar conquistas e validar persistência. |
 | Interface e apresentação | 85% | Refazer menus e HUD, animar transições e validar resoluções. |
-| Áudio e efeitos sonoros | 75% | Refinar ambiência, mixagem e transições temporais. |
+| Áudio e efeitos sonoros | 74% | Refinar ambiência, mixagem e transições temporais e ouvir o novo efeito da gaveta no executável. |
 | Polimento, otimização e testes | 95% | Testar a campanha com jogadores, conferir a dificuldade percebida, medir desempenho e preparar a build e a apresentação. |
 | Mapa interconectado | 100% | Etapa futura com autorização específica. |
 
