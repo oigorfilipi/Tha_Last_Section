@@ -1,7 +1,8 @@
 # Continuidade do projeto — Passado e Presente / The Last Section
 
 ## Escopo e autorização
-- A v1.121 revisa o obturador da Sala 2. A folha corre por duas guias e a projeção aparece depois de liberar a objetiva. A próxima entrega revisa a tampa do compartimento do rolo B em Arquivo Fechado. [Obturador da Sala 2](Docs/VALIDACAO_9_OBTURADOR_SALA2.md)
+- A v1.122 revisa a tampa do rolo B em Arquivo Fechado. As guias e o alojamento dão espaço ao curso de 89 cm. O rolo e a faixa aparecem depois da parada. A próxima entrega revisa a tampa do compartimento do registro da Manutenção. [Tampa do rolo B](Docs/VALIDACAO_9_TAMPA_ROLO_B.md)
+- A v1.121 revisa o obturador da Sala 2. A folha corre por duas guias e a projeção aparece depois de liberar a objetiva. [Obturador da Sala 2](Docs/VALIDACAO_9_OBTURADOR_SALA2.md)
 - A v1.120 revisa os rolos do projetor temporal nas dez fases. O Animator conclui a volta antes de atender trocas em sequência, e o som vem da carcaça. [Rolos do projetor temporal](Docs/VALIDACAO_9_ROLOS_PROJETOR.md)
 - A v1.119 revisa a gaveta da Administração. A pilha e os colisores acompanham a folha, e a faixa fixa aparece quando o protocolo pode ser lido. [Gaveta e protocolo](Docs/VALIDACAO_9_GAVETA_ADMINISTRACAO.md)
 - A v1.118 revisa as gavetas da Bilheteria. A pasta e os colisores acompanham a bandeja, e a leitura é liberada no fim do movimento. [Gavetas da Bilheteria](Docs/VALIDACAO_9_GAVETAS_BILHETERIA.md)

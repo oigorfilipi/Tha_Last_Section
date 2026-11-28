@@ -112,6 +112,7 @@ Atualizado em 19/11/2026. O usuário autorizou a revisão gráfica 2D e as revis
 | D-106 | 27/11/2026 | Montar a pilha e a mira na folha móvel da Administração e manter a faixa na posição de aproximação do gabinete. | O fim do estado **Abrir**, no Presente, ativa a leitura e a faixa no chão. O clipe de 0,80 s usa o efeito da Bilheteria com afinação mais grave. [Gaveta da Administração](VALIDACAO_9_GAVETA_ADMINISTRACAO.md) |
 | D-107 | 27/11/2026 | Enfileirar uma volta dos rolos pelo trigger do Animator durante a volta em andamento. | A troca acontece na interação validada. O Animator conclui a volta antes da repetição. O áudio 3D toca a partir da carcaça a cada confirmação. [Rolos do projetor](VALIDACAO_9_ROLOS_PROJETOR.md) |
 | D-108 | 27/11/2026 | Iniciar a revelação visual depois de liberar a objetiva na Sala 2. | A chapa corre em duas guias fixas. As imagens de diagnóstico usam a mesma entrada da imagem correta. O registro só é ativado no quadro 53 com a solução. [Obturador](VALIDACAO_9_OBTURADOR_SALA2.md) |
+| D-109 | 28/11/2026 | Guiar a tampa do rolo B por um alojamento com espaço para a chapa e o puxador. | Os colisores acompanham as peças. A tampa para no quadro 50, e o evento do quadro 53 ativa o rolo B e a faixa. [Tampa do rolo B](VALIDACAO_9_TAMPA_ROLO_B.md) |
 
 ## Propostas que ainda precisam de decisão
 

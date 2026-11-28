@@ -265,7 +265,9 @@ A cena **ArquivoFechado** reutiliza o jogador e o projetor. **Versões do arquiv
 
 Em **Investigação do arquivo**, as listas **Past Slots** e **Present Slots** seguem a ordem física das posições 1, 2 e 3. Em **CasoArquivo**, os campos **First/Second/Third Position** configuram a sequência do leitor e **First/Second/Third Marker** definem o símbolo esperado em cada leitura. Use cada posição e cada símbolo uma vez e atualize a ficha, as dicas diretas e o GDD. **Reader Order Label**, no HUD, recebe do mesmo asset o texto da placa. [Pistas e dicas do Arquivo Fechado](../Docs/VALIDACAO_8_DICAS_ARQUIVO.md)
 
-No objeto **Compartimento do rolo B**, o Animator **Arquivo** aciona o clip **AbrirArquivo**. Na janela **Animation**, a trilha **Folha → Position.y** tem keyframes nos quadros 0, 9 e 36, com alturas locais 0, 0,15 e 0,89. O BoxCollider acompanha a tampa. No quadro 35, o evento **RevealContents** do clipe invoca o **CompartmentRelease** no mesmo objeto do Animator. O campo **Contents** aponta para **Rolo B**, inicialmente inativo. O Animator conserva o estado ao desativar o Presente.
+No objeto **Compartimento do rolo B**, o Animator **Arquivo** aciona **AbrirArquivo**. A trilha **Folha → Position.y** tem chaves nos quadros 0, 4, 12, 25, 39, 50 e 57. A folha e o puxador levam BoxColliders. As guias, o alojamento e o apoio da lata ficam fixos na cena.
+
+No quadro 4, **PlayAnimationSound** toca o efeito 3D no alojamento. Depois de a tampa parar no quadro 50, **RevealContents** chama **CompartmentRelease** no quadro 53. O campo **Contents** aponta para **Rolo B**, que inclui a faixa e é ativado pelo evento. O Animator conserva a posição ao desativar o Presente. [Clipes, medidas e validação](../Docs/VALIDACAO_9_TAMPA_ROLO_B.md)
 
 ## A Última Sessão
 

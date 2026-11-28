@@ -151,3 +151,7 @@ Em 27/11/2026, `I:\1 - Projetos Pessoais\Jogos\ProvaGabriel-V2\TheLastSection-Re
 ## Cópia anterior à revisão do obturador da Sala 2
 
 Em 27/11/2026, `I:\1 - Projetos Pessoais\Jogos\ProvaGabriel-V2\TheLastSection-Restore-v1.120-Pre-Obturador-Sala2` preservou o commit `87f85ce` (`v1.120`), o histórico e três ajustes locais. Os 6.105 arquivos somam 160.940.526 bytes. A comparação por SHA-256 dos arquivos da cópia e a verificação completa da integridade do Git passaram.
+
+## Cópia anterior à revisão da tampa do rolo B
+
+Em 28/11/2026, `I:\1 - Projetos Pessoais\Jogos\ProvaGabriel-V2\TheLastSection-Restore-v1.121-Pre-Tampa-Rolo-B` preservou o commit `c101084` (`v1.121`), o histórico e três ajustes locais. Os 6.141 arquivos somam 163.502.110 bytes. A comparação SHA-256 dos arquivos da cópia e a verificação completa da integridade do Git passaram.

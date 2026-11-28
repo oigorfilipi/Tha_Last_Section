@@ -4,6 +4,8 @@ A v1.100 amplia a nona fase da campanha em `Assets/TheLastSection/Scenes/Arquivo
 
 A v1.110 revisa a ficha, as placas e a sequência do leitor. Para jogar a revisão atual, use o [roteiro de pistas e dicas do Arquivo Fechado](VALIDACAO_8_DICAS_ARQUIVO.md).
 
+A v1.122 revisa a animação e a folga física do compartimento. [Tampa do rolo B](VALIDACAO_9_TAMPA_ROLO_B.md)
+
 ## Percurso
 
 | Área | Referência no jogo |

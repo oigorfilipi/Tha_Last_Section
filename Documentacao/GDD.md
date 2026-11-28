@@ -378,7 +378,7 @@ Na v1.100, Lia passa pelos fichários e encontra a ficha de Helena na mesa a oes
 >
 > Veja na placa do leitor em que ordem ele percorre as posições numeradas.
 
-No Passado, Lia seleciona dois porta-rolos para trocá-los de posição. Uma luz verde indica a primeira seleção, que pode ser cancelada com **E** sobre o mesmo porta-rolos. A disposição aparece nas duas épocas. No Presente, o leitor verifica as posições **2, 3 e 1**. A leitura aceita **Círculo, Barra e Triângulo** nessa sequência. Depois da abertura da tampa, Lia recolhe o rolo B.
+No Passado, Lia seleciona dois porta-rolos para trocá-los de posição. Uma luz verde indica a primeira seleção, que pode ser cancelada com **E** sobre o mesmo porta-rolos. A disposição aparece nas duas épocas. No Presente, o leitor verifica as posições **2, 3 e 1**. A leitura aceita **Círculo, Barra e Triângulo** nessa sequência. A tampa sobe pelas guias do compartimento. Quando ela para, Lia vê a faixa de aproximação e pode recolher o rolo B.
 
 **Rolo B · A outra metade**
 

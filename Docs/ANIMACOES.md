@@ -8,7 +8,7 @@ As 14 curvas originais somam 54 keyframes. Os campos editáveis por eixo que rep
 
 | Clip | Controller | Curvas gravadas | Evento | Uso |
 |---|---|---|---|---|
-| `AbrirArquivo` | `Arquivo` | posição em `Folha` · 3 chaves · 0,60 s | `RevealContents` a 0,58 s | Compartimento do rolo B em Arquivo Fechado. O evento mostra o rolo quando a tampa libera o acesso. |
+| `AbrirArquivo` | `Arquivo` | posição em `Folha` · 7 chaves · 0,95 s | `PlayAnimationSound` no quadro 4 · `RevealContents` no 53 | A tampa sobe 89 cm entre duas guias. O rolo B e a faixa aparecem depois da parada. [Tampa do rolo B](VALIDACAO_9_TAMPA_ROLO_B.md) |
 | `AbrirCompartimento` | `Compartimento` | posição em `Folha` · 3 chaves · 0,60 s | `RevealFragment` a 0,58 s | Compartimento de Helena na Cabine. O evento ativa o fragmento. |
 | `AbrirGaveta` | `GavetaBilheteria` | posição em `Folha` · 3 chaves · 0,55 s | — | Clipe-base das sobreposições da Bilheteria e da Administração. |
 | `AbrirGavetaAdministracao` | `GavetaDaAdministracao` | posição em `Folha` · 6 chaves · 0,80 s | `PlayAnimationSound` no quadro 4 | A pilha acompanha a bandeja. A faixa e a leitura são habilitadas no fim do curso. |

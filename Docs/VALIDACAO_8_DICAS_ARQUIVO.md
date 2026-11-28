@@ -2,6 +2,8 @@
 
 A v1.110 revisa a nona fase. O jogador cruza a ficha de Helena com a sequência de leitura da estação de conservação. As posições numeradas aparecem acima dos três porta-rolos nas duas épocas.
 
+A v1.122 revisa o alojamento, o curso e os colisores da tampa. A lata e a faixa aparecem quando a tampa para. [Revisão da tampa do rolo B](VALIDACAO_9_TAMPA_ROLO_B.md)
+
 ## Pistas e comandos
 
 | Fonte | O que permite deduzir |

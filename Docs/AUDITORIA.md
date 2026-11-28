@@ -495,3 +495,5 @@ A v1.76 estendeu o kit e o contraste temporal a A Última Sessão. As dez fases 
 **Reestruturação 9 · Rolos do projetor temporal — v1.120.** O clipe tem sete chaves por rolo e 0,95 s de duração. O Animator segura a próxima volta enquanto o clipe atual termina. Um mesmo prefab leva as curvas, as marcas e a fonte na carcaça às dez fases. [Rolos do projetor](VALIDACAO_9_ROLOS_PROJETOR.md)
 
 **Reestruturação 9 · Obturador da Sala 2 — v1.121.** A folha corre por duas guias, passa à frente da objetiva e mantém 34 cm de curso. A tela aparece depois de liberar o vidro nos três resultados. [Obturador e validação](VALIDACAO_9_OBTURADOR_SALA2.md)
+
+**Reestruturação 9 · Tampa do rolo B — v1.122.** A tampa e o puxador percorrem 89 cm com dois colisores móveis. As guias deixam um vão de 93,4 × 60,5 cm. A revelação do rolo e da faixa ocorre após a tampa parar. [Tampa do rolo B](VALIDACAO_9_TAMPA_ROLO_B.md)
