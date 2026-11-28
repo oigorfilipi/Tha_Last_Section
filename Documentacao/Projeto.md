@@ -30,6 +30,8 @@ A v1.97 amplia o Corredor de Serviço, integra cinco modelos Blender e anima a l
 
 A v1.98 amplia a Sala 2, integra cinco modelos Blender numa cena editável e anima os rolos do projetor. Em Play Mode, as nove combinações deram os resultados esperados e o registro levou ao Saguão. [Sala 2 ampliada](../Docs/VALIDACAO_7_SALA2.md)
 
+A v1.123 revisa a tampa da Manutenção. A chapa sobe com o friso por duas guias, e o registro entra no nicho à direita do quadro. O teste confirma a leitura depois da parada e a passagem ao Depósito. [Tampa da Manutenção](../Docs/VALIDACAO_9_TAMPA_MANUTENCAO.md)
+
 A v1.122 revisa o compartimento do rolo B. A tampa sobe em duas guias com colisores na chapa e no puxador. Depois da parada, a faixa leva Lia ao rolo apoiado no compartimento. [Tampa do rolo B](../Docs/VALIDACAO_9_TAMPA_ROLO_B.md)
 
 A v1.121 guia o movimento do obturador da Sala 2 em dois trilhos e sincroniza a imagem com a abertura da objetiva. O registro das 22h17 é liberado depois do fim do movimento na combinação correta. [Obturador](../Docs/VALIDACAO_9_OBTURADOR_SALA2.md)

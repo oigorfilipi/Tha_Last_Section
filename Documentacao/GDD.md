@@ -141,7 +141,7 @@ A descoberta direciona Lia para a manutenção. A investigação da bilheteria a
 
 ### Fase 3 · Manutenção e registro de continuidade na v1.5
 
-Lia vai à manutenção para verificar o horário indicado no registro de Inês. No Passado, Lia encontra um módulo reserva na bancada e o diagrama do circuito na área de consulta. O módulo viaja com Lia ao presente. Ela o instala no quadro, liga a origem **Cabine** ao destino **Corredor** e testa a continuidade. O resultado abre o compartimento. O HUD pede que Lia aguarde a tampa subir e orienta a ler o registro depois que ele for revelado.
+Lia vai à manutenção para verificar o horário indicado no registro de Inês. No Passado, Lia encontra um módulo reserva na bancada e o diagrama do circuito na área de consulta. O módulo viaja com Lia ao presente. Ela o instala no quadro, liga a origem **Cabine** ao destino **Corredor** e testa a continuidade. O resultado abre o compartimento. O HUD pede que Lia aguarde a tampa subir. Quando a tampa para, a folha das 22h17 aparece dentro do nicho à direita do quadro.
 
 Na v1.95, a entrada de serviço leva à bancada no lado oeste e à consulta no lado leste. A área de consulta guarda o diagrama no Passado. Ao fundo, o conduíte do quadro conduz ao registro. [Manutenção ampliada](../Docs/VALIDACAO_7_MANUTENCAO.md)
 

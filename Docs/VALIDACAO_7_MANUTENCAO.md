@@ -2,6 +2,8 @@
 
 A v1.95 amplia a terceira fase da campanha em `Assets/TheLastSection/Scenes/Manutencao.unity`. A planta passou de **11,80 × 13,34 m** para **16,20 × 19,00 m**, de aproximadamente **157 m² a 308 m²**. O pé-direito é de **4,40 m**.
 
+A v1.123 revisa as guias, os colisores e a posição do registro no nicho. [Tampa da Manutenção](VALIDACAO_9_TAMPA_MANUTENCAO.md)
+
 ## Circulação e investigação
 
 | Área | Função |

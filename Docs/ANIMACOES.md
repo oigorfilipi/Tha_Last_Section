@@ -17,7 +17,7 @@ As 14 curvas originais somam 54 keyframes. Os campos editáveis por eixo que rep
 | `AbrirGradeCabine` | `GradeCabine` | posição em `Folha` · 6 chaves · 1,10 s | `PlayAnimationSound` no quadro 6 | Variante da Cabine, aplicada pelo Animator Override Controller. |
 | `AbrirObturador` | `Obturador` | posição em `Folha` · 3 chaves · 0,85 s | — | Projetor de fotogramas de A Última Sessão. |
 | `ProjetarFotogramaSala2` | `Projetor Sala 2.overrideController` | posição Y em `Folha` · 7 chaves e rotação nos 2 rolos · 0,85 s | — | A folha sobe 34 cm com guias fixas no prefab da Sala 2. [Obturador](VALIDACAO_9_OBTURADOR_SALA2.md) |
-| `AbrirPainelManutencao` | `PainelManutencao` | posição em `Folha` · 3 chaves · 0,60 s | `RevealContents` a 0,58 s | Compartimento do registro da Manutenção. O evento libera o conteúdo. |
+| `AbrirPainelManutencao` | `PainelManutencao` | posição em `Folha` · 7 chaves · 1,05 s | `PlayAnimationSound` no quadro 4 · `RevealContents` no 59 | A tampa percorre 1,43 m e para antes de habilitar a leitura do registro da Manutenção. [Tampa da Manutenção](VALIDACAO_9_TAMPA_MANUTENCAO.md) |
 | `AbrirPortaTecnica` | `PortaTecnica` | posição em `Folha` · 6 chaves · 0,90 s | `PlayAnimationSound` no quadro 4 | Porta técnica da Cabine. As tangentes dão partida suave e frenagem. |
 | `EntradaCineAurora` | `AberturaCabine` | opacidade em raiz · 5 chaves · 1,05 s | — | Opacidade do cartão de entrada da Cabine. |
 | `ExibirEpoca` | `TransicaoEpoca` | escala em `Cartao` · 5 chaves · 1,45 s | — | Escala do cartão de época nas dez fases. A opacidade ainda é aplicada por EraTransition. |

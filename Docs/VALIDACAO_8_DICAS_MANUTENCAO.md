@@ -2,6 +2,8 @@
 
 A v1.104 revisa o puzzle da terceira fase. O horário indicado pelo registro de Inês identifica qual ligação deve ser reproduzida no quadro de serviço.
 
+A v1.123 desloca o registro para dentro do nicho. A leitura fica disponível quando a tampa para. [Tampa da Manutenção](VALIDACAO_9_TAMPA_MANUTENCAO.md)
+
 ## Do horário ao circuito
 
 | Fonte | Informação disponível |

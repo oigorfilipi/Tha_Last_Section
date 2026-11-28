@@ -4,6 +4,10 @@ The Last Section é um quebra-cabeça 3D em primeira pessoa. Num cinema abandona
 
 O projeto é desenvolvido para a V2 de Projeto de Jogos Digitais II da UNITRI. O alvo é Windows e a direção visual é low poly.
 
+## Tampa da Manutenção — v1.123
+
+O registro das 22h17 fica dentro do compartimento. A tampa sobe 1,43 m entre duas guias, e a chapa e o friso movem seus colisores. O som começa na subida e a leitura é liberada após a parada. [Tampa e validação](Docs/VALIDACAO_9_TAMPA_MANUTENCAO.md)
+
 ## Tampa do rolo B — v1.122
 
 A tampa do compartimento em Arquivo Fechado sobe 89 cm em duas guias até entrar no alojamento. A chapa e o puxador levam seus colisores. Um efeito espacial acompanha a abertura, e o rolo B e a faixa de coleta aparecem quando a tampa está parada. [Tampa e validação](Docs/VALIDACAO_9_TAMPA_ROLO_B.md)
@@ -449,6 +453,7 @@ Unity 6000.6.6f1, C#, URP 17.6.0, Input System 1.20.0 e Unity UI 2.6.0.
 | `v1.96` | [Depósito ampliado](Docs/VALIDACAO_7_DEPOSITO.md). |
 | `v1.97` | [Corredor de Serviço ampliado](Docs/VALIDACAO_7_CORREDOR.md). |
 | `v1.98` | [Sala 2 ampliada](Docs/VALIDACAO_7_SALA2.md). |
+| `v1.123` | [Tampa da Manutenção](Docs/VALIDACAO_9_TAMPA_MANUTENCAO.md). |
 | `v1.122` | [Tampa do rolo B](Docs/VALIDACAO_9_TAMPA_ROLO_B.md). |
 | `v1.121` | [Obturador da Sala 2](Docs/VALIDACAO_9_OBTURADOR_SALA2.md). |
 | `v1.120` | [Rolos do projetor temporal](Docs/VALIDACAO_9_ROLOS_PROJETOR.md). |

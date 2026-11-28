@@ -500,7 +500,9 @@ Selecione **Porta técnica**, **Grade do corredor técnico** ou **Compartimento 
 
 Na Bilheteria, selecione uma gaveta e abra **AbrirGavetaBilheteria** na janela Animation. **Folha → Position.z** tem chaves em 0, 3, 10, 22, 33 e 42, com curso de 0,46 m. O som usa o grupo **Efeitos** e começa no quadro 3. [Gavetas da Bilheteria](../Docs/VALIDACAO_9_GAVETAS_BILHETERIA.md)
 
-Na Manutenção, selecione **Compartimento do registro** e abra **AbrirPainelManutencao**. A trilha **Folha → Position.y** tem os quadros 0, 9 e 36, com altura local de 1,16 até 2,59. O evento `RevealContents` no quadro 35 encontra `CompartmentRelease` no mesmo GameObject do Animator e ativa o registro associado no Inspector. O Animator conserva seu estado ao desativar o grupo Presente. Ao editar os keyframes, confira que a tampa libera a abertura antes do evento.
+Na Manutenção, selecione **Compartimento do registro** e abra **AbrirPainelManutencao**. A trilha **Folha → Position.y** tem chaves nos quadros **0, 4, 13, 28, 43, 56 e 63**. O deslocamento local vai de **0 a 1,43 m**, a partir da altura de repouso de **1,16 m**. **Tampa** e **Friso da tampa** levam seus BoxColliders. As guias e o alojamento ficam fixos.
+
+O evento `PlayAnimationSound` toca o efeito 3D na base do alojamento no quadro 4. O evento `RevealContents` chama `CompartmentRelease` no quadro 59, depois de a tampa parar no quadro 56. **Registro de continuidade** fica dentro do compartimento e o Animator conserva a posição quando o Presente é desativado. [Tampa da Manutenção](../Docs/VALIDACAO_9_TAMPA_MANUTENCAO.md)
 
 O Animator aciona o estado **Abrir** após o evento de jogabilidade. A posição inicial do objeto **Folha** corresponde ao primeiro keyframe.
 

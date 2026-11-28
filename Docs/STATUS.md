@@ -4,7 +4,9 @@ Atualizado em **28/11/2026**. Projeto: `I:/1 - Projetos Pessoais/Jogos/ProvaGabr
 
 ## Ponto exato de retomada
 
-- **Arquivo Fechado · Tampa do rolo B · v1.122.** A tampa sobe 89 cm, com colisores na chapa e no puxador e som na carcaça. O rolo B e a faixa são liberados após a parada. A próxima entrega revisa a tampa do compartimento do registro da Manutenção. [Tampa e validação](VALIDACAO_9_TAMPA_ROLO_B.md)
+- **Manutenção · Tampa do registro · v1.123.** As duas guias conduzem a chapa e o friso por 1,43 m. O registro das 22h17 fica dentro do nicho e só aceita leitura quando a tampa para. A próxima entrega revisa a tampa do compartimento de Helena na Cabine. [Tampa e validação](VALIDACAO_9_TAMPA_MANUTENCAO.md)
+
+- **Arquivo Fechado · Tampa do rolo B · v1.122.** A tampa sobe 89 cm, com colisores na chapa e no puxador e som na carcaça. O rolo B e a faixa são liberados após a parada. [Tampa e validação](VALIDACAO_9_TAMPA_ROLO_B.md)
 
 - **Sala 2 · Obturador · v1.121.** A folha percorre 34 cm e libera a objetiva antes de a tela acender. O registro aparece ao fim da revelação correta. [Obturador e validação](VALIDACAO_9_OBTURADOR_SALA2.md)
 
@@ -452,18 +454,18 @@ Estimativas de escopo restante, a partir dos critérios de cada etapa do [Roadma
 | Sala 2 | 10% | Percorrer a fase no executável com teclado e mouse e conferir a leitura do obturador junto ao console, a imagem da passadeira e a escuta. |
 | Corredor de Serviço | 10% | Jogar a fase inteira no executável com teclado e mouse e conferir a leitura e a ambiência. |
 | Depósito | 10% | Jogar a fase inteira no executável com teclado e mouse, conferir a leitura das placas e acompanhar o áudio durante a manobra. |
-| Manutenção | 10% | Fazer o percurso com teclado e mouse no executável, conferir a leitura das legendas do quadro e ouvir o teste e a tampa. |
+| Manutenção | 10% | Percorrer a fase no executável com teclado e mouse, conferir as legendas do quadro, a mira no registro dentro do nicho e a escuta da tampa. |
 | Bilheteria | 10% | Conferir a fase no executável com teclado e mouse, incluindo a mira na pasta, a leitura das etiquetas e a escuta da gaveta. |
 | Bomboniere | 15% | Fazer percurso manual, ajustar som e efeitos dos equipamentos e conferir a área na build Windows. |
 | Puzzles e dicas | 0% | Revisões e validação técnica concluídas. A dificuldade percebida entra no teste manual da campanha. |
-| Modelagem e animações | 25% | Revisar a tampa do registro da Manutenção e os demais mecanismos previstos, remodelar os outros personagens e concluir clipes e fontes Blender. |
+| Modelagem e animações | 24% | Revisar a tampa do compartimento de Helena na Cabine, os demais mecanismos previstos, os outros personagens e as fontes Blender. |
 | Lia · Personagem jogável | 10% | Conferir movimento, alcance visual das mãos e encaixes das ferramentas com teclado e mouse no executável. |
 | Iluminação, terror e efeitos | 76% | Estender a iluminação dinâmica e a penumbra às áreas previstas e validar a atmosfera em jogo. |
 | NPCs e interações opcionais | 90% | Conferir a conversa de Marta no executável e adicionar os outros personagens, diálogos e gestos de mobiliário. |
 | Narrativa e cutscenes | 90% | Implementar introdução, Timeline e narrativa ambiental. |
 | Segredos, relíquias e conquistas | 90% | Produzir segredos, implementar conquistas e validar persistência. |
 | Interface e apresentação | 85% | Refazer menus e HUD, animar transições e validar resoluções. |
-| Áudio e efeitos sonoros | 71% | Refinar ambiência, mixagem e transições temporais e ouvir o projetor, as gavetas e a tampa do rolo B no executável. |
+| Áudio e efeitos sonoros | 70% | Refinar ambiência, mixagem e transições temporais e ouvir o projetor, as gavetas e as tampas no executável. |
 | Polimento, otimização e testes | 95% | Testar a campanha com jogadores, conferir a dificuldade percebida, medir desempenho e preparar a build e a apresentação. |
 | Mapa interconectado | 100% | Etapa futura com autorização específica. |
 

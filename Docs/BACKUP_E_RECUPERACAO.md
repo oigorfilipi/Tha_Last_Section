@@ -155,3 +155,7 @@ Em 27/11/2026, `I:\1 - Projetos Pessoais\Jogos\ProvaGabriel-V2\TheLastSection-Re
 ## Cópia anterior à revisão da tampa do rolo B
 
 Em 28/11/2026, `I:\1 - Projetos Pessoais\Jogos\ProvaGabriel-V2\TheLastSection-Restore-v1.121-Pre-Tampa-Rolo-B` preservou o commit `c101084` (`v1.121`), o histórico e três ajustes locais. Os 6.141 arquivos somam 163.502.110 bytes. A comparação SHA-256 dos arquivos da cópia e a verificação completa da integridade do Git passaram.
+
+## Cópia anterior à revisão da tampa da Manutenção
+
+Em 28/11/2026, `I:\1 - Projetos Pessoais\Jogos\ProvaGabriel-V2\TheLastSection-Restore-v1.122-Pre-Tampa-Manutencao` preservou o commit `9fddb9a` (`v1.122`), o histórico e três ajustes locais. Os 6.171 arquivos somam 171.841.259 bytes. A comparação SHA-256 dos arquivos da cópia e a verificação completa da integridade do Git passaram.
