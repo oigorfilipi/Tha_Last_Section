@@ -4,7 +4,9 @@ Atualizado em **30/11/2026**. Projeto: `I:/1 - Projetos Pessoais/Jogos/ProvaGabr
 
 ## Ponto exato de retomada
 
-- **Telas, inventário e transições · v1.128.** Configurações separa vídeo e áudio. Memórias ganha atalhos. Créditos, slots e avisos de época usam fonte SDF. A próxima revisão prioriza a confirmação de Novo Jogo e a navegação final do menu. [Capturas e validação](VALIDACAO_TELAS_V1_128.md)
+- **Novo Jogo, abertura e apresentação · v1.129.** A confirmação reflete o estado da campanha, e a abertura de 4,6 s conduz ao ingresso de Helena. O lote verificou o menu, o percurso até o epílogo e a abertura da cópia v1.80. [Lote e roteiro](VALIDACAO_LOTE_V1_129.md)
+
+- **Telas, inventário e transições · v1.128.** Configurações separa vídeo e áudio. Memórias ganha atalhos. Créditos, slots e avisos de época usam fonte SDF. [Capturas e validação](VALIDACAO_TELAS_V1_128.md)
 
 - **Interface da campanha · v1.127.** A revisão levou TextMeshPro a 146 textos nos HUDs, cartões de leitura e resultados nas nove fases depois da Cabine. [Capturas e validação](VALIDACAO_CAMPANHA_UI_V1_127.md)
 
@@ -448,7 +450,7 @@ Estimativas de escopo restante, a partir dos critérios de cada etapa do [Roadma
 
 | Frente | Falta | Trabalho restante |
 |---|---:|---|
-| Backup e recuperação | 5% | Abrir uma cópia de recuperação da v1.80 no Editor. |
+| Backup e recuperação | 0% | As onze cenas da cópia de recuperação da v1.80 abriram no Unity 6000.6.6f1. |
 | Auditoria e planejamento | 0% | Inventários e sequência registrados nas entregas v1.81 e v1.82. |
 | Auditoria de estrutura e animações | 0% | Inventário de cenas, prefabs, clips e controllers concluído. |
 | Integração Blender e Unity | 0% | Fluxo e alavanca com keyframes validados na v1.84. |
@@ -472,11 +474,11 @@ Estimativas de escopo restante, a partir dos critérios de cada etapa do [Roadma
 | Lia · Personagem jogável | 10% | Conferir movimento, alcance visual das mãos e encaixes das ferramentas com teclado e mouse no executável. |
 | Iluminação, terror e efeitos | 76% | Estender a iluminação dinâmica e a penumbra às áreas previstas e validar a atmosfera em jogo. |
 | NPCs e interações opcionais | 90% | Conferir a conversa de Marta no executável e adicionar os outros personagens, diálogos e gestos de mobiliário. |
-| Narrativa e cutscenes | 89% | Implementar introdução, revisar enquadramentos e transições e distribuir a narrativa ambiental. |
+| Narrativa e cutscenes | 78% | Distribuir a narrativa ambiental e revisar os demais enquadramentos, transições e depoimentos. |
 | Segredos, relíquias e conquistas | 90% | Produzir segredos, implementar conquistas e validar persistência. |
-| Interface e apresentação | 18% | Revisar a confirmação de Novo Jogo, concluir o acabamento do menu e ensaiar a navegação e a legibilidade no executável. |
+| Interface e apresentação | 8% | Ensaiar navegação, contraste, leitura e resposta de entrada no executável durante a apresentação. |
 | Áudio e efeitos sonoros | 68% | Refinar ambiência, mixagem e transições temporais e ouvir os mecanismos no executável. |
-| Polimento, otimização e testes | 80% | Ensaiar a apresentação na build v1.128, testar com jogadores, conferir a dificuldade percebida e medir desempenho. |
+| Polimento, otimização e testes | 74% | Ensaiar o roteiro da v1.129 no executável, testar com jogadores, conferir a dificuldade percebida e medir desempenho. |
 | Mapa interconectado | 100% | Etapa futura com autorização específica. |
 
 ## Condições para declarar a revisão jogável validada

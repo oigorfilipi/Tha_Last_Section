@@ -306,6 +306,10 @@ Cada fase depois da Cabine usa componentes **TextMeshProUGUI** no Canvas princip
 
 **Configuracoes.prefab** define vídeo, áudio e a navegação explícita entre os controles. Em **MenuPrincipal**, edite **Arquivo de memórias** e **Cartão de créditos**. Os prefabs **Transicao de epoca** e **InventarioHUD** usam o atlas Liberation Sans SDF. A transição usa o estado **Exibir** no Animator e o Canvas Group do cartão. [Validação e capturas](../Docs/VALIDACAO_TELAS_V1_128.md)
 
+## Plano inicial de Novo Jogo
+
+Em **CinemaPrototipo**, selecione **Plano de entrada da Cabine → Câmera do plano**. O Animator usa `PlanoEntradaCabine.anim` para mover e girar a câmera em 4,6 s. A **Abertura cinematográfica** fica no Canvas da Cabine, abaixo do menu de pausa. `CabinOpening` alterna a câmera e entrega o mesmo cartão de leitura após o fim ou o skip. [Plano e testes](../Docs/VALIDACAO_LOTE_V1_129.md)
+
 ## Abertura da Cabine
 
 Na cena **CinemaPrototipo**, **Interface da partida → Leitura** contém o cartão de abertura e o objeto **Entrada do Cine Aurora**. O controller `AberturaCabine` toca `EntradaCineAurora` ao ativar o objeto. Selecione esse objeto e abra **Window → Animation → Animation** para editar os cinco keyframes de **Canvas Group → Alpha**, nos quadros 0, 9, 24, 45 e 63 a 60 FPS.

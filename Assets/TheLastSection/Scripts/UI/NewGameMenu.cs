@@ -1,3 +1,4 @@
+using TMPro;
 using UnityEngine;
 using UnityEngine.EventSystems;
 using UnityEngine.InputSystem;
@@ -12,6 +13,8 @@ namespace TheLastSection
         [SerializeField] private GameObject confirmationPanel;
         [SerializeField] private Button newGameButton;
         [SerializeField] private Button cancelButton;
+        [SerializeField] private TMP_Text warning;
+        [SerializeField] private TMP_Text confirmLabel;
 
         private void Update()
         {
@@ -34,6 +37,11 @@ namespace TheLastSection
             if (!menuPanel.activeSelf)
                 return;
 
+            var saved = CampaignProgress.HasSavedProgress;
+            warning.text = saved
+                ? "As memórias, fases liberadas e os itens desta campanha serão apagados."
+                : "Lia começa a investigar o Cine Aurora pela Cabine.";
+            confirmLabel.text = saved ? "Reiniciar campanha" : "Começar jogo";
             menuPanel.SetActive(false);
             confirmationPanel.SetActive(true);
             EventSystem.current?.SetSelectedGameObject(cancelButton.gameObject);
@@ -51,12 +59,8 @@ namespace TheLastSection
 
         public void Confirm()
         {
-            if (!confirmationPanel.activeSelf)
-                return;
-
-            confirmationPanel.SetActive(false);
-            CampaignProgress.Reset();
-            sceneFlow.PlayCinema();
+            if (confirmationPanel.activeSelf && sceneFlow.StartNewCampaign())
+                confirmationPanel.SetActive(false);
         }
     }
 }

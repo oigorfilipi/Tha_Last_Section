@@ -16,7 +16,7 @@
 - Os 3.187 arquivos foram comparados por SHA-256 com o original. A relação de diretórios também conferiu. A cópia tem o próprio banco de dados Git e arquivos físicos independentes.
 - O `git fsck --full --no-dangling` da cópia passou. O commit, as referências, as 89 tags da época da cópia e o estado da árvore de trabalho conferiram.
 - Os três arquivos editados localmente foram preservados na cópia. São `Assets/Settings/Mobile_Renderer.asset`, `Assets/Settings/PC_Renderer.asset` e `Assets/TheLastSection/Materials/Pele quente.mat`. A tag de restauração identifica o commit versionado. A cópia física preserva também essas edições.
-- As 11 cenas do perfil de build foram encontradas na cópia. O manifesto de pacotes foi lido e não usa dependências externas por caminhos locais. O teste de abertura em uma nova cópia no Unity Editor continua pendente.
+- As 11 cenas do perfil de build foram encontradas na cópia. O manifesto de pacotes foi lido e não usa dependências externas por caminhos locais. Em 30/11/2026, o Unity 6000.6.6f1 abriu as onze cenas habilitadas de uma nova cópia isolada do backup. O carregamento confirmou a versão jogável 1.76.1.
 - A cópia exclui os caches, logs e arquivos de IDE regeneráveis que estavam presentes na raiz. As preferências e o progresso em PlayerPrefs são armazenados pelo Unity fora da pasta do projeto.
 
 ## Recuperação
@@ -179,3 +179,7 @@ Em 30/11/2026, `I:\1 - Projetos Pessoais\Jogos\ProvaGabriel-V2\TheLastSection-Re
 ## Cópia anterior às telas e transições v1.128
 
 Em 30/11/2026, `I:\1 - Projetos Pessoais\Jogos\ProvaGabriel-V2\TheLastSection-Restore-v1.127-Pre-Telas` preservou o commit `17ee16b` (`v1.127`), o histórico e os três ajustes locais. A cópia contém **6.402 arquivos** e **204.584.647 bytes**, com SHA-256, estado Git e integridade verificados.
+
+## Cópia anterior ao lote de abertura v1.129
+
+Em 30/11/2026, `I:\1 - Projetos Pessoais\Jogos\ProvaGabriel-V2\TheLastSection-Restore-v1.128-Pre-Abertura` preservou o commit `21674c1` (`v1.128`), o histórico e os três ajustes locais. Os **6.447 arquivos** somam **206.392.388 bytes**. Os hashes e a integridade do Git passaram.

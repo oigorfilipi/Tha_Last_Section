@@ -8,7 +8,7 @@ A revisão mais recente amplia o plano da v1.80. A sequência abaixo governa as 
 
 | Etapa | Escopo e teste de saída |
 |---|---|
-| 0 · Backup | Cópia física, tag e branch criadas. Arquivos, estados Git e presença das cenas conferidos. Abertura no Editor pendente. |
+| 0 · Backup | Cópia física, tag e branch conferidas. A prova v1.129 abriu as onze cenas da cópia de recuperação no Unity 6000.6.6f1. [Recuperação](BACKUP_E_RECUPERACAO.md) |
 | 1 · Auditoria e planejamento | Inventário atual, dependências e conflitos registrados. Referências organizadas por ambiente. |
 | 2 · Estrutura e animações | Inventário e vínculos conferidos na v1.82. O teste isolado reproduziu a liberação antecipada do registro da Bilheteria. A conferência em Play Mode está descrita nos docs. [Estrutura](ESTRUTURA_DO_PROJETO.md) · [Animações](ANIMACOES.md) |
 | 3 · Blender e Unity | Prova validada no Editor na v1.84. A alavanca foi importada com dimensões corretas, pivô, três materiais e clip de 1 s com rotação de 70°. [Fluxo Blender → Unity](PIPELINE_BLENDER_UNITY.md) |
@@ -22,7 +22,7 @@ A revisão mais recente amplia o plano da v1.80. A sequência abaixo governa as 
 | 11 · NPCs e interações | Adicionar NPCs, gestos, diálogos e interações opcionais que reforcem a função de cada lugar. Conferir cancelamento e retorno do controle. |
 | 12 · Narrativa e cutscenes | Introdução em Novo Jogo, transições e revelações em Timeline quando cabível. Testar o mesmo estado inicial ao assistir e ao pular. |
 | 13 · Segredos e recompensas | Relíquias, segredos, conquistas e colecionáveis com IDs estáveis. Conferir gravação, reinício e desbloqueio único. |
-| 14 · Interface e apresentação | A v1.125 reorganiza o menu, a v1.126 revisa a pausa e a v1.127 aplica fonte SDF aos HUDs e cartões da campanha. A v1.128 revisa Configurações, Memórias, Créditos, inventário e avisos de época. Revisar a confirmação de Novo Jogo e concluir a navegação do menu. [Menu](VALIDACAO_INTERFACE_V1_125.md) · [Campanha](VALIDACAO_CAMPANHA_UI_V1_127.md) · [Telas e transições](VALIDACAO_TELAS_V1_128.md) |
+| 14 · Interface e apresentação | A v1.127 aplica a fonte SDF aos HUDs e cartões da campanha. A v1.128 revisa telas auxiliares e inventário. A v1.129 conclui a confirmação de Novo Jogo e a navegação do menu, com plano pulável da Cabine. Ensaiar o percurso no executável. [Campanha](VALIDACAO_CAMPANHA_UI_V1_127.md) · [Telas auxiliares](VALIDACAO_TELAS_V1_128.md) · [Abertura](VALIDACAO_LOTE_V1_129.md) |
 | 15 · Polimento e entrega | Validar campanha, áudio integrado, keyframes, configurações, créditos, apresentação acadêmica e build quando usada. |
 | 16 · Mapa contínuo | Projeto futuro. A execução depende de autorização específica e de planejamento da progressão, pistas e migração de saves. |
 
@@ -250,6 +250,8 @@ Aceitação: jogador consegue explicar objetivo, motivo, descoberta e próximo p
 Aceitação: controles independentes funcionam após reabrir, sons não saturam nem se sobrepõem de forma indevida, feedback se repete quando deve e dispara uma vez por evento único. Validar áudio por escuta, não apenas por referência no Inspector.
 
 ## Etapa 8 — Cutscenes, menus e transições
+
+A v1.129 acrescenta a abertura após Novo Jogo e finaliza a confirmação e a navegação do menu. [Abertura e roteiro](VALIDACAO_LOTE_V1_129.md)
 
 A v1.128 revisa Configurações, Memórias, Créditos, o inventário e os avisos de época. [Telas e transições](VALIDACAO_TELAS_V1_128.md)
 

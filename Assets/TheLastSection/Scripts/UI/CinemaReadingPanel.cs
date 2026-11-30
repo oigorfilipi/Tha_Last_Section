@@ -20,18 +20,21 @@ namespace TheLastSection
         [SerializeField] private Button continueButton;
         [SerializeField] private CinemaHud hud;
         [SerializeField] private Button nextHintButton;
+        [SerializeField] private CabinOpening openingShot;
 
         private readonly PuzzleHintProgress<CabinGuidance.Step> hints = new();
 
         private void Start()
         {
-            if (run.TryBeginReading())
-                Show(openingTitle, openingText, isOpening: true);
+            if (run.TryBeginReading() && !openingShot.TryPlay(ShowOpening))
+                ShowOpening();
         }
+
+        private void ShowOpening() => Show(openingTitle, openingText, isOpening: true);
 
         private void Update()
         {
-            if (PauseMenu.BlocksGameplayInput)
+            if (PauseMenu.BlocksGameplayInput || openingShot.BlocksReadingInput)
                 return;
 
             if (run.Result != RunResult.Playing)
@@ -78,7 +81,7 @@ namespace TheLastSection
 
         public void Close()
         {
-            if (PauseMenu.BlocksGameplayInput || !run.TryEndReading())
+            if (PauseMenu.BlocksGameplayInput || openingShot.BlocksReadingInput || !run.TryEndReading())
                 return;
 
             var events = EventSystem.current;

@@ -4,6 +4,10 @@ The Last Section é um quebra-cabeça 3D em primeira pessoa. Num cinema abandona
 
 O projeto é desenvolvido para a V2 de Projeto de Jogos Digitais II da UNITRI. O alvo é Windows e a direção visual é low poly.
 
+## Novo Jogo, abertura e apresentação — v1.129
+
+A confirmação distingue um perfil novo de uma campanha salva. O Cine Aurora ganhou um plano de entrada de 4,6 s que pode ser pausado ou pulado. O lote inclui um roteiro curto e o pacote local `Builds/TheLastSection-v1.129-Windows.zip`. [Capturas, validação e roteiro](Docs/VALIDACAO_LOTE_V1_129.md)
+
 ## Telas, inventário e transições — v1.128
 
 Configurações separa vídeo e áudio. Memórias ganhou atalhos de página, e Créditos apresenta a equipe em duas colunas. Os avisos de época e os cinco slots usam TextMeshPro. O pacote local está em `Builds/TheLastSection-v1.128-Windows.zip`. [Capturas e validação](Docs/VALIDACAO_TELAS_V1_128.md)
@@ -473,6 +477,7 @@ Unity 6000.6.6f1, C#, URP 17.6.0, Input System 1.20.0 e Unity UI 2.6.0.
 | `v1.96` | [Depósito ampliado](Docs/VALIDACAO_7_DEPOSITO.md). |
 | `v1.97` | [Corredor de Serviço ampliado](Docs/VALIDACAO_7_CORREDOR.md). |
 | `v1.98` | [Sala 2 ampliada](Docs/VALIDACAO_7_SALA2.md). |
+| `v1.129` | [Novo Jogo, abertura e apresentação](Docs/VALIDACAO_LOTE_V1_129.md). |
 | `v1.128` | [Telas, inventário e transições](Docs/VALIDACAO_TELAS_V1_128.md). |
 | `v1.127` | [Interface das dez fases](Docs/VALIDACAO_CAMPANHA_UI_V1_127.md). |
 | `v1.126` | [Leitura, pausa e resultado](Docs/VALIDACAO_PAINEIS_V1_126.md). |

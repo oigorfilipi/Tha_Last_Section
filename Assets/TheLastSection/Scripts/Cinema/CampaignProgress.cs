@@ -19,6 +19,9 @@ namespace TheLastSection
             () => FinaleProgress.HasRecord
         };
 
+        public static bool HasSavedProgress => Array.Exists(Completions, completed => completed()) ||
+            PlayerPrefs.HasKey(PlayerInventory.SaveKey);
+
         public static int FirstIncompletePhase
         {
             get

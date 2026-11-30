@@ -509,3 +509,5 @@ A v1.76 estendeu o kit e o contraste temporal a A Última Sessão. As dez fases 
 **Reestruturação 14 · Interface da campanha — v1.127.** A revisão migrou 146 textos e 72 campos. Os testes verificaram os textos em HUDs, cartões e resultados durante a progressão dos puzzles. [Capturas e validação](VALIDACAO_CAMPANHA_UI_V1_127.md)
 
 **Reestruturação 14 · Telas, inventário e transições — v1.128.** A validação cobriu Configurações no menu e na pausa, as preferências após reabrir o perfil, a paginação das dez memórias, o aviso temporal e os atalhos de inventário. [Capturas e validação](VALIDACAO_TELAS_V1_128.md)
+
+**Reestruturação 14 · Novo Jogo, abertura e apresentação — v1.129.** O lote verificou perfis novos e concluídos, as setas do menu, o fluxo entre plano e leitura, a campanha 10/10 e a restauração da v1.80. [Abertura e roteiro](VALIDACAO_LOTE_V1_129.md)

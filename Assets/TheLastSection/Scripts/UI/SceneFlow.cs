@@ -41,6 +41,9 @@ namespace TheLastSection
         [SerializeField] private Button continueCampaignButton;
         [SerializeField] private TMP_Text continueCampaignHint;
 
+        [SerializeField] private GameObject mainMenuPanel;
+        [SerializeField] private Button newGameButton;
+        [SerializeField] private Button phaseSelectionButton;
         [SerializeField] private Button campaignAdvanceButton;
 
         private bool isLoadingScene;
@@ -66,6 +69,21 @@ namespace TheLastSection
             }
         }
 
+        private void Update()
+        {
+            var events = EventSystem.current;
+            if (mainMenuPanel != null && mainMenuPanel.activeInHierarchy &&
+                events != null && events.currentSelectedGameObject == null)
+                events.SetSelectedGameObject((continueCampaignButton.interactable
+                    ? continueCampaignButton : phaseSelectionButton).gameObject);
+        }
+
+        internal bool StartNewCampaign() => LoadSceneOnce(cinemaScene, () =>
+        {
+            CampaignProgress.Reset();
+            CabinOpening.Request();
+        });
+
         public void ContinueCampaign()
         {
             var (scene, _) = NextCampaignPhase();
@@ -80,6 +98,9 @@ namespace TheLastSection
 
             var (scene, title) = NextCampaignPhase();
             continueCampaignButton.interactable = scene != null;
+            var navigation = newGameButton.navigation;
+            navigation.selectOnUp = scene != null ? continueCampaignButton : null;
+            newGameButton.navigation = navigation;
             continueCampaignHint.text = title != null ? title + "\nDo início da fase" : "Campanha concluída";
 
             var events = EventSystem.current;
@@ -201,19 +222,21 @@ namespace TheLastSection
                 hint.enabled = !unlocked;
         }
 
-        private void LoadSceneOnce(string scene)
+        private bool LoadSceneOnce(string scene, Action beforeLoad = null)
         {
             if (isLoadingScene)
-                return;
+                return false;
 
             if (!Application.CanStreamedLevelBeLoaded(scene))
             {
                 Debug.LogError($"Cena fora do perfil de build: {scene}", this);
-                return;
+                return false;
             }
 
             isLoadingScene = true;
+            beforeLoad?.Invoke();
             SceneManager.LoadScene(scene);
+            return true;
         }
 
         public void QuitGame()
