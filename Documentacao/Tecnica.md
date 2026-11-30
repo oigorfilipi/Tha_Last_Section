@@ -294,6 +294,10 @@ Em **MenuPrincipal**, o Canvas **Menu principal** tem referência de **1920 × 1
 
 Em **CinemaPrototipo**, os campos de `CinemaHud` referenciam `TMP_Text` na **Interface da partida**. O atlas estático **LiberationSans SDF** foi gerado a partir da fonte já incluída e inclui acentos do português. As duas telas usam Canvas em **Screen Space Overlay**. [Recursos e ensaio](../Docs/VALIDACAO_INTERFACE_V1_125.md)
 
+## Leitura, pausa e resultado
+
+Em **CinemaPrototipo → Interface da partida**, edite os cartões **Leitura** e **Resultado**. O texto e a quebra de linhas usam TextMeshPro. **Ações do resultado** centraliza os botões ativos com um Horizontal Layout Group. O script `CinemaHud` foca **Ir à Bilheteria** ou **Tentar novamente** ao abrir o resultado. O prefab **Menu de pausa** concentra o cartão e os três botões de todas as fases. [Capturas e validação](../Docs/VALIDACAO_PAINEIS_V1_126.md)
+
 ## Abertura da Cabine
 
 Na cena **CinemaPrototipo**, **Interface da partida → Leitura** contém o cartão de abertura e o objeto **Entrada do Cine Aurora**. O controller `AberturaCabine` toca `EntradaCineAurora` ao ativar o objeto. Selecione esse objeto e abra **Window → Animation → Animation** para editar os cinco keyframes de **Canvas Group → Alpha**, nos quadros 0, 9, 24, 45 e 63 a 60 FPS.

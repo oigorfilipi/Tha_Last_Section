@@ -167,3 +167,7 @@ Em 30/11/2026, `I:\1 - Projetos Pessoais\Jogos\ProvaGabriel-V2\TheLastSection-Re
 ## Cópia anterior à revisão de legibilidade v1.125
 
 Em 30/11/2026, `I:\1 - Projetos Pessoais\Jogos\ProvaGabriel-V2\TheLastSection-Restore-v1.124-Pre-Legibilidade` preservou o commit `fcec5c6` (`v1.124`), o histórico e três ajustes locais. A cópia consultada soma **6.237 arquivos** e **195.183.930 bytes**, com SHA-256 e integridade Git conferidos. As builds ficam na pasta de distribuição do projeto.
+
+## Cópia anterior à revisão de painéis v1.126
+
+Em 30/11/2026, `I:\1 - Projetos Pessoais\Jogos\ProvaGabriel-V2\TheLastSection-Restore-v1.125-Pre-Paineis` preservou o commit `5a5e248` (`v1.125`), o histórico e os três ajustes locais. A cópia contém **6.310 arquivos** e **199.187.595 bytes**. O SHA-256 dos arquivos, o estado Git e a verificação completa de integridade passaram. As builds anteriores ficam na pasta de distribuição.

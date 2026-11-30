@@ -503,3 +503,5 @@ A v1.76 estendeu o kit e o contraste temporal a A Última Sessão. As dez fases 
 **Reestruturação 9 · Cabine e A Última Sessão — v1.124.** A tampa de Helena usa uma frente recuada para manter a passagem. O obturador final libera a lente antes da imagem, e o primeiro depoimento tem o tempo de leitura preservado. [Lote de apresentação](VALIDACAO_LOTE_V1_124.md)
 
 **Reestruturação 14 · Menu e HUD — v1.125.** A lista do menu anterior usava avisos de 13 px. A revisão separa as fases, amplia os avisos a 17 px e adota fonte SDF. A Cabine ganha objetivo de 23 px e relógio de 36 px na referência de 720p. [Interface e validação](VALIDACAO_INTERFACE_V1_125.md)
+
+**Reestruturação 14 · Leitura, pausa e resultado — v1.126.** A pausa em Enter e Esc foi conferida em todas as fases. Na Cabine, o ensaio cobriu leitura, mudança de dica, retorno ao controle, derrota e vitória com foco no próximo comando. [Painéis e validação](VALIDACAO_PAINEIS_V1_126.md)

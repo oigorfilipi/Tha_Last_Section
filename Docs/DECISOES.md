@@ -116,6 +116,7 @@ Atualizado em 19/11/2026. O usuário autorizou a revisão gráfica 2D e as revis
 | D-110 | 28/11/2026 | Montar o registro da Manutenção dentro do nicho e levar os colisores com a chapa e o friso. | A chapa bloqueia a mira fechada. A tampa para no quadro 56 e o evento do quadro 59 ativa o registro. [Tampa da Manutenção](VALIDACAO_9_TAMPA_MANUTENCAO.md) |
 | D-111 | 30/11/2026 | Agrupar a revisão da tampa de Helena, a projeção final e a build de apresentação. | A abertura conserva a passagem na Cabine, e a tela final acende com a objetiva livre. O primeiro depoimento tem o tempo de leitura integral. [Lote v1.124](VALIDACAO_LOTE_V1_124.md) |
 | D-112 | 30/11/2026 | Separar o seletor de fases e usar fonte SDF no menu e nos indicadores da Cabine. | O seletor reutiliza os dez botões da campanha. Avisos, objetivo e tempo têm espaço próprio. O Canvas em Overlay mantém os textos na resolução de saída. [Interface](VALIDACAO_INTERFACE_V1_125.md) |
+| D-113 | 30/11/2026 | Usar o atlas SDF nos cartões da Cabine e no prefab de pausa da campanha. | A leitura foca Continuar. O resultado seleciona a ação adequada. A pausa devolve o foco à leitura e mantém as ações compartilhadas. [Painéis](VALIDACAO_PAINEIS_V1_126.md) |
 
 ## Propostas que ainda precisam de decisão
 

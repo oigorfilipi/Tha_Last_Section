@@ -22,7 +22,7 @@ A revisão mais recente amplia o plano da v1.80. A sequência abaixo governa as 
 | 11 · NPCs e interações | Adicionar NPCs, gestos, diálogos e interações opcionais que reforcem a função de cada lugar. Conferir cancelamento e retorno do controle. |
 | 12 · Narrativa e cutscenes | Introdução em Novo Jogo, transições e revelações em Timeline quando cabível. Testar o mesmo estado inicial ao assistir e ao pular. |
 | 13 · Segredos e recompensas | Relíquias, segredos, conquistas e colecionáveis com IDs estáveis. Conferir gravação, reinício e desbloqueio único. |
-| 14 · Interface e apresentação | A v1.125 reorganiza o menu principal, leva as fases a uma tela própria e usa TextMeshPro no menu e no HUD da Cabine. As capturas cobrem 720p, 1080p e 4K. Revisar as telas de leitura, pausa e resultado e estender a tipografia às outras fases. [Interface e validação](VALIDACAO_INTERFACE_V1_125.md) |
+| 14 · Interface e apresentação | A v1.125 reorganiza o menu, separa a seleção de fases e usa TextMeshPro no menu e no HUD da Cabine. A v1.126 integra a fonte SDF aos cartões da Cabine e à pausa compartilhada. Estender a revisão aos HUDs e às leituras das outras fases. [Menu e HUD](VALIDACAO_INTERFACE_V1_125.md) · [Painéis e pausa](VALIDACAO_PAINEIS_V1_126.md) |
 | 15 · Polimento e entrega | Validar campanha, áudio integrado, keyframes, configurações, créditos, apresentação acadêmica e build quando usada. |
 | 16 · Mapa contínuo | Projeto futuro. A execução depende de autorização específica e de planejamento da progressão, pistas e migração de saves. |
 
@@ -250,6 +250,8 @@ Aceitação: jogador consegue explicar objetivo, motivo, descoberta e próximo p
 Aceitação: controles independentes funcionam após reabrir, sons não saturam nem se sobrepõem de forma indevida, feedback se repete quando deve e dispara uma vez por evento único. Validar áudio por escuta, não apenas por referência no Inspector.
 
 ## Etapa 8 — Cutscenes, menus e transições
+
+A v1.126 integra os cartões de leitura e resultado da Cabine e revisa a pausa em todas as fases. [Capturas e verificações](VALIDACAO_PAINEIS_V1_126.md)
 
 A v1.125 entrega a seleção de fases em tela própria e a primeira revisão de nitidez no menu e na Cabine. O Canvas do menu usa referência de 1920 × 1080. O desbloqueio, o destino de Continuar e a confirmação de Novo Jogo seguem o progresso da campanha. [Capturas e verificações](VALIDACAO_INTERFACE_V1_125.md)
 

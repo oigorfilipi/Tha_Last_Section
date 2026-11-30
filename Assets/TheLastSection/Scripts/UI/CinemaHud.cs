@@ -1,5 +1,7 @@
 using UnityEngine;
 using TMPro;
+using UnityEngine.EventSystems;
+using UnityEngine.UI;
 
 namespace TheLastSection
 {
@@ -26,6 +28,7 @@ namespace TheLastSection
         [SerializeField] private TMP_Text keyLabel;
         [SerializeField] private GameObject resultPanel;
         [SerializeField] private GameObject nextPhaseButton;
+        [SerializeField] private Button retryButton;
         [SerializeField] private TMP_Text resultLabel;
         [SerializeField] private TMP_Text resultDetails;
         [SerializeField] private CinemaMemory memory;
@@ -82,6 +85,9 @@ namespace TheLastSection
                     : $"Fragmentos recuperados  {run.Fragments}/{run.RequiredFragments}";
                 nextPhaseButton.SetActive(won);
                 resultPanel.SetActive(true);
+                var advance = nextPhaseButton.GetComponent<Button>();
+                var target = won && advance.IsInteractable() ? advance : retryButton;
+                EventSystem.current?.SetSelectedGameObject(target.gameObject);
             }
         }
 

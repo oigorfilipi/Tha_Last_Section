@@ -4,6 +4,10 @@ The Last Section é um quebra-cabeça 3D em primeira pessoa. Num cinema abandona
 
 O projeto é desenvolvido para a V2 de Projeto de Jogos Digitais II da UNITRI. O alvo é Windows e a direção visual é low poly.
 
+## Leitura, pausa e resultado — v1.126
+
+A Cabine ganhou cartões de leitura e resultado com texto maior e foco no teclado. A pausa usa o mesmo padrão nas dez fases. A build local está em `Builds/TheLastSection-v1.126-Windows.zip`. [Verificações e capturas](Docs/VALIDACAO_PAINEIS_V1_126.md)
+
 ## Menu, seleção de fases e HUD da Cabine — v1.125
 
 **Continuar** mostra o destino e **Selecionar fase** abre a lista das dez fases. O menu e o HUD da Cabine usam TextMeshPro nos textos principais. O pacote local está em `Builds/TheLastSection-v1.125-Windows.zip`. [Capturas e verificações em 720p, 1080p e 4K](Docs/VALIDACAO_INTERFACE_V1_125.md)
@@ -461,6 +465,7 @@ Unity 6000.6.6f1, C#, URP 17.6.0, Input System 1.20.0 e Unity UI 2.6.0.
 | `v1.96` | [Depósito ampliado](Docs/VALIDACAO_7_DEPOSITO.md). |
 | `v1.97` | [Corredor de Serviço ampliado](Docs/VALIDACAO_7_CORREDOR.md). |
 | `v1.98` | [Sala 2 ampliada](Docs/VALIDACAO_7_SALA2.md). |
+| `v1.126` | [Leitura, pausa e resultado](Docs/VALIDACAO_PAINEIS_V1_126.md). |
 | `v1.125` | [Menu, seleção de fases e HUD](Docs/VALIDACAO_INTERFACE_V1_125.md). |
 | `v1.124` | [Tampa da Cabine, projeção final e pacote Windows](Docs/VALIDACAO_LOTE_V1_124.md). |
 | `v1.123` | [Tampa da Manutenção](Docs/VALIDACAO_9_TAMPA_MANUTENCAO.md). |

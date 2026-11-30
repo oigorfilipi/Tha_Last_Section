@@ -4,7 +4,9 @@ Atualizado em **30/11/2026**. Projeto: `I:/1 - Projetos Pessoais/Jogos/ProvaGabr
 
 ## Ponto exato de retomada
 
-- **Menu e HUD da Cabine · v1.125.** A seleção das dez fases tem tela própria e mostra o requisito de cada bloqueio. O menu e os indicadores da Cabine usam TextMeshPro e passaram nas capturas em 720p, 1080p e 4K. A próxima revisão prioriza leitura, pausa e resultado. [Interface e validação](VALIDACAO_INTERFACE_V1_125.md)
+- **Leitura, pausa e resultado · v1.126.** O prefab de pausa atende as dez fases. Os cartões de leitura, vitória e derrota da Cabine têm fonte SDF e foco adequado à ação. Os testes cobrem três resoluções e duas qualidades. A próxima revisão prioriza os HUDs e as leituras das demais fases. [Painéis e validação](VALIDACAO_PAINEIS_V1_126.md)
+
+- **Menu e HUD da Cabine · v1.125.** A seleção das dez fases tem tela própria e mostra o requisito de cada bloqueio. O menu e os indicadores da Cabine usam TextMeshPro e passaram nas capturas em 720p, 1080p e 4K. [Interface e validação](VALIDACAO_INTERFACE_V1_125.md)
 
 - **Cabine e A Última Sessão · v1.124.** A abertura da tampa de Helena libera a coleta depois da parada. O obturador libera a objetiva antes de a tela acender no final, e o primeiro depoimento conserva seu tempo integral. O lote inclui a build Windows. [Validação e apresentação](VALIDACAO_LOTE_V1_124.md)
 
@@ -468,9 +470,9 @@ Estimativas de escopo restante, a partir dos critérios de cada etapa do [Roadma
 | NPCs e interações opcionais | 90% | Conferir a conversa de Marta no executável e adicionar os outros personagens, diálogos e gestos de mobiliário. |
 | Narrativa e cutscenes | 89% | Implementar introdução, revisar enquadramentos e transições e distribuir a narrativa ambiental. |
 | Segredos, relíquias e conquistas | 90% | Produzir segredos, implementar conquistas e validar persistência. |
-| Interface e apresentação | 72% | Aplicar a tipografia às telas de leitura, pausa e resultado e ao HUD das demais fases. Validar transições e controles. |
+| Interface e apresentação | 60% | Estender a tipografia aos HUDs, leituras e resultados das demais fases. Revisar as telas auxiliares do menu e as transições. |
 | Áudio e efeitos sonoros | 68% | Refinar ambiência, mixagem e transições temporais e ouvir os mecanismos no executável. |
-| Polimento, otimização e testes | 88% | Ensaiar a apresentação na build v1.125, testar com jogadores, conferir a dificuldade percebida e medir desempenho. |
+| Polimento, otimização e testes | 86% | Ensaiar a apresentação na build v1.126, testar com jogadores, conferir a dificuldade percebida e medir desempenho. |
 | Mapa interconectado | 100% | Etapa futura com autorização específica. |
 
 ## Condições para declarar a revisão jogável validada

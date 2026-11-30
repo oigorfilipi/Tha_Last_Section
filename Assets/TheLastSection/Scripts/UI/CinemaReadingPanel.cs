@@ -1,3 +1,4 @@
+using TMPro;
 using UnityEngine;
 using UnityEngine.EventSystems;
 using UnityEngine.InputSystem;
@@ -9,8 +10,8 @@ namespace TheLastSection
     {
         [SerializeField] private CinemaRun run;
         [SerializeField] private GameObject overlay;
-        [SerializeField] private Text heading;
-        [SerializeField] private Text body;
+        [SerializeField] private TMP_Text heading;
+        [SerializeField] private TMP_Text body;
         [SerializeField] private string openingTitle;
         [SerializeField, TextArea(3, 8)] private string openingText;
 
@@ -77,7 +78,7 @@ namespace TheLastSection
 
         public void Close()
         {
-            if (!run.TryEndReading())
+            if (PauseMenu.BlocksGameplayInput || !run.TryEndReading())
                 return;
 
             var events = EventSystem.current;
@@ -106,7 +107,6 @@ namespace TheLastSection
             hints.Open(step);
             Show(string.Empty, string.Empty);
             DisplayHint();
-            EventSystem.current?.SetSelectedGameObject(continueButton.gameObject);
         }
 
         private void DisplayHint()
@@ -128,8 +128,7 @@ namespace TheLastSection
             if (nextHintButton != null)
                 nextHintButton.gameObject.SetActive(false);
             overlay.SetActive(true);
-            if (isOpening)
-                EventSystem.current?.SetSelectedGameObject(continueButton.gameObject);
+            EventSystem.current?.SetSelectedGameObject(continueButton.gameObject);
 
             Cursor.lockState = CursorLockMode.None;
             Cursor.visible = true;
