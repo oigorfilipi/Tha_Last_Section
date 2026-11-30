@@ -8,39 +8,43 @@ namespace TheLastSection
         private const string MasterKey = "TheLastSection.Audio.Master";
         private const string MusicKey = "TheLastSection.Audio.Music";
         private const string EffectsKey = "TheLastSection.Audio.Effects";
+        private const string AmbienceKey = "TheLastSection.Audio.Ambience";
 
         [SerializeField] private AudioMixer mixer;
 
-        public static (float master, float music, float effects) Load()
+        public static (float master, float music, float effects, float ambience) Load()
         {
-            return (ReadVolume(MasterKey), ReadVolume(MusicKey), ReadVolume(EffectsKey));
+            float effects = ReadVolume(EffectsKey);
+            return (ReadVolume(MasterKey), ReadVolume(MusicKey), effects, ReadVolume(AmbienceKey, effects));
         }
 
         private void Start()
         {
-            var (master, music, effects) = Load();
-            Apply(master, music, effects);
+            var (master, music, effects, ambience) = Load();
+            Apply(master, music, effects, ambience);
         }
 
-        public void ApplyAndStore(float master, float music, float effects)
+        public void ApplyAndStore(float master, float music, float effects, float ambience)
         {
-            Apply(master, music, effects);
+            Apply(master, music, effects, ambience);
             PlayerPrefs.SetFloat(MasterKey, master);
             PlayerPrefs.SetFloat(MusicKey, music);
             PlayerPrefs.SetFloat(EffectsKey, effects);
+            PlayerPrefs.SetFloat(AmbienceKey, ambience);
         }
 
-        private void Apply(float master, float music, float effects)
+        private void Apply(float master, float music, float effects, float ambience)
         {
             mixer.SetFloat("MasterVolume", ToDecibels(master));
             mixer.SetFloat("MusicVolume", ToDecibels(music));
             mixer.SetFloat("EffectsVolume", ToDecibels(effects));
+            mixer.SetFloat("AmbienceVolume", ToDecibels(ambience));
         }
 
-        private static float ReadVolume(string key)
+        private static float ReadVolume(string key, float fallback = 1f)
         {
-            float value = PlayerPrefs.GetFloat(key, 1f);
-            return float.IsNaN(value) ? 1f : Mathf.Clamp01(value);
+            float value = PlayerPrefs.GetFloat(key, fallback);
+            return float.IsNaN(value) ? fallback : Mathf.Clamp01(value);
         }
 
         private static float ToDecibels(float value)

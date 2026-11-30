@@ -1,6 +1,7 @@
 # Continuidade do projeto — Passado e Presente / The Last Section
 
 ## Escopo e autorização
+- A v1.130 separa o volume de Ambiência nas Configurações do menu e da pausa, conserva o volume herdado de Efeitos e revisa a troca sonora de época. [Áudio e validação](Docs/VALIDACAO_AUDIO_V1_130.md)
 - A v1.129 reúne confirmação, navegação do menu, plano de abertura pulável, restauração da v1.80 e roteiro de apresentação. [Lote e validação](Docs/VALIDACAO_LOTE_V1_129.md)
 - A v1.128 revisa Configurações, Memórias e Créditos e aplica a fonte SDF ao inventário e à troca de época. [Capturas e validação](Docs/VALIDACAO_TELAS_V1_128.md)
 - A v1.127 integra TextMeshPro aos HUDs, leituras e resultados das outras nove fases e às legendas finais. [Interface da campanha](Docs/VALIDACAO_CAMPANHA_UI_V1_127.md)

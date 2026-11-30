@@ -350,9 +350,9 @@ As opções disponíveis são 1280 × 720, 1920 × 1080 e 3840 × 2160. Em janel
 
 ## Configurações de áudio
 
-O asset **Assets/TheLastSection/Audio/Mixagem.mixer** contém o grupo **Geral** e os filhos **Música** e **Efeitos**. Cada cena liga o AudioSource de **Sala Vazia** a **Música**. O prefab **Projetor** liga **Troca de Rolo** e as duas ambiências a **Efeitos**. Na janela **Audio Mixer** é possível conferir os três grupos e os parâmetros expostos `MasterVolume`, `MusicVolume` e `EffectsVolume`. Novos AudioSources devem apontar para o grupo correspondente em **Output**.
+O asset **Assets/TheLastSection/Audio/Mixagem.mixer** contém **Geral** e seus três filhos. **Música** recebe a trilha **Sala Vazia**, **Efeitos** recebe **Troca de Rolo** e os sons das ações, e **Ambiente** recebe os dois loops do prefab **Projetor**. A janela **Audio Mixer** expõe `MasterVolume`, `MusicVolume`, `EffectsVolume` e `AmbienceVolume`. Configure **Output** nas novas fontes com o grupo correspondente.
 
-Na cena **MenuPrincipal** e no prefab **Menu de pausa**, `AudioVolumeSettings` restaura os ganhos em `Start` a partir das chaves `TheLastSection.Audio.Master`, `TheLastSection.Audio.Music` e `TheLastSection.Audio.Effects`. Os sliders enviam valores entre 0 e 1. O mixer usa ganho em decibéis, de −80 dB até 0 dB. O padrão de 100% aplica 0 dB ao grupo e conserva os níveis de cada AudioSource. **Aplicar** confirma as alterações e o som retorna ao continuar a partida.
+Na cena **MenuPrincipal** e no prefab **Menu de pausa**, `AudioVolumeSettings` restaura em `Start` as chaves com prefixo `TheLastSection.Audio.` e sufixos `Master`, `Music`, `Effects` e `Ambience`. Se Ambience ainda estiver ausente, o ganho vem de Effects. Os sliders do prefab **Configuracoes** usam valores de 0 a 1, convertidos para a faixa de −80 dB a 0 dB. **Aplicar** ajusta o mixer e grava as quatro preferências. Em pausa, o áudio volta na ação **Continuar**.
 
 - [Parâmetros expostos no Audio Mixer da Unity](https://docs.unity3d.com/6000.0/Documentation/ScriptReference/Audio.AudioMixer.SetFloat.html)
 
@@ -386,7 +386,7 @@ O botão **Sair** chama `SceneFlow.QuitGame`. No executável Windows, a ação e
 
 Abra **Projetor** no Inspector. Os filhos **Aurora - Presente** e **Aurora - Passado** têm AudioSources 2D com clips originais de oito segundos em loop. Os volumes dos AudioSources definem os níveis de chegada da mistura. O componente `EraAmbience` inicia os loops conforme a época atual e responde ao evento `CinemaProjector.EraChanged`. O campo **Crossfade Seconds** define a duração da transição de uma época à outra. O padrão é 0,85 s. Uma nova troca durante a transição muda a direção a partir do volume atual.
 
-O menu de pausa interrompe a reprodução pelo AudioListener e congela a mistura. O grupo **Efeitos** controla as ambiências e o som do projetor. **Música** controla a trilha.
+Os pesos são senoidais e mantêm a soma dos quadrados em 1 ao longo da mistura. Os WAV PCM mantêm oito segundos e têm o mesmo valor de amostra nos dois lados da emenda. A pausa interrompe a reprodução pelo AudioListener e congela a transição. [Medições e testes](../Docs/VALIDACAO_AUDIO_V1_130.md)
 
 - [Pausa de áudio na Unity](https://docs.unity3d.com/6000.0/Documentation/ScriptReference/AudioListener-pause.html)
 

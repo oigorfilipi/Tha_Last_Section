@@ -30,6 +30,8 @@ A v1.97 amplia o Corredor de Serviço, integra cinco modelos Blender e anima a l
 
 A v1.98 amplia a Sala 2, integra cinco modelos Blender numa cena editável e anima os rolos do projetor. Em Play Mode, as nove combinações deram os resultados esperados e o registro levou ao Saguão. [Sala 2 ampliada](../Docs/VALIDACAO_7_SALA2.md)
 
+A v1.130 integra o volume de Ambiência às Configurações e revisa a transição sonora entre épocas. [Medições e testes](../Docs/VALIDACAO_AUDIO_V1_130.md)
+
 A v1.129 reúne o plano de entrada da Cabine, uma confirmação que informa o efeito no perfil e uma build para a apresentação. [Roteiro curto e validação](../Docs/VALIDACAO_LOTE_V1_129.md)
 
 A v1.128 reorganiza Configurações, Memórias e Créditos e estende a fonte SDF ao inventário e aos avisos de época. [Capturas e validação](../Docs/VALIDACAO_TELAS_V1_128.md)
@@ -696,7 +698,7 @@ A entrada da Cabine recebeu uma transição de 1,05 s e um texto que identifica 
 
 ## Refinamento v1.28 — 13/11/2026
 
-As dez fases receberam duas ambiências do Cine Aurora, com transição de 0,85 s ao trocar de época. Os clips são originais e estão ligados ao prefab **Projetor**.
+As dez fases usam duas ambiências originais no prefab **Projetor**, com transição de 0,85 s. O controle **Ambiência** em Configurações ajusta os dois loops.
 
 | Verificação em Play Mode | Resultado esperado |
 |---|---|

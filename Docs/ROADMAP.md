@@ -23,7 +23,7 @@ A revisão mais recente amplia o plano da v1.80. A sequência abaixo governa as 
 | 12 · Narrativa e cutscenes | Introdução em Novo Jogo, transições e revelações em Timeline quando cabível. Testar o mesmo estado inicial ao assistir e ao pular. |
 | 13 · Segredos e recompensas | Relíquias, segredos, conquistas e colecionáveis com IDs estáveis. Conferir gravação, reinício e desbloqueio único. |
 | 14 · Interface e apresentação | A v1.127 aplica a fonte SDF aos HUDs e cartões da campanha. A v1.128 revisa telas auxiliares e inventário. A v1.129 conclui a confirmação de Novo Jogo e a navegação do menu, com plano pulável da Cabine. Ensaiar o percurso no executável. [Campanha](VALIDACAO_CAMPANHA_UI_V1_127.md) · [Telas auxiliares](VALIDACAO_TELAS_V1_128.md) · [Abertura](VALIDACAO_LOTE_V1_129.md) |
-| 15 · Polimento e entrega | Validar campanha, áudio integrado, keyframes, configurações, créditos, apresentação acadêmica e build quando usada. |
+| 15 · Polimento e entrega | A v1.130 conclui o controle de Ambiência, a migração e os ajustes das transições sonoras. Ouvir a mixagem e os mecanismos no executável e validar variações por área, desempenho e apresentação acadêmica. [Áudio e validação](VALIDACAO_AUDIO_V1_130.md) |
 | 16 · Mapa contínuo | Projeto futuro. A execução depende de autorização específica e de planejamento da progressão, pistas e migração de saves. |
 
 As nove imagens foram usadas como referência de composição. A Bomboniere ocupa a galeria leste do Saguão na v1.93. O recibo do Passado complementa a história de Marta. [Implantação e validação](VALIDACAO_7_BOMBONIERE.md)
@@ -242,8 +242,8 @@ Aceitação: jogador consegue explicar objetivo, motivo, descoberta e próximo p
 
 ## Etapa 7 — Áudio e efeitos
 
-1. **7A:** grupo Ambiente separado, integração das preferências e migração dos valores sem resetar escolhas existentes; testar sliders no menu e pausa.
-2. **7B:** ambiências e trilhas por época/área, variações e transições; comparar loops por escuta, registrar origem/licença e conservar fontes editáveis.
+1. **7A:** concluída na v1.130. O grupo Ambiente é controlado no menu e na pausa. Perfis antigos herdam Efeitos e salvam a preferência independente ao aplicar. [Áudio e validação](VALIDACAO_AUDIO_V1_130.md)
+2. **7B:** a v1.130 corrige a junção dos loops originais e estabiliza a transição temporal. Restam as variações por área, a escuta em jogo e o registro de origem e licença para novos arquivos.
 3. **7C:** passos por superfície, mecanismos, coleta, puzzle, descobertas e conclusão; spatial blend/atenuação coerentes, sem duplicar eventos.
 4. **7D:** partículas e feedback temporal/contextual leves, ajustáveis quando pesados; validar carga e leitura no modo Econômico.
 

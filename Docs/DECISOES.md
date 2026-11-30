@@ -120,6 +120,7 @@ Atualizado em 19/11/2026. O usuário autorizou a revisão gráfica 2D e as revis
 | D-114 | 30/11/2026 | Estender a fonte SDF aos Canvases dos nove capítulos depois da Cabine. | Os objetos de interface conservam seus vínculos, e o ajuste tipográfico cabe no retângulo editável de cada HUD ou cartão. [Interface da campanha](VALIDACAO_CAMPANHA_UI_V1_127.md) |
 | D-115 | 30/11/2026 | Separar vídeo e áudio no prefab de Configurações e aplicar fonte SDF às demais telas. | O foco acompanha as ações, PgUp e PgDn paginam o acervo e os prefabs compartilhados levam o desenho à campanha. [Telas e transições](VALIDACAO_TELAS_V1_128.md) |
 | D-116 | 30/11/2026 | Associar o plano de entrada à confirmação de Novo Jogo. | Assistir e pular abrem o mesmo ingresso com controle e câmera restaurados. O foco inicial da confirmação fica em Cancelar. [Abertura e roteiro](VALIDACAO_LOTE_V1_129.md) |
+| D-117 | 30/11/2026 | Dar volume próprio à Ambiência e usar ganho de potência constante na transição temporal. | O volume inicial conserva o ajuste de Efeitos para perfis antigos. Os sons da troca de rolo e a trilha têm grupos próprios. [Áudio e validação](VALIDACAO_AUDIO_V1_130.md) |
 
 ## Propostas que ainda precisam de decisão
 

@@ -16,9 +16,11 @@ namespace TheLastSection
         [SerializeField] private Slider masterVolume;
         [SerializeField] private Slider musicVolume;
         [SerializeField] private Slider effectsVolume;
+        [SerializeField] private Slider ambienceVolume;
         [SerializeField] private TMP_Text masterValue;
         [SerializeField] private TMP_Text musicValue;
         [SerializeField] private TMP_Text effectsValue;
+        [SerializeField] private TMP_Text ambienceValue;
         [SerializeField] private TMP_Text status;
 
         private int resolution;
@@ -39,10 +41,11 @@ namespace TheLastSection
             reducedQuality = GameGraphicsSettings.UsesReducedQuality;
             postProcessing = GameGraphicsSettings.PostProcessingEnabled;
 
-            var (master, music, effects) = AudioVolumeSettings.Load();
+            var (master, music, effects, ambience) = AudioVolumeSettings.Load();
             masterVolume.SetValueWithoutNotify(master);
             musicVolume.SetValueWithoutNotify(music);
             effectsVolume.SetValueWithoutNotify(effects);
+            ambienceVolume.SetValueWithoutNotify(ambience);
             RefreshVolumeLabels();
             RefreshLabels();
         }
@@ -88,7 +91,7 @@ namespace TheLastSection
             }
 
             GameGraphicsSettings.ApplyAndStore(reducedQuality, postProcessing);
-            audioSettings.ApplyAndStore(masterVolume.value, musicVolume.value, effectsVolume.value);
+            audioSettings.ApplyAndStore(masterVolume.value, musicVolume.value, effectsVolume.value, ambienceVolume.value);
             PlayerPrefs.Save();
 
 #if UNITY_EDITOR
@@ -109,6 +112,7 @@ namespace TheLastSection
             masterValue.text = FormatVolume(masterVolume.value);
             musicValue.text = FormatVolume(musicVolume.value);
             effectsValue.text = FormatVolume(effectsVolume.value);
+            ambienceValue.text = FormatVolume(ambienceVolume.value);
         }
 
         private static string FormatVolume(float value) => $"{Mathf.RoundToInt(value * 100f)}%";

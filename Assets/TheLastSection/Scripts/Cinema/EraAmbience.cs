@@ -74,8 +74,9 @@ namespace TheLastSection
 
         private void ApplyBlend()
         {
-            presentSource.volume = presentLevel * (1f - pastBlend);
-            pastSource.volume = pastLevel * pastBlend;
+            const float halfPi = Mathf.PI * 0.5f;
+            presentSource.volume = presentLevel * Mathf.Sin((1f - pastBlend) * halfPi);
+            pastSource.volume = pastLevel * Mathf.Sin(pastBlend * halfPi);
         }
     }
 }

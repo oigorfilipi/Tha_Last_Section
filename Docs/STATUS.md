@@ -4,6 +4,7 @@ Atualizado em **30/11/2026**. Projeto: `I:/1 - Projetos Pessoais/Jogos/ProvaGabr
 
 ## Ponto exato de retomada
 
+- **Ambiência e mixagem · v1.130.** O menu e a pausa têm um controle independente de Ambiência. A revisão ajusta as duas emendas de loop e a troca entre épocas. [Áudio e validação](VALIDACAO_AUDIO_V1_130.md)
 - **Novo Jogo, abertura e apresentação · v1.129.** A confirmação reflete o estado da campanha, e a abertura de 4,6 s conduz ao ingresso de Helena. O lote verificou o menu, o percurso até o epílogo e a abertura da cópia v1.80. [Lote e roteiro](VALIDACAO_LOTE_V1_129.md)
 
 - **Telas, inventário e transições · v1.128.** Configurações separa vídeo e áudio. Memórias ganha atalhos. Créditos, slots e avisos de época usam fonte SDF. [Capturas e validação](VALIDACAO_TELAS_V1_128.md)
@@ -477,8 +478,8 @@ Estimativas de escopo restante, a partir dos critérios de cada etapa do [Roadma
 | Narrativa e cutscenes | 78% | Distribuir a narrativa ambiental e revisar os demais enquadramentos, transições e depoimentos. |
 | Segredos, relíquias e conquistas | 90% | Produzir segredos, implementar conquistas e validar persistência. |
 | Interface e apresentação | 8% | Ensaiar navegação, contraste, leitura e resposta de entrada no executável durante a apresentação. |
-| Áudio e efeitos sonoros | 68% | Refinar ambiência, mixagem e transições temporais e ouvir os mecanismos no executável. |
-| Polimento, otimização e testes | 74% | Ensaiar o roteiro da v1.129 no executável, testar com jogadores, conferir a dificuldade percebida e medir desempenho. |
+| Áudio e efeitos sonoros | 52% | Ouvir a mixagem no executável, criar variações por área e superfície, ajustar o balanço e validar as substituições de efeitos. |
+| Polimento, otimização e testes | 72% | Ensaiar apresentação e escuta no executável, testar com jogadores, conferir a dificuldade percebida e medir desempenho. |
 | Mapa interconectado | 100% | Etapa futura com autorização específica. |
 
 ## Condições para declarar a revisão jogável validada
