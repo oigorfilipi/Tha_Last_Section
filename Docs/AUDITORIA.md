@@ -499,3 +499,5 @@ A v1.76 estendeu o kit e o contraste temporal a A Última Sessão. As dez fases 
 **Reestruturação 9 · Tampa do rolo B — v1.122.** A tampa e o puxador percorrem 89 cm com dois colisores móveis. As guias deixam um vão de 93,4 × 60,5 cm. A revelação do rolo e da faixa ocorre após a tampa parar. [Tampa do rolo B](VALIDACAO_9_TAMPA_ROLO_B.md)
 
 **Reestruturação 9 · Tampa da Manutenção — v1.123.** A chapa e o friso sobem 1,43 m atrás da frente do alojamento com dois colisores móveis. A folha fica dentro do nicho e é liberada depois da parada. [Tampa da Manutenção](VALIDACAO_9_TAMPA_MANUTENCAO.md)
+
+**Reestruturação 9 · Cabine e A Última Sessão — v1.124.** A tampa de Helena usa uma frente recuada para manter a passagem. O obturador final libera a lente antes da imagem, e o primeiro depoimento tem o tempo de leitura preservado. [Lote de apresentação](VALIDACAO_LOTE_V1_124.md)

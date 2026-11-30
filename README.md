@@ -4,6 +4,10 @@ The Last Section é um quebra-cabeça 3D em primeira pessoa. Num cinema abandona
 
 O projeto é desenvolvido para a V2 de Projeto de Jogos Digitais II da UNITRI. O alvo é Windows e a direção visual é low poly.
 
+## Cabine, A Última Sessão e build Windows — v1.124
+
+A tampa da Cabine corre entre guias e libera o segundo fragmento no fim da abertura. Em A Última Sessão, a objetiva fica livre antes de a imagem aparecer e a leitura do primeiro depoimento tem seu tempo integral. A entrega inclui um pacote Windows com as dez fases e o roteiro para a apresentação. [Prévia, testes e execução](Docs/VALIDACAO_LOTE_V1_124.md)
+
 ## Tampa da Manutenção — v1.123
 
 O registro das 22h17 fica dentro do compartimento. A tampa sobe 1,43 m entre duas guias, e a chapa e o friso movem seus colisores. O som começa na subida e a leitura é liberada após a parada. [Tampa e validação](Docs/VALIDACAO_9_TAMPA_MANUTENCAO.md)
@@ -453,6 +457,7 @@ Unity 6000.6.6f1, C#, URP 17.6.0, Input System 1.20.0 e Unity UI 2.6.0.
 | `v1.96` | [Depósito ampliado](Docs/VALIDACAO_7_DEPOSITO.md). |
 | `v1.97` | [Corredor de Serviço ampliado](Docs/VALIDACAO_7_CORREDOR.md). |
 | `v1.98` | [Sala 2 ampliada](Docs/VALIDACAO_7_SALA2.md). |
+| `v1.124` | [Tampa da Cabine, projeção final e pacote Windows](Docs/VALIDACAO_LOTE_V1_124.md). |
 | `v1.123` | [Tampa da Manutenção](Docs/VALIDACAO_9_TAMPA_MANUTENCAO.md). |
 | `v1.122` | [Tampa do rolo B](Docs/VALIDACAO_9_TAMPA_ROLO_B.md). |
 | `v1.121` | [Obturador da Sala 2](Docs/VALIDACAO_9_OBTURADOR_SALA2.md). |

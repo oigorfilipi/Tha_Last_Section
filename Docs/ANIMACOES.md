@@ -9,13 +9,13 @@ As 14 curvas originais somam 54 keyframes. Os campos editáveis por eixo que rep
 | Clip | Controller | Curvas gravadas | Evento | Uso |
 |---|---|---|---|---|
 | `AbrirArquivo` | `Arquivo` | posição em `Folha` · 7 chaves · 0,95 s | `PlayAnimationSound` no quadro 4 · `RevealContents` no 53 | A tampa sobe 89 cm entre duas guias. O rolo B e a faixa aparecem depois da parada. [Tampa do rolo B](VALIDACAO_9_TAMPA_ROLO_B.md) |
-| `AbrirCompartimento` | `Compartimento` | posição em `Folha` · 3 chaves · 0,60 s | `RevealFragment` a 0,58 s | Compartimento de Helena na Cabine. O evento ativa o fragmento. |
+| `AbrirCompartimento` | `Compartimento` | posição em `Folha` · 7 chaves · 0,95 s | `PlayAnimationSound` no quadro 7 · `RevealFragment` no 55 | O segundo fragmento aparece depois de a tampa parar. [Tampa de Helena](VALIDACAO_LOTE_V1_124.md#cabine) |
 | `AbrirGaveta` | `GavetaBilheteria` | posição em `Folha` · 3 chaves · 0,55 s | — | Clipe-base das sobreposições da Bilheteria e da Administração. |
 | `AbrirGavetaAdministracao` | `GavetaDaAdministracao` | posição em `Folha` · 6 chaves · 0,80 s | `PlayAnimationSound` no quadro 4 | A pilha acompanha a bandeja. A faixa e a leitura são habilitadas no fim do curso. |
 | `AbrirGavetaBilheteria` | `GavetasDaBilheteria` | posição em `Folha` · 6 chaves · 0,70 s | `PlayAnimationSound` no quadro 3 | Variante da Bilheteria. O fim do curso habilita a leitura da pasta. |
 | `AbrirGrade` | `Grade` | posição em `Folha` · 3 chaves · 0,85 s | `PlayAnimationSound` a 0,02 s | Saída lateral do Corredor de Serviço. |
 | `AbrirGradeCabine` | `GradeCabine` | posição em `Folha` · 6 chaves · 1,10 s | `PlayAnimationSound` no quadro 6 | Variante da Cabine, aplicada pelo Animator Override Controller. |
-| `AbrirObturador` | `Obturador` | posição em `Folha` · 3 chaves · 0,85 s | — | Projetor de fotogramas de A Última Sessão. |
+| `AbrirObturador` | `Obturador` | posição em `Folha` · 7 chaves · 0,85 s | `PlayAnimationSound` no quadro 5 | O obturador de A Última Sessão sobe 34 cm e libera a lente antes de a tela acender. [Projeção final](VALIDACAO_LOTE_V1_124.md#a-última-sessão) |
 | `ProjetarFotogramaSala2` | `Projetor Sala 2.overrideController` | posição Y em `Folha` · 7 chaves e rotação nos 2 rolos · 0,85 s | — | A folha sobe 34 cm com guias fixas no prefab da Sala 2. [Obturador](VALIDACAO_9_OBTURADOR_SALA2.md) |
 | `AbrirPainelManutencao` | `PainelManutencao` | posição em `Folha` · 7 chaves · 1,05 s | `PlayAnimationSound` no quadro 4 · `RevealContents` no 59 | A tampa percorre 1,43 m e para antes de habilitar a leitura do registro da Manutenção. [Tampa da Manutenção](VALIDACAO_9_TAMPA_MANUTENCAO.md) |
 | `AbrirPortaTecnica` | `PortaTecnica` | posição em `Folha` · 6 chaves · 0,90 s | `PlayAnimationSound` no quadro 4 | Porta técnica da Cabine. As tangentes dão partida suave e frenagem. |
@@ -24,7 +24,7 @@ As 14 curvas originais somam 54 keyframes. Os campos editáveis por eixo que rep
 | `GestoMarta` | `Marta` | posição em `Punho/Mao` · 3 chaves · 2,60 s | — | Loop da versão-base. A v1.116 substituiu o clipe pelo gesto do ingresso. |
 | `GirarRolosProjetor` | `RolosProjetor` | rotação em `Rolo esquerdo/Eixo` e `Rolo direito/Eixo` · 14 chaves · 0,95 s | — | Uma volta em sentidos opostos. O prefab é compartilhado pelas dez fases. [Rolos do projetor](VALIDACAO_9_ROLOS_PROJETOR.md) |
 | `RevelarFotogramaSala2` | `ProjecaoSala2` | opacidade em raiz · 6 chaves · 0,90 s | `CompleteReveal` no quadro 53 | A tela fica escura até liberar a lente. O evento ativa a leitura somente com os ajustes corretos. [Obturador](VALIDACAO_9_OBTURADOR_SALA2.md) |
-| `RevelarProjecaoFinal` | `ProjecaoFinal` | opacidade em raiz · 5 chaves · 1,20 s | — | Opacidade do fotograma em A Última Sessão. A ordem das imagens e as legendas vêm de FinaleScreening. |
+| `RevelarProjecaoFinal` | `ProjecaoFinal` | opacidade em raiz · 6 chaves · 1,20 s | — | A tela fica escura até o quadro 22 e chega à opacidade total no quadro 60. O primeiro texto conserva seu tempo de leitura. |
 
 ## Comportamentos e prioridades
 

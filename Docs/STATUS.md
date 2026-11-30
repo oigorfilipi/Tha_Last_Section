@@ -1,10 +1,12 @@
 # Estado para continuidade
 
-Atualizado em **28/11/2026**. Projeto: `I:/1 - Projetos Pessoais/Jogos/ProvaGabriel-V2/My project`.
+Atualizado em **30/11/2026**. Projeto: `I:/1 - Projetos Pessoais/Jogos/ProvaGabriel-V2/My project`.
 
 ## Ponto exato de retomada
 
-- **Manutenção · Tampa do registro · v1.123.** As duas guias conduzem a chapa e o friso por 1,43 m. O registro das 22h17 fica dentro do nicho e só aceita leitura quando a tampa para. A próxima entrega revisa a tampa do compartimento de Helena na Cabine. [Tampa e validação](VALIDACAO_9_TAMPA_MANUTENCAO.md)
+- **Cabine e A Última Sessão · v1.124.** A abertura da tampa de Helena libera a coleta depois da parada. O obturador libera a objetiva antes de a tela acender no final, e o primeiro depoimento conserva seu tempo integral. O lote inclui a build Windows. A próxima revisão prioriza a legibilidade do menu e do HUD. [Validação e apresentação](VALIDACAO_LOTE_V1_124.md)
+
+- **Manutenção · Tampa do registro · v1.123.** As duas guias conduzem a chapa e o friso por 1,43 m. O registro das 22h17 fica dentro do nicho e só aceita leitura quando a tampa para. [Tampa e validação](VALIDACAO_9_TAMPA_MANUTENCAO.md)
 
 - **Arquivo Fechado · Tampa do rolo B · v1.122.** A tampa sobe 89 cm, com colisores na chapa e no puxador e som na carcaça. O rolo B e a faixa são liberados após a parada. [Tampa e validação](VALIDACAO_9_TAMPA_ROLO_B.md)
 
@@ -446,8 +448,8 @@ Estimativas de escopo restante, a partir dos critérios de cada etapa do [Roadma
 | Inventário e ferramentas | 17% | Refinar modelo e animações da lanterna e testar os atalhos com teclado e mouse. |
 | Direção artística e piloto | 30% | Finalizar a fonte `.blend` e aprovar a leitura da arte piloto na fase. |
 | Remodelação e Level Design | 18% | Percorrer as dez fases ampliadas com teclado e mouse e conferir circulação e leitura das placas na sequência da campanha. |
-| Cabine · puzzles e dicas | 10% | Jogar com teclado e mouse no executável, conferir o ritmo da porta e da grade, a legibilidade do programa e da placa e o aviso de tentativa incorreta. |
-| A Última Sessão | 10% | Percorrer a fase no executável com teclado e mouse, conferir a escuta, as legendas e os comandos do epílogo. |
+| Cabine · puzzles e dicas | 10% | Jogar com teclado e mouse no executável, conferir o ritmo da porta, da grade e da tampa de Helena, a legibilidade das pistas e a coleta. |
+| A Última Sessão | 10% | Percorrer a fase no executável com teclado e mouse, conferir a entrada da projeção, as legendas, o som e os comandos do epílogo. |
 | Arquivo Fechado | 10% | Percorrer a fase no executável com teclado e mouse e conferir a leitura das etiquetas, a aproximação para coletar e o som da tampa. |
 | Administração | 10% | Percorrer a fase no executável com teclado e mouse, conferir a aproximação pela faixa e ouvir os cliques do quadro e a gaveta. |
 | Saguão | 10% | Jogar com teclado e mouse no executável e conferir o enquadramento do depoimento, a leitura do totem, a comparação e a ambiência. |
@@ -458,15 +460,15 @@ Estimativas de escopo restante, a partir dos critérios de cada etapa do [Roadma
 | Bilheteria | 10% | Conferir a fase no executável com teclado e mouse, incluindo a mira na pasta, a leitura das etiquetas e a escuta da gaveta. |
 | Bomboniere | 15% | Fazer percurso manual, ajustar som e efeitos dos equipamentos e conferir a área na build Windows. |
 | Puzzles e dicas | 0% | Revisões e validação técnica concluídas. A dificuldade percebida entra no teste manual da campanha. |
-| Modelagem e animações | 24% | Revisar a tampa do compartimento de Helena na Cabine, os demais mecanismos previstos, os outros personagens e as fontes Blender. |
+| Modelagem e animações | 22% | Revisar os demais mecanismos previstos, remodelar os outros personagens e finalizar as fontes Blender. |
 | Lia · Personagem jogável | 10% | Conferir movimento, alcance visual das mãos e encaixes das ferramentas com teclado e mouse no executável. |
 | Iluminação, terror e efeitos | 76% | Estender a iluminação dinâmica e a penumbra às áreas previstas e validar a atmosfera em jogo. |
 | NPCs e interações opcionais | 90% | Conferir a conversa de Marta no executável e adicionar os outros personagens, diálogos e gestos de mobiliário. |
-| Narrativa e cutscenes | 90% | Implementar introdução, Timeline e narrativa ambiental. |
+| Narrativa e cutscenes | 89% | Implementar introdução, revisar enquadramentos e transições e distribuir a narrativa ambiental. |
 | Segredos, relíquias e conquistas | 90% | Produzir segredos, implementar conquistas e validar persistência. |
 | Interface e apresentação | 85% | Refazer menus e HUD, animar transições e validar resoluções. |
-| Áudio e efeitos sonoros | 70% | Refinar ambiência, mixagem e transições temporais e ouvir o projetor, as gavetas e as tampas no executável. |
-| Polimento, otimização e testes | 95% | Testar a campanha com jogadores, conferir a dificuldade percebida, medir desempenho e preparar a build e a apresentação. |
+| Áudio e efeitos sonoros | 68% | Refinar ambiência, mixagem e transições temporais e ouvir os mecanismos no executável. |
+| Polimento, otimização e testes | 90% | Ensaiar a apresentação na build v1.124, testar com jogadores, conferir a dificuldade percebida e medir desempenho. |
 | Mapa interconectado | 100% | Etapa futura com autorização específica. |
 
 ## Condições para declarar a revisão jogável validada

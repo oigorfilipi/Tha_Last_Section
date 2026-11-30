@@ -18,9 +18,12 @@ namespace TheLastSection
         [SerializeField] private Text title;
         [SerializeField] private Text line;
 
+        private CanvasGroup screenOpacity;
         private int index;
         private float remaining;
         private bool playing;
+
+        private void Awake() => screenOpacity = screenAnimator.GetComponent<CanvasGroup>();
 
         public void Begin()
         {
@@ -36,13 +39,14 @@ namespace TheLastSection
             }
 
             ShowShot();
+            screenOpacity.alpha = 0f;
             screenAnimator.Play(RevealState, 0, 0f);
             screen.enabled = true;
         }
 
         private void Update()
         {
-            if (!playing || PauseMenu.IsPaused)
+            if (!playing || PauseMenu.IsPaused || screenOpacity.alpha < .999f)
                 return;
 
             remaining -= Time.deltaTime;

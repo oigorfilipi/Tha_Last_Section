@@ -286,7 +286,7 @@ A cena **UltimaSessao** reutiliza os prefabs **Jogador**, **Projetor** e **Proje
 
 Em **CasoUltimaSessao**, a lista **Shots** determina a ordem, a textura, a identificação, a legenda e o tempo de cada depoimento. A última textura é usada no arquivo de memórias. Para editar a abertura do obturador, selecione o projetor de fotogramas e abra o clip **AbrirObturador** na janela **Animation**.
 
-Na Hierarchy de **UltimaSessao**, selecione **Fotograma exibido** e abra **Window → Animation → Animation → RevelarProjecaoFinal**. O estado **Revelar** do controller `ProjecaoFinal` anima **Canvas Group → Alpha** nos quadros 0, 9, 24, 48 e 72, a 60 FPS. A tela parte de 0 e chega à opacidade total em 1,2 s. O Animator e o temporizador dos depoimentos usam tempo escalado para respeitar o menu de pausa. A animação inicia com o primeiro fotograma e a tela mantém a opacidade nos três cortes seguintes. Os tempos de leitura continuam definidos no asset da fase.
+Na Hierarchy de **UltimaSessao**, selecione **Fotograma exibido** e abra **Window → Animation → Animation → RevelarProjecaoFinal**. O estado **Revelar** do controller `ProjecaoFinal` anima **Canvas Group → Alpha** nos quadros 0, 22, 30, 46, 60 e 72, a 60 fps. A tela permanece escura até a objetiva ficar livre. `FinaleScreening` começa a contar a duração do primeiro depoimento quando a imagem fica visível por completo. A opacidade se mantém nos três cortes seguintes, e o tempo escalado preserva o estado durante a pausa. [Obturador final](../Docs/VALIDACAO_LOTE_V1_124.md#a-última-sessão)
 
 ## Abertura da Cabine
 
@@ -496,7 +496,7 @@ Selecione **Porta técnica**, **Grade do corredor técnico** ou **Compartimento 
 |---|---|---|
 | `AbrirPortaTecnica` | 0, 4, 12, 27, 43 e 54 | 1,15 → 1,15 → 1,33 → 2,70 → 3,53 → 3,57 |
 | `AbrirGradeCabine` | 0, 6, 15, 31, 48 e 66 | 1,24 → 1,24 → 1,46 → 2,65 → 3,60 → 3,82 |
-| `AbrirCompartimento` | 0, 9 e 36 | 0,67 → 0,88 → 1,83 |
+| `AbrirCompartimento` | 0, 4, 12, 26, 40, 52 e 57 | 0,67 → 1,83 |
 
 Na Bilheteria, selecione uma gaveta e abra **AbrirGavetaBilheteria** na janela Animation. **Folha → Position.z** tem chaves em 0, 3, 10, 22, 33 e 42, com curso de 0,46 m. O som usa o grupo **Efeitos** e começa no quadro 3. [Gavetas da Bilheteria](../Docs/VALIDACAO_9_GAVETAS_BILHETERIA.md)
 
@@ -506,7 +506,7 @@ O evento `PlayAnimationSound` toca o efeito 3D na base do alojamento no quadro 4
 
 O Animator aciona o estado **Abrir** após o evento de jogabilidade. A posição inicial do objeto **Folha** corresponde ao primeiro keyframe.
 
-Na Cabine, os três BoxColliders sólidos estão nas folhas. O evento `RevealFragment` no quadro 35 de `AbrirCompartimento` ativa o grupo de conteúdo após a borda da tampa passar da abertura. Porta e compartimento conservam o estado do Animator ao sair do Presente. Consulte os vínculos e o roteiro em [VALIDACAO_2B2](../Docs/VALIDACAO_2B2.md).
+Na Cabine, **Folha** carrega a chapa e o puxador com dois colisores. **AbrirCompartimento** toca o efeito no quadro 7 e dá **1,16 m** de curso. A tampa para no quadro 52 e `RevealFragment` ativa a coleta por contato no quadro 55. Porta e compartimento preservam a pose quando o Presente é desativado. [Tampa de Helena](../Docs/VALIDACAO_LOTE_V1_124.md#cabine)
 
 ### Rolos do projetor temporal
 
