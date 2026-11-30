@@ -1,3 +1,4 @@
+using TMPro;
 using UnityEngine;
 using UnityEngine.EventSystems;
 using UnityEngine.InputSystem;
@@ -11,14 +12,14 @@ namespace TheLastSection
         [SerializeField] private DepotCase caseData;
         [SerializeField] private CinemaProjector projector;
         [SerializeField] private PlayerInteraction playerInteraction;
-        [SerializeField] private Text eraLabel;
-        [SerializeField] private Text objectiveLabel;
-        [SerializeField] private Text crateLabel;
-        [SerializeField] private Text clueLabel;
-        [SerializeField] private Text interactionLabel;
+        [SerializeField] private TMP_Text eraLabel;
+        [SerializeField] private TMP_Text objectiveLabel;
+        [SerializeField] private TMP_Text crateLabel;
+        [SerializeField] private TMP_Text clueLabel;
+        [SerializeField] private TMP_Text interactionLabel;
         [SerializeField] private GameObject overlay;
-        [SerializeField] private Text heading;
-        [SerializeField] private Text body;
+        [SerializeField] private TMP_Text heading;
+        [SerializeField] private TMP_Text body;
         [SerializeField] private GameObject closeButton;
         [SerializeField] private GameObject resultButtons;
         [SerializeField] private Button nextHintButton;

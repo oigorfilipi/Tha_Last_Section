@@ -1,3 +1,4 @@
+using TMPro;
 using UnityEngine;
 using UnityEngine.UI;
 
@@ -15,8 +16,8 @@ namespace TheLastSection
         [SerializeField] private Animator shutter;
         [SerializeField] private RawImage screen;
         [SerializeField] private Animator screenAnimator;
-        [SerializeField] private Text title;
-        [SerializeField] private Text line;
+        [SerializeField] private TMP_Text title;
+        [SerializeField] private TMP_Text line;
 
         private CanvasGroup screenOpacity;
         private int index;

@@ -171,3 +171,7 @@ Em 30/11/2026, `I:\1 - Projetos Pessoais\Jogos\ProvaGabriel-V2\TheLastSection-Re
 ## Cópia anterior à revisão de painéis v1.126
 
 Em 30/11/2026, `I:\1 - Projetos Pessoais\Jogos\ProvaGabriel-V2\TheLastSection-Restore-v1.125-Pre-Paineis` preservou o commit `5a5e248` (`v1.125`), o histórico e os três ajustes locais. A cópia contém **6.310 arquivos** e **199.187.595 bytes**. O SHA-256 dos arquivos, o estado Git e a verificação completa de integridade passaram. As builds anteriores ficam na pasta de distribuição.
+
+## Cópia anterior à revisão de HUDs v1.127
+
+Em 30/11/2026, `I:\1 - Projetos Pessoais\Jogos\ProvaGabriel-V2\TheLastSection-Restore-v1.126-Pre-HUDs` preservou o commit `cb9f599` (`v1.126`), o histórico e os três ajustes locais. A cópia contém **6.348 arquivos** e **200.473.865 bytes**, com SHA-256, estado Git e integridade verificados. Os pacotes anteriores permanecem na pasta de distribuição.

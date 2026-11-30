@@ -4,7 +4,9 @@ Atualizado em **30/11/2026**. Projeto: `I:/1 - Projetos Pessoais/Jogos/ProvaGabr
 
 ## Ponto exato de retomada
 
-- **Leitura, pausa e resultado · v1.126.** O prefab de pausa atende as dez fases. Os cartões de leitura, vitória e derrota da Cabine têm fonte SDF e foco adequado à ação. Os testes cobrem três resoluções e duas qualidades. A próxima revisão prioriza os HUDs e as leituras das demais fases. [Painéis e validação](VALIDACAO_PAINEIS_V1_126.md)
+- **Interface da campanha · v1.127.** A revisão levou TextMeshPro a 146 textos nos HUDs, cartões de leitura e resultados nas nove fases depois da Cabine. A próxima revisão prioriza Configurações, Memórias, Créditos e transições. [Capturas e validação](VALIDACAO_CAMPANHA_UI_V1_127.md)
+
+- **Leitura, pausa e resultado · v1.126.** O prefab de pausa atende as dez fases. Os cartões de leitura, vitória e derrota da Cabine têm fonte SDF e foco adequado à ação. Os testes cobrem três resoluções e duas qualidades. [Painéis e validação](VALIDACAO_PAINEIS_V1_126.md)
 
 - **Menu e HUD da Cabine · v1.125.** A seleção das dez fases tem tela própria e mostra o requisito de cada bloqueio. O menu e os indicadores da Cabine usam TextMeshPro e passaram nas capturas em 720p, 1080p e 4K. [Interface e validação](VALIDACAO_INTERFACE_V1_125.md)
 
@@ -470,9 +472,9 @@ Estimativas de escopo restante, a partir dos critérios de cada etapa do [Roadma
 | NPCs e interações opcionais | 90% | Conferir a conversa de Marta no executável e adicionar os outros personagens, diálogos e gestos de mobiliário. |
 | Narrativa e cutscenes | 89% | Implementar introdução, revisar enquadramentos e transições e distribuir a narrativa ambiental. |
 | Segredos, relíquias e conquistas | 90% | Produzir segredos, implementar conquistas e validar persistência. |
-| Interface e apresentação | 60% | Estender a tipografia aos HUDs, leituras e resultados das demais fases. Revisar as telas auxiliares do menu e as transições. |
+| Interface e apresentação | 38% | Revisar Configurações, Memórias, Créditos, os slots de inventário e as transições. Validar navegação e legibilidade nessas telas. |
 | Áudio e efeitos sonoros | 68% | Refinar ambiência, mixagem e transições temporais e ouvir os mecanismos no executável. |
-| Polimento, otimização e testes | 86% | Ensaiar a apresentação na build v1.126, testar com jogadores, conferir a dificuldade percebida e medir desempenho. |
+| Polimento, otimização e testes | 83% | Ensaiar a apresentação na build v1.127, testar com jogadores, conferir a dificuldade percebida e medir desempenho. |
 | Mapa interconectado | 100% | Etapa futura com autorização específica. |
 
 ## Condições para declarar a revisão jogável validada

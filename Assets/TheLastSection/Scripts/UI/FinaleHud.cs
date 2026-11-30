@@ -1,3 +1,4 @@
+using TMPro;
 using UnityEngine;
 using UnityEngine.EventSystems;
 using UnityEngine.InputSystem;
@@ -11,15 +12,15 @@ namespace TheLastSection
         [SerializeField] private FinaleCase caseData;
         [SerializeField] private PlayerInteraction playerInteraction;
         [SerializeField] private GameObject gameplayHud;
-        [SerializeField] private Text eraLabel;
-        [SerializeField] private Text objectiveLabel;
-        [SerializeField] private Text reelsLabel;
-        [SerializeField] private Text alignmentLabel;
-        [SerializeField] private Text interactionLabel;
+        [SerializeField] private TMP_Text eraLabel;
+        [SerializeField] private TMP_Text objectiveLabel;
+        [SerializeField] private TMP_Text reelsLabel;
+        [SerializeField] private TMP_Text alignmentLabel;
+        [SerializeField] private TMP_Text interactionLabel;
         [SerializeField] private GameObject subtitles;
         [SerializeField] private GameObject overlay;
-        [SerializeField] private Text heading;
-        [SerializeField] private Text body;
+        [SerializeField] private TMP_Text heading;
+        [SerializeField] private TMP_Text body;
         [SerializeField] private GameObject closeButton;
         [SerializeField] private GameObject resultButtons;
         [SerializeField] private Button endCampaignButton;

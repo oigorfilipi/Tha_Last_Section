@@ -1,7 +1,8 @@
 # Continuidade do projeto — Passado e Presente / The Last Section
 
 ## Escopo e autorização
-- A v1.126 revisa os cartões de leitura e resultado da Cabine e o prefab de pausa das dez fases. A próxima revisão prioriza os HUDs e as leituras das demais fases. [Painéis e validação](Docs/VALIDACAO_PAINEIS_V1_126.md)
+- A v1.127 integra TextMeshPro aos HUDs, leituras e resultados das outras nove fases e às legendas finais. A próxima revisão prioriza as telas auxiliares e as transições. [Interface da campanha](Docs/VALIDACAO_CAMPANHA_UI_V1_127.md)
+- A v1.126 revisa os cartões de leitura e resultado da Cabine e o prefab de pausa das dez fases. [Painéis e validação](Docs/VALIDACAO_PAINEIS_V1_126.md)
 - A v1.125 reorganiza o menu principal, dá às fases uma tela própria e usa TextMeshPro no menu e no HUD da Cabine. [Interface e validação](Docs/VALIDACAO_INTERFACE_V1_125.md)
 - Em 30/11/2026, o usuário pediu agrupar entregas para ganhar tempo. A v1.124 reúne a tampa de Helena na Cabine, o obturador e o tempo de leitura de A Última Sessão e o pacote Windows de apresentação. [Lote de apresentação](Docs/VALIDACAO_LOTE_V1_124.md)
 - A v1.123 encaixa o registro da Manutenção no nicho, ajusta o curso da tampa e libera a leitura após a parada. [Tampa da Manutenção](Docs/VALIDACAO_9_TAMPA_MANUTENCAO.md)

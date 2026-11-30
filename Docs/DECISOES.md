@@ -117,6 +117,7 @@ Atualizado em 19/11/2026. O usuário autorizou a revisão gráfica 2D e as revis
 | D-111 | 30/11/2026 | Agrupar a revisão da tampa de Helena, a projeção final e a build de apresentação. | A abertura conserva a passagem na Cabine, e a tela final acende com a objetiva livre. O primeiro depoimento tem o tempo de leitura integral. [Lote v1.124](VALIDACAO_LOTE_V1_124.md) |
 | D-112 | 30/11/2026 | Separar o seletor de fases e usar fonte SDF no menu e nos indicadores da Cabine. | O seletor reutiliza os dez botões da campanha. Avisos, objetivo e tempo têm espaço próprio. O Canvas em Overlay mantém os textos na resolução de saída. [Interface](VALIDACAO_INTERFACE_V1_125.md) |
 | D-113 | 30/11/2026 | Usar o atlas SDF nos cartões da Cabine e no prefab de pausa da campanha. | A leitura foca Continuar. O resultado seleciona a ação adequada. A pausa devolve o foco à leitura e mantém as ações compartilhadas. [Painéis](VALIDACAO_PAINEIS_V1_126.md) |
+| D-114 | 30/11/2026 | Estender a fonte SDF aos Canvases dos nove capítulos depois da Cabine. | Os objetos de interface conservam seus vínculos, e o ajuste tipográfico cabe no retângulo editável de cada HUD ou cartão. [Interface da campanha](VALIDACAO_CAMPANHA_UI_V1_127.md) |
 
 ## Propostas que ainda precisam de decisão
 

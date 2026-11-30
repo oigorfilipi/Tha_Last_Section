@@ -1,3 +1,4 @@
+using TMPro;
 using UnityEngine;
 using UnityEngine.EventSystems;
 using UnityEngine.InputSystem;
@@ -10,18 +11,18 @@ namespace TheLastSection
         [SerializeField] private LobbyRun run;
         [SerializeField] private LobbyCase caseData;
         [SerializeField] private PlayerInteraction playerInteraction;
-        [SerializeField] private Text eraLabel;
-        [SerializeField] private Text objectiveLabel;
-        [SerializeField] private Text evidenceLabel;
-        [SerializeField] private Text interactionLabel;
+        [SerializeField] private TMP_Text eraLabel;
+        [SerializeField] private TMP_Text objectiveLabel;
+        [SerializeField] private TMP_Text evidenceLabel;
+        [SerializeField] private TMP_Text interactionLabel;
         [SerializeField] private GameObject overlay;
-        [SerializeField] private Text heading;
-        [SerializeField] private Text body;
+        [SerializeField] private TMP_Text heading;
+        [SerializeField] private TMP_Text body;
         [SerializeField] private RawImage photo;
-        [SerializeField] private Text photoCaption;
+        [SerializeField] private TMP_Text photoCaption;
         [SerializeField] private GameObject comparison;
-        [SerializeField] private Text comparisonBody;
-        [SerializeField] private Text feedback;
+        [SerializeField] private TMP_Text comparisonBody;
+        [SerializeField] private TMP_Text feedback;
         [SerializeField] private GameObject closeButton;
         [SerializeField] private GameObject resultButtons;
         [SerializeField] private Button firstComparisonButton;
@@ -29,8 +30,8 @@ namespace TheLastSection
         [SerializeField] private Button replayButton;
         [SerializeField] private Button nextHintButton;
         [SerializeField] private GameObject witnessPanel;
-        [SerializeField] private Text witnessHeading;
-        [SerializeField] private Text witnessBody;
+        [SerializeField] private TMP_Text witnessHeading;
+        [SerializeField] private TMP_Text witnessBody;
         [SerializeField] private Button witnessCloseButton;
 
         private readonly PuzzleHintProgress<LobbyCase.Step> hints = new();
