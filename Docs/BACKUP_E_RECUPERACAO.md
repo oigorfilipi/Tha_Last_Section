@@ -175,3 +175,7 @@ Em 30/11/2026, `I:\1 - Projetos Pessoais\Jogos\ProvaGabriel-V2\TheLastSection-Re
 ## Cópia anterior à revisão de HUDs v1.127
 
 Em 30/11/2026, `I:\1 - Projetos Pessoais\Jogos\ProvaGabriel-V2\TheLastSection-Restore-v1.126-Pre-HUDs` preservou o commit `cb9f599` (`v1.126`), o histórico e os três ajustes locais. A cópia contém **6.348 arquivos** e **200.473.865 bytes**, com SHA-256, estado Git e integridade verificados. Os pacotes anteriores permanecem na pasta de distribuição.
+
+## Cópia anterior às telas e transições v1.128
+
+Em 30/11/2026, `I:\1 - Projetos Pessoais\Jogos\ProvaGabriel-V2\TheLastSection-Restore-v1.127-Pre-Telas` preservou o commit `17ee16b` (`v1.127`), o histórico e os três ajustes locais. A cópia contém **6.402 arquivos** e **204.584.647 bytes**, com SHA-256, estado Git e integridade verificados.

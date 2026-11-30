@@ -1,3 +1,4 @@
+using TMPro;
 using UnityEngine;
 using UnityEngine.UI;
 
@@ -11,7 +12,7 @@ namespace TheLastSection
         [SerializeField] private CinemaProjector projector;
         [SerializeField] private PlayerInteraction playerInteraction;
         [SerializeField] private CanvasGroup card;
-        [SerializeField] private Text title;
+        [SerializeField] private TMP_Text title;
         [SerializeField] private Image leftAccent;
         [SerializeField] private Image rightAccent;
         [SerializeField] private Image background;

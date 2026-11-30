@@ -4,7 +4,9 @@ Atualizado em **30/11/2026**. Projeto: `I:/1 - Projetos Pessoais/Jogos/ProvaGabr
 
 ## Ponto exato de retomada
 
-- **Interface da campanha · v1.127.** A revisão levou TextMeshPro a 146 textos nos HUDs, cartões de leitura e resultados nas nove fases depois da Cabine. A próxima revisão prioriza Configurações, Memórias, Créditos e transições. [Capturas e validação](VALIDACAO_CAMPANHA_UI_V1_127.md)
+- **Telas, inventário e transições · v1.128.** Configurações separa vídeo e áudio. Memórias ganha atalhos. Créditos, slots e avisos de época usam fonte SDF. A próxima revisão prioriza a confirmação de Novo Jogo e a navegação final do menu. [Capturas e validação](VALIDACAO_TELAS_V1_128.md)
+
+- **Interface da campanha · v1.127.** A revisão levou TextMeshPro a 146 textos nos HUDs, cartões de leitura e resultados nas nove fases depois da Cabine. [Capturas e validação](VALIDACAO_CAMPANHA_UI_V1_127.md)
 
 - **Leitura, pausa e resultado · v1.126.** O prefab de pausa atende as dez fases. Os cartões de leitura, vitória e derrota da Cabine têm fonte SDF e foco adequado à ação. Os testes cobrem três resoluções e duas qualidades. [Painéis e validação](VALIDACAO_PAINEIS_V1_126.md)
 
@@ -451,7 +453,7 @@ Estimativas de escopo restante, a partir dos critérios de cada etapa do [Roadma
 | Auditoria de estrutura e animações | 0% | Inventário de cenas, prefabs, clips e controllers concluído. |
 | Integração Blender e Unity | 0% | Fluxo e alavanca com keyframes validados na v1.84. |
 | Gameplay fundamental | 15% | Completar os testes manuais de controles, colisões, pausa e recuperação em jogo. |
-| Inventário e ferramentas | 17% | Refinar modelo e animações da lanterna e testar os atalhos com teclado e mouse. |
+| Inventário e ferramentas | 15% | Refinar modelo e animações da lanterna e testar os atalhos com teclado e mouse. |
 | Direção artística e piloto | 30% | Finalizar a fonte `.blend` e aprovar a leitura da arte piloto na fase. |
 | Remodelação e Level Design | 18% | Percorrer as dez fases ampliadas com teclado e mouse e conferir circulação e leitura das placas na sequência da campanha. |
 | Cabine · puzzles e dicas | 10% | Jogar com teclado e mouse no executável, conferir o ritmo da porta, da grade e da tampa de Helena, a legibilidade das pistas e a coleta. |
@@ -472,9 +474,9 @@ Estimativas de escopo restante, a partir dos critérios de cada etapa do [Roadma
 | NPCs e interações opcionais | 90% | Conferir a conversa de Marta no executável e adicionar os outros personagens, diálogos e gestos de mobiliário. |
 | Narrativa e cutscenes | 89% | Implementar introdução, revisar enquadramentos e transições e distribuir a narrativa ambiental. |
 | Segredos, relíquias e conquistas | 90% | Produzir segredos, implementar conquistas e validar persistência. |
-| Interface e apresentação | 38% | Revisar Configurações, Memórias, Créditos, os slots de inventário e as transições. Validar navegação e legibilidade nessas telas. |
+| Interface e apresentação | 18% | Revisar a confirmação de Novo Jogo, concluir o acabamento do menu e ensaiar a navegação e a legibilidade no executável. |
 | Áudio e efeitos sonoros | 68% | Refinar ambiência, mixagem e transições temporais e ouvir os mecanismos no executável. |
-| Polimento, otimização e testes | 83% | Ensaiar a apresentação na build v1.127, testar com jogadores, conferir a dificuldade percebida e medir desempenho. |
+| Polimento, otimização e testes | 80% | Ensaiar a apresentação na build v1.128, testar com jogadores, conferir a dificuldade percebida e medir desempenho. |
 | Mapa interconectado | 100% | Etapa futura com autorização específica. |
 
 ## Condições para declarar a revisão jogável validada

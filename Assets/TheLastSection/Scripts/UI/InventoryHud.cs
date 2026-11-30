@@ -1,3 +1,4 @@
+using TMPro;
 using UnityEngine;
 using UnityEngine.UI;
 
@@ -7,7 +8,7 @@ namespace TheLastSection
     public sealed class InventoryHud : MonoBehaviour
     {
         [SerializeField] private PlayerInventory inventory;
-        [SerializeField] private Text[] labels;
+        [SerializeField] private TMP_Text[] labels;
         [SerializeField] private Image[] backgrounds;
         [SerializeField] private Color inactive = new Color(0.06f, 0.10f, 0.14f, 0.88f);
         [SerializeField] private Color active = new Color(0.20f, 0.39f, 0.50f, 0.96f);

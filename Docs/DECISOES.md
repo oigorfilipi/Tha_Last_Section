@@ -118,6 +118,7 @@ Atualizado em 19/11/2026. O usuário autorizou a revisão gráfica 2D e as revis
 | D-112 | 30/11/2026 | Separar o seletor de fases e usar fonte SDF no menu e nos indicadores da Cabine. | O seletor reutiliza os dez botões da campanha. Avisos, objetivo e tempo têm espaço próprio. O Canvas em Overlay mantém os textos na resolução de saída. [Interface](VALIDACAO_INTERFACE_V1_125.md) |
 | D-113 | 30/11/2026 | Usar o atlas SDF nos cartões da Cabine e no prefab de pausa da campanha. | A leitura foca Continuar. O resultado seleciona a ação adequada. A pausa devolve o foco à leitura e mantém as ações compartilhadas. [Painéis](VALIDACAO_PAINEIS_V1_126.md) |
 | D-114 | 30/11/2026 | Estender a fonte SDF aos Canvases dos nove capítulos depois da Cabine. | Os objetos de interface conservam seus vínculos, e o ajuste tipográfico cabe no retângulo editável de cada HUD ou cartão. [Interface da campanha](VALIDACAO_CAMPANHA_UI_V1_127.md) |
+| D-115 | 30/11/2026 | Separar vídeo e áudio no prefab de Configurações e aplicar fonte SDF às demais telas. | O foco acompanha as ações, PgUp e PgDn paginam o acervo e os prefabs compartilhados levam o desenho à campanha. [Telas e transições](VALIDACAO_TELAS_V1_128.md) |
 
 ## Propostas que ainda precisam de decisão
 

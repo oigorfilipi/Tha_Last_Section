@@ -22,7 +22,7 @@ A revisão mais recente amplia o plano da v1.80. A sequência abaixo governa as 
 | 11 · NPCs e interações | Adicionar NPCs, gestos, diálogos e interações opcionais que reforcem a função de cada lugar. Conferir cancelamento e retorno do controle. |
 | 12 · Narrativa e cutscenes | Introdução em Novo Jogo, transições e revelações em Timeline quando cabível. Testar o mesmo estado inicial ao assistir e ao pular. |
 | 13 · Segredos e recompensas | Relíquias, segredos, conquistas e colecionáveis com IDs estáveis. Conferir gravação, reinício e desbloqueio único. |
-| 14 · Interface e apresentação | A v1.125 reorganiza o menu e a v1.126 revisa os cartões da Cabine e a pausa. A v1.127 aplica TextMeshPro aos HUDs, leituras e resultados das outras fases. Revisar as telas auxiliares e as transições. [Menu](VALIDACAO_INTERFACE_V1_125.md) · [Pausa](VALIDACAO_PAINEIS_V1_126.md) · [Campanha](VALIDACAO_CAMPANHA_UI_V1_127.md) |
+| 14 · Interface e apresentação | A v1.125 reorganiza o menu, a v1.126 revisa a pausa e a v1.127 aplica fonte SDF aos HUDs e cartões da campanha. A v1.128 revisa Configurações, Memórias, Créditos, inventário e avisos de época. Revisar a confirmação de Novo Jogo e concluir a navegação do menu. [Menu](VALIDACAO_INTERFACE_V1_125.md) · [Campanha](VALIDACAO_CAMPANHA_UI_V1_127.md) · [Telas e transições](VALIDACAO_TELAS_V1_128.md) |
 | 15 · Polimento e entrega | Validar campanha, áudio integrado, keyframes, configurações, créditos, apresentação acadêmica e build quando usada. |
 | 16 · Mapa contínuo | Projeto futuro. A execução depende de autorização específica e de planejamento da progressão, pistas e migração de saves. |
 
@@ -250,6 +250,8 @@ Aceitação: jogador consegue explicar objetivo, motivo, descoberta e próximo p
 Aceitação: controles independentes funcionam após reabrir, sons não saturam nem se sobrepõem de forma indevida, feedback se repete quando deve e dispara uma vez por evento único. Validar áudio por escuta, não apenas por referência no Inspector.
 
 ## Etapa 8 — Cutscenes, menus e transições
+
+A v1.128 revisa Configurações, Memórias, Créditos, o inventário e os avisos de época. [Telas e transições](VALIDACAO_TELAS_V1_128.md)
 
 A v1.127 revisa os textos dos HUDs, documentos, resultados e legendas finais nas nove fases depois da Cabine. [Interface da campanha](VALIDACAO_CAMPANHA_UI_V1_127.md)
 

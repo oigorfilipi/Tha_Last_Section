@@ -1,4 +1,5 @@
 using System;
+using TMPro;
 using UnityEngine;
 using UnityEngine.UI;
 
@@ -7,18 +8,18 @@ namespace TheLastSection
     public sealed class DisplaySettingsMenu : MonoBehaviour
     {
         [SerializeField] private Button resolutionButton;
-        [SerializeField] private Text resolutionValue;
-        [SerializeField] private Text modeValue;
-        [SerializeField] private Text qualityValue;
-        [SerializeField] private Text postProcessingValue;
+        [SerializeField] private TMP_Text resolutionValue;
+        [SerializeField] private TMP_Text modeValue;
+        [SerializeField] private TMP_Text qualityValue;
+        [SerializeField] private TMP_Text postProcessingValue;
         [SerializeField] private AudioVolumeSettings audioSettings;
         [SerializeField] private Slider masterVolume;
         [SerializeField] private Slider musicVolume;
         [SerializeField] private Slider effectsVolume;
-        [SerializeField] private Text masterValue;
-        [SerializeField] private Text musicValue;
-        [SerializeField] private Text effectsValue;
-        [SerializeField] private Text status;
+        [SerializeField] private TMP_Text masterValue;
+        [SerializeField] private TMP_Text musicValue;
+        [SerializeField] private TMP_Text effectsValue;
+        [SerializeField] private TMP_Text status;
 
         private int resolution;
         private FullScreenMode mode;

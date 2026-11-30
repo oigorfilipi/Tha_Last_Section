@@ -1,6 +1,8 @@
 using System.Collections.Generic;
+using TMPro;
 using UnityEngine;
 using UnityEngine.EventSystems;
+using UnityEngine.InputSystem;
 using UnityEngine.UI;
 
 namespace TheLastSection
@@ -18,18 +20,40 @@ namespace TheLastSection
         [SerializeField] private ArchiveCase archiveCase;
         [SerializeField] private FinaleCase finaleCase;
         [SerializeField] private RawImage picture;
-        [SerializeField] private Text pictureCaption;
+        [SerializeField] private TMP_Text pictureCaption;
         [SerializeField] private GameObject menuPanel;
         [SerializeField] private GameObject overlay;
-        [SerializeField] private Text content;
-        [SerializeField] private Text pageLabel;
+        [SerializeField] private Button archiveButton;
+        [SerializeField] private TMP_Text content;
+        [SerializeField] private TMP_Text pageLabel;
         [SerializeField] private Button previousButton;
         [SerializeField] private Button nextButton;
         [SerializeField] private GameObject closeButton;
 
         private readonly List<(string Text, Texture Picture)> pages = new List<(string Text, Texture Picture)>();
-        private GameObject previousSelection;
         private int page;
+
+        private void Update()
+        {
+            if (!overlay.activeSelf)
+                return;
+
+            var keyboard = Keyboard.current;
+            if (keyboard?.escapeKey.wasPressedThisFrame == true)
+            {
+                Close();
+                return;
+            }
+
+            if (keyboard?.pageUpKey.wasPressedThisFrame == true)
+                PreviousPage();
+            else if (keyboard?.pageDownKey.wasPressedThisFrame == true)
+                NextPage();
+
+            var events = EventSystem.current;
+            if (events != null && events.currentSelectedGameObject == null)
+                events.SetSelectedGameObject(closeButton);
+        }
 
         public void Open()
         {
@@ -40,7 +64,6 @@ namespace TheLastSection
             page = 0;
             ShowPage();
             var eventSystem = EventSystem.current;
-            previousSelection = eventSystem != null ? eventSystem.currentSelectedGameObject : null;
             menuPanel.SetActive(false);
             overlay.SetActive(true);
             if (eventSystem != null)
@@ -55,7 +78,7 @@ namespace TheLastSection
             overlay.SetActive(false);
             menuPanel.SetActive(true);
             if (EventSystem.current != null)
-                EventSystem.current.SetSelectedGameObject(previousSelection);
+                EventSystem.current.SetSelectedGameObject(archiveButton.gameObject);
         }
 
         public void PreviousPage()
@@ -116,17 +139,23 @@ namespace TheLastSection
                 pages.Add((finaleCase.EndingTitle + "\n" + finaleCase.EndingBody, finaleCase.EndingImage));
         }
 
+        private static string FormatPage(string page)
+        {
+            var lineBreak = page.IndexOf('\n');
+            return lineBreak < 0 ? page : $"<b>{page[..lineBreak]}</b>{page[lineBreak..]}";
+        }
+
         private void ShowPage()
         {
             content.text = pages.Count == 0
                 ? "Conclua a investigação da cabine para recuperar a primeira memória."
-                : pages[page].Text;
+                : FormatPage(pages[page].Text);
             var illustration = pages.Count == 0 ? null : pages[page].Picture;
             content.enabled = illustration == null;
             picture.enabled = illustration != null;
             picture.texture = illustration;
             pictureCaption.enabled = illustration != null;
-            pictureCaption.text = illustration != null ? pages[page].Text : string.Empty;
+            pictureCaption.text = illustration != null ? content.text : string.Empty;
             pageLabel.text = pages.Count == 0 ? "0/0" : $"{page + 1}/{pages.Count}";
             var eventSystem = EventSystem.current;
             var selected = eventSystem != null ? eventSystem.currentSelectedGameObject : null;

@@ -30,6 +30,8 @@ A v1.97 amplia o Corredor de Serviço, integra cinco modelos Blender e anima a l
 
 A v1.98 amplia a Sala 2, integra cinco modelos Blender numa cena editável e anima os rolos do projetor. Em Play Mode, as nove combinações deram os resultados esperados e o registro levou ao Saguão. [Sala 2 ampliada](../Docs/VALIDACAO_7_SALA2.md)
 
+A v1.128 reorganiza Configurações, Memórias e Créditos e estende a fonte SDF ao inventário e aos avisos de época. [Capturas e validação](../Docs/VALIDACAO_TELAS_V1_128.md)
+
 A v1.127 estende a tipografia da Cabine às outras nove fases, incluindo os cartões de investigação e as legendas do desfecho. [Verificações e capturas](../Docs/VALIDACAO_CAMPANHA_UI_V1_127.md)
 
 A v1.126 revisa os cartões de leitura e resultado da Cabine e o menu de pausa dos dez capítulos. [Validação da v1.126](../Docs/VALIDACAO_PAINEIS_V1_126.md)

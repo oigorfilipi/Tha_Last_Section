@@ -302,6 +302,10 @@ Em **CinemaPrototipo → Interface da partida**, edite os cartões **Leitura** e
 
 Cada fase depois da Cabine usa componentes **TextMeshProUGUI** no Canvas principal. O atlas compartilhado é **LiberationSans SDF**, e o comando da mira usa o material **Contorno do comando**. Edite o tamanho, a faixa de ajuste automático e a quebra de linhas no Inspector. Em **UltimaSessao**, os campos **Title** e **Line** de `FinaleScreening` apontam para as legendas do Canvas. [Validação e capturas](../Docs/VALIDACAO_CAMPANHA_UI_V1_127.md)
 
+## Telas auxiliares e transições
+
+**Configuracoes.prefab** define vídeo, áudio e a navegação explícita entre os controles. Em **MenuPrincipal**, edite **Arquivo de memórias** e **Cartão de créditos**. Os prefabs **Transicao de epoca** e **InventarioHUD** usam o atlas Liberation Sans SDF. A transição usa o estado **Exibir** no Animator e o Canvas Group do cartão. [Validação e capturas](../Docs/VALIDACAO_TELAS_V1_128.md)
+
 ## Abertura da Cabine
 
 Na cena **CinemaPrototipo**, **Interface da partida → Leitura** contém o cartão de abertura e o objeto **Entrada do Cine Aurora**. O controller `AberturaCabine` toca `EntradaCineAurora` ao ativar o objeto. Selecione esse objeto e abra **Window → Animation → Animation** para editar os cinco keyframes de **Canvas Group → Alpha**, nos quadros 0, 9, 24, 45 e 63 a 60 FPS.
