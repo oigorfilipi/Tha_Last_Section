@@ -288,6 +288,12 @@ Em **CasoUltimaSessao**, a lista **Shots** determina a ordem, a textura, a ident
 
 Na Hierarchy de **UltimaSessao**, selecione **Fotograma exibido** e abra **Window → Animation → Animation → RevelarProjecaoFinal**. O estado **Revelar** do controller `ProjecaoFinal` anima **Canvas Group → Alpha** nos quadros 0, 22, 30, 46, 60 e 72, a 60 fps. A tela permanece escura até a objetiva ficar livre. `FinaleScreening` começa a contar a duração do primeiro depoimento quando a imagem fica visível por completo. A opacidade se mantém nos três cortes seguintes, e o tempo escalado preserva o estado durante a pausa. [Obturador final](../Docs/VALIDACAO_LOTE_V1_124.md#a-última-sessão)
 
+## Menu e HUD da Cabine
+
+Em **MenuPrincipal**, o Canvas **Menu principal** tem referência de **1920 × 1080**. O componente `MainMenuPhases` abre o painel **Seleção de fases** e devolve o foco a **Selecionar fase** ao fechar. `SceneFlow` alimenta o destino de **Continuar** e os avisos das fases bloqueadas a partir do progresso salvo.
+
+Em **CinemaPrototipo**, os campos de `CinemaHud` referenciam `TMP_Text` na **Interface da partida**. O atlas estático **LiberationSans SDF** foi gerado a partir da fonte já incluída e inclui acentos do português. As duas telas usam Canvas em **Screen Space Overlay**. [Recursos e ensaio](../Docs/VALIDACAO_INTERFACE_V1_125.md)
+
 ## Abertura da Cabine
 
 Na cena **CinemaPrototipo**, **Interface da partida → Leitura** contém o cartão de abertura e o objeto **Entrada do Cine Aurora**. O controller `AberturaCabine` toca `EntradaCineAurora` ao ativar o objeto. Selecione esse objeto e abra **Window → Animation → Animation** para editar os cinco keyframes de **Canvas Group → Alpha**, nos quadros 0, 9, 24, 45 e 63 a 60 FPS.

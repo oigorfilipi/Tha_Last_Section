@@ -1,5 +1,5 @@
 using UnityEngine;
-using UnityEngine.UI;
+using TMPro;
 
 namespace TheLastSection
 {
@@ -16,18 +16,18 @@ namespace TheLastSection
         [SerializeField] private BoxCollider doorLeaf;
         [SerializeField] private BoxCollider gateLeaf;
         [SerializeField, Min(0f)] private float standingClearance = 1.82f;
-        [SerializeField] private Text eraLabel;
-        [SerializeField] private Text objectiveLabel;
-        [SerializeField] private Text clueLabel;
-        [SerializeField] private Text projectionLabel;
-        [SerializeField] private Text interactionLabel;
-        [SerializeField] private Text scoreLabel;
-        [SerializeField] private Text timerLabel;
-        [SerializeField] private Text keyLabel;
+        [SerializeField] private TMP_Text eraLabel;
+        [SerializeField] private TMP_Text objectiveLabel;
+        [SerializeField] private TMP_Text clueLabel;
+        [SerializeField] private TMP_Text projectionLabel;
+        [SerializeField] private TMP_Text interactionLabel;
+        [SerializeField] private TMP_Text scoreLabel;
+        [SerializeField] private TMP_Text timerLabel;
+        [SerializeField] private TMP_Text keyLabel;
         [SerializeField] private GameObject resultPanel;
         [SerializeField] private GameObject nextPhaseButton;
-        [SerializeField] private Text resultLabel;
-        [SerializeField] private Text resultDetails;
+        [SerializeField] private TMP_Text resultLabel;
+        [SerializeField] private TMP_Text resultDetails;
         [SerializeField] private CinemaMemory memory;
 
         internal CabinGuidance.Step CurrentGuidance => OpeningStatus == null && guidance != null

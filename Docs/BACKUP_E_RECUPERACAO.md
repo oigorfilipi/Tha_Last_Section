@@ -163,3 +163,7 @@ Em 28/11/2026, `I:\1 - Projetos Pessoais\Jogos\ProvaGabriel-V2\TheLastSection-Re
 ## Cópia anterior ao lote de apresentação v1.124
 
 Em 30/11/2026, `I:\1 - Projetos Pessoais\Jogos\ProvaGabriel-V2\TheLastSection-Restore-v1.123-Pre-Lote-Cabine-Final` preservou o commit `9add60b` (`v1.123`), o histórico e três ajustes locais. Os 6.201 arquivos somam 181.235.812 bytes. A comparação SHA-256 e a verificação completa da integridade do Git passaram.
+
+## Cópia anterior à revisão de legibilidade v1.125
+
+Em 30/11/2026, `I:\1 - Projetos Pessoais\Jogos\ProvaGabriel-V2\TheLastSection-Restore-v1.124-Pre-Legibilidade` preservou o commit `fcec5c6` (`v1.124`), o histórico e três ajustes locais. A cópia consultada soma **6.237 arquivos** e **195.183.930 bytes**, com SHA-256 e integridade Git conferidos. As builds ficam na pasta de distribuição do projeto.

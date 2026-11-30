@@ -115,6 +115,7 @@ Atualizado em 19/11/2026. O usuário autorizou a revisão gráfica 2D e as revis
 | D-109 | 28/11/2026 | Guiar a tampa do rolo B por um alojamento com espaço para a chapa e o puxador. | Os colisores acompanham as peças. A tampa para no quadro 50, e o evento do quadro 53 ativa o rolo B e a faixa. [Tampa do rolo B](VALIDACAO_9_TAMPA_ROLO_B.md) |
 | D-110 | 28/11/2026 | Montar o registro da Manutenção dentro do nicho e levar os colisores com a chapa e o friso. | A chapa bloqueia a mira fechada. A tampa para no quadro 56 e o evento do quadro 59 ativa o registro. [Tampa da Manutenção](VALIDACAO_9_TAMPA_MANUTENCAO.md) |
 | D-111 | 30/11/2026 | Agrupar a revisão da tampa de Helena, a projeção final e a build de apresentação. | A abertura conserva a passagem na Cabine, e a tela final acende com a objetiva livre. O primeiro depoimento tem o tempo de leitura integral. [Lote v1.124](VALIDACAO_LOTE_V1_124.md) |
+| D-112 | 30/11/2026 | Separar o seletor de fases e usar fonte SDF no menu e nos indicadores da Cabine. | O seletor reutiliza os dez botões da campanha. Avisos, objetivo e tempo têm espaço próprio. O Canvas em Overlay mantém os textos na resolução de saída. [Interface](VALIDACAO_INTERFACE_V1_125.md) |
 
 ## Propostas que ainda precisam de decisão
 

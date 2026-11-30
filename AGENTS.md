@@ -1,7 +1,8 @@
 # Continuidade do projeto — Passado e Presente / The Last Section
 
 ## Escopo e autorização
-- Em 30/11/2026, o usuário pediu agrupar entregas para ganhar tempo. A v1.124 reúne a tampa de Helena na Cabine, o obturador e o tempo de leitura de A Última Sessão e o pacote Windows de apresentação. A próxima revisão prioriza a legibilidade do menu e do HUD. [Lote de apresentação](Docs/VALIDACAO_LOTE_V1_124.md)
+- A v1.125 reorganiza o menu principal, dá às fases uma tela própria e usa TextMeshPro no menu e no HUD da Cabine. A próxima revisão prioriza as telas de leitura, pausa e resultado. [Interface e validação](Docs/VALIDACAO_INTERFACE_V1_125.md)
+- Em 30/11/2026, o usuário pediu agrupar entregas para ganhar tempo. A v1.124 reúne a tampa de Helena na Cabine, o obturador e o tempo de leitura de A Última Sessão e o pacote Windows de apresentação. [Lote de apresentação](Docs/VALIDACAO_LOTE_V1_124.md)
 - A v1.123 encaixa o registro da Manutenção no nicho, ajusta o curso da tampa e libera a leitura após a parada. [Tampa da Manutenção](Docs/VALIDACAO_9_TAMPA_MANUTENCAO.md)
 - A v1.122 revisa a tampa do rolo B em Arquivo Fechado. As guias e o alojamento dão espaço ao curso de 89 cm. O rolo e a faixa aparecem depois da parada. [Tampa do rolo B](Docs/VALIDACAO_9_TAMPA_ROLO_B.md)
 - A v1.121 revisa o obturador da Sala 2. A folha corre por duas guias e a projeção aparece depois de liberar a objetiva. [Obturador da Sala 2](Docs/VALIDACAO_9_OBTURADOR_SALA2.md)

@@ -3,6 +3,7 @@ using UnityEngine;
 using UnityEngine.EventSystems;
 using UnityEngine.SceneManagement;
 using UnityEngine.UI;
+using TMPro;
 
 namespace TheLastSection
 {
@@ -12,33 +13,33 @@ namespace TheLastSection
         [SerializeField] private string cinemaScene = "CinemaPrototipo";
         [SerializeField] private string ticketOfficeScene = "Bilheteria";
         [SerializeField] private Button ticketOfficeButton;
-        [SerializeField] private Text ticketOfficeHint;
+        [SerializeField] private TMP_Text ticketOfficeHint;
         [SerializeField] private string maintenanceScene = "Manutencao";
         [SerializeField] private Button maintenanceButton;
-        [SerializeField] private Text maintenanceHint;
+        [SerializeField] private TMP_Text maintenanceHint;
         [SerializeField] private string depotScene = "Deposito";
         [SerializeField] private Button depotButton;
-        [SerializeField] private Text depotHint;
+        [SerializeField] private TMP_Text depotHint;
         [SerializeField] private string corridorScene = "CorredorServico";
         [SerializeField] private Button corridorButton;
-        [SerializeField] private Text corridorHint;
+        [SerializeField] private TMP_Text corridorHint;
         [SerializeField] private string screeningScene = "Sala2";
         [SerializeField] private Button screeningButton;
-        [SerializeField] private Text screeningHint;
+        [SerializeField] private TMP_Text screeningHint;
         [SerializeField] private string lobbyScene = "Saguao";
         [SerializeField] private Button lobbyButton;
-        [SerializeField] private Text lobbyHint;
+        [SerializeField] private TMP_Text lobbyHint;
         [SerializeField] private string administrationScene = "Administracao";
         [SerializeField] private Button administrationButton;
-        [SerializeField] private Text administrationHint;
+        [SerializeField] private TMP_Text administrationHint;
         [SerializeField] private string archiveScene = "ArquivoFechado";
         [SerializeField] private Button archiveButton;
-        [SerializeField] private Text archiveHint;
+        [SerializeField] private TMP_Text archiveHint;
         [SerializeField] private string finaleScene = "UltimaSessao";
         [SerializeField] private Button finaleButton;
-        [SerializeField] private Text finaleHint;
+        [SerializeField] private TMP_Text finaleHint;
         [SerializeField] private Button continueCampaignButton;
-        [SerializeField] private Text continueCampaignHint;
+        [SerializeField] private TMP_Text continueCampaignHint;
 
         [SerializeField] private Button campaignAdvanceButton;
 
@@ -192,7 +193,7 @@ namespace TheLastSection
                 LoadSceneOnce(finaleScene);
         }
 
-        private static void ConfigureAccess(Button button, Text hint, bool unlocked)
+        private static void ConfigureAccess(Button button, TMP_Text hint, bool unlocked)
         {
             if (button != null)
                 button.interactable = unlocked;
