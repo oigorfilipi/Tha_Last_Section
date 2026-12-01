@@ -9395,6 +9395,7 @@ GameObject:
   - component: {fileID: 301021}
   - component: {fileID: 301022}
   - component: {fileID: 301023}
+  - component: {fileID: 1320000001}
   m_Layer: 0
   m_Name: Piso da chegada
   m_TagString: Untagged
@@ -9975,6 +9976,7 @@ GameObject:
   - component: {fileID: 301145}
   - component: {fileID: 301146}
   - component: {fileID: 301147}
+  - component: {fileID: 1320000002}
   m_Layer: 0
   m_Name: Passadeira da chegada
   m_TagString: Untagged
@@ -17416,6 +17418,34 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 828025013}
   m_CullTransparentMesh: 1
+--- !u!114 &1320000001
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 301019}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 781864bb17674e72a393fc0d6dd49e70, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  material: 1
+  overlay: 0
+--- !u!114 &1320000002
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 301144}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 781864bb17674e72a393fc0d6dd49e70, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  material: 2
+  overlay: 1
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0

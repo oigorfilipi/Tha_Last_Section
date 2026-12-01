@@ -1,6 +1,7 @@
 # Continuidade do projeto — Passado e Presente / The Last Section
 
 ## Escopo e autorização
+- A v1.132 integra passos e aterrissagens para concreto, madeira, passadeira e metal. As marcações decorativas acompanham a geometria visual e a identificação consulta o apoio real. [Passos e validação](Docs/VALIDACAO_PASSOS_V1_132.md)
 - A v1.131 dá a cada fase um par de ambiências e vincula as luzes de Sala 2 e A Última Sessão ao acendimento das projeções. [Atmosfera e validação](Docs/VALIDACAO_ATMOSFERA_V1_131.md)
 - A v1.130 separa o volume de Ambiência nas Configurações do menu e da pausa, conserva o volume herdado de Efeitos e revisa a troca sonora de época. [Áudio e validação](Docs/VALIDACAO_AUDIO_V1_130.md)
 - A v1.129 reúne confirmação, navegação do menu, plano de abertura pulável, restauração da v1.80 e roteiro de apresentação. [Lote e validação](Docs/VALIDACAO_LOTE_V1_129.md)

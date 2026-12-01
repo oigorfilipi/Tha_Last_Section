@@ -122,6 +122,7 @@ Atualizado em 19/11/2026. O usuário autorizou a revisão gráfica 2D e as revis
 | D-116 | 30/11/2026 | Associar o plano de entrada à confirmação de Novo Jogo. | Assistir e pular abrem o mesmo ingresso com controle e câmera restaurados. O foco inicial da confirmação fica em Cancelar. [Abertura e roteiro](VALIDACAO_LOTE_V1_129.md) |
 | D-117 | 30/11/2026 | Dar volume próprio à Ambiência e usar ganho de potência constante na transição temporal. | O volume inicial conserva o ajuste de Efeitos para perfis antigos. Os sons da troca de rolo e a trilha têm grupos próprios. [Áudio e validação](VALIDACAO_AUDIO_V1_130.md) |
 | D-118 | 30/11/2026 | Associar um par de ambiências a cada fase e usar a opacidade do fotograma como intensidade das luzes de projeção. | Os clipes são substituíveis nas instâncias do Projetor. As duas salas reutilizam a luz próxima à tela. [Atmosfera e validação](VALIDACAO_ATMOSFERA_V1_131.md) |
+| D-119 | 30/11/2026 | Resolver passos e aterrissagens a partir do apoio da cápsula e das áreas decorativas editáveis. | A madeira, as passadeiras e o metal usam clipes próprios sem alterar a colisão. O concreto usa o conjunto original. [Passos e validação](VALIDACAO_PASSOS_V1_132.md) |
 
 ## Propostas que ainda precisam de decisão
 

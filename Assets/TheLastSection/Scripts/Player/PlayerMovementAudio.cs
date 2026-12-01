@@ -6,6 +6,13 @@ namespace TheLastSection
     [RequireComponent(typeof(FirstPersonController), typeof(AudioSource))]
     public sealed class PlayerMovementAudio : MonoBehaviour
     {
+        [System.Serializable]
+        private struct SurfaceClips
+        {
+            public AudioClip[] steps;
+            public AudioClip landing;
+        }
+
         [SerializeField] private AudioClip[] clips = System.Array.Empty<AudioClip>();
         [SerializeField, Min(0.1f)] private float walkStepDistance = 1.72f;
         [SerializeField, Min(0.1f)] private float sprintStepDistance = 1.96f;
@@ -13,6 +20,11 @@ namespace TheLastSection
         [SerializeField, Range(0f, 1f)] private float walkGain = 0.62f;
         [SerializeField, Range(0f, 1f)] private float sprintGain = 0.90f;
         [SerializeField, Range(0f, 1f)] private float crouchGain = 0.33f;
+
+        [Header("Superfícies")]
+        [SerializeField] private SurfaceClips wood;
+        [SerializeField] private SurfaceClips carpet;
+        [SerializeField] private SurfaceClips metal;
 
         [Header("Salto e aterrissagem")]
         [SerializeField] private AudioClip jumpClip;
@@ -68,14 +80,27 @@ namespace TheLastSection
                 return;
 
             stepProgress %= 1f;
-            if (clips.Length == 0)
+            var steps = SurfaceAudio().steps;
+            if (steps == null || steps.Length == 0)
+                steps = clips;
+            if (steps.Length == 0)
                 return;
 
-            lastClip = (lastClip + 1) % clips.Length;
-            var clip = clips[lastClip];
+            lastClip = (lastClip + 1) % steps.Length;
+            var clip = steps[lastClip];
+            if (clip == null && clips.Length > 0)
+                clip = clips[lastClip % clips.Length];
             if (clip != null)
                 source.PlayOneShot(clip, gain);
         }
+
+        private SurfaceClips SurfaceAudio() => FootstepSurface.Resolve(movement.GroundCollider, movement.GroundContact) switch
+        {
+            FootstepMaterial.Wood => wood,
+            FootstepMaterial.Carpet => carpet,
+            FootstepMaterial.Metal => metal,
+            _ => default
+        };
 
         private void PlayJump()
         {
@@ -85,11 +110,17 @@ namespace TheLastSection
 
         private void PlayLanding(float speed)
         {
-            if (landingClip == null || speed < minimumLandingSpeed)
+            if (speed < minimumLandingSpeed)
                 return;
 
-            var impact = Mathf.Clamp01(speed / Mathf.Max(minimumLandingSpeed, fullLandingSpeed));
-            source.PlayOneShot(landingClip, landingGain * impact);
+            var clip = SurfaceAudio().landing;
+            if (clip == null)
+                clip = landingClip;
+            if (clip != null)
+            {
+                var impact = Mathf.Clamp01(speed / Mathf.Max(minimumLandingSpeed, fullLandingSpeed));
+                source.PlayOneShot(clip, landingGain * impact);
+            }
         }
 
         private void OnDisable()

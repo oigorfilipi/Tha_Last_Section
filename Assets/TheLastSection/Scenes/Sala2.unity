@@ -4857,6 +4857,7 @@ GameObject:
   - component: {fileID: 2072}
   - component: {fileID: 2073}
   - component: {fileID: 2074}
+  - component: {fileID: 1320000002}
   m_Layer: 0
   m_Name: Passadeira central
   m_TagString: Untagged
@@ -10321,6 +10322,7 @@ GameObject:
   - component: {fileID: 9101}
   - component: {fileID: 9102}
   - component: {fileID: 9103}
+  - component: {fileID: 1320000001}
   m_Layer: 0
   m_Name: Piso da consulta de Helena
   m_TagString: Untagged
@@ -10501,6 +10503,7 @@ GameObject:
   - component: {fileID: 9121}
   - component: {fileID: 9122}
   - component: {fileID: 9123}
+  - component: {fileID: 1320000003}
   m_Layer: 0
   m_Name: Passadeira entre as fileiras
   m_TagString: Untagged
@@ -10681,6 +10684,7 @@ GameObject:
   - component: {fileID: 9141}
   - component: {fileID: 9142}
   - component: {fileID: 9143}
+  - component: {fileID: 1320000004}
   m_Layer: 0
   m_Name: "Passadeira \xE0 frente das fileiras"
   m_TagString: Untagged
@@ -12949,6 +12953,7 @@ GameObject:
   - component: {fileID: 379149162}
   - component: {fileID: 379149164}
   - component: {fileID: 379149163}
+  - component: {fileID: 1320000005}
   m_Layer: 0
   m_Name: Tapete do corredor lateral
   m_TagString: Untagged
@@ -16260,6 +16265,7 @@ GameObject:
   - component: {fileID: 1463164825}
   - component: {fileID: 1463164827}
   - component: {fileID: 1463164826}
+  - component: {fileID: 1320000006}
   m_Layer: 0
   m_Name: Tapete do corredor lateral
   m_TagString: Untagged
@@ -19190,6 +19196,90 @@ RectTransform:
   m_AnchoredPosition: {x: -191, y: -170}
   m_SizeDelta: {x: 268, y: 52}
   m_Pivot: {x: 0.5, y: 0.5}
+--- !u!114 &1320000001
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 9100}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 781864bb17674e72a393fc0d6dd49e70, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  material: 1
+  overlay: 1
+--- !u!114 &1320000002
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2071}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 781864bb17674e72a393fc0d6dd49e70, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  material: 2
+  overlay: 1
+--- !u!114 &1320000003
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 9120}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 781864bb17674e72a393fc0d6dd49e70, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  material: 2
+  overlay: 1
+--- !u!114 &1320000004
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 9140}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 781864bb17674e72a393fc0d6dd49e70, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  material: 2
+  overlay: 1
+--- !u!114 &1320000005
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 379149161}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 781864bb17674e72a393fc0d6dd49e70, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  material: 2
+  overlay: 1
+--- !u!114 &1320000006
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1463164824}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 781864bb17674e72a393fc0d6dd49e70, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  material: 2
+  overlay: 1
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0

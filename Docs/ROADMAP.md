@@ -244,7 +244,7 @@ Aceitação: jogador consegue explicar objetivo, motivo, descoberta e próximo p
 
 1. **7A:** concluída na v1.130. O grupo Ambiente é controlado no menu e na pausa. Perfis antigos herdam Efeitos e salvam a preferência independente ao aplicar. [Áudio e validação](VALIDACAO_AUDIO_V1_130.md)
 2. **7B:** a v1.130 corrige as emendas e estabiliza a transição temporal. A v1.131 integra ambiências originais por fase e época. Restam a escuta em jogo, o balanço com a trilha e o registro de origem e licença para substituições. [Atmosfera e validação](VALIDACAO_ATMOSFERA_V1_131.md)
-3. **7C:** passos por superfície, mecanismos, coleta, puzzle, descobertas e conclusão; spatial blend/atenuação coerentes, sem duplicar eventos.
+3. **7C:** a v1.132 integra passos e aterrissagens por superfície. Revisar por escuta a atenuação e sincronização dos mecanismos, coletas, puzzles, descobertas e conclusão. [Passos e validação](VALIDACAO_PASSOS_V1_132.md)
 4. **7D:** partículas e feedback temporal/contextual leves, ajustáveis quando pesados; validar carga e leitura no modo Econômico.
 
 Aceitação: controles independentes funcionam após reabrir, sons não saturam nem se sobrepõem de forma indevida, feedback se repete quando deve e dispara uma vez por evento único. Validar áudio por escuta, não apenas por referência no Inspector.

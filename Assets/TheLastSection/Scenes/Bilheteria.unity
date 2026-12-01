@@ -2072,6 +2072,7 @@ GameObject:
   - component: {fileID: 1088}
   - component: {fileID: 1089}
   - component: {fileID: 1090}
+  - component: {fileID: 1320000001}
   m_Layer: 0
   m_Name: Passadeira
   m_TagString: Untagged
@@ -10323,6 +10324,7 @@ GameObject:
   - component: {fileID: 9111}
   - component: {fileID: 9112}
   - component: {fileID: 9113}
+  - component: {fileID: 1320000002}
   m_Layer: 0
   m_Name: Piso de madeira do arquivo
   m_TagString: Untagged
@@ -14971,6 +14973,34 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 1004, guid: 607bfef7c9de0f87471b719b74edc963, type: 3}
   m_PrefabInstance: {fileID: 1349}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &1320000001
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1087}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 781864bb17674e72a393fc0d6dd49e70, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  material: 2
+  overlay: 1
+--- !u!114 &1320000002
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 9110}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 781864bb17674e72a393fc0d6dd49e70, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  material: 1
+  overlay: 1
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0

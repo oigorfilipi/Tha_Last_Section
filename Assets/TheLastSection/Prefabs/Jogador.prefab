@@ -631,6 +631,27 @@ MonoBehaviour:
   walkGain: 0.62
   sprintGain: 0.9
   crouchGain: 0.33
+  wood:
+    steps:
+    - {fileID: 8300000, guid: dffdd19566f766bae7ed416f0662783a, type: 3}
+    - {fileID: 8300000, guid: 0217318deb63090aa4ba69a2fad6ed69, type: 3}
+    - {fileID: 8300000, guid: 1fd8db497a6fc97200f04610792a5095, type: 3}
+    - {fileID: 8300000, guid: b2c093c304cc3cf0528a29d3f547dc58, type: 3}
+    landing: {fileID: 8300000, guid: 5d47362c0a4a53da3e085cb57620d03d, type: 3}
+  carpet:
+    steps:
+    - {fileID: 8300000, guid: c387adc5e6840bd76b1110ca1d0ab80a, type: 3}
+    - {fileID: 8300000, guid: 93102794836adbeeba5cc4b7990eeb3d, type: 3}
+    - {fileID: 8300000, guid: 818d6a1c28241d6b6846fee60a044bdc, type: 3}
+    - {fileID: 8300000, guid: 2a88115e7d8abf7a3bc31fe3e8f5f5c7, type: 3}
+    landing: {fileID: 8300000, guid: c9385b3843ed39712175aa4fb3c18cf0, type: 3}
+  metal:
+    steps:
+    - {fileID: 8300000, guid: cc7b9709d5a1afa4fa0256b18370ba36, type: 3}
+    - {fileID: 8300000, guid: 35917351e00d2e4ebbb9133573c7c9d4, type: 3}
+    - {fileID: 8300000, guid: 51475cd1faf30c546ea2b2e324867887, type: 3}
+    - {fileID: 8300000, guid: 77a657d39eac25d2b8a2d4d60d918728, type: 3}
+    landing: {fileID: 8300000, guid: d1fd5525a1413b4ef5914783ad904cc1, type: 3}
   jumpClip: {fileID: 8300000, guid: a32068d4567a4efda6b8e65f2f960225, type: 3}
   landingClip: {fileID: 8300000, guid: dcf9a76e00c24a6e9fc50f4284c1be72, type: 3}
   jumpGain: 0.56

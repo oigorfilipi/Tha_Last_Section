@@ -404,13 +404,15 @@ Na janela **Animation**, os clipes `AbrirPortaTecnica` e `AbrirGradeCabine` têm
 
 ## Sons de movimentação de Lia
 
-O prefab **Jogador** reúne `PlayerMovementAudio` e um `AudioSource` de uso exclusivo para os sons de movimentação. O campo **Clips** contém quatro variações originais reproduzidas em sequência. A fonte é 2D e usa o grupo **Efeitos** no mixer.
+O prefab **Jogador** reúne `PlayerMovementAudio` e um `AudioSource` de uso exclusivo para os sons de movimentação. O campo **Clips** contém quatro variações originais para concreto. **Wood**, **Carpet** e **Metal** definem sequências e aterrissagens próprias. A fonte é 2D e usa o grupo **Efeitos** no mixer.
 
 O `FirstPersonController` mede quanto o jogador avançou no plano horizontal após `CharacterController.Move`, quando havia entrada de movimento e contato com o chão durante o quadro. `PlayerMovementAudio` soma essa distância em `LateUpdate`. Empurrar contra uma parede ou permanecer no ar não acumula passos. A pausa suspende o áudio e a contagem da distância.
 
+`FootstepSurface` indica o material. Com **Overlay** desmarcado, associe o componente ao mesmo objeto do colisor. Para uma passadeira sem colisor, marque **Overlay** no objeto da malha cúbica, com seus eixos locais alinhados à superfície. O teste usa a área horizontal definida pela escala local da malha e só aceita revestimentos até 10 cm acima do contato real. Entre revestimentos sobrepostos, vale o de maior altura. Sem marcação, o sistema usa concreto. [Passos e validação](../Docs/VALIDACAO_PASSOS_V1_132.md)
+
 Os campos **Walk Step Distance**, **Sprint Step Distance** e **Crouch Step Distance** controlam a distância por passo. Com as velocidades do prefab, os intervalos em piso plano são aproximadamente 0,43 s, 0,29 s e 0,62 s, respectivamente. Os campos **Gain** regulam a intensidade por postura.
 
-O `FirstPersonController` emite `Jumped` ao iniciar um salto válido e `Landed` no primeiro contato com o chão durante uma descida, com a velocidade vertical de chegada. A acomodação inicial da cápsula é ignorada. Os campos **Jump Clip** e **Landing Clip** recebem os sons, e seus **Gain** controlam os níveis. **Minimum Landing Speed** define o limiar de impacto e **Full Landing Speed** estabelece a velocidade para o volume máximo. Os valores iniciais são 4 e 8 unidades por segundo.
+O `FirstPersonController` emite `Jumped` ao iniciar um salto válido e `Landed` no primeiro contato com o chão durante uma descida, com a velocidade vertical de chegada. A acomodação inicial da cápsula é ignorada. O campo **Jump Clip** recebe a impulsão. A chegada usa o clipe **Landing** da superfície e recorre a **Landing Clip** para concreto ou configuração incompleta. Os campos **Gain** regulam os níveis. **Minimum Landing Speed** define o limiar de impacto e **Full Landing Speed** estabelece a velocidade para o volume máximo. Os valores iniciais são 4 e 8 unidades por segundo.
 
 - [Movimento e colisões do CharacterController](https://docs.unity3d.com/6000.0/Documentation/ScriptReference/CharacterController.Move.html)
 - [Velocidade do CharacterController](https://docs.unity3d.com/6000.0/Documentation/ScriptReference/CharacterController-velocity.html)

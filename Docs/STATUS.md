@@ -4,6 +4,7 @@ Atualizado em **30/11/2026**. Projeto: `I:/1 - Projetos Pessoais/Jogos/ProvaGabr
 
 ## Ponto exato de retomada
 
+- **Passos e aterrissagens por superfície · v1.132.** Lia usa quatro materiais sonoros, com amostras próprias para madeira, passadeira e metal e os clipes originais no concreto. [Passos e validação](VALIDACAO_PASSOS_V1_132.md)
 - **Atmosfera e luz das projeções · v1.131.** Nove fases ganharam pares de ambiência. A Sala 2 e A Última Sessão ganharam luz sincronizada ao fotograma. [Atmosfera e validação](VALIDACAO_ATMOSFERA_V1_131.md)
 - **Ambiência e mixagem · v1.130.** O menu e a pausa têm um controle independente de Ambiência. A revisão ajusta as duas emendas de loop e a troca entre épocas. [Áudio e validação](VALIDACAO_AUDIO_V1_130.md)
 - **Novo Jogo, abertura e apresentação · v1.129.** A confirmação reflete o estado da campanha, e a abertura de 4,6 s conduz ao ingresso de Helena. O lote verificou o menu, o percurso até o epílogo e a abertura da cópia v1.80. [Lote e roteiro](VALIDACAO_LOTE_V1_129.md)
@@ -479,8 +480,8 @@ Estimativas de escopo restante, a partir dos critérios de cada etapa do [Roadma
 | Narrativa e cutscenes | 78% | Distribuir a narrativa ambiental e revisar os demais enquadramentos, transições e depoimentos. |
 | Segredos, relíquias e conquistas | 90% | Produzir segredos, implementar conquistas e validar persistência. |
 | Interface e apresentação | 8% | Ensaiar navegação, contraste, leitura e resposta de entrada no executável durante a apresentação. |
-| Áudio e efeitos sonoros | 39% | Ouvir a mixagem no executável, criar passos por superfície, ajustar o balanço e validar as substituições de efeitos. |
-| Polimento, otimização e testes | 70% | Ensaiar apresentação e escuta no executável, testar com jogadores, conferir a dificuldade percebida e medir desempenho. |
+| Áudio e efeitos sonoros | 26% | Ouvir a mixagem e os passos no executável, revisar o balanço dos mecanismos e validar as substituições de efeitos. |
+| Polimento, otimização e testes | 68% | Ensaiar apresentação e escuta no executável, testar com jogadores, conferir a dificuldade percebida e medir desempenho. |
 | Mapa interconectado | 100% | Etapa futura com autorização específica. |
 
 ## Condições para declarar a revisão jogável validada

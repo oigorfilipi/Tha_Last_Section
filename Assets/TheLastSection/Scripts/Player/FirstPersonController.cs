@@ -33,11 +33,14 @@ namespace TheLastSection
         private float verticalSpeed;
         private bool isCrouching;
         private bool hasTouchedGround;
+        private float groundNormalY;
 
         public event Action Jumped;
         public event Action<float> Landed;
 
         public float GroundDistance { get; private set; }
+        internal Collider GroundCollider { get; private set; }
+        internal Vector3 GroundContact { get; private set; }
         public bool IsSprinting { get; private set; }
         public bool IsCrouching => isCrouching;
 
@@ -60,9 +63,12 @@ namespace TheLastSection
 
         private void Update()
         {
-            GroundDistance = 0f;
             if (PauseMenu.BlocksGameplayInput)
+            {
+                GroundDistance = 0f;
+                GroundCollider = null;
                 return;
+            }
 
             if (Mouse.current?.leftButton.wasPressedThisFrame == true)
                 SetCursorLocked(true);
@@ -71,26 +77,37 @@ namespace TheLastSection
             if (hasControl)
                 LookAround();
 
-            UpdateStance(hasControl && crouch.IsPressed());
             var input = hasControl ? Vector2.ClampMagnitude(move.ReadValue<Vector2>(), 1f) : Vector2.zero;
-            IsSprinting = hasControl && !isCrouching && sprint.IsPressed();
+            MovePlayer(input, hasControl && sprint.IsPressed(), hasControl && crouch.IsPressed(),
+                hasControl && jump.WasPressedThisFrame(), Time.deltaTime);
+        }
+
+        private void MovePlayer(Vector2 input, bool wantsSprint, bool wantsCrouch, bool wantsJump, float deltaTime)
+        {
+            GroundDistance = 0f;
+            GroundCollider = null;
+            UpdateStance(wantsCrouch, deltaTime);
+            IsSprinting = wantsSprint && !isCrouching;
             var speed = IsSprinting ? sprintSpeed : isCrouching ? crouchSpeed : walkSpeed;
 
             var horizontal = (transform.right * input.x + transform.forward * input.y) * speed;
             var wasGrounded = controller.isGrounded;
             var canJumpFromGround = wasGrounded && verticalSpeed <= 0f;
-            var jumped = canJumpFromGround && hasControl && !isCrouching && jump.WasPressedThisFrame();
+            var jumped = canJumpFromGround && !isCrouching && wantsJump;
             if (canJumpFromGround)
                 verticalSpeed = jumped ? Mathf.Sqrt(2f * gravity * jumpHeight) : -2f;
 
             var canCountSteps = wasGrounded && verticalSpeed <= 0f && input.sqrMagnitude > 0f;
-            verticalSpeed -= gravity * Time.deltaTime;
+            verticalSpeed -= gravity * deltaTime;
             pushRigidbody?.BeginMove(horizontal);
-            var collisions = controller.Move((horizontal + Vector3.up * verticalSpeed) * Time.deltaTime);
+            groundNormalY = 0.5f;
+            var collisions = controller.Move((horizontal + Vector3.up * verticalSpeed) * deltaTime);
             if ((collisions & CollisionFlags.Above) != 0 && verticalSpeed > 0f)
                 verticalSpeed = 0f;
 
             var isGrounded = (collisions & CollisionFlags.Below) != 0;
+            if (!isGrounded)
+                GroundCollider = null;
             if (jumped)
                 Jumped?.Invoke();
             if (!wasGrounded && isGrounded && hasTouchedGround && verticalSpeed < 0f)
@@ -101,11 +118,21 @@ namespace TheLastSection
             {
                 var velocity = controller.velocity;
                 var horizontalSpeed = new Vector2(velocity.x, velocity.z).magnitude;
-                GroundDistance = horizontalSpeed * Time.deltaTime;
+                GroundDistance = horizontalSpeed * deltaTime;
             }
         }
 
-        private void UpdateStance(bool wantsCrouch)
+        private void OnControllerColliderHit(ControllerColliderHit hit)
+        {
+            if (hit.normal.y <= groundNormalY)
+                return;
+
+            groundNormalY = hit.normal.y;
+            GroundCollider = hit.collider;
+            GroundContact = hit.point;
+        }
+
+        private void UpdateStance(bool wantsCrouch, float deltaTime)
         {
             if (wantsCrouch && !isCrouching)
                 SetHeight(Mathf.Clamp(crouchHeight, controller.radius * 2f, standingHeight), true);
@@ -114,7 +141,7 @@ namespace TheLastSection
 
             var targetView = standingView - Vector3.up * (standingHeight - controller.height);
             var viewPosition = Vector3.MoveTowards(viewPivot.localPosition, targetView,
-                stanceViewSpeed * Time.deltaTime);
+                stanceViewSpeed * deltaTime);
             if (isCrouching)
                 viewPosition.y = Mathf.Min(viewPosition.y, controller.center.y + controller.height * 0.5f - controller.skinWidth);
             viewPivot.localPosition = viewPosition;

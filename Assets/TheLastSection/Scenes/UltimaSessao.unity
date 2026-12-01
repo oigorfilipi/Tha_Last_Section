@@ -4852,6 +4852,7 @@ GameObject:
   - component: {fileID: 2072}
   - component: {fileID: 2073}
   - component: {fileID: 2074}
+  - component: {fileID: 1320000001}
   m_Layer: 0
   m_Name: Passadeira central
   m_TagString: Untagged
@@ -10734,6 +10735,7 @@ GameObject:
   - component: {fileID: 9211}
   - component: {fileID: 9212}
   - component: {fileID: 9213}
+  - component: {fileID: 1320000004}
   m_Layer: 0
   m_Name: Piso de montagem
   m_TagString: Untagged
@@ -16878,6 +16880,7 @@ GameObject:
   - component: {fileID: 1298941971}
   - component: {fileID: 1298941973}
   - component: {fileID: 1298941972}
+  - component: {fileID: 1320000002}
   m_Layer: 0
   m_Name: Passadeira lateral
   m_TagString: Untagged
@@ -18487,6 +18490,7 @@ GameObject:
   - component: {fileID: 1634782879}
   - component: {fileID: 1634782881}
   - component: {fileID: 1634782880}
+  - component: {fileID: 1320000003}
   m_Layer: 0
   m_Name: Passadeira lateral
   m_TagString: Untagged
@@ -21759,6 +21763,62 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1748472263}
   m_CullTransparentMesh: 1
+--- !u!114 &1320000001
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2071}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 781864bb17674e72a393fc0d6dd49e70, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  material: 2
+  overlay: 1
+--- !u!114 &1320000002
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1298941970}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 781864bb17674e72a393fc0d6dd49e70, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  material: 2
+  overlay: 1
+--- !u!114 &1320000003
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1634782878}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 781864bb17674e72a393fc0d6dd49e70, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  material: 2
+  overlay: 1
+--- !u!114 &1320000004
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 9210}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 781864bb17674e72a393fc0d6dd49e70, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  material: 3
+  overlay: 1
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0
