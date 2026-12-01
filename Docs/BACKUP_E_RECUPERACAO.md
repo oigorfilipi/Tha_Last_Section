@@ -187,3 +187,7 @@ Em 30/11/2026, `I:\1 - Projetos Pessoais\Jogos\ProvaGabriel-V2\TheLastSection-Re
 ## Cópia anterior à revisão de áudio v1.130
 
 Em 30/11/2026, `I:\1 - Projetos Pessoais\Jogos\ProvaGabriel-V2\TheLastSection-Restore-v1.129-Pre-Audio` preservou o commit `55edf44` (`v1.129`), o histórico e os três ajustes locais. A cópia contém **6.499 arquivos** e **207.451.473 bytes**. A comparação SHA-256, o estado da árvore de trabalho e a integridade do Git foram conferidos.
+
+## Cópia anterior ao lote de atmosfera v1.131
+
+Em 30/11/2026, `I:\1 - Projetos Pessoais\Jogos\ProvaGabriel-V2\TheLastSection-Restore-v1.130-Pre-Atmosfera` preservou o commit `8a9b9de` (`v1.130`), o histórico e as três edições locais. A cópia contém **6.540 arquivos** e **208.930.475 bytes**. Foram conferidos os hashes, o estado de trabalho e a integridade do Git.

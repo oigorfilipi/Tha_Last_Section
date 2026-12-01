@@ -384,11 +384,15 @@ O botão **Sair** chama `SceneFlow.QuitGame`. No executável Windows, a ação e
 
 ## Ambiências de época
 
-Abra **Projetor** no Inspector. Os filhos **Aurora - Presente** e **Aurora - Passado** têm AudioSources 2D com clips originais de oito segundos em loop. Os volumes dos AudioSources definem os níveis de chegada da mistura. O componente `EraAmbience` inicia os loops conforme a época atual e responde ao evento `CinemaProjector.EraChanged`. O campo **Crossfade Seconds** define a duração da transição de uma época à outra. O padrão é 0,85 s. Uma nova troca durante a transição muda a direção a partir do volume atual.
+Abra **Projetor** no Inspector. Os filhos **Aurora - Presente** e **Aurora - Passado** têm AudioSources 2D em loop. O prefab traz os clipes de oito segundos da Cabine. Nas demais fases, as instâncias substituem os clipes por pares de doze segundos em **Audio/Ambiencias**. Os volumes dos AudioSources definem os níveis de chegada da mistura. O componente `EraAmbience` inicia os loops conforme a época atual e responde ao evento `CinemaProjector.EraChanged`. O campo **Crossfade Seconds** define a duração da transição de uma época à outra. O padrão é 0,85 s. Uma nova troca durante a transição muda a direção a partir do volume atual.
 
-Os pesos são senoidais e mantêm a soma dos quadrados em 1 ao longo da mistura. Os WAV PCM mantêm oito segundos e têm o mesmo valor de amostra nos dois lados da emenda. A pausa interrompe a reprodução pelo AudioListener e congela a transição. [Medições e testes](../Docs/VALIDACAO_AUDIO_V1_130.md)
+Os pesos são senoidais e mantêm a soma dos quadrados em 1 ao longo da mistura. Os WAV PCM usam uma emenda com o mesmo valor nas duas pontas. A fonte de síntese dos pares da v1.131 está em `Arte/Audio/gerar-ambiencias.cjs`. A pausa interrompe a reprodução pelo AudioListener e congela a transição. [Medições e testes](../Docs/VALIDACAO_AUDIO_V1_130.md)
 
 - [Pausa de áudio na Unity](https://docs.unity3d.com/6000.0/Documentation/ScriptReference/AudioListener-pause.html)
+
+## Luz da Sala 2 e de A Última Sessão
+
+O componente `ProjectionLight` usa a luz pontual existente perto de cada tela. A intensidade configurada na Light representa a projeção completa. **Idle Intensity** define a penumbra. O componente lê a opacidade animada do fotograma em cada quadro, com penumbra enquanto a RawImage está desativada. Na Sala 2, a luz da tela pertence ao conjunto do Presente e se desativa inteira na troca para o Passado. As duas luzes usam os mesmos presets URP do restante da cena e têm sombras desativadas. [Atmosfera e validação](../Docs/VALIDACAO_ATMOSFERA_V1_131.md)
 
 ## Sons da porta técnica e das grades
 

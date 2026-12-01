@@ -2897,6 +2897,22 @@ PrefabInstance:
       propertyPath: 'm_Materials.Array.data[0]'
       value:
       objectReference: {fileID: 2100000, guid: 3c4d4d17a6604454a9e65b92d2577f68, type: 2}
+    - target: {fileID: 1095, guid: 4254d736e83414de4c20ca04593b02ef, type: 3}
+      propertyPath: m_Resource
+      value:
+      objectReference: {fileID: 8300000, guid: aeb12b4c909050d22df9e1b5ed656ff1, type: 3}
+    - target: {fileID: 1095, guid: 4254d736e83414de4c20ca04593b02ef, type: 3}
+      propertyPath: m_audioClip
+      value:
+      objectReference: {fileID: 8300000, guid: aeb12b4c909050d22df9e1b5ed656ff1, type: 3}
+    - target: {fileID: 1092, guid: 4254d736e83414de4c20ca04593b02ef, type: 3}
+      propertyPath: m_Resource
+      value:
+      objectReference: {fileID: 8300000, guid: 42b510eb3a104d166b14a5d4cff11263, type: 3}
+    - target: {fileID: 1092, guid: 4254d736e83414de4c20ca04593b02ef, type: 3}
+      propertyPath: m_audioClip
+      value:
+      objectReference: {fileID: 8300000, guid: 42b510eb3a104d166b14a5d4cff11263, type: 3}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []

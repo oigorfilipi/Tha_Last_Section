@@ -313,6 +313,22 @@ PrefabInstance:
       propertyPath: 'm_Materials.Array.data[0]'
       value:
       objectReference: {fileID: 2100000, guid: 3c4d4d17a6604454a9e65b92d2577f68, type: 2}
+    - target: {fileID: 1095, guid: 4254d736e83414de4c20ca04593b02ef, type: 3}
+      propertyPath: m_Resource
+      value:
+      objectReference: {fileID: 8300000, guid: 7f068ca4cdd299686c979cd7d98389a3, type: 3}
+    - target: {fileID: 1095, guid: 4254d736e83414de4c20ca04593b02ef, type: 3}
+      propertyPath: m_audioClip
+      value:
+      objectReference: {fileID: 8300000, guid: 7f068ca4cdd299686c979cd7d98389a3, type: 3}
+    - target: {fileID: 1092, guid: 4254d736e83414de4c20ca04593b02ef, type: 3}
+      propertyPath: m_Resource
+      value:
+      objectReference: {fileID: 8300000, guid: 2fd4c24c85d03a05a3163c0cec85d1ab, type: 3}
+    - target: {fileID: 1092, guid: 4254d736e83414de4c20ca04593b02ef, type: 3}
+      propertyPath: m_audioClip
+      value:
+      objectReference: {fileID: 8300000, guid: 2fd4c24c85d03a05a3163c0cec85d1ab, type: 3}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -6648,6 +6664,7 @@ GameObject:
   m_Component:
   - component: {fileID: 2188}
   - component: {fileID: 2189}
+  - component: {fileID: 131000001}
   m_Layer: 0
   m_Name: Luz da tela
   m_TagString: Untagged
@@ -6681,8 +6698,8 @@ Light:
   serializedVersion: 13
   m_Type: 2
   m_Color: {r: 0.7, g: 0.85, b: 1, a: 1}
-  m_Intensity: 2.15
-  m_Range: 7.3
+  m_Intensity: 5.2
+  m_Range: 8.7
   m_SpotAngle: 30
   m_InnerSpotAngle: 19.2
   m_CookieSize2D: {x: 10, y: 10}
@@ -6735,6 +6752,21 @@ Light:
   m_LightUnit: 1
   m_LuxAtDistance: 1
   m_EnableSpotReflector: 1
+--- !u!114 &131000001
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2187}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: eb56ade30f834e3c83d01906aa7af9ba, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  screen: {fileID: 2290}
+  screenOpacity: {fileID: 6510}
+  idleIntensity: 0.25
 --- !u!1 &2190
 GameObject:
   m_ObjectHideFlags: 0
