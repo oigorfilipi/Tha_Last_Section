@@ -30,6 +30,8 @@ A v1.97 amplia o Corredor de Serviço, integra cinco modelos Blender e anima a l
 
 A v1.98 amplia a Sala 2, integra cinco modelos Blender numa cena editável e anima os rolos do projetor. Em Play Mode, as nove combinações deram os resultados esperados e o registro levou ao Saguão. [Sala 2 ampliada](../Docs/VALIDACAO_7_SALA2.md)
 
+A v1.136 pede confirmação para voltar ao menu pela pausa e explica o que fica salvo. [Confirmação de saída](../Docs/VALIDACAO_PAUSA_V1_136.md)
+
 A v1.135 percorre a Cabine no executável Windows e reúne o roteiro da apresentação, com um perfil isolado para acessar os capítulos finais. [Ensaio Windows](../Docs/VALIDACAO_APRESENTACAO_V1_135.md)
 
 A v1.134 amplia Conquistas com a primeira memória, cinco memórias, o epílogo e o acervo completo. [Conquistas e validação](../Docs/VALIDACAO_CONQUISTAS_V1_134.md)

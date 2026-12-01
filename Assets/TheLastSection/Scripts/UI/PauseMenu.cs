@@ -12,6 +12,9 @@ namespace TheLastSection
         [SerializeField] private GameObject pausePage;
         [SerializeField] private Button continueButton;
         [SerializeField] private Button settingsButton;
+        [SerializeField] private Button returnButton;
+        [SerializeField] private GameObject returnConfirmation;
+        [SerializeField] private Button cancelReturnButton;
         [SerializeField] private DisplaySettingsMenu settings;
         [SerializeField] private SceneFlow sceneFlow;
 
@@ -42,7 +45,9 @@ namespace TheLastSection
         {
             if (Keyboard.current?.escapeKey.wasPressedThisFrame == true)
             {
-                if (ownsPause && settings.gameObject.activeSelf)
+                if (ownsPause && returnConfirmation.activeSelf)
+                    CancelReturnToMenu();
+                else if (ownsPause && settings.gameObject.activeSelf)
                     CloseSettings();
                 else if (ownsPause)
                     Resume();
@@ -54,7 +59,16 @@ namespace TheLastSection
 
             var events = EventSystem.current;
             if (ownsPause && events != null && events.currentSelectedGameObject == null)
-                events.SetSelectedGameObject(settings.gameObject.activeSelf ? settings.FirstSelection : continueButton.gameObject);
+                events.SetSelectedGameObject(CurrentFirstSelection());
+        }
+
+        private GameObject CurrentFirstSelection()
+        {
+            if (returnConfirmation.activeSelf)
+                return cancelReturnButton.gameObject;
+            if (settings.gameObject.activeSelf)
+                return settings.FirstSelection;
+            return continueButton.gameObject;
         }
 
         private void Pause()
@@ -80,7 +94,7 @@ namespace TheLastSection
 
         public void OpenSettings()
         {
-            if (!ownsPause || settings.gameObject.activeSelf)
+            if (!ownsPause || !pausePage.activeSelf)
                 return;
 
             pausePage.SetActive(false);
@@ -113,9 +127,29 @@ namespace TheLastSection
                     ? previousSelection : null);
         }
 
+        public void OpenReturnConfirmation()
+        {
+            if (!ownsPause || !pausePage.activeSelf)
+                return;
+
+            pausePage.SetActive(false);
+            returnConfirmation.SetActive(true);
+            EventSystem.current?.SetSelectedGameObject(cancelReturnButton.gameObject);
+        }
+
+        public void CancelReturnToMenu()
+        {
+            if (!ownsPause || !returnConfirmation.activeSelf)
+                return;
+
+            returnConfirmation.SetActive(false);
+            pausePage.SetActive(true);
+            EventSystem.current?.SetSelectedGameObject(returnButton.gameObject);
+        }
+
         public void ReturnToMenu()
         {
-            if (!ownsPause)
+            if (!ownsPause || !returnConfirmation.activeSelf)
                 return;
 
             EndPause();
@@ -137,6 +171,7 @@ namespace TheLastSection
             AudioListener.pause = previousAudioPause;
             panel.SetActive(false);
             settings.gameObject.SetActive(false);
+            returnConfirmation.SetActive(false);
             pausePage.SetActive(true);
         }
     }
