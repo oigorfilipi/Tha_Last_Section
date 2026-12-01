@@ -50,6 +50,9 @@ namespace TheLastSection
 
         private void Start()
         {
+            if (mainMenuPanel != null)
+                AchievementCatalog.SyncCampaign();
+
             ConfigureAccess(ticketOfficeButton, ticketOfficeHint, CampaignProgress.IsPhaseUnlocked(1));
             ConfigureAccess(maintenanceButton, maintenanceHint, CampaignProgress.IsPhaseUnlocked(2));
             ConfigureAccess(depotButton, depotHint, CampaignProgress.IsPhaseUnlocked(3));

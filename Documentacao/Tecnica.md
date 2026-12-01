@@ -376,9 +376,9 @@ Na cena **MenuPrincipal**, o componente `NewGameMenu` abre a confirmação, ocul
 
 ## Segredos e conquistas
 
-`AchievementDefinition` guarda o ID, o nome, a descrição, o ícone e a regra de exibição. **Além do balcão** usa `exploracao.alem-do-balcao` com o prefixo `TheLastSection.Achievements.` em PlayerPrefs. A ficha lê esse mesmo estado para ficar disponível até a primeira coleta. O reset de campanha usa suas chaves próprias.
+`AchievementDefinition` guarda o ID, o nome, a descrição, o ícone, a regra e a meta. O catálogo `Resources/Conquistas.asset` determina a ordem das páginas. A gravação de uma memória reconcilia os marcos e salva o melhor valor por ID. Ao abrir o menu, a mesma reconciliação aproveita as memórias existentes e mantém o estado silencioso. **Além do balcão** usa `exploracao.alem-do-balcao` com o prefixo `TheLastSection.Achievements.` em PlayerPrefs. A ficha lê esse mesmo estado para ficar disponível até a primeira coleta. O reset de campanha usa suas chaves próprias.
 
-A instância de **Ficha de cortesia** aponta para o aviso do Saguão. **ConquistaDescoberta** define por keyframes a opacidade, a entrada e a saída do cartão. O som está em **Efeitos**. No menu principal, `AchievementsMenu` atualiza o progresso e preserva o foco ao voltar. [Segredo e validação](../Docs/VALIDACAO_SEGREDO_V1_133.md)
+A instância de **Ficha de cortesia** aponta para o aviso do Saguão. **ConquistaDescoberta** define por keyframes a opacidade, a entrada e a saída do cartão. O som está em **Efeitos**. O prefab **Aviso de conquista** recebe os marcos nas fases e apresenta desbloqueios simultâneos em sequência. No menu principal, `AchievementsMenu` mostra os totais, percorre as páginas e preserva o foco ao voltar. [Conquistas e validação](../Docs/VALIDACAO_CONQUISTAS_V1_134.md) [Segredo e validação](../Docs/VALIDACAO_SEGREDO_V1_133.md)
 
 ## Créditos e saída
 

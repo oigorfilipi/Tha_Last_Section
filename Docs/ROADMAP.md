@@ -21,7 +21,7 @@ A revisão mais recente amplia o plano da v1.80. A sequência abaixo governa as 
 | 10 · Luz e terror | O Corredor de Serviço exige a lanterna nas marcas. A v1.131 vincula as luzes da Sala 2 e de A Última Sessão à opacidade do fotograma. Revisar a penumbra dos demais setores e a leitura dos equipamentos em Padrão e Econômica. [Atmosfera e validação](VALIDACAO_ATMOSFERA_V1_131.md) |
 | 11 · NPCs e interações | Adicionar NPCs, gestos, diálogos e interações opcionais que reforcem a função de cada lugar. Conferir cancelamento e retorno do controle. |
 | 12 · Narrativa e cutscenes | Introdução em Novo Jogo, transições e revelações em Timeline quando cabível. Testar o mesmo estado inicial ao assistir e ao pular. |
-| 13 · Segredos e recompensas | A v1.133 integra a ficha de cortesia, a conquista de perfil e o painel inicial. Expandir o catálogo por fase e verificar os marcos de campanha. [Segredo e validação](VALIDACAO_SEGREDO_V1_133.md) |
+| 13 · Segredos e recompensas | A v1.133 integra a ficha de cortesia. A v1.134 adiciona quatro marcos, catálogo paginado, avisos de campanha e migração dos registros. Expandir os segredos e as condições de puzzle. [Conquistas e validação](VALIDACAO_CONQUISTAS_V1_134.md) |
 | 14 · Interface e apresentação | A v1.127 aplica a fonte SDF aos HUDs e cartões da campanha. A v1.128 revisa telas auxiliares e inventário. A v1.129 conclui a confirmação de Novo Jogo e a navegação do menu, com plano pulável da Cabine. Ensaiar o percurso no executável. [Campanha](VALIDACAO_CAMPANHA_UI_V1_127.md) · [Telas auxiliares](VALIDACAO_TELAS_V1_128.md) · [Abertura](VALIDACAO_LOTE_V1_129.md) |
 | 15 · Polimento e entrega | A v1.130 conclui o controle de Ambiência, a migração e os ajustes das transições sonoras. Ouvir a mixagem e os mecanismos no executável e validar variações por área, desempenho e apresentação acadêmica. [Áudio e validação](VALIDACAO_AUDIO_V1_130.md) |
 | 16 · Mapa contínuo | Projeto futuro. A execução depende de autorização específica e de planejamento da progressão, pistas e migração de saves. |
@@ -272,7 +272,7 @@ Aceitação: fluxo completo Menu → introdução/skip → gameplay → resultad
 
 1. **9A:** a primeira conquista usa um ID estável, ícone e condição definidos em um asset. As conquistas pertencem ao perfil e Novo Jogo reinicia o progresso da campanha.
 2. **9B:** a ficha de cortesia e **Além do balcão** estão integradas no Saguão, com pista no recibo, aviso animado e áudio. [Segredo e validação](VALIDACAO_SEGREDO_V1_133.md)
-3. **9C:** a tela inicial mostra estado e progresso da primeira conquista. Expandir por fase e acrescentar marcos de progressão, segredos e puzzles.
+3. **9C:** a v1.134 acrescenta primeira memória, cinco memórias, epílogo e acervo completo. Os avisos simultâneos entram em sequência. Expandir as condições de exploração, relíquias e puzzles. [Conquistas e validação](VALIDACAO_CONQUISTAS_V1_134.md)
 
 Aceitação: condição observável, IDs únicos, contagem correta, persistência após fechar/reabrir e política de migração documentada. Não criar conquista para evento que o jogo não consegue detectar ou para área ainda inexistente.
 

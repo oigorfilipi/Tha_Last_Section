@@ -510,6 +510,8 @@ A v1.76 estendeu o kit e o contraste temporal a A Última Sessão. As dez fases 
 
 **Reestruturação 14 · Telas, inventário e transições — v1.128.** A validação cobriu Configurações no menu e na pausa, as preferências após reabrir o perfil, a paginação das dez memórias, o aviso temporal e os atalhos de inventário. [Capturas e validação](VALIDACAO_TELAS_V1_128.md)
 
+**Reestruturação 13 · Conquistas da campanha — v1.134.** Quatro marcos partem de estados já gravados pela campanha. O melhor valor do perfil fica separado da tentativa atual. [Conquistas e validação](VALIDACAO_CONQUISTAS_V1_134.md)
+
 **Reestruturação 13 · Relíquia e conquista — v1.133.** A ficha de cortesia ganhou uma pista no Saguão e um desbloqueio único no perfil. O painel diferencia o estado oculto do estado desbloqueado. [Segredo e validação](VALIDACAO_SEGREDO_V1_133.md)
 
 **Reestruturação 14 · Novo Jogo, abertura e apresentação — v1.129.** O lote verificou perfis novos e concluídos, as setas do menu, o fluxo entre plano e leitura, a campanha 10/10 e a restauração da v1.80. [Abertura e roteiro](VALIDACAO_LOTE_V1_129.md)

@@ -14,7 +14,7 @@ namespace TheLastSection
                 return;
 
             PlayerPrefs.SetInt(SaveKey, 1);
-            PlayerPrefs.Save();
+            AchievementCatalog.SyncCampaign(completedPhase: true);
         }
     }
 }

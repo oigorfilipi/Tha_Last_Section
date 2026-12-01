@@ -22,7 +22,7 @@ namespace TheLastSection
                 return;
 
             PlayerPrefs.SetInt(SaveKey, updated);
-            PlayerPrefs.Save();
+            AchievementCatalog.SyncCampaign(completedPhase: true);
         }
     }
 }

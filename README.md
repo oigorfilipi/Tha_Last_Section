@@ -4,6 +4,10 @@ The Last Section é um quebra-cabeça 3D em primeira pessoa. Num cinema abandona
 
 O projeto é desenvolvido para a V2 de Projeto de Jogos Digitais II da UNITRI. O alvo é Windows e a direção visual é low poly.
 
+## Conquistas da campanha — v1.134
+
+O painel tem cinco entradas. Os novos marcos acompanham a Cabine, cinco memórias, o epílogo e o acervo completo. O jogo reconhece memórias já gravadas e conserva o melhor progresso do perfil. O pacote local está em `Builds/TheLastSection-v1.134-Windows.zip`. [Conquistas e validação](Docs/VALIDACAO_CONQUISTAS_V1_134.md)
+
 ## Primeira relíquia e painel de Conquistas — v1.133
 
 Uma anotação no recibo do Passado dá a pista para encontrar a ficha de cortesia na Bomboniere. A conquista **Além do balcão** é revelada ao coletar a ficha e fica disponível no menu **Conquistas**. O pacote local está em `Builds/TheLastSection-v1.133-Windows.zip`. [Segredo e validação](Docs/VALIDACAO_SEGREDO_V1_133.md)
@@ -493,6 +497,7 @@ Unity 6000.6.6f1, C#, URP 17.6.0, Input System 1.20.0 e Unity UI 2.6.0.
 | `v1.96` | [Depósito ampliado](Docs/VALIDACAO_7_DEPOSITO.md). |
 | `v1.97` | [Corredor de Serviço ampliado](Docs/VALIDACAO_7_CORREDOR.md). |
 | `v1.98` | [Sala 2 ampliada](Docs/VALIDACAO_7_SALA2.md). |
+| `v1.134` | [Conquistas da campanha](Docs/VALIDACAO_CONQUISTAS_V1_134.md). |
 | `v1.133` | [Ficha de cortesia e Conquistas](Docs/VALIDACAO_SEGREDO_V1_133.md). |
 | `v1.132` | [Passos e aterrissagens por superfície](Docs/VALIDACAO_PASSOS_V1_132.md). |
 | `v1.131` | [Ambiências por fase e luz das projeções](Docs/VALIDACAO_ATMOSFERA_V1_131.md). |

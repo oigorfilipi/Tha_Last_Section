@@ -22,6 +22,17 @@ namespace TheLastSection
         public static bool HasSavedProgress => Array.Exists(Completions, completed => completed()) ||
             PlayerPrefs.HasKey(PlayerInventory.SaveKey);
 
+        public static int CompletedCount
+        {
+            get
+            {
+                var count = 0;
+                foreach (var completed in Completions)
+                    if (completed()) count++;
+                return count;
+            }
+        }
+
         public static int FirstIncompletePhase
         {
             get

@@ -511,7 +511,7 @@ No painel da Cabine, notas graves e descendentes acompanham o reinício de uma s
 
 ## Relíquia do Saguão
 
-A Bomboniere guardava fichas de cortesia para quem voltava ao balcão em dias de sessão. No Passado, uma anotação no recibo informa onde ficou uma delas. A ficha é opcional e rende a conquista oculta **Além do balcão**. A investigação de Marta continua a exigir as mesmas três fontes. A descoberta é registrada no perfil.
+A Bomboniere guardava fichas de cortesia para quem voltava ao balcão em dias de sessão. No Passado, uma anotação no recibo informa onde ficou uma delas. A ficha é opcional e rende a conquista oculta **Além do balcão**. A investigação de Marta continua a exigir as mesmas três fontes. A descoberta é registrada no perfil. O mesmo painel reúne os marcos Primeira memória, Pelos bastidores, A Última Seção e Acervo completo, com o melhor progresso de cada um.
 
 ## Equipe
 

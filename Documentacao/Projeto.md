@@ -30,6 +30,8 @@ A v1.97 amplia o Corredor de Serviço, integra cinco modelos Blender e anima a l
 
 A v1.98 amplia a Sala 2, integra cinco modelos Blender numa cena editável e anima os rolos do projetor. Em Play Mode, as nove combinações deram os resultados esperados e o registro levou ao Saguão. [Sala 2 ampliada](../Docs/VALIDACAO_7_SALA2.md)
 
+A v1.134 amplia Conquistas com a primeira memória, cinco memórias, o epílogo e o acervo completo. [Conquistas e validação](../Docs/VALIDACAO_CONQUISTAS_V1_134.md)
+
 A v1.133 acrescenta a primeira relíquia, o aviso de conquista e o painel de Conquistas. A pista fica no recibo da Bomboniere. [Segredo e validação](../Docs/VALIDACAO_SEGREDO_V1_133.md)
 
 A v1.132 diferencia os passos e as aterrissagens de Lia conforme o piso de apoio e os revestimentos do cinema. [Passos e validação](../Docs/VALIDACAO_PASSOS_V1_132.md)
