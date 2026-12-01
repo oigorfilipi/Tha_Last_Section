@@ -374,6 +374,12 @@ Na cena **MenuPrincipal**, o componente `NewGameMenu` abre a confirmação, ocul
 
 - [Exclusão de chaves PlayerPrefs na Unity](https://docs.unity3d.com/6000.0/Documentation/ScriptReference/PlayerPrefs.DeleteKey.html)
 
+## Segredos e conquistas
+
+`AchievementDefinition` guarda o ID, o nome, a descrição, o ícone e a regra de exibição. **Além do balcão** usa `exploracao.alem-do-balcao` com o prefixo `TheLastSection.Achievements.` em PlayerPrefs. A ficha lê esse mesmo estado para ficar disponível até a primeira coleta. O reset de campanha usa suas chaves próprias.
+
+A instância de **Ficha de cortesia** aponta para o aviso do Saguão. **ConquistaDescoberta** define por keyframes a opacidade, a entrada e a saída do cartão. O som está em **Efeitos**. No menu principal, `AchievementsMenu` atualiza o progresso e preserva o foco ao voltar. [Segredo e validação](../Docs/VALIDACAO_SEGREDO_V1_133.md)
+
 ## Créditos e saída
 
 Na cena **MenuPrincipal**, os textos da equipe ficam no **Cartão de créditos** e podem ser editados pelo Inspector. Atualize também a seção **Equipe** do GDD se alguma função mudar. `MainMenuCredits` abre a tela, seleciona **Voltar** e restaura o foco em **Créditos** quando o jogador usa **Voltar** ou **Esc**.

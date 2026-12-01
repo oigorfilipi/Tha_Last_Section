@@ -509,6 +509,10 @@ Um tilintar metálico confirma que Lia pegou a chave. Os fragmentos têm um cliq
 
 No painel da Cabine, notas graves e descendentes acompanham o reinício de uma sequência incorreta. Três notas ascendentes marcam a restauração da projeção e a abertura do compartimento. Ao sair com o trecho recuperado, Lia ouve uma frase mais longa que resolve em acorde. Quando o tempo acaba, as notas descendem até uma batida grave.
 
+## Relíquia do Saguão
+
+A Bomboniere guardava fichas de cortesia para quem voltava ao balcão em dias de sessão. No Passado, uma anotação no recibo informa onde ficou uma delas. A ficha é opcional e rende a conquista oculta **Além do balcão**. A investigação de Marta continua a exigir as mesmas três fontes. A descoberta é registrada no perfil.
+
 ## Equipe
 
 | Integrante | Responsabilidades |

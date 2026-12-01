@@ -123,6 +123,7 @@ Atualizado em 19/11/2026. O usuário autorizou a revisão gráfica 2D e as revis
 | D-117 | 30/11/2026 | Dar volume próprio à Ambiência e usar ganho de potência constante na transição temporal. | O volume inicial conserva o ajuste de Efeitos para perfis antigos. Os sons da troca de rolo e a trilha têm grupos próprios. [Áudio e validação](VALIDACAO_AUDIO_V1_130.md) |
 | D-118 | 30/11/2026 | Associar um par de ambiências a cada fase e usar a opacidade do fotograma como intensidade das luzes de projeção. | Os clipes são substituíveis nas instâncias do Projetor. As duas salas reutilizam a luz próxima à tela. [Atmosfera e validação](VALIDACAO_ATMOSFERA_V1_131.md) |
 | D-119 | 30/11/2026 | Resolver passos e aterrissagens a partir do apoio da cápsula e das áreas decorativas editáveis. | A madeira, as passadeiras e o metal usam clipes próprios sem alterar a colisão. O concreto usa o conjunto original. [Passos e validação](VALIDACAO_PASSOS_V1_132.md) |
+| D-120 | 30/11/2026 | Gravar a descoberta da ficha e Além do balcão no mesmo estado persistente do perfil. | Novo Jogo reinicia a campanha. A ficha coletada deixa de aparecer e a conquista mantém o progresso em Conquistas. [Segredo e validação](VALIDACAO_SEGREDO_V1_133.md) |
 
 ## Propostas que ainda precisam de decisão
 
@@ -131,7 +132,6 @@ Atualizado em 19/11/2026. O usuário autorizou a revisão gráfica 2D e as revis
 | P-001 | Nome comercial definitivo e renomeação técnica | “Passado e Presente” identifica a visão nova; repositório, namespaces, cenas e produto seguem The Last Section. Qualquer mudança de company/product exige analisar os dados salvos. |
 | P-002 | Explicação ficcional do Presente acolhedor e Passado opressivo | Propor revisão no GDD preservando ou explicitamente alterando o arco existente. Aprovar antes de mudar pistas/fatos da campanha. |
 | P-003 | Checkpoints no meio da fase | Comparar duração após ampliar mapas com custo de salvar itens, mecanismos e época. Contrato atual salva conclusões, não tentativa intermediária. |
-| P-004 | Reset de conquistas e segredos | Definir se pertencem ao perfil ou à campanha antes de implementar Novo Jogo com esses sistemas. |
 | P-005 | Hardware-alvo e desempenho aceitável | Registrar máquina e medir os dois níveis de qualidade. Sem promessa de FPS baseada apenas na estética low-poly. |
 | P-006 | Apresentação do corpo completo e idioma final da UI | Preservar primeira pessoa e rótulos atuais até decisão; corpo, câmera e textos precisam de coerência, sem mudar controles implicitamente. |
 

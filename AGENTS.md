@@ -1,6 +1,7 @@
 # Continuidade do projeto — Passado e Presente / The Last Section
 
 ## Escopo e autorização
+- A v1.133 acrescenta a ficha de cortesia da Bomboniere, a conquista oculta Além do balcão e o painel de Conquistas. A descoberta pertence ao perfil. [Segredo e validação](Docs/VALIDACAO_SEGREDO_V1_133.md)
 - A v1.132 integra passos e aterrissagens para concreto, madeira, passadeira e metal. As marcações decorativas acompanham a geometria visual e a identificação consulta o apoio real. [Passos e validação](Docs/VALIDACAO_PASSOS_V1_132.md)
 - A v1.131 dá a cada fase um par de ambiências e vincula as luzes de Sala 2 e A Última Sessão ao acendimento das projeções. [Atmosfera e validação](Docs/VALIDACAO_ATMOSFERA_V1_131.md)
 - A v1.130 separa o volume de Ambiência nas Configurações do menu e da pausa, conserva o volume herdado de Efeitos e revisa a troca sonora de época. [Áudio e validação](Docs/VALIDACAO_AUDIO_V1_130.md)
