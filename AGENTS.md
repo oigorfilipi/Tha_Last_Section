@@ -1,6 +1,7 @@
 # Continuidade do projeto — Passado e Presente / The Last Section
 
 ## Escopo e autorização
+- A v1.135 testa a Cabine no Windows do menu à Bilheteria, incluindo derrota, reposição e perfil reaberto. O roteiro usa a Cabine para uma demonstração completa. [Ensaio Windows](Docs/VALIDACAO_APRESENTACAO_V1_135.md)
 - A v1.134 amplia Conquistas para cinco páginas com progresso e marcos da campanha. O melhor progresso do perfil é restaurado a partir das memórias existentes. [Conquistas e validação](Docs/VALIDACAO_CONQUISTAS_V1_134.md)
 - A v1.133 acrescenta a ficha de cortesia da Bomboniere, a conquista oculta Além do balcão e o painel de Conquistas. A descoberta pertence ao perfil. [Segredo e validação](Docs/VALIDACAO_SEGREDO_V1_133.md)
 - A v1.132 integra passos e aterrissagens para concreto, madeira, passadeira e metal. As marcações decorativas acompanham a geometria visual e a identificação consulta o apoio real. [Passos e validação](Docs/VALIDACAO_PASSOS_V1_132.md)

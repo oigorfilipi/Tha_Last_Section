@@ -1,5 +1,9 @@
 # Documentação técnica
 
+## Ensaio no executável Windows
+
+A v1.135 usa Direct3D 11 na validação da Cabine e coleta tempos de quadro em três cenas. O executável de ensaio usa outro nome de produto para que a Unity mantenha o perfil separado. [Procedimento e medições](../Docs/VALIDACAO_APRESENTACAO_V1_135.md)
+
 ## Base técnica da reestruturação
 
 A base jogável 1.76.1 usa Unity 6000.6.6f1 e tem 95 scripts, 29 prefabs e 13 clips com seus controllers. A troca de época usa a checagem de espaço do projetor. A interface está nas cenas e nos prefabs. O plano inclui TextMeshPro para os textos e a prova de exportação do Blender para a Unity na etapa 3. O Blender 5.2.2 LTS está acessível no PowerShell do Windows. A execução direta pelo Codex retornou `0xC0000022`. A análise das dependências está na [auditoria atualizada](../Docs/AUDITORIA.md#retomada-da-reestruturação).

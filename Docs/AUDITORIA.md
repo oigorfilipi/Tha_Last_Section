@@ -515,3 +515,5 @@ A v1.76 estendeu o kit e o contraste temporal a A Última Sessão. As dez fases 
 **Reestruturação 13 · Relíquia e conquista — v1.133.** A ficha de cortesia ganhou uma pista no Saguão e um desbloqueio único no perfil. O painel diferencia o estado oculto do estado desbloqueado. [Segredo e validação](VALIDACAO_SEGREDO_V1_133.md)
 
 **Reestruturação 14 · Novo Jogo, abertura e apresentação — v1.129.** O lote verificou perfis novos e concluídos, as setas do menu, o fluxo entre plano e leitura, a campanha 10/10 e a restauração da v1.80. [Abertura e roteiro](VALIDACAO_LOTE_V1_129.md)
+
+**Reestruturação 15 · Ensaio Windows — v1.135.** A Cabine passou por derrota, reinício, vitória, avanço e reabertura do perfil. A matriz de apresentação registra os pontos que ainda exigem teclado, mouse e escuta na sala. [Ensaio Windows](VALIDACAO_APRESENTACAO_V1_135.md)

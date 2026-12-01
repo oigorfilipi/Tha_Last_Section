@@ -125,6 +125,7 @@ Atualizado em 19/11/2026. O usuário autorizou a revisão gráfica 2D e as revis
 | D-119 | 30/11/2026 | Resolver passos e aterrissagens a partir do apoio da cápsula e das áreas decorativas editáveis. | A madeira, as passadeiras e o metal usam clipes próprios sem alterar a colisão. O concreto usa o conjunto original. [Passos e validação](VALIDACAO_PASSOS_V1_132.md) |
 | D-120 | 30/11/2026 | Gravar a descoberta da ficha e Além do balcão no mesmo estado persistente do perfil. | Novo Jogo reinicia a campanha. A ficha coletada deixa de aparecer e a conquista mantém o progresso em Conquistas. [Segredo e validação](VALIDACAO_SEGREDO_V1_133.md) |
 | D-121 | 01/12/2026 | Persistir o melhor progresso dos marcos e reconstruí-lo a partir das memórias dos perfis anteriores. | Os IDs do catálogo são editáveis em assets. A reconciliação de dados antigos é silenciosa. As conquistas inéditas ganham aviso em jogo. [Conquistas e validação](VALIDACAO_CONQUISTAS_V1_134.md) |
+| D-122 | 01/12/2026 | Usar a Cabine na demonstração principal e preparar um segundo executável para acessar os capítulos finais. | A apresentação da fase completa usa uma tentativa nova. O perfil de ensaio tem nome próprio e acessos preparados. [Ensaio Windows](VALIDACAO_APRESENTACAO_V1_135.md) |
 
 ## Propostas que ainda precisam de decisão
 
