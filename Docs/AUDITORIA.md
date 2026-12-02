@@ -531,3 +531,5 @@ A v1.76 estendeu o kit e o contraste temporal a A Última Sessão. As dez fases 
 **NPCs e interações opcionais v1.140.** Oito personagens com diálogo opcional, sete rotinas com deslocamento e 21 ações testadas nos dois presets. A mira e a liberação do controle passaram nos ensaios de conversa, assento, exame e mecanismos. Marta passou pela conversa da investigação no executável. [Validação](VALIDACAO_NPCS_V1_140.md)
 
 **Segredos, relíquias e conquistas v1.141.** O Windows conferiu a coleção de 12 itens nos dois presets e em outro processo. O Depósito passou pela recusa e pela liberação animada. Na Sala 2, um anteparo interrompeu o feixe e ocultou o anel. As duas rotas da campanha confirmaram 10/10 memórias, os marcos de puzzle e os avisos do epílogo. [Validação](VALIDACAO_SEGREDOS_V1_141.md)
+
+**Reorganização e entrega v1.143.** A Unity abriu as quinze cenas do projeto e importou 155 prefabs. O inventário registra 12.005 objetos e 1.036 GUIDs. Os assets estão sob Assets por tipo e as cenas jogáveis usam os nomes do menu. [Inventário e documentos](VALIDACAO_ORGANIZACAO_V1_143.md)

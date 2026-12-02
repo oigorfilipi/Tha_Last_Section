@@ -10,6 +10,10 @@ Etapa 2 da reestruturação, Unity 6000.6.6f1. A leitura passou por 7.379 docume
 | Menu e HUD | MenuPrincipal e as fases têm Canvas e painéis na Hierarchy. Configurações, pausa e transição de época têm prefabs reutilizados. As ações dos botões são editáveis no Inspector. Os scripts só atualizam conteúdo e estado dos painéis já existentes. |
 | Conteúdo, modelos e som | Procure dados das fases em assets de ScriptableObject e as malhas do kit em `Arte/KitCinema` e em seus prefabs. Em `Assets/TheLastSection/Audio` estão os WAV e o mixer. Ajustes de importação e identidade dos recursos ficam nos respectivos arquivos .meta. |
 
+## Estrutura em uso a partir da v1.143
+
+A cena de entrada é `Assets/Scenes/Menu Principal.unity`. As dez fases estão em `Assets/Scenes/Campanha`. O documento técnico reúne os destinos atuais e o índice das hierarquias. Os caminhos históricos de Assets/TheLastSection nesta e nas outras notas podem ser localizados pelo mapa de migração. [Documento técnico](../Documentacao/Tecnica.md) · [Mapa dos caminhos](../Documentacao/Inventarios/Migracao.tsv)
+
 ## O que muda durante o Play Mode
 
 - O projetor alterna a visibilidade dos grupos Presente e Passado que já existem nas cenas. Teste a troca com e sem espaço livre no destino.

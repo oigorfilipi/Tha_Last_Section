@@ -2,6 +2,8 @@
 
 Atualizado em **02/12/2026**. Projeto: `I:/1 - Projetos Pessoais/Jogos/ProvaGabriel-V2/My project`.
 
+A entrega V2 usa a organização e os documentos da **v1.143**. Os caminhos das fases e dos scripts desta revisão estão nos índices atuais. [Reorganização, marca e documentos](VALIDACAO_ORGANIZACAO_V1_143.md)
+
 ## Ponto exato de retomada
 
 - **Segredos, relíquias e conquistas · v1.141.1.** Seis relíquias, três documentos, três referências e 14 conquistas. Os dois presets passaram no Windows. [Coleção e validação](VALIDACAO_SEGREDOS_V1_141.md)
