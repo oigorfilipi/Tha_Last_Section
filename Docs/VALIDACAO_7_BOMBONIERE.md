@@ -31,7 +31,7 @@ A segunda via do caixa registra a reabertura do balcão após o retorno da proje
 - Em perfil de salvamento isolado, o recibo abriu só no Passado e manteve o contador de fontes. Relatório, Marta, comparação, gravação da memória e avanço à Administração passaram no mesmo ensaio. O log registrou `BOMBONIERE_LAYOUT_OK`, `BOMBONIERE_REGRESSAO_OK` e `BOMBONIERE_PLAY_OK`.
 - Renderizei a área em Direct3D 11 nos perfis PC e Mobile. O Presente manteve a paleta em cor e o Passado saiu em preto e branco. [Fachada e acessos](Fachada_Bomboniere_Aberta.png) · [Presente](Bomboniere_Presente.png) · [Passado](Bomboniere_Passado.png) · [Vitrine e gaveta abertas](Bomboniere_Mecanismos.png)
 
-A cópia temporária registrou uma exceção no indexador de busca durante a inicialização do Editor. O ensaio da fase terminou normalmente. A conferência manual com teclado e mouse, o áudio e os efeitos dos equipamentos e a build Windows seguem pendentes.
+A cópia temporária registrou uma exceção no indexador de busca durante a inicialização do Editor. O ensaio da fase terminou normalmente. Na v1.137, a cápsula do jogador atravessou a Bomboniere no executável no Presente e no Passado. Os nove clips acionaram seus efeitos espaciais. A escuta com os alto-falantes do local entra no ensaio presencial. [Áudio e validação](FECHAMENTO_V1_137.md)
 
 ## Roteiro de Play Mode
 

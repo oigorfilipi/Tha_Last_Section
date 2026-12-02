@@ -27,4 +27,4 @@ O conteúdo é gravado ao coletar. Cada fase abre com as mãos vazias. Guardar a
 3. Volte ao Presente. Aperte **1** para guardar. A lanterna e o feixe devem sumir. Use **1** para equipar e repita o teste com **Q**, **0** e **F**. **F** alterna só o feixe quando a lanterna está em mãos. Confira também que **Esc** bloqueia os atalhos enquanto o jogo está pausado.
 4. Registre as três marcas, atravesse a grade e leia o registro. Na **Sala 2**, a lanterna deve aparecer no primeiro slot com as mãos vazias. Ao repetir o Corredor, confira se a bancada evita duplicação e as marcas recomeçam em **0/3**.
 
-O Play Mode, a aparência da barra e o feixe no modo Econômico ainda aguardam conferência. Para validar **Novo Jogo** manualmente, use um perfil de teste, pois a confirmação apaga a campanha ativa.
+A v1.137 conferiu o feixe e a barra nos dois presets, além dos atalhos F, 0 e 1 no executável. A fonte da lanterna tem cinco peças editáveis, com as mesmas referências de empunhadura e feixe no prefab. [Resultados e captura](FECHAMENTO_V1_137.md)

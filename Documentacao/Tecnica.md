@@ -2,6 +2,10 @@
 
 O prefab **Menu de pausa** da v1.136 inclui o cartão de confirmação e os botões editáveis pelo Inspector. [Pausa e validação](../Docs/VALIDACAO_PAUSA_V1_136.md)
 
+## Fechamento técnico v1.137
+
+Os clips da Bomboniere acionam áudio posicional pelo componente AnimationSound. As peças da lanterna usam malhas FBX com os mesmos encaixes de primeira pessoa. O ensaio Windows mede as dez fases nos dois presets. [Resultados](../Docs/FECHAMENTO_V1_137.md)
+
 ## Ensaio no executável Windows
 
 A v1.135 usa Direct3D 11 na validação da Cabine e coleta tempos de quadro em três cenas. O executável de ensaio usa outro nome de produto para que a Unity mantenha o perfil separado. [Procedimento e medições](../Docs/VALIDACAO_APRESENTACAO_V1_135.md)

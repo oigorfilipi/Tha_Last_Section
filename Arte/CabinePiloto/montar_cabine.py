@@ -203,9 +203,14 @@ def main():
     materiais_passado = {nome: material_toon(nome, cor, True) for nome, cor in paleta.items()}
     catalogo = biblioteca(materiais_presente)
     composicao = json.loads((MODELOS / "Composicao.json").read_text(encoding="utf-8"))
+    cenas_iniciais = tuple(bpy.data.scenes)
     presente = cena_piloto(False, catalogo, materiais_presente, composicao)
-    passado = cena_piloto(True, catalogo, materiais_passado, composicao)
-    bpy.data.libraries.write(str(saida), {presente, passado}, fake_user=True, compress=True)
+    cena_piloto(True, catalogo, materiais_passado, composicao)
+    bpy.context.window.scene = presente
+    for cena in cenas_iniciais:
+        bpy.data.scenes.remove(cena)
+    bpy.data.orphans_purge(do_recursive=True)
+    bpy.ops.wm.save_as_mainfile(filepath=str(saida), compress=True)
     print(f"CABINE_PILOTO_OK {saida}")
 
 

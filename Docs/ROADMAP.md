@@ -24,7 +24,6 @@ A revisão mais recente amplia o plano da v1.80. A sequência abaixo governa as 
 | 13 · Segredos e recompensas | A v1.133 integra a ficha de cortesia. A v1.134 adiciona quatro marcos, catálogo paginado, avisos de campanha e migração dos registros. Expandir os segredos e as condições de puzzle. [Conquistas e validação](VALIDACAO_CONQUISTAS_V1_134.md) |
 | 14 · Interface e apresentação | A v1.127 aplica a fonte SDF aos HUDs e cartões da campanha. A v1.128 revisa telas auxiliares e inventário. A v1.129 conclui a confirmação de Novo Jogo e a navegação do menu, com plano pulável da Cabine. A v1.135 verifica a Cabine no executável e prepara o perfil de ensaio. A v1.136 avisa sobre a perda da tentativa ao voltar ao menu pela pausa. [Confirmação de saída](VALIDACAO_PAUSA_V1_136.md) · [Ensaio Windows](VALIDACAO_APRESENTACAO_V1_135.md) · [Campanha](VALIDACAO_CAMPANHA_UI_V1_127.md) · [Telas auxiliares](VALIDACAO_TELAS_V1_128.md) · [Abertura](VALIDACAO_LOTE_V1_129.md) |
 | 15 · Polimento e entrega | A v1.130 conclui o controle de Ambiência e ajusta as transições. A v1.135 mede três cenas em duas resoluções e dois presets e registra o roteiro acadêmico. Conferir a escuta e os controles no equipamento da apresentação, as demais cenas e o carregamento. [Áudio](VALIDACAO_AUDIO_V1_130.md) · [Ensaio Windows](VALIDACAO_APRESENTACAO_V1_135.md) |
-| 16 · Mapa contínuo | Projeto futuro. A execução depende de autorização específica e de planejamento da progressão, pistas e migração de saves. |
 
 As nove imagens foram usadas como referência de composição. A Bomboniere ocupa a galeria leste do Saguão na v1.93. O recibo do Passado complementa a história de Marta. [Implantação e validação](VALIDACAO_7_BOMBONIERE.md)
 
@@ -278,6 +277,8 @@ Aceitação: condição observável, IDs únicos, contagem correta, persistênci
 
 ## Etapa 10 — Polimento, otimização e testes finais
 
+A v1.137 concluiu a medição das dez cenas em dois presets e a validação técnica das frentes priorizadas. Restam os ensaios com jogadores e o equipamento de apresentação. [Resultados e pendências](FECHAMENTO_V1_137.md)
+
 1. **10A:** campanha completa em save limpo e existente; entradas fora de ordem, pausa, reinício, Novo Jogo, skip e configurações. Registrar regressões com evidência.
 2. **10B:** medir Profiler/Frame Debugger e build no hardware-alvo; otimizar apenas custos encontrados. Comparar memória após repetir cenas e reduzir luzes/passes/GC com preservação da gameplay.
 3. **10C:** conferir vinte itens da rubrica, origem dos recursos e explicações por integrante; atualizar documentos, créditos e instruções.
@@ -290,6 +291,6 @@ Aceitação: condição observável, IDs únicos, contagem correta, persistênci
 - Política de checkpoint intermediário. As conquistas atuais pertencem ao perfil.
 - Hardware-alvo e orçamento de desempenho, definidos por medição antes de prometer FPS.
 - Enquadramento do corpo completo na câmera atual; não há autorização para trocar o tipo de câmera nesta auditoria.
-- Dez fases conectadas por progressão são a base. Converter tudo em um mundo contínuo é uma mudança de escopo separada.
+- A campanha mantém suas dez cenas e os desbloqueios entre fases.
 
 Essas decisões não impedem concluir a auditoria nem começar **2A**, após autorização. A entrega acadêmica e a visão completa de produto têm escopos distintos; preservar uma versão demonstrável enquanto o refinamento evolui.

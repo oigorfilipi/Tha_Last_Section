@@ -30,6 +30,8 @@ O projetor permite que Lia percorra o cinema como era naquela noite e como está
 | Helena | Projecionista do Aurora. Usa o rolo de reserva para manter a sessão e ganhar tempo para salvar o original. |
 | Inês | Funcionária da bilheteria. Transporta o original e deixa um registro que permite seguir a rota de retirada. |
 
+As fontes e os prefabs de Helena e Inês têm os gestos Conferir a lata e Conferir o canhoto. O encaixe como NPC e as interações pertencem à etapa de personagens. [Modelos e clipes](../Docs/FECHAMENTO_V1_137.md#arte-e-componentes-editáveis)
+
 ### História de cada fase
 
 A tabela registra o arco da campanha. A cabine está jogável desde a `v1.3`, a bilheteria desde a `v1.4`, a manutenção desde a `v1.5`, o depósito desde a `v1.6`, o corredor de serviço desde a `v1.7`, a Sala 2 desde a `v1.8`, o saguão desde a `v1.9`, a Administração desde a `v1.10`, o Arquivo Fechado desde a `v1.11` e A Última Sessão desde a `v1.12`.

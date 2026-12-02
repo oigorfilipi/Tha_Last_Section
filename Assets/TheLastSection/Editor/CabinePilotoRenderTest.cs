@@ -58,7 +58,9 @@ namespace TheLastSection.EditorTools
                 var request = new UniversalRenderPipeline.SingleCameraRequest { destination = target };
                 if (!RenderPipeline.SupportsRenderRequest(camera, request))
                     throw new InvalidOperationException($"O pipeline de {profile} não aceitou a captura.");
-                RenderPipeline.SubmitRenderRequest(camera, request);
+                // O primeiro quadro após trocar de perfil pode usar iluminação ainda não inicializada.
+                for (var frame = 0; frame < 3; frame++)
+                    RenderPipeline.SubmitRenderRequest(camera, request);
                 RenderTexture.active = target;
                 image.ReadPixels(new Rect(0, 0, Width, Height), 0, 0);
                 image.Apply(false);
@@ -84,7 +86,7 @@ namespace TheLastSection.EditorTools
                 var pipeline = GraphicsSettings.currentRenderPipeline;
                 File.AppendAllText(log, FormattableString.Invariant(
                     $"{filename} · {pipeline?.name} · tons {darkest}–{lightest} · pixels coloridos {colorShare:P1}{Environment.NewLine}"));
-                if (lightest - darkest < 20 || (monochrome ? colorShare > 0.01f : colorShare < 0.15f))
+                if (lightest - darkest < 60 || (monochrome ? colorShare > 0.01f : colorShare < 0.15f))
                     throw new InvalidOperationException($"Contraste ou paleta inesperados em {filename}. Consulte a captura.");
             }
             finally

@@ -217,3 +217,7 @@ Em 01/12/2026, `I:\1 - Projetos Pessoais\Jogos\ProvaGabriel-V2\TheLastSection-Re
 ## Cópia anterior à entrega acadêmica V2
 
 Em 02/12/2026, `I:\1 - Projetos Pessoais\Jogos\ProvaGabriel-V2\TheLastSection-Restore-V2-Pre-Entrega-2026-12-02` preservou o commit `3ecb696` (`v1.136`), o histórico e as edições locais das cenas, do perfil Windows, do ícone, do prefab de controles e dos materiais. Os **7.047 arquivos** somam **240.211.146 bytes**. Os hashes, o estado da árvore e a integridade do Git foram conferidos.
+
+## Cópia anterior ao fechamento das frentes abaixo de 40%
+
+Em 02/12/2026, `I:\1 - Projetos Pessoais\Jogos\ProvaGabriel-V2\TheLastSection-Restore-v1.136.1-Pre-Fechamento` preservou o commit `137d3f6`, o histórico e as edições locais do projeto. A cópia contém **7.065 arquivos** e **240.366.623 bytes**. Os hashes, o estado da árvore e a integridade do Git foram conferidos.

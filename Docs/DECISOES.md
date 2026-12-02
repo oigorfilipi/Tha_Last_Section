@@ -128,6 +128,7 @@ Atualizado em 19/11/2026. O usuário autorizou a revisão gráfica 2D e as revis
 | D-122 | 01/12/2026 | Usar a Cabine na demonstração principal e preparar um segundo executável para acessar os capítulos finais. | A apresentação da fase completa usa uma tentativa nova. O perfil de ensaio tem nome próprio e acessos preparados. [Ensaio Windows](VALIDACAO_APRESENTACAO_V1_135.md) |
 | D-123 | 01/12/2026 | Confirmar a saída para o menu antes de abandonar uma tentativa. | Cancelar recebe foco. A pausa conserva o estado até a confirmação e informa que fases concluídas e memórias ficam salvas. [Confirmação de saída](VALIDACAO_PAUSA_V1_136.md) |
 | D-124 | 02/12/2026 | Empacotar o estado local da apresentação com a identidade InFyx e a versão 1.0. | O ZIP e a build partem da cópia verificada. As edições locais pertencem ao autor e ficam na árvore de trabalho. [Entrega V2](ENTREGA_V2.md) |
+| D-125 | 02/12/2026 | Retirar o mapa interligado e priorizar as frentes com menos de 40% restante. | A campanha conserva as cenas e a progressão atuais. |
 
 ## Propostas que ainda precisam de decisão
 

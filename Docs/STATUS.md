@@ -4,6 +4,7 @@ Atualizado em **02/12/2026**. Projeto: `I:/1 - Projetos Pessoais/Jogos/ProvaGabr
 
 ## Ponto exato de retomada
 
+- **Fechamento técnico · v1.137.** Duas passagens completas, 20 medições Windows e os recursos de arte e áudio das frentes priorizadas. A aceitação presencial fica pendente. [Resultados](FECHAMENTO_V1_137.md)
 - **Entrega acadêmica V2 · 02/12.** Fonte, arquivos Blender e pacotes de apresentação preparados em Builds/Entrega-V2. O Unity abriu as onze cenas da cópia e conferiu o inventário nas dez fases. [Entrega V2](ENTREGA_V2.md)
 - **Confirmação de saída · v1.136.** Voltar ao menu pela pausa pede confirmação. Enter ativa Cancelar por padrão, e Esc retorna à pausa. [Confirmação de saída](VALIDACAO_PAUSA_V1_136.md)
 - **Ensaio Windows · v1.135.** A Cabine passou por derrota, reinício, vitória e avanço à Bilheteria. Outro processo confirmou a retomada pelo menu e a primeira conquista. [Roteiro e desempenho](VALIDACAO_APRESENTACAO_V1_135.md)
@@ -462,32 +463,31 @@ Estimativas de escopo restante, a partir dos critérios de cada etapa do [Roadma
 | Auditoria e planejamento | 0% | Inventários e sequência registrados nas entregas v1.81 e v1.82. |
 | Auditoria de estrutura e animações | 0% | Inventário de cenas, prefabs, clips e controllers concluído. |
 | Integração Blender e Unity | 0% | Fluxo e alavanca com keyframes validados na v1.84. |
-| Gameplay fundamental | 9% | Completar a conferência com controles físicos, colisões nas outras fases e recuperação em jogo. |
-| Inventário e ferramentas | 15% | Refinar modelo e animações da lanterna e testar os atalhos com teclado e mouse. |
-| Direção artística e piloto | 30% | Finalizar a fonte `.blend` e aprovar a leitura da arte piloto na fase. |
-| Remodelação e Level Design | 18% | Percorrer as dez fases ampliadas com teclado e mouse e conferir circulação e leitura das placas na sequência da campanha. |
-| Cabine · puzzles e dicas | 8% | Conferir no equipamento da apresentação a resposta física dos controles, a leitura das pistas e o ritmo dos mecanismos durante um percurso contínuo. |
-| A Última Sessão | 10% | Percorrer a fase no executável com teclado e mouse, conferir a entrada da projeção, as legendas, o som e os comandos do epílogo. |
-| Arquivo Fechado | 10% | Percorrer a fase no executável com teclado e mouse e conferir a leitura das etiquetas, a aproximação para coletar e o som da tampa. |
-| Administração | 10% | Percorrer a fase no executável com teclado e mouse, conferir a aproximação pela faixa e ouvir os cliques do quadro e a gaveta. |
-| Saguão | 10% | Jogar com teclado e mouse no executável e conferir o enquadramento do depoimento, a leitura do totem, a comparação e a ambiência. |
-| Sala 2 | 10% | Percorrer a fase no executável com teclado e mouse e conferir a leitura do obturador junto ao console, a imagem da passadeira e a escuta. |
-| Corredor de Serviço | 10% | Jogar a fase inteira no executável com teclado e mouse e conferir a leitura e a ambiência. |
-| Depósito | 10% | Jogar a fase inteira no executável com teclado e mouse, conferir a leitura das placas e acompanhar o áudio durante a manobra. |
-| Manutenção | 10% | Percorrer a fase no executável com teclado e mouse, conferir as legendas do quadro, a mira no registro dentro do nicho e a escuta da tampa. |
-| Bilheteria | 10% | Conferir a fase no executável com teclado e mouse, incluindo a mira na pasta, a leitura das etiquetas e a escuta da gaveta. |
-| Bomboniere | 15% | Fazer percurso manual, ajustar som e efeitos dos equipamentos e conferir a área na build Windows. |
+| Gameplay fundamental | 0% | Comandos, cápsula, salto, mira, pausa, reinício e avanço testados no Windows. |
+| Inventário e ferramentas | 0% | Modelo da lanterna editável, cinco slots e atalhos conferidos em Padrão e Econômica. |
+| Direção artística e piloto | 0% | Blender reaberto nas duas épocas e comparação Unity capturada nos dois presets. |
+| Remodelação e Level Design | 0% | Dez layouts concluídos nas entregas anteriores e progressão confirmada em duas campanhas. |
+| Cabine · puzzles e dicas | 0% | Derrota, reposição, coleta, painel, vitória e avanço conferidos em Play Mode e Windows. |
+| A Última Sessão | 0% | Montagem, exibição, epílogo e retorno ao menu confirmados nas duas campanhas. |
+| Arquivo Fechado | 0% | Etiquetas, tampa, coleta do rolo B e avanço confirmados nas duas campanhas. |
+| Administração | 0% | Cronologia, conclusão, gaveta e avanço confirmados nas duas campanhas. |
+| Saguão | 0% | Fontes, conversa com Marta, comparação e avanço confirmados nas duas campanhas. |
+| Sala 2 | 0% | Console, obturador, fotograma e avanço confirmados nas duas campanhas. |
+| Corredor de Serviço | 0% | Feixe e marcas passaram nos dois presets e os atalhos da lanterna passaram no Windows. |
+| Depósito | 0% | Circulação da campanha, manobras das caixas e conclusão confirmadas em Play Mode. |
+| Manutenção | 0% | Quadro elétrico, abertura da tampa e registro passaram nas duas campanhas. |
+| Bilheteria | 0% | Pistas, gaveta, conclusão e recuperação após abandono confirmadas. |
+| Bomboniere | 0% | Rota da cápsula nas duas épocas e nove sons espaciais dos equipamentos verificados no Windows. |
 | Puzzles e dicas | 0% | Revisões e validação técnica concluídas. A dificuldade percebida entra no teste manual da campanha. |
-| Modelagem e animações | 22% | Revisar os demais mecanismos previstos, remodelar os outros personagens e finalizar as fontes Blender. |
-| Lia · Personagem jogável | 10% | Conferir movimento, alcance visual das mãos e encaixes das ferramentas com teclado e mouse no executável. |
+| Modelagem e animações | 0% | Lanterna, fontes do piloto, personagens da equipe e clipes dos mecanismos conferidos. |
+| Lia · Personagem jogável | 0% | Movimento, agachamento, salto e mãos com a lanterna conferidos no Windows. |
 | Iluminação, terror e efeitos | 61% | Estender a luz dinâmica aos equipamentos, revisar as áreas de penumbra e validar a atmosfera com jogadores. |
 | NPCs e interações opcionais | 90% | Conferir a conversa de Marta no executável e adicionar os outros personagens, diálogos e gestos de mobiliário. |
 | Narrativa e cutscenes | 78% | Distribuir a narrativa ambiental e revisar os demais enquadramentos, transições e depoimentos. |
 | Segredos, relíquias e conquistas | 43% | Distribuir novas relíquias, expandir as condições de exploração e puzzles e validar o catálogo ampliado. |
-| Interface e apresentação | 3% | Ensaiar navegação, contraste e resposta dos controles no equipamento da apresentação. |
-| Áudio e efeitos sonoros | 22% | Ouvir a mixagem e os passos no equipamento da apresentação, revisar o balanço dos mecanismos e conferir as demais fases. |
-| Polimento, otimização e testes | 36% | Ensaiar com periféricos e alto-falantes no local. Testar com jogadores e medir as outras fases, o carregamento e a memória após repetir cenas. |
-| Mapa interconectado | 100% | Etapa futura com autorização específica. |
+| Interface e apresentação | 0% | Fluxo, foco e apresentação Windows preparados e verificados. O ensaio presencial entra no polimento. |
+| Áudio e efeitos sonoros | 0% | Trilha, ambiências, passos, mecanismos e saída do mixer verificados. A escuta presencial entra no polimento. |
+| Polimento, otimização e testes | 8% | Jogar com pessoas, conferir dificuldade e repetir a escuta e os controles com o equipamento do local. |
 
 ## Condições para declarar a revisão jogável validada
 

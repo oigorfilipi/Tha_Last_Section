@@ -4,6 +4,10 @@ The Last Section é um quebra-cabeça 3D em primeira pessoa. Num cinema abandona
 
 O projeto é desenvolvido para a V2 de Projeto de Jogos Digitais II da UNITRI. O alvo é Windows e a direção visual é low poly.
 
+## Fechamento técnico — v1.137
+
+A lanterna ganhou modelo Blender, a Bomboniere ganhou nove sons e Helena e Inês têm prefabs com rig e clipes próprios. Os pacotes Windows e a fonte estão em Builds. [Validação e desempenho](Docs/FECHAMENTO_V1_137.md)
+
 ## Entrega acadêmica V2
 
 Os arquivos de apresentação estão em Builds/Entrega-V2. A entrega usa a identidade InFyx e a versão 1.0 do projeto local. [Pacotes, verificação e abertura](Docs/ENTREGA_V2.md)
