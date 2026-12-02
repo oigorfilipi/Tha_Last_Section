@@ -1,4 +1,4 @@
-# The Last Section · Segredos, relíquias e conquistas v1.141
+# The Last Section · Segredos, relíquias e conquistas v1.141.1
 
 O Cine Aurora tem **12 descobertas opcionais** e **14 conquistas**. Use **E** ao mirar para examinar ou recolher. No menu principal, abra **Conquistas** e selecione **Coleção** ou pressione **Tab**. **Page Up** e **Page Down** mudam de página. O catálogo revela o nome e a imagem depois da descoberta. As pistas ficam nos ambientes e nas mudanças de época.
 
@@ -69,6 +69,8 @@ O aviso animado apareceu depois da leitura, congelou na pausa e se recolheu ao r
 
 No Play Mode, a campanha terminou com **10/10 memórias** nas rotas com e sem dicas. O teste confirmou a vitória após troca de época, a diferença entre as tentativas com e sem dicas e a conquista da lanterna depois da saída lateral. O perfil reaberto conservou as fases desbloqueadas e o epílogo. O percurso automatizado usou os componentes do jogo e posicionou Lia entre estações. A facilidade de encontrar os segredos em uma partida humana integra o polimento presencial.
 
+A revisão v1.141.1 fecha a interface opcional com segurança quando a cena descarrega. O ensaio voltou ao menu enquanto Lia estava sentada no Passado. O mesmo executável repetiu os dois percursos de coleta e a reabertura da coleção.
+
 ### Capturas
 
 | Coleção | Conquista |
@@ -81,8 +83,8 @@ No Play Mode, a campanha terminou com **10/10 memórias** nas rotas com e sem di
 
 ## Pacotes locais
 
-- `Builds/TheLastSection-v1.141-Windows.zip` contém o jogo. Extraia e abra **The Last Section.exe**.
-- `Builds/TheLastSection-v1.141-Ensaio-Windows.zip` inclui o atalho **Abrir ensaio.cmd**, com seleção das dez fases em um perfil independente.
-- `Builds/TheLastSection-v1.141-Fonte.zip` reúne o projeto Unity, a documentação e as fontes Blender.
+- `Builds/TheLastSection-v1.141.1-Windows.zip` contém o jogo. Extraia e abra **The Last Section.exe**.
+- `Builds/TheLastSection-v1.141.1-Ensaio-Windows.zip` inclui o atalho **Abrir ensaio.cmd**, com seleção das dez fases em um perfil independente.
+- `Builds/TheLastSection-v1.141.1-Fonte.zip` reúne o projeto Unity, a documentação e as fontes Blender.
 
 Os dois executáveis compilam as onze cenas. A comparação SHA-256 confere cada entrada Windows com a compilação e cada entrada da fonte com o projeto local.

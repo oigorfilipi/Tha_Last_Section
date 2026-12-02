@@ -51,9 +51,12 @@ namespace TheLastSection
             var selected = events?.currentSelectedGameObject;
             if (selected != null && selected.transform.IsChildOf(transform))
                 events.SetSelectedGameObject(null);
-            reading.SetActive(false);
-            sitting.SetActive(false);
-            canvas.enabled = false;
+            if (reading != null)
+                reading.SetActive(false);
+            if (sitting != null)
+                sitting.SetActive(false);
+            if (canvas != null)
+                canvas.enabled = false;
         }
     }
 }

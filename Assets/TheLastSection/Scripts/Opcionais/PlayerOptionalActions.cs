@@ -273,7 +273,8 @@ namespace TheLastSection
             mode = Mode.None;
             releasedFrame = Time.frameCount;
             movement.enabled = true;
-            panel?.Hide();
+            if (panel != null)
+                panel.Hide();
             ShowGameplayHud(true);
             gameplayCanvases = System.Array.Empty<Canvas>();
             if (PauseMenu.IsPaused)

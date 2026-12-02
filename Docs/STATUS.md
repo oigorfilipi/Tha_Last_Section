@@ -4,7 +4,7 @@ Atualizado em **02/12/2026**. Projeto: `I:/1 - Projetos Pessoais/Jogos/ProvaGabr
 
 ## Ponto exato de retomada
 
-- **Segredos, relíquias e conquistas · v1.141.** Seis relíquias, três documentos, três referências e 14 conquistas. Os dois presets passaram no Windows. [Coleção e validação](VALIDACAO_SEGREDOS_V1_141.md)
+- **Segredos, relíquias e conquistas · v1.141.1.** Seis relíquias, três documentos, três referências e 14 conquistas. Os dois presets passaram no Windows. [Coleção e validação](VALIDACAO_SEGREDOS_V1_141.md)
 - **NPCs e interações opcionais · v1.140.** Oito personagens conversáveis e 21 ações opcionais nas dez fases. A mira, a retomada de controle e o depoimento de Marta passaram no Windows. [Validação](VALIDACAO_NPCS_V1_140.md)
 - **Narrativa e cutscenes · v1.139.** Três Timelines editáveis e vestígios no Presente e no Passado das dez fases. Abertura e exibição puláveis. Duas passagens completas com 10/10 memórias. [Sequências e validação](VALIDACAO_NARRATIVA_V1_139.md)
 - **Iluminação, terror e efeitos · v1.138.** Dez fases com atmosfera editável, penumbra, relé temporal e luz dos mecanismos. A campanha completou 10/10 memórias nos dois presets. A percepção de tensão com jogadores integra o ensaio presencial. [Validação Windows](VALIDACAO_ATMOSFERA_V1_138.md)
