@@ -6,12 +6,10 @@ namespace TheLastSection
     {
         [SerializeField] private InventoryItem item;
         [SerializeField] private GameObject heldModel;
-        [SerializeField] private GameObject freeRightHand;
         [SerializeField] private Light beam;
 
         private PlayerInventory inventory;
         private PlayerRaycast playerRaycast;
-        private LiaGestures gestures;
         private bool wasHeld;
 
         public bool IsOwned => inventory.Contains(item);
@@ -22,59 +20,39 @@ namespace TheLastSection
         {
             inventory = GetComponentInParent<PlayerInventory>();
             playerRaycast = new PlayerRaycast(inventory.transform);
-            gestures = GetComponentInParent<LiaGestures>();
         }
 
         private void OnEnable()
         {
             inventory.Changed += RefreshEquipment;
-            wasHeld = IsHeld;
-            beam.enabled = wasHeld;
-            SyncHeldModel();
+            ApplyEquipped(IsHeld);
         }
 
         private void OnDisable()
         {
             inventory.Changed -= RefreshEquipment;
-            ShowHeldModel(false);
-            beam.enabled = false;
+            ApplyEquipped(false);
         }
 
         public bool TryCollect() => inventory.TryCollect(item);
 
         private void RefreshEquipment()
         {
-            var held = IsHeld;
-            if (wasHeld == held)
-                return;
-
-            wasHeld = held;
-            beam.enabled = held;
-            if (held)
-            {
-                ShowHeldModel(true);
-                gestures?.EquipFlashlight();
-            }
-            else if (gestures == null || !gestures.TryStoreFlashlight())
-                ShowHeldModel(false);
+            if (wasHeld != IsHeld)
+                ApplyEquipped(IsHeld);
         }
 
-        internal void SyncHeldModel() => ShowHeldModel(isActiveAndEnabled && IsHeld);
-
-        private void ShowHeldModel(bool held)
+        private void ApplyEquipped(bool held)
         {
+            wasHeld = held;
             heldModel.SetActive(held);
-            if (freeRightHand != null)
-                freeRightHand.SetActive(!held);
+            beam.enabled = held;
         }
 
         public void Toggle()
         {
-            if (!IsHeld)
-                return;
-
-            beam.enabled = !beam.enabled;
-            gestures?.ToggleFlashlight();
+            if (IsHeld)
+                beam.enabled = !beam.enabled;
         }
 
         public bool Illuminates(Collider target)

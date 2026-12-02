@@ -12,7 +12,6 @@ namespace TheLastSection
         private static readonly int Grounded = Animator.StringToHash("NoChao");
 
         [SerializeField] private Animator body;
-        [SerializeField] private Animator hands;
 
         private FirstPersonController movement;
         private CharacterController capsule;
@@ -30,29 +29,13 @@ namespace TheLastSection
             if (PauseMenu.BlocksOptionalInput)
                 return;
 
-            var hasMovement = movement.isActiveAndEnabled;
-            var velocity = hasMovement ? Vector3.ProjectOnPlane(capsule.velocity, transform.up) : Vector3.zero;
-            var speed = velocity.magnitude;
-            var grounded = !hasMovement || capsule.isGrounded;
-            Apply(body, speed, movement.IsCrouching, grounded);
-            Apply(hands, speed, movement.IsCrouching, grounded);
-
-            if (grounded && speed > .12f)
-            {
-                var direction = transform.InverseTransformDirection(velocity);
-                var yaw = Mathf.Atan2(direction.x, direction.z) * Mathf.Rad2Deg;
-                var facing = Quaternion.AngleAxis(yaw, Vector3.up) * bodyRestRotation;
-                body.transform.localRotation = Quaternion.RotateTowards(body.transform.localRotation, facing, 720f * Time.deltaTime);
-            }
+            var controlled = movement.isActiveAndEnabled;
+            var speed = controlled ? Vector3.ProjectOnPlane(capsule.velocity, transform.up).magnitude : 0f;
+            body.SetFloat(Speed, speed, speed < .12f ? .045f : .105f, Time.deltaTime);
+            body.SetBool(Crouched, movement.IsCrouching);
+            body.SetBool(Grounded, !controlled || capsule.isGrounded);
         }
 
         internal void FaceForward() => body.transform.localRotation = bodyRestRotation;
-
-        private static void Apply(Animator animator, float speed, bool crouched, bool grounded)
-        {
-            animator.SetFloat(Speed, speed, speed < .12f ? .045f : .105f, Time.deltaTime);
-            animator.SetBool(Crouched, crouched);
-            animator.SetBool(Grounded, grounded);
-        }
     }
 }

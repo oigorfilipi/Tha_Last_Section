@@ -15469,6 +15469,18 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 524206998}
     m_Modifications:
+    - target: {fileID: 370270333854965646, guid: 11b341ace05708749973a6f9726caac2, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: -9.249
+      objectReference: {fileID: 0}
+    - target: {fileID: 370270333854965646, guid: 11b341ace05708749973a6f9726caac2, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 370270333854965646, guid: 11b341ace05708749973a6f9726caac2, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 6038541626504312472, guid: 11b341ace05708749973a6f9726caac2, type: 3}
       propertyPath: m_LocalPosition.x
       value: 0
@@ -15512,6 +15524,18 @@ PrefabInstance:
     - target: {fileID: 6822303575815929470, guid: 11b341ace05708749973a6f9726caac2, type: 3}
       propertyPath: m_Name
       value: "Vest\xEDgios - Administra\xE7\xE3o"
+      objectReference: {fileID: 0}
+    - target: {fileID: 6917270280682600712, guid: 11b341ace05708749973a6f9726caac2, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: -9.249
+      objectReference: {fileID: 0}
+    - target: {fileID: 6917270280682600712, guid: 11b341ace05708749973a6f9726caac2, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6917270280682600712, guid: 11b341ace05708749973a6f9726caac2, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 1
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []

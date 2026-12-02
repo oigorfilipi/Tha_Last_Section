@@ -20479,6 +20479,26 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 609500169}
     m_Modifications:
+    - target: {fileID: 811011927218883830, guid: d35f2122997a11448bddccfe517404c3, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: -7.7720003
+      objectReference: {fileID: 0}
+    - target: {fileID: 811011927218883830, guid: d35f2122997a11448bddccfe517404c3, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.7071068
+      objectReference: {fileID: 0}
+    - target: {fileID: 811011927218883830, guid: d35f2122997a11448bddccfe517404c3, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0.7071068
+      objectReference: {fileID: 0}
+    - target: {fileID: 811011927218883830, guid: d35f2122997a11448bddccfe517404c3, type: 3}
+      propertyPath: m_AnchoredPosition.x
+      value: 4.681
+      objectReference: {fileID: 0}
+    - target: {fileID: 811011927218883830, guid: d35f2122997a11448bddccfe517404c3, type: 3}
+      propertyPath: m_AnchoredPosition.y
+      value: 1.67
+      objectReference: {fileID: 0}
     - target: {fileID: 4216657056841297776, guid: d35f2122997a11448bddccfe517404c3, type: 3}
       propertyPath: m_LocalPosition.x
       value: 0
@@ -20522,6 +20542,26 @@ PrefabInstance:
     - target: {fileID: 5224211426775939415, guid: d35f2122997a11448bddccfe517404c3, type: 3}
       propertyPath: m_Name
       value: "Vest\xEDgios - Cabine"
+      objectReference: {fileID: 0}
+    - target: {fileID: 6741185398492466473, guid: d35f2122997a11448bddccfe517404c3, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: -7.7720003
+      objectReference: {fileID: 0}
+    - target: {fileID: 6741185398492466473, guid: d35f2122997a11448bddccfe517404c3, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.7071068
+      objectReference: {fileID: 0}
+    - target: {fileID: 6741185398492466473, guid: d35f2122997a11448bddccfe517404c3, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0.7071068
+      objectReference: {fileID: 0}
+    - target: {fileID: 6741185398492466473, guid: d35f2122997a11448bddccfe517404c3, type: 3}
+      propertyPath: m_AnchoredPosition.x
+      value: 4.681
+      objectReference: {fileID: 0}
+    - target: {fileID: 6741185398492466473, guid: d35f2122997a11448bddccfe517404c3, type: 3}
+      propertyPath: m_AnchoredPosition.y
+      value: 1.67
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -23267,6 +23307,10 @@ PrefabInstance:
     - target: {fileID: 6939056076124841400, guid: cb6c64824a6af3f41b322ccf19cacbbb, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8957650913137850762, guid: cb6c64824a6af3f41b322ccf19cacbbb, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 4.6809998
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []

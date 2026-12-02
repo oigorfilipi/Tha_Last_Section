@@ -4,7 +4,7 @@
 
 **Game Design Document**
 Projeto de Jogos Digitais II · UNITRI · Entrega V2
-Versão do projeto v1.143 · 02/12/2026
+Versão do projeto v1.144 · 02/12/2026
 Equipe InFyx
 
 ## Conceito e público
@@ -171,11 +171,70 @@ Helena, Inês, Raul, Davi, Orlando, Joana, Nora e Samuel falam opcionalmente no 
 | 9. Arquivo Fechado | Interpretar relações entre sinais e posição das estantes. Acertar o leitor e recolher o Rolo B após a tampa. | A metade retirada ficou guardada para preservar os depoimentos. |
 | 10. A Última Sessão | Preparar o formato e a máscara nas épocas, instalar os rolos e acompanhar ou pular a exibição até o epílogo. | A sessão original volta à tela, encerrando a busca de Lia. |
 
+## Percurso jogável e encadeamento das provas
+
+Este capítulo contém soluções. Cada fase recebe uma pergunta da anterior, oferece uma forma de responder e encerra com uma evidência que aponta para o próximo setor. A coluna de recuperação descreve o que Lia pode tentar quando a hipótese falha.
+
+| Fase e intenção | Ações e observação | Prova e recuperação |
+|---|---|---|
+| **1 · Cabine.** Ensinar a diferença material entre épocas e relacionar investigação a uma ação física. | No Passado, encontre o acesso oeste, a chave e o programa. No Presente, reconheça a placa da sequência, empurre o carrinho para o gatilho e acompanhe a abertura da grade. Os três minutos começam na placa. Os dois fragmentos e a projeção restaurada liberam a saída. | A chave persiste na tentativa. Um carrinho mal posicionado pode voltar pela estação de reposição. A leitura suspende o relógio. O tempo esgotado abre derrota, e a repetição volta à condição inicial. |
+| **2 · Bilheteria.** Percorrer três níveis de classificação de um mesmo documento. | Leia o canhoto no Passado. Fila B, assento 04 identifica a série no mapa do turno. Use a etiqueta da gaveta correspondente no Presente e aguarde o curso. | O registro fixa o recebimento da lata às 22h17. Se a gaveta escolhida estiver errada, verifique o mapa e a etiqueta separadamente. A correspondência entre as duas fontes identifica a gaveta. |
+| **3 · Manutenção.** Usar o relógio como filtro de evidências. | Consulte o diagrama no Passado. A linha de 22h17 dá E2 → S3. No quadro do Presente, traduza para Cabine → Corredor e execute o teste. | A alimentação estava estável e o comando da cabine liberou o acesso de serviço. Uma configuração errada pode ser corrigida nos seletores. A leitura fica disponível após a abertura da tampa. |
+| **4 · Depósito.** Ligar identificação de cargas a navegação espacial. | Use o mapa para traduzir símbolos em códigos. Empurre as caixas às respectivas vagas no Passado, observe o retorno dos encaixes e vá ao Presente para cruzar a rota. | A etiqueta de transferência liga a carga à passagem de serviço. A caixa incorreta não satisfaz a placa. Use reposição quando a manobra travar. |
+| **5 · Corredor de Serviço.** Fazer da luz uma ferramenta de orientação e prova. | Pegue a lanterna e consulte a ficha no posto do Passado. No Presente, entre na ala escura e registre Duas faixas, Cruz e V. Retorne à curva iluminando o chão e atravesse a grade. | O registro das 22h19 aponta a Sala 2. Uma marca fora de ordem mantém o progresso anterior. A luz confirmada no rodapé funciona como referência para o retorno. |
+| **6 · Sala 2.** Transformar uma pista narrativa em ajustes de máquina. | Cruze a saída às 22h19 com os dois minutos da ficha. As tabelas do console identificam a lente de conferência de 50 mm e associam 22h17 ao fotograma 17. Acione a projeção no Presente. | O obturador libera o fotograma da entrega. Reveja lente e índice se a imagem não for a esperada. Orlando ajuda a contextualizar a rotina de projeção. |
+| **7 · Saguão.** Demonstrar que um relato precisa de fontes independentes. | Recolha programa e relatório. Ouça Marta e use a mesa do Presente para comparar o que estava anunciado, o que foi anotado e o que a plateia viu. | Um curta substituiu o documentário. Se a comparação estiver incompleta, volte à fonte omitida. Marta integra a investigação principal. Outras conversas podem ser ouvidas livremente. |
+| **8 · Administração.** Separar a ordem dos fatos da hipótese usada para explicá-los. | Reúna a ordem assinada, o extrato e a comunicação oficial. Ordene os eventos e conclua que a retirada foi planejada. Aguarde a gaveta e leia a cópia do protocolo. | A ordem antecede a sessão. O extrato contradiz a alegação elétrica. A cronologia incorreta reinicia a seleção. Uma conclusão incorreta permite outra tentativa. |
+| **9 · Arquivo Fechado.** Traduzir relações abstratas em posições visíveis. | Leia a ficha de Helena, confira a sequência do leitor e consulte as posições das estantes. Ajuste os sinais, aguarde a tampa e recolha o Rolo B. | O rolo retirado conservou depoimentos. A tampa em movimento mantém a coleta fechada, mesmo se Lia já conseguir ver parte do compartimento. |
+| **10 · A Última Sessão.** Voltar a projetar para restituir os relatos, encerrando o arco de Lia. | Consulte a mesa do Presente, escolha a máscara no Passado e monte os rolos. Examine a projeção e acompanhe os depoimentos. | A sequência de encerramento pode ser pulada pelo fluxo indicado. O epílogo retorna ao ingresso, registra a conclusão e permite voltar ao menu. |
+
+### A noite da troca
+
+| Evidência | Onde Lia a liga às outras | Consequência para a narrativa |
+|---|---|---|
+| Ordem assinada às 21h40, sessão marcada para as 22h | Administração, depois da hipótese no Saguão | A ação planejada antecede a sessão e muda a interpretação do que Helena fez. |
+| Lata entregue a Inês às 22h17 e rede estável | Bilheteria, Manutenção e fotograma da Sala 2 | Três sistemas registram a mesma janela. A rota teve origem na cabine e a projeção registra a entrega. |
+| Interrupção atribuída a falha elétrica às 22h18 | Relatório e documentação administrativa | A versão divulgada descreve um acidente. A estabilidade no extrato e a ordem assinada permitem contestá-la. |
+| Passagem lateral registrada às 22h19 e comunicado enviado às 22h26 | Corredor e Administração | O deslocamento documentado situa a retirada antes do relato público. O filme guardado pode ser recuperado. |
+
+### Labirinto da ala de inspeção
+
+A área central usa 30 células de 2,58 m em uma malha de **12,90 × 15,48 m**. Três ramais terminam em paredes. A rota exige mudar de direção, voltar de um ramal e reencontrar a curva da saída. O posto e o vestíbulo mantêm luz de referência. Entre eles, o espaço fica escuro sem o feixe da lanterna. A alvenaria fecha o acesso direto, com entrada e retorno separados na parede oeste do corredor antigo.
+
+![Planta do labirinto com entrada, três marcas e retorno à grade](Figuras/Planta%20do%20Corredor.png)
+
+| Trecho da planta | Células visitadas em ordem | O que Lia procura |
+|---|---|---|
+| Posto → primeira serpentina | A1 → B1 → C1 → C2 → B2 → A2 | Duas faixas no rodapé junto ao lado da entrada. |
+| Serpentina → parede oeste | A2 → A3 → B3 → C3 → D3 → D2 → E2 → E3 | Cruz na parede externa. Um ramal em C3 leva a C4 e D4. |
+| Parede oeste → fundo | E3 → E4 → E5 → E6 → D6 | V na parede norte. O ramal continua além da marca e termina em A5. |
+| Fundo → retorno | D6 → E6 → E5 → D5 → C5 → B5 → B4 → A4 | Abertura para a curva, grade e vestíbulo da Sala 2. |
+| Ramal junto à entrada | C1 → D1 → E1 | Caminho sem marca. O beco devolve Lia à entrada. |
+
+Na planta, A fica junto ao corredor antigo, E é a coluna mais a oeste, e as linhas crescem em direção ao fundo. O caminho mínimo pelos centros até as três marcas e o retorno é de 59,34 m dentro da ala. A movimentação do posto, a busca pelos rodapés e a travessia até o registro somam distância a essa medida. A grade abre na terceira confirmação válida. A leitura no vestíbulo é o ponto que grava a memória.
+
+O feixe revela a tinta no cone e dentro do alcance quando a parede não corta sua trajetória. Apontar para o símbolo com o feixe apagado deixa a tinta oculta e E não registra a marca. Confirmar acende uma luz fraca junto ao rodapé. O jogador pode voltar ao posto para rever a ficha com J, guardar a lanterna e equipá-la novamente. H dá uma orientação espacial mais precisa a cada nível de ajuda.
+
+### Loops de orientação, erro e exploração
+
+| Loop | Ação repetida | Feedback imediato | Resultado acumulado |
+|---|---|---|---|
+| Orientação em ambiente escuro | Varrer chão e paredes, andar até uma abertura e escolher o próximo trecho | Contorno do corredor, encontro de um beco ou descoberta de um símbolo | Forma mental do trajeto. As marcas já confirmadas fornecem pontos de retorno. |
+| Correção de hipótese | Reler uma relação, operar um seletor e testar | Recusa do terminal ou etapa confirmada | Reduz a hipótese a uma fonte ou relação verificável. |
+| Exploração opcional | Aproximar, mirar, conversar, ler, acionar ou sentar | Prompt, gesto, leitura, mudança de luz ou aviso de conquista | Contexto, acervo e marcos persistentes. Pode ser feito ao revisitar um capítulo liberado. |
+| Fechar o caso | Recuperar o documento, ver a vinheta e seguir | Tela de resultado e capítulo desbloqueado | Uma das dez memórias e nova pergunta de investigação. |
+
+### Critérios de experiência
+
+- Na Cabine, uma pessoa deve conseguir explicar em que momento e por que o relógio começa. Use duas tentativas, uma de exploração livre e outra com pressão de tempo.
+- No Corredor, uma pessoa deve perceber a função da lanterna pela diferença na visibilidade do próprio caminho, além da tinta. Registre onde ela se desorienta, em que ramal volta e se a luz de uma marca já confirmada ajuda no retorno.
+- Na Administração e no final, peça que a pessoa relate o que contradiz o acidente e para que serve cada rolo. A tela de vitória comprova a solução, e a explicação da pessoa verifica se as provas foram compreendidas.
+
 ## Arte, áudio e interface
 
 O cenário usa proporções de cinema, baixo número de polígonos, formas legíveis e materiais Toon. Poltronas, pórticos, balcões, estantes e equipamentos ajudam a localizar setores. O Presente usa uma base fria. O Passado usa monocromia e contraste de iluminação. Placas, formas dos botões e etiquetas preservam a leitura entre as épocas.
 
-Lia usa câmera em primeira pessoa, corpo com rig humanoide, antebraços e mão de lanterna. Animações de movimento, empurrão, coleta e gestos dão feedback de ação. Portas, grade, gavetas, obturador e tampas têm clipes com keyframes. Eventos no fim dos clipes liberam conteúdo depois de o vão existir.
+Lia usa câmera em primeira pessoa com calça, botas, jaqueta e mangas da personagem visíveis ao olhar para baixo. Os braços acompanham o esqueleto animado. A lanterna fica presa à mão direita. Animações de movimento, empurrão, coleta e gestos dão feedback de ação. Portas, grade, gavetas, obturador e tampas têm clipes com keyframes. Eventos no fim dos clipes liberam conteúdo depois de o vão existir.
 
 A trilha **Sala Vazia** acompanha a exploração. Cada capítulo tem duas ambiências. A troca de época cruza o volume em 0,85 s, com efeito do mecanismo na carcaça. Passo e aterrissagem respondem a madeira, concreto, passadeira e metal. A abertura, as passagens e a projeção final usam Timeline. A luz da tela cresce quando o projetor exibe o fotograma. As interfaces usam TextMeshPro, indicadores de foco e painéis editáveis. A logo criada por Igor aparece com o título no menu principal.
 

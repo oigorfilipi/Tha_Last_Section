@@ -2,7 +2,7 @@
 
 **Documento técnico e caderno de apresentação**
 Projeto de Jogos Digitais II · UNITRI · Entrega V2
-Versão do projeto v1.143 · 02/12/2026
+Versão do projeto v1.144 · 02/12/2026
 Equipe InFyx
 
 ## Como estudar o projeto
@@ -112,6 +112,80 @@ flowchart LR
 | A Última Sessão | `UltimaSessao/FinaleRun.cs`, `FinaleCase.cs`, `FinaleScreening.cs` | Preparação nas duas épocas, rolos, projeção e epílogo. |
 
 Todos os caminhos da coluna de regras partem de `Assets/Scripts/`. As classes com sufixo **Case** alimentam conteúdo e condições editáveis. **Run** coordena o estado em jogo. **Progress** acessa o perfil. **Station** traduz a ação do elemento físico em chamada à regra. **Hud** exibe valores e conecta os controles de interface.
+
+## Estudo guiado pelo Inspector e pelo código
+
+### Da tecla E à resposta da fase
+
+1. Abra a Cabine, selecione **Gameplay → Jogador** e examine `PlayerInput`. Na referência `Assets/InputSystem_Actions.inputactions`, procure a ação de interação e seus bindings. Entre em Play Mode.
+2. Abra `Assets/Scripts/Player/PlayerInteraction.cs` e acompanhe a atualização da mira. `PlayerRaycast` recebe o ponto de vista e consulta Collider 3D. O primeiro sólido limita a leitura. A seleção de um `OptionalTarget` em gatilho só vale quando ele está acessível à frente desse limite.
+3. Mire na porta técnica no Presente, pressione E e observe o prompt com a chave ausente. Encontre o componente `TechnicalDoor` e a referência ao estado da Cabine. Repita após coletar a chave no Passado. A mesma tecla consulta outro estado quando muda o componente mirado.
+4. Na grade, compare a posição inicial da folha com a passagem depois de empurrar o carrinho. O Animator governa o movimento visual e o Collider que acompanha a folha. Consulte o método `CartPressurePlate.OnTriggerEnter` para explicar por que o jogador em contato com a placa tem efeito diferente do carrinho.
+
+| Parte do encadeamento | Abra no Project ou Inspector | Informação para apontar |
+|---|---|---|
+| Movimento | `Assets/Scripts/Player/FirstPersonController.cs` e `Jogador.prefab` | Cápsula, velocidade, eixo de câmera, teto no agachamento e deslocamento por `CharacterController.Move`. |
+| Alvo sólido ou opcional | `PlayerInteraction.cs`, `PlayerRaycast.cs`, `OptionalTarget.cs`, Collider do objeto e campo `action` | Alcance, oclusão pelo cenário e ligação com a ação concreta. |
+| Uso aprovado | `CinemaInteractable` e o componente que implementa `Prompt` e `InteractWithGesture` ou `Interact` | Estado da tentativa e resultado. O gesto acompanha ações aprovadas. |
+| Pressão e grade | `CartPressurePlate.cs`, `CinemaRun.StartCountdown` e Animator do portão | O collider do carrinho inicia a etapa. A animação, o material e o HUD apresentam a mudança. |
+| Troca de época | `CinemaProjector.cs`, `EraCollisionCheck.cs` e os campos `presentSet` e `pastSet` | O espaço no destino é verificado antes de alternar os grupos e publicar `EraChanged`. |
+| Cena seguinte | `Assets/Scripts/UI/SceneFlow.cs`, `Assets/Scripts/Cinema/CampaignProgress.cs` e Build Profiles | A condição de progresso habilita Avançar. O nome precisa existir na lista de cenas do build. |
+
+### Extensão e depuração de cada fase
+
+| Cena | Selecione e siga a referência | Exercício para demonstrar |
+|---|---|---|
+| Cabine | Placa → `CartPressurePlate` → `CinemaRun` → `CinemaHud` | Reponha o carrinho, abra a grade e pause o tempo com a leitura. Explique a diferença entre Collider sólido e gatilho. |
+| Bilheteria | Gaveta → clique/animação → leitura do caso em `Assets/Content/Caso - Bilheteria.asset` | Abra uma gaveta inadequada e a correta. Compare a animação e o momento em que a investigação libera o registro. |
+| Manutenção | Seletor → estado de origem/destino em `Assets/Scripts/Manutencao/` → tampa do registro | Demonstre E2 → S3 e a etapa que falta quando apenas um seletor está correto. |
+| Depósito | Caixa Rigidbody → vaga correspondente → travessia nas duas épocas | Use a caixa incorreta na vaga. Reponha, encaixe e compare a rota de saída antes e depois. |
+| Corredor de Serviço | `CorridorRun.route` → três `CorridorMark` → `exitGate` e estação de registro | Tente E no escuro. Acenda, registre em ordem e mostre onde o material revelado e a luz confirmada são ativados. |
+| Sala 2 | console → seletores de lente e fotograma → Animator do obturador | Execute uma combinação errada. Use 50 mm/17. Identifique a ligação física entre a folha e a luz da projeção. |
+| Saguão | programa, relatório e Marta → mesa de comparação → memória | Abra a comparação antes das três fontes. Após o depoimento, explique como o estado distingue uma fonte lida da hipótese selecionada. |
+| Administração | quadro de cronologia → hipótese → gaveta → protocolo | Reordene propositalmente as evidências. Compare a limpeza da cronologia com uma hipótese incorreta na segunda etapa. |
+| Arquivo Fechado | leitor de sinais → Animator da tampa → Rolo B | Tente coletar durante a abertura. Mostre o callback de fim que disponibiliza o conteúdo. |
+| A Última Sessão | máscara e rolos → projetor → Timeline e epílogo | Pule a sequência em uma tentativa e assista em outra. Confira se ambos os fluxos gravam a memória final e liberam o retorno. |
+
+### A revisão de Lia e dos NPCs
+
+**Lia.** Abra `Assets/Prefabs/Jogador.prefab` em modo de isolamento. A câmera está no pivô, enquanto calça, jaqueta, mangas, mãos e rosto pertencem a `Lia · Corpo`. A camada `CorpoLia` protege a visão do interior do rosto e do cabelo. As outras três malhas participam do enquadramento. O Animator usa caminhos do esqueleto genérico. Em `LiaLocomotion`, a velocidade horizontal da cápsula e os estados de chão/agachamento alimentam o Blend Tree. `LiaGestures` usa a camada `Gestos` para alcance, pressão e coleta.
+
+**Onde a lanterna fica.** Abra a cadeia `RightUpperArm → RightLowerArm → RightHand → Modelo em mãos`. O último objeto herda o movimento do punho e contém `Lanterna.prefab`. Compare o mesmo prefab na bancada do Passado. `LiaFlashlightGrip` recebe câmera, ombro, antebraço, punho, empunhadura e transform do feixe. Depois de o Animator atualizar a pose, o script calcula a posição do cotovelo mantendo o comprimento dos segmentos. A direção da câmera orienta a lente. Um raycast da câmera à lente evita colocar a origem do feixe do outro lado de uma parede próxima. `PlayerFlashlight` continua decidindo propriedade, slot, liga/desliga e revelação.
+
+**NPCs.** Abra `Assets/Prefabs/Interacoes/Elenco/` e `Assets/Animations/Interacoes/`. O sintoma original ocorria quando `Aguardar` e `Percorrer` usavam rotações absolutas de Lia em ossos com referenciais diferentes. No Raul, os vértices do rosto ficavam de 1,68 a 1,98 m abaixo do chão em repouso. O clipe de diálogo tinha a pose correta. Para recuperar os dois clipes, cada quadro foi convertido para o repouso do osso de destino com `repousoDestino × inversa(repousoOrigem) × rotaçãoAnimada`. Os deslocamentos locais foram compensados pela diferença entre os repousos. A curva do gesto manteve a autoria específica do personagem. `NpcRoutine` guarda a rotação de montagem e continua aplicando essa orientação quando gira para o ponto de parada ou para Lia.
+
+| Sintoma | Primeiro controle | Evidência que você pode reproduzir |
+|---|---|---|
+| NPC some antes da conversa | Controlador com estados `Aguardar`, `Percorrer` e `Gesto` | Selecione o esqueleto e veja a posição do rosto enquanto nenhum painel está aberto. Continue durante a caminhada e abra a conversa. |
+| Punho parece separado | Hierarchy de `Lia · Corpo` e referências de `LiaFlashlightGrip` | Equipe e guarde a lanterna olhando para o chão. Siga a manga até a mão. Compare com o local da lanterna na bancada. |
+| Luz ultrapassa um canto | Origem do feixe, sombra adicional no perfil URP e collider da divisória | Aproxime a lente do canto. Confirme que a superfície do lado visível recebe luz e que a marca obstruída continua sem cabeçalho de interação. |
+| Cartaz aparece solto ou conflita com outro | Transform, Canvas em World Space, Collider da parede e Overrides da cena | Alterne os conjuntos temporais. Confira sombra ou folga de montagem, área legível e rota de aproximação. Mova a raiz que leva consigo o alvo opcional. |
+
+### Autoria e prova do novo Corredor
+
+A planta reside em `Assets/Scenes/Campanha/Corredor de Serviço.unity`, em **Cenário e épocas → Estrutura do corredor → Ala de inspeção · labirinto**. A área combina laje, forro, divisórias do grid e rodapés. A parede do corredor original foi aberta nos dois portais. A alvenaria ao meio separa fisicamente a chegada da volta. `Assets/Materials/Corredor/` guarda os quatro materiais de inspeção com preenchimento próprio e emissão preta. A atmosfera temporal, o posto, as caixas de texto e a grade continuam com referências de cena editáveis.
+
+![Planta do labirinto usada para reproduzir a validação](Figuras/Planta%20do%20Corredor.png)
+
+| Entrada ou estado | Classe, campo ou asset | Efeito observável |
+|---|---|---|
+| E na bancada do Passado | `CorridorStation` e `CorridorRun.CanCollect`, `PlayerInventory.TryCollect` | Lanterna no primeiro slot quando disponível. O modelo é removido da bancada. |
+| F com a lanterna selecionada | `InventoryControls` e `PlayerFlashlight.Toggle` | O Spot Light alterna. O modelo permanece na mão até guardar. |
+| Alvo ainda não registrado | `CorridorMark.IsLit` e `PlayerFlashlight.Illuminates` | Distância, cone e colisão determinam quando a tinta acende e o prompt aparece. |
+| E em uma marca acesa | `CorridorRun.TryConfirmMark` e o vetor serializado `route` | A marca esperada incrementa `MarksRead`. Uma resposta fora de ordem marca `RejectedMark` sem zerar o progresso. |
+| Retorno ao ponto confirmado | `CorridorMark.confirmedPaint` e `inspectionLamp` | A pintura e a iluminação baixa permanecem como referência local. |
+| Terceira marca válida | `CorridorRun.IsRouteOpen` e `exitGate` | `exitGate.Play("Abrir")` começa a animação. O Collider acompanha a folha até o vão ficar livre fisicamente. |
+| E no registro | `CorridorRun.ReadRecord`, `CorridorProgress.RecordDiscovery`, `SceneFlow` | Registra a memória, o evento Luz na Escuridão e habilita a Sala 2. |
+
+Para medir a geometria, ligue Gizmos e use o centro de A1 em X −2,74 e Z −1,35. Cada letra seguinte subtrai 2,58 m de X e cada linha soma 2,58 m em Z. A verificação lança um raio horizontal entre cada par de vizinhos e compara o bloqueio com a topologia da planta, incluindo as duas aberturas e a vedação do caminho antigo. Para testar a interação separadamente, caminhe com a cápsula no Presente, faça uma tentativa sem luz, uma fora do cone e outra atrás de uma parede. Vá à grade com 2/3 antes de verificar a terceira marca.
+
+### Como diagnosticar progresso e regressões
+
+1. Confirme a versão do Editor e o objeto de cena, depois abra os Overrides. Observe o resultado esperado em uma tentativa limpa, usando o mesmo preset e a mesma época.
+2. Se um asset rosa ou vazio apareceu após mover uma pasta, compare o GUID do `.meta` com `Inventarios/Arquivos.tsv`. Se a fase abre no Editor e falha no exe, confira a inclusão em `ProjectSettings/EditorBuildSettings.asset` e a referência textual do fluxo.
+3. Se um alvo está visível e E não responde, examine a distância, o primeiro colisor, a época, pausa/leitura e o estado local. Em uma marca, compare também o feixe renderizado com o colisor devolvido por `Illuminates`.
+4. Se o efeito aparece, mas a memória não grava, procure o ponto de conclusão da classe de progresso da fase. Por exemplo, abrir a grade do Corredor altera a tentativa. Ler o registro chama `CorridorProgress.RecordDiscovery`.
+5. Ao reproduzir uma derrota e um reinício, observe relógio, fragmentos, posição e memória depois de recarregar. Ao reproduzir Novo Jogo, confirme o escopo da campanha e observe Conquistas e Coleção em um perfil de ensaio.
 
 ## Produção de recursos
 
@@ -338,9 +412,10 @@ As cópias anteriores ficam na pasta **Backups** ao lado de `My project`. O arqu
 | [Scripts/Player/FootstepSurface.cs](../Assets/Scripts/Player/FootstepSurface.cs) | Associa o piso a um conjunto de sons. | Resolve |
 | [Scripts/Player/InventoryControls.cs](../Assets/Scripts/Player/InventoryControls.cs) | Recebe comandos dos slots e do feixe. | Campos e ciclo de vida do componente |
 | [Scripts/Player/InventoryItem.cs](../Assets/Scripts/Player/InventoryItem.cs) | Componente auxiliar de Player. Confira os vínculos de Inspector ou as chamadas abaixo. | Campos e ciclo de vida do componente |
-| [Scripts/Player/LiaGestures.cs](../Assets/Scripts/Player/LiaGestures.cs) | Componente auxiliar de Player. Confira os vínculos de Inspector ou as chamadas abaixo. | Play / CollectItem / EquipFlashlight / TryStoreFlashlight |
-| [Scripts/Player/LiaLocomotion.cs](../Assets/Scripts/Player/LiaLocomotion.cs) | Componente auxiliar de Player. Confira os vínculos de Inspector ou as chamadas abaixo. | FaceForward / Apply |
-| [Scripts/Player/PlayerFlashlight.cs](../Assets/Scripts/Player/PlayerFlashlight.cs) | Equipa a ferramenta, controla a luz e testa alcance, cone e oclusão. | TryCollect / RefreshEquipment / SyncHeldModel / ShowHeldModel |
+| [Scripts/Player/LiaFlashlightGrip.cs](../Assets/Scripts/Player/LiaFlashlightGrip.cs) | Ajusta os ossos do braço direito para a lanterna e limita a origem do feixe junto à parede. | LateUpdate / TurnBone |
+| [Scripts/Player/LiaGestures.cs](../Assets/Scripts/Player/LiaGestures.cs) | Liga alcance, pressão e coleta à camada de gestos de Lia. | Play / CollectItem / Cancel |
+| [Scripts/Player/LiaLocomotion.cs](../Assets/Scripts/Player/LiaLocomotion.cs) | Atualiza os parâmetros do Animator pelo movimento real da cápsula. | Update / FaceForward |
+| [Scripts/Player/PlayerFlashlight.cs](../Assets/Scripts/Player/PlayerFlashlight.cs) | Equipa a ferramenta, controla a luz e testa alcance, cone e oclusão. | TryCollect / ApplyEquipped / Toggle / Illuminates |
 | [Scripts/Player/PlayerInteraction.cs](../Assets/Scripts/Player/PlayerInteraction.cs) | Componente auxiliar de Player. Confira os vínculos de Inspector ou as chamadas abaixo. | Use / GetOptionalTarget / GetExtraTarget |
 | [Scripts/Player/PlayerInventory.cs](../Assets/Scripts/Player/PlayerInventory.cs) | Guarda itens por ID e reserva o slot da lanterna. | GetItem / Contains / TryCollect / SelectSlot |
 | [Scripts/Player/PlayerMovementAudio.cs](../Assets/Scripts/Player/PlayerMovementAudio.cs) | Aciona clipes conforme os eventos do sistema. | SurfaceAudio / PlayJump / PlayLanding |
@@ -443,7 +518,7 @@ As cópias anteriores ficam na pasta **Backups** ao lado de `My project`. O arqu
 
 ## Apêndice B — Histórico de mudanças
 
-O histórico lista os commits de implementação até a entrada da base v1.142. A v1.143 registra a organização em Assets, os nomes oficiais das cenas, as hierarquias, a marca e os documentos desta entrega. O GitHub mostra os diffs de cada mudança.
+O histórico lista os commits de implementação até a entrada da base v1.142. A v1.143 registra a organização em Assets, os nomes oficiais das cenas, as hierarquias e a marca. A v1.144 registra a nova ala de inspeção, a correção de NPCs e de Lia, a montagem de elementos de leitura e a ampliação destes documentos. [Validação da revisão de jogo](../Docs/VALIDACAO_PLAYTEST_V1_144.md)
 
 | Data | Commit | Mudança registrada |
 |---|---|---|
@@ -601,5 +676,6 @@ O histórico lista os commits de implementação até a entrada da base v1.142. 
 | 02/12/2026 | [b9ee563](https://github.com/oigorfilipi/Tha_Last_Section/commit/b9ee563) | [Gameplay] Coleção do Cine Aurora e conquistas - v1.141 |
 | 02/12/2026 | [a2c3e6a](https://github.com/oigorfilipi/Tha_Last_Section/commit/a2c3e6a) | [Correção] Encerrar ações opcionais ao sair da fase - v1.141.1 |
 | 02/12/2026 | [7ed3afe](https://github.com/oigorfilipi/Tha_Last_Section/commit/7ed3afe) | [Entrega] Registrar a configuração jogável local da V2 - v1.142 |
+| 02/12/2026 | [fd667ba](https://github.com/oigorfilipi/Tha_Last_Section/commit/fd667ba) | [Entrega] Reorganização dos Assets, marca, README e documentação da v1.143 |
 
 [Tags anotadas](https://github.com/oigorfilipi/Tha_Last_Section/tags)

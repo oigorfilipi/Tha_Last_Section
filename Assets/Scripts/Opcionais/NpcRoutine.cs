@@ -92,7 +92,7 @@ namespace TheLastSection
                 return;
 
             var body = actor.transform;
-            body.rotation = Quaternion.RotateTowards(body.rotation, Quaternion.LookRotation(offset), 220f * Time.deltaTime);
+            body.rotation = Quaternion.RotateTowards(body.rotation, Quaternion.LookRotation(offset) * restingRotation, 220f * Time.deltaTime);
         }
     }
 }

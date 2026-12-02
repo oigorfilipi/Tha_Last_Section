@@ -9,6 +9,7 @@ namespace TheLastSection
         [SerializeField] private PlayerFlashlight flashlight;
         [SerializeField] private GameObject revealedPaint;
         [SerializeField] private GameObject confirmedPaint;
+        [SerializeField] private Light inspectionLamp;
 
         private BoxCollider target;
 
@@ -39,6 +40,8 @@ namespace TheLastSection
             var confirmed = run.IsConfirmed(this);
             revealedPaint.SetActive(!confirmed && IsLit);
             confirmedPaint.SetActive(confirmed);
+            if (inspectionLamp != null)
+                inspectionLamp.enabled = confirmed;
         }
 
         public override void Interact() => run.ConfirmMark(this);

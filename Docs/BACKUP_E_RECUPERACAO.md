@@ -246,3 +246,7 @@ Em 02/12/2026, `I:\1 - Projetos Pessoais\Jogos\ProvaGabriel-V2\TheLastSection-Re
 Em 02/12/2026, a cópia `TheLastSection-Restore-v1.141.1-Pre-Organizacao` preservou o commit `a2c3e6a`, o histórico e o estado jogável local. A cópia contém **8.765 arquivos** e **291.787.219 bytes**. Os hashes SHA-256, a árvore de trabalho e a integridade do Git foram conferidos.
 
 A pasta **Backups** passou a reunir as 54 cópias ao lado de **My project**. **Backups/Indice.csv** registra os caminhos anteriores, os caminhos atuais e o commit de cada cópia. Para recuperar uma revisão citada acima, procure o nome original no índice.
+
+## Cópia anterior às correções v1.144
+
+Em 02/12/2026, `../Backups/TheLastSection-Restore-v1.143-Pre-Playtest` preservou a base publicada `fd667ba`. Foram conferidos os hashes SHA-256 dos 8.907 arquivos copiados e a integridade do histórico Git. A cópia inclui `Assets`, `Arte`, `Docs`, `Documentacao`, `Packages` e `ProjectSettings`.

@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: CasoCorredor
   m_EditorClassIdentifier:
   openingTitle: "Corredor de Serviço"
-  openingBody: "A etiqueta de Inês menciona duas faixas no rodapé. A luz do corredor mal alcança o chão. Se ela deixou um caminho para a saída lateral, preciso descobrir como enxergá-lo."
+  openingBody: "A passagem direta foi fechada. A etiqueta de Inês menciona duas faixas no rodapé da ala de inspeção. Se ela deixou um caminho para a saída lateral, preciso de luz para segui-lo."
   openingBodyWithFlashlight: "A etiqueta de Inês menciona duas faixas no rodapé. Já tenho a lanterna. Resta descobrir como ela marcou o caminho para a saída lateral."
   routeNoteTitle: "Ficha de ronda · Inês"
   routeNoteBody: "Anotei a volta na ordem em que passei por cada marca.\n\n1. Duas faixas\n2. Cruz\n3. V\n\nA tinta aparece com a lanterna. A ficha fica no posto para o próximo turno."
@@ -32,9 +32,9 @@ MonoBehaviour:
     directHint: "No Passado, procure a placa FICHA DE RONDA acima da bancada. Use E quando mirar na ficha. Depois, consulte com J de qualquer época."
   - goal: 2
     objective: "Registre a rota de Inês"
-    subtleHint: "A ordem da ronda pode diferir da ordem em que você encontra os símbolos."
-    specificHint: "Consulte a ficha com J. No Presente, equipe a lanterna com 1, ligue com F e ilumine o rodapé para comparar os símbolos."
-    directHint: "No Presente, registre com E as duas faixas no rodapé direito antes da curva, a cruz no rodapé esquerdo perto do posto e o V depois da curva."
+    subtleHint: "Inês contornou a alvenaria pela abertura à esquerda. Há ramais que terminam na parede."
+    specificHint: "Consulte a ficha com J. No Presente, equipe a lanterna com 1, ligue com F e varra os rodapés. Uma luz baixa fica acesa onde você já registrou uma marca."
+    directHint: "Na ala, volte pela primeira serpentina até o lado da entrada para achar as Duas faixas. A Cruz está na parede mais à esquerda do mapa. Mais adiante, siga até a volta atrás da ala para achar o V. Registre cada uma com E."
   - goal: 3
     objective: "Recupere o registro da saída lateral"
     subtleHint: "O fim da ronda deixa um rastro no vestíbulo."

@@ -86,7 +86,7 @@ Assets/Prefabs/Segredos/Reliquias/Placa.prefab	Placa	10	0	Transform, BoxCollider
 Assets/Prefabs/Interacoes/Elenco/Orlando.prefab	Orlando	63	0	Transform, NpcRoutine
 Assets/Prefabs/Lanterna.prefab	Lanterna	6	0	Transform
 Assets/Prefabs/Administracao/Estante_de_Dossies.prefab	Estante_de_Dossies	96	0	Transform, BoxCollider
-Assets/Prefabs/Jogador.prefab	Jogador	136	0	Transform, CharacterController, PlayerInput, FirstPersonController, PlayerInteraction, PushRigidbody, AudioSource, PlayerMovementAudio, PlayerInventory, InventoryControls, LiaLocomotion, LiaGestures, PlayerOptionalActions
+Assets/Prefabs/Jogador.prefab	Jogador	69	0	Transform, CharacterController, PlayerInput, FirstPersonController, PlayerInteraction, PushRigidbody, AudioSource, PlayerMovementAudio, PlayerInventory, InventoryControls, LiaLocomotion, LiaGestures, PlayerOptionalActions, LiaFlashlightGrip
 Assets/Prefabs/Corredor/Caixa_de_Chaves.prefab	Caixa_de_Chaves	28	0	Transform
 Assets/Prefabs/Atmosfera/Atmosfera - Bilheteria.prefab	Atmosfera - Bilheteria	9	0	Transform, EraAtmosphere
 Assets/Prefabs/Corredor/Conjunto_de_Eletrodutos.prefab	Conjunto_de_Eletrodutos	22	0	Transform

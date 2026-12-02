@@ -1,16 +1,16 @@
 ﻿Cena	Build	Objetos	Raízes	Componentes ausentes	Colisores 3D	Rigidbody	Canvas	Lights	Animators	Instâncias de prefab
-Assets/Scenes/Campanha/Manutenção.unity	True	820	5	0	59	0	21	21	13	68
-Assets/Scenes/Campanha/Sala 2.unity	True	1268	5	0	59	0	22	24	12	106
-Assets/Scenes/Campanha/Depósito.unity	True	1259	5	0	70	2	25	24	12	85
-Assets/Scenes/Campanha/A Última Sessão.unity	True	1572	5	0	87	0	26	27	12	171
-Assets/Scenes/Campanha/Corredor de Serviço.unity	True	718	5	0	58	0	13	14	13	50
-Assets/Scenes/Campanha/Bilheteria.unity	True	925	5	0	69	0	17	18	14	69
-Assets/Scenes/Campanha/Arquivo Fechado.unity	True	1494	5	0	72	0	30	21	11	89
-Assets/Scenes/Campanha/Administração.unity	True	1382	5	0	76	0	21	20	12	72
-Assets/Scenes/Prototipos/Cabine ampliada/Estudo da Cabine.unity	False	378	5	0	70	1	0	6	5	31
+Assets/Scenes/Campanha/Manutenção.unity	True	753	5	0	59	0	21	21	9	65
+Assets/Scenes/Campanha/Sala 2.unity	True	1201	5	0	59	0	22	24	8	103
+Assets/Scenes/Campanha/Depósito.unity	True	1192	5	0	70	2	25	24	8	82
+Assets/Scenes/Campanha/A Última Sessão.unity	True	1505	5	0	87	0	26	27	8	168
+Assets/Scenes/Campanha/Corredor de Serviço.unity	True	741	5	0	102	0	13	17	9	47
+Assets/Scenes/Campanha/Bilheteria.unity	True	858	5	0	69	0	17	18	10	66
+Assets/Scenes/Campanha/Arquivo Fechado.unity	True	1427	5	0	72	0	30	21	7	86
+Assets/Scenes/Campanha/Administração.unity	True	1315	5	0	76	0	21	20	8	69
+Assets/Scenes/Prototipos/Cabine ampliada/Estudo da Cabine.unity	False	311	5	0	70	1	0	6	1	28
 Assets/Scenes/Menu Principal.unity	True	164	2	0	0	0	1	0	0	1
 Assets/Scenes/Prototipos/Cena de exemplo URP.unity	False	3	3	0	0	0	0	1	0	0
 Assets/Scenes/Prototipos/Comparação da Cabine/Comparação da Cabine.unity	False	88	2	0	0	0	0	6	0	0
-Assets/Scenes/Campanha/Saguão.unity	True	1149	5	0	75	0	20	25	17	108
+Assets/Scenes/Campanha/Saguão.unity	True	1082	5	0	75	0	20	25	13	105
 Assets/Scenes/Prototipos/Kit do Cine Aurora.unity	False	28	9	0	6	0	0	1	0	4
-Assets/Scenes/Campanha/Cabine.unity	True	757	5	0	106	5	13	17	18	64
+Assets/Scenes/Campanha/Cabine.unity	True	690	5	0	106	5	13	17	14	61

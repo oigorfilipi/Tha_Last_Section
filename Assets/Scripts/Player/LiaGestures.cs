@@ -13,13 +13,8 @@ namespace TheLastSection
         private static readonly int Collect = Animator.StringToHash("Gestos.Coletar");
         private static readonly int Free = Animator.StringToHash("Gestos.Livre");
         private static readonly int Pushing = Animator.StringToHash("Empurrando");
-        private static readonly int Raise = Animator.StringToHash("Lanterna.Equipar");
-        private static readonly int Lower = Animator.StringToHash("Lanterna.Guardar");
-        private static readonly int Toggle = Animator.StringToHash("Lanterna.Interruptor");
-        private static readonly int ToolRest = Animator.StringToHash("Lanterna.Repouso");
 
         [SerializeField] private Animator body;
-        [SerializeField] private Animator hands;
         [SerializeField] private PlayerFlashlight flashlight;
 
         private FirstPersonController movement;
@@ -27,12 +22,7 @@ namespace TheLastSection
         private PushRigidbody push;
         private CinemaProjector projector;
         private int bodyGestures;
-        private int handGestures;
-        private int toolGestures;
-        private int loweringFrame = -1;
         private bool controlsBlocked;
-
-        private bool CanGesture => isActiveAndEnabled && movement.isActiveAndEnabled && !PauseMenu.BlocksGameplayInput;
 
         private void Awake()
         {
@@ -40,8 +30,6 @@ namespace TheLastSection
             inventory = GetComponent<PlayerInventory>();
             push = GetComponent<PushRigidbody>();
             bodyGestures = body.GetLayerIndex("Gestos");
-            handGestures = hands.GetLayerIndex("Gestos");
-            toolGestures = hands.GetLayerIndex("Lanterna");
         }
 
         private void OnEnable()
@@ -57,10 +45,8 @@ namespace TheLastSection
             inventory.Collected -= CollectItem;
             if (projector != null)
                 projector.EraChanged -= OnEraChanged;
-            if (gameObject.activeInHierarchy)
+            if (body != null && body.gameObject.activeInHierarchy)
                 Cancel();
-            else
-                loweringFrame = -1;
         }
 
         private void Update()
@@ -77,24 +63,12 @@ namespace TheLastSection
             }
 
             controlsBlocked = false;
-            SetPushPose(push.HasPushContact && !flashlight.IsHeld);
-        }
-
-        private void LateUpdate()
-        {
-            if (PauseMenu.BlocksGameplayInput || loweringFrame < 0 || Time.frameCount == loweringFrame)
-                return;
-
-            var state = hands.GetCurrentAnimatorStateInfo(toolGestures);
-            if (state.fullPathHash == Lower && state.normalizedTime < .86f)
-                return;
-
-            FinishLowering();
+            body.SetBool(Pushing, push.HasPushContact && !flashlight.IsHeld);
         }
 
         internal void Play(LiaGesture gesture)
         {
-            if (!CanGesture)
+            if (!isActiveAndEnabled || !movement.isActiveAndEnabled || PauseMenu.BlocksGameplayInput)
                 return;
 
             var state = gesture switch
@@ -104,57 +78,15 @@ namespace TheLastSection
                 _ => Reach
             };
             body.CrossFadeInFixedTime(state, .055f, bodyGestures, 0f);
-            hands.CrossFadeInFixedTime(state, .055f, handGestures, 0f);
         }
 
         internal void CollectItem() => Play(LiaGesture.Collect);
 
-        internal void EquipFlashlight()
-        {
-            FinishLowering();
-            if (CanGesture)
-                hands.Play(Raise, toolGestures, 0f);
-        }
-
-        internal bool TryStoreFlashlight()
-        {
-            if (!CanGesture)
-                return false;
-
-            loweringFrame = Time.frameCount;
-            hands.Play(Lower, toolGestures, 0f);
-            return true;
-        }
-
-        internal void ToggleFlashlight()
-        {
-            if (CanGesture)
-                hands.CrossFadeInFixedTime(Toggle, .045f, toolGestures, 0f);
-        }
-
         private void Cancel()
         {
             push.ClearPushContact();
-            SetPushPose(false);
+            body.SetBool(Pushing, false);
             body.Play(Free, bodyGestures, 0f);
-            hands.Play(Free, handGestures, 0f);
-            hands.Play(ToolRest, toolGestures, 0f);
-            FinishLowering();
-        }
-
-        private void SetPushPose(bool pushing)
-        {
-            body.SetBool(Pushing, pushing);
-            hands.SetBool(Pushing, pushing);
-        }
-
-        private void FinishLowering()
-        {
-            if (loweringFrame < 0)
-                return;
-
-            loweringFrame = -1;
-            flashlight.SyncHeldModel();
         }
 
         private void OnEraChanged(CinemaEra _) => Cancel();

@@ -13373,6 +13373,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 4576478378624786621, guid: 8e8662eb25c34ed4e9a4cb79ed93a8bb, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 8.531
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -16787,6 +16791,22 @@ PrefabInstance:
     - target: {fileID: 1390850005369635147, guid: 326b9ef47392f88459dafcde03b30d29, type: 3}
       propertyPath: m_Name
       value: "Vest\xEDgios - Sala 2"
+      objectReference: {fileID: 0}
+    - target: {fileID: 2061543585314466234, guid: 326b9ef47392f88459dafcde03b30d29, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: -9.301001
+      objectReference: {fileID: 0}
+    - target: {fileID: 2061543585314466234, guid: 326b9ef47392f88459dafcde03b30d29, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3586179866776774565, guid: 326b9ef47392f88459dafcde03b30d29, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: -9.301001
+      objectReference: {fileID: 0}
+    - target: {fileID: 3586179866776774565, guid: 326b9ef47392f88459dafcde03b30d29, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []

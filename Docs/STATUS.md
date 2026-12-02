@@ -2,7 +2,7 @@
 
 Atualizado em **02/12/2026**. Projeto: `I:/1 - Projetos Pessoais/Jogos/ProvaGabriel-V2/My project`.
 
-A entrega V2 usa a organização e os documentos da **v1.143**. Os caminhos das fases e dos scripts desta revisão estão nos índices atuais. [Reorganização, marca e documentos](VALIDACAO_ORGANIZACAO_V1_143.md)
+A revisão local **v1.144** atualiza a versão da V2 após o playtest. O Corredor de Serviço ganhou uma ala escura e ramificada. Lia aparece na primeira pessoa e oito NPCs tiveram clipes corrigidos. A hierarquia e os guias acompanham a revisão. [Validação do playtest](VALIDACAO_PLAYTEST_V1_144.md)
 
 ## Ponto exato de retomada
 
@@ -479,14 +479,16 @@ Estimativas de escopo restante, a partir dos critérios de cada etapa do [Roadma
 | Administração | 0% | Cronologia, conclusão, gaveta e avanço confirmados nas duas campanhas. |
 | Saguão | 0% | Fontes, conversa com Marta, comparação e avanço confirmados nas duas campanhas. |
 | Sala 2 | 0% | Console, obturador, fotograma e avanço confirmados nas duas campanhas. |
-| Corredor de Serviço | 0% | Feixe e marcas passaram nos dois presets e os atalhos da lanterna passaram no Windows. |
+| Corredor de Serviço | 0% | Geometria da ala de inspeção, sombras nos dois presets, rota física das três marcas e avanço à Sala 2 conferidos. |
 | Depósito | 0% | Circulação da campanha, manobras das caixas e conclusão confirmadas em Play Mode. |
 | Manutenção | 0% | Quadro elétrico, abertura da tampa e registro passaram nas duas campanhas. |
 | Bilheteria | 0% | Pistas, gaveta, conclusão e recuperação após abandono confirmadas. |
 | Bomboniere | 0% | Rota da cápsula nas duas épocas e nove sons espaciais dos equipamentos verificados no Windows. |
 | Puzzles e dicas | 0% | Revisões e validação técnica concluídas. A dificuldade percebida entra no teste manual da campanha. |
 | Modelagem e animações | 0% | Lanterna, fontes do piloto, personagens da equipe e clipes dos mecanismos conferidos. |
-| Lia · Personagem jogável | 0% | Movimento, agachamento, salto e mãos com a lanterna conferidos no Windows. |
+| Lia · Personagem jogável | 0% | Corpo visível ao baixar a câmera. A lanterna e o braço direito seguem o esqueleto da personagem. |
+| Montagem de objetos | 10% | A posição dos 14 elementos corrigidos está registrada. Falta a conferência visual presencial dos demais adereços. |
+| GDD e documento técnico | 0% | Documentos ampliados com percursos das dez fases, planta da ala de inspeção, referências de C# e exercícios no Inspector. |
 | Iluminação, terror e efeitos | 0% | Implementação e ensaios técnicos concluídos nas dez fases. A percepção de tensão com jogadores integra o polimento presencial. [Resultados](VALIDACAO_ATMOSFERA_V1_138.md) |
 | NPCs e interações opcionais | 0% | Oito diálogos, 21 ações opcionais e o depoimento de Marta validados no Windows nos dois presets. [Resultados](VALIDACAO_NPCS_V1_140.md) |
 | Narrativa e cutscenes | 0% | Abertura, passagens, vestígios e conclusão tecnicamente validados. A compreensão do enredo em sessões com jogadores entra no polimento presencial. [Resultados](VALIDACAO_NARRATIVA_V1_139.md) |
