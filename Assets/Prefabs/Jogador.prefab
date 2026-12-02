@@ -353,7 +353,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TheLastSection.LiaGestures
   body: {fileID: 373175141741583986}
-  flashlight: {fileID: 2214}
+  hands: {fileID: 7565199518844037140}
 --- !u!114 &4754075038146143521
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1207,11 +1207,19 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 670828676690490329, guid: d086f131f9595da44affe783f65c3f43, type: 3}
       insertIndex: -1
       addedObject: {fileID: 2208}
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: d086f131f9595da44affe783f65c3f43, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 7565199518844037140}
   m_SourcePrefab: {fileID: 100100000, guid: d086f131f9595da44affe783f65c3f43, type: 3}
 --- !u!95 &373175141741583986 stripped
 Animator:
   m_CorrespondingSourceObject: {fileID: 5866666021909216657, guid: d086f131f9595da44affe783f65c3f43, type: 3}
+  m_PrefabInstance: {fileID: 6072925399107757027}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &1057107595591091905 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -2671544182542113502, guid: d086f131f9595da44affe783f65c3f43, type: 3}
   m_PrefabInstance: {fileID: 6072925399107757027}
   m_PrefabAsset: {fileID: 0}
 --- !u!4 &4059024735492421896 stripped
@@ -1219,11 +1227,51 @@ Transform:
   m_CorrespondingSourceObject: {fileID: -1435575139313952021, guid: d086f131f9595da44affe783f65c3f43, type: 3}
   m_PrefabInstance: {fileID: 6072925399107757027}
   m_PrefabAsset: {fileID: 0}
+--- !u!4 &4147315370283937978 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 7910964320061182809, guid: d086f131f9595da44affe783f65c3f43, type: 3}
+  m_PrefabInstance: {fileID: 6072925399107757027}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &4805353426796059559 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 1654885958180501572, guid: d086f131f9595da44affe783f65c3f43, type: 3}
+  m_PrefabInstance: {fileID: 6072925399107757027}
+  m_PrefabAsset: {fileID: 0}
 --- !u!4 &6038733385365357576 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: d086f131f9595da44affe783f65c3f43, type: 3}
   m_PrefabInstance: {fileID: 6072925399107757027}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &6378843820209921714 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: d086f131f9595da44affe783f65c3f43, type: 3}
+  m_PrefabInstance: {fileID: 6072925399107757027}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &7565199518844037140
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6378843820209921714}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3ee1ea46cd5cabd4e8e5ee9ec0991897, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::TheLastSection.LiaContactPose
+  pushing: {fileID: 1014}
+  flashlight: {fileID: 2214}
+  player: {fileID: 1002}
+  chest: {fileID: 1057107595591091905}
+  left:
+    shoulder: {fileID: 4147315370283937978}
+    elbow: {fileID: 8879884652270792649}
+    hand: {fileID: 4805353426796059559}
+  right:
+    shoulder: {fileID: 7721182522718100262}
+    elbow: {fileID: 4059024735492421896}
+    hand: {fileID: 6703641413378887738}
+  contactWeight: 0
 --- !u!4 &6703641413378887738 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 670828676690490329, guid: d086f131f9595da44affe783f65c3f43, type: 3}
@@ -1232,5 +1280,10 @@ Transform:
 --- !u!4 &7721182522718100262 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 4566786228482144453, guid: d086f131f9595da44affe783f65c3f43, type: 3}
+  m_PrefabInstance: {fileID: 6072925399107757027}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &8879884652270792649 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -5801501143388861398, guid: d086f131f9595da44affe783f65c3f43, type: 3}
   m_PrefabInstance: {fileID: 6072925399107757027}
   m_PrefabAsset: {fileID: 0}

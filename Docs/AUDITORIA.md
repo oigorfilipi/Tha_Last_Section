@@ -1,5 +1,7 @@
 # Auditoria — Passado e Presente / The Last Section
 
+A inspeção da v1.146 percorreu as dez fases, mediu os colisores de construção e conferiu enquadramentos nas duas épocas. [Medições e evidências](VALIDACAO_ARTE_V1_146.md)
+
 O playtest da v1.145 levou à revisão da montagem de cartazes, móveis e equipamentos nas dez fases, à postura fixa dos NPCs e à ocultação da pasta nas gavetas fechadas da Bilheteria. [Escopo e verificações](VALIDACAO_CENARIO_V1_145.md)
 
 Inspeção iniciada em **16/11/2026**, consolidada em **17/11/2026**. Base: commit `098c42d`, tag `v1.37.1`. Esta entrega modifica somente documentação. O relatório encerra a inspeção dos arquivos e o planejamento; **não certifica a campanha em execução**. Os testes na Unity permanecem pendentes e estão definidos na seção 9.

@@ -1,5 +1,7 @@
 # Registro de decisões
 
+Em 02/12/2026, a bomboniere passou a orientar a revisão de acabamento. Os modelos novos ficam em fontes Blender e prefabs nativos. O fotograma da entrega e os depoimentos usam o elenco do jogo, com as falas e os casos estabelecidos. [Revisão v1.146](VALIDACAO_ARTE_V1_146.md)
+
 Em 02/12/2026, o usuário fixou os NPCs nas estações. A pose é gravada no prefab e a orientação muda ao iniciar conversa. Marta segue a mesma regra. Na Bilheteria, a pasta acompanha a abertura da gaveta e só aparece no fim do movimento. [Revisão v1.145](VALIDACAO_CENARIO_V1_145.md)
 
 Atualizado em 19/11/2026. O usuário autorizou a revisão gráfica 2D e as revisões de mapa da Cabine, da Bilheteria, da Manutenção, do Depósito, do Corredor de Serviço, da Sala 2, do Saguão, da Administração, do Arquivo Fechado e de A Última Sessão em 3A a 3J. A prova visual 4A, o kit 4B e as integrações 4C na Cabine, na Bilheteria, na Manutenção, no Depósito, no Corredor de Serviço, na Sala 2, no Saguão, na Administração, no Arquivo Fechado e em A Última Sessão foram autorizados. O escopo e o estado de execução estão em [STATUS](STATUS.md).

@@ -2,7 +2,7 @@
 
 ## Objetivo e escopo
 
-The Last Section é o jogo 3D da equipe para a V2 de Projeto de Jogos Digitais II da UNITRI. O escopo inicial de uma fase curta evoluiu para dez fases com exploração, pistas temporais, puzzles, memórias e desbloqueios. Na v1.145, os NPCs ficam parados até a conversa, o arquivo da Bilheteria guarda a pasta dentro da gaveta até a abertura e os cenários recebem novos encaixes de cartazes, móveis e equipamentos. A entrega acadêmica inclui o projeto Unity inspecionável, GDD, guia técnico, créditos e apresentação presencial. [Game Design Document](GDD.md) · [Guia técnico](Tecnica.md)
+The Last Section é o jogo 3D da equipe para a V2 de Projeto de Jogos Digitais II da UNITRI. O escopo inicial de uma fase curta evoluiu para dez fases com exploração, pistas temporais, puzzles, memórias e desbloqueios. A v1.146 revisa os cenários, acrescenta modelos Blender ao kit do Cine Aurora, ajusta o contato das mãos de Lia e encena os sete fotogramas com o elenco do jogo. A entrega acadêmica inclui o projeto Unity inspecionável, GDD, guia técnico, créditos e apresentação presencial. [Game Design Document](GDD.md) · [Guia técnico](Tecnica.md)
 
 ## Início da reestruturação
 

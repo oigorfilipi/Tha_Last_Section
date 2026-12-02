@@ -54,13 +54,15 @@ Para a versão empacotada, extraia o ZIP completo e abra **The Last Section.exe*
 | `Assets/Prefabs/` | Jogador, mecanismos, personagens, atmosfera e interface |
 | `Assets/Art/`, `Assets/Animations/`, `Assets/Audio/` | Modelos, timelines, clipes, trilha e efeitos |
 | `Assets/Content/`, `Assets/Resources/`, `Assets/Settings/` | Definições, catálogos, renderização e Windows |
-| `Assets/Logos/`, `Arte/` | Marca e arquivos de produção |
+| `Assets/Logos/`, `Arte/` | Marca e fontes editáveis. Os modelos e as projeções desta revisão ficam em `Arte/Acabamento/`. |
 | `Documentacao/`, `Docs/` | Design, guia de estudo, inventários, decisões e testes |
 
 ## Documentação
 
 - [GDD completo](Documentacao/GDD.md) · [PDF](Documentacao/GDD%20-%20The%20Last%20Section.pdf)
 - [Documento técnico e roteiro de apresentação](Documentacao/Tecnica.md) · [Word](Documentacao/Documento%20T%C3%A9cnico%20-%20The%20Last%20Section.docx)
+
+Veja as capturas dos ambientes, a origem dos fotogramas e os testes desta revisão. [Revisão artística](Docs/VALIDACAO_ARTE_V1_146.md)
 
 ## Autoria
 

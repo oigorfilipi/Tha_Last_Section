@@ -15,7 +15,7 @@ namespace TheLastSection
         private static readonly int Pushing = Animator.StringToHash("Empurrando");
 
         [SerializeField] private Animator body;
-        [SerializeField] private PlayerFlashlight flashlight;
+        [SerializeField] private LiaContactPose hands;
 
         private FirstPersonController movement;
         private PlayerInventory inventory;
@@ -63,10 +63,10 @@ namespace TheLastSection
             }
 
             controlsBlocked = false;
-            body.SetBool(Pushing, push.HasPushContact && !flashlight.IsHeld);
+            body.SetBool(Pushing, push.HasPushContact);
         }
 
-        internal void Play(LiaGesture gesture)
+        internal void Play(LiaGesture gesture, RaycastHit hit = default)
         {
             if (!isActiveAndEnabled || !movement.isActiveAndEnabled || PauseMenu.BlocksGameplayInput)
                 return;
@@ -77,6 +77,7 @@ namespace TheLastSection
                 LiaGesture.Collect => Collect,
                 _ => Reach
             };
+            hands?.BeginContact(hit);
             body.CrossFadeInFixedTime(state, .055f, bodyGestures, 0f);
         }
 
@@ -85,6 +86,7 @@ namespace TheLastSection
         private void Cancel()
         {
             push.ClearPushContact();
+            hands?.ClearContact();
             body.SetBool(Pushing, false);
             body.Play(Free, bodyGestures, 0f);
         }

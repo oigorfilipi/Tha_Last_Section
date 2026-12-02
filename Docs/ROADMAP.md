@@ -1,6 +1,6 @@
 # Roadmap de revisão
 
-A revisão v1.145 aplicou a postura fixa do elenco, a ocultação do registro da Bilheteria e a correção de montagem a partir do playtest. A próxima conferência de acabamento examina os adereços fora do lote medido. [Revisão de cenário](VALIDACAO_CENARIO_V1_145.md)
+A revisão v1.146 corrige a relíquia da Manutenção e os encaixes do Corredor e usa a bomboniere como referência para equipamentos, mobiliário e armazenamento. O contato das mãos e a leitura dos fotogramas entram no mesmo passe de acabamento. [Revisão artística e validação](VALIDACAO_ARTE_V1_146.md)
 
 Consolidado em **17/11/2026** a partir da [auditoria](AUDITORIA.md). A etapa 1 está concluída. O usuário autorizou a tarefa 2A, que iniciou pela validação dos controles e da física. Cada entrega termina com demonstração, registro e autorização do usuário para a seguinte.
 

@@ -21,7 +21,7 @@ Assets/Prefabs/Atmosfera/Atmosfera - Administração.prefab	Atmosfera - Administ
 Assets/Prefabs/Arquivo/Carro_de_Catalogacao.prefab	Carro_de_Catalogacao	30	0	Transform, BoxCollider
 Assets/Prefabs/Interacoes/Cenas/Interações - Saguão.prefab	Interações - Saguão	136	0	Transform, StoryProps
 Assets/Prefabs/Narrativa/Vestigios/Vestígios - Sala 2.prefab	Vestígios - Sala 2	11	0	Transform, StoryProps
-Assets/Prefabs/Projetor.prefab	Projetor	20	0	Transform, CinemaProjector, EraFog, Animator, ProjectorReelAnimation, EraAmbience
+Assets/Prefabs/Projetor.prefab	Projetor	91	0	Transform, CinemaProjector, EraFog, Animator, ProjectorReelAnimation, EraAmbience
 Assets/Prefabs/Atmosfera/Atmosfera - Saguão.prefab	Atmosfera - Saguão	8	0	Transform, EraAtmosphere
 Assets/Prefabs/Interacoes/Elenco/Nora.prefab	Nora	61	0	Transform, NpcRoutine
 Assets/Prefabs/Bilheteria/Estante_de_Canhotos.prefab	Estante_de_Canhotos	59	0	Transform, BoxCollider
@@ -47,6 +47,7 @@ Assets/Prefabs/Narrativa/Vestigios/Vestígios - Cabine.prefab	Vestígios - Cabin
 Assets/Prefabs/Bilheteria/Persiana_Aurora.prefab	Persiana_Aurora	17	0	Transform
 Assets/Prefabs/Segredos/Cenas/Segredos - Saguão.prefab	Segredos - Saguão	9	0	Transform, StoryProps
 Assets/Prefabs/Bomboniere/Armario.prefab	Armario	9	0	Transform, BoxCollider
+Assets/Prefabs/Acabamento/Estojo de rolo de 35 mm.prefab	Estojo de rolo de 35 mm	9	0	Transform
 Assets/Prefabs/Interacoes/Mecanismos/Armário de triagem.prefab	Armário de triagem	11	0	Transform, Animator, BoxCollider, ConcessionEquipment, OptionalTarget, AudioSource, AnimationSound
 Assets/Prefabs/Saguao/Totem_Aurora.prefab	Totem_Aurora	10	0	Transform, BoxCollider
 Assets/Prefabs/Atmosfera/Atmosfera - Corredor de Serviço.prefab	Atmosfera - Corredor de Serviço	9	0	Transform, EraAtmosphere
@@ -58,6 +59,7 @@ Assets/Prefabs/Atmosfera/Atmosfera - Depósito.prefab	Atmosfera - Depósito	8	0	
 Assets/Prefabs/Marcador de carga.prefab	Marcador de carga	3	0	Transform
 Assets/Prefabs/Manutencao/Armario_de_Pecas.prefab	Armario_de_Pecas	21	0	Transform, BoxCollider
 Assets/Prefabs/Interacoes/Cenas/Interações - Depósito.prefab	Interações - Depósito	15	0	Transform, StoryProps
+Assets/Prefabs/Acabamento/Poltrona de espera do Aurora.prefab	Poltrona de espera do Aurora	16	0	Transform
 Assets/Prefabs/Bomboniere/Embalagens.prefab	Embalagens	12	0	Transform
 Assets/Prefabs/UltimaSessao/Bancada_de_Preparacao.prefab	Bancada_de_Preparacao	12	0	Transform, BoxCollider
 Assets/Prefabs/UltimaSessao/Cortina_Lateral_Aurora.prefab	Cortina_Lateral_Aurora	28	0	Transform
@@ -67,7 +69,7 @@ Assets/Prefabs/Arquivo/Fichario_do_Arquivo.prefab	Fichario_do_Arquivo	52	0	Trans
 Assets/Prefabs/Deposito/Mesa_de_Triagem.prefab	Mesa_de_Triagem	20	0	Transform, BoxCollider
 Assets/Prefabs/Sala2/Poltrona_da_Sala_2.prefab	Poltrona_da_Sala_2	21	0	Transform, BoxCollider
 Assets/Prefabs/Chave técnica.prefab	Chave técnica	10	0	Transform, BoxCollider, Rigidbody, KeyPickup
-Assets/Prefabs/Interacoes/Mecanismos/Luminária de inspeção.prefab	Luminária de inspeção	9	0	Transform, Animator, OptionalSwitch, AudioSource, BoxCollider, OptionalTarget
+Assets/Prefabs/Interacoes/Mecanismos/Luminária de inspeção.prefab	Luminária de inspeção	24	0	Transform, Animator, OptionalSwitch, AudioSource, BoxCollider, OptionalTarget
 Assets/Prefabs/Ficha de cortesia.prefab	Ficha de cortesia	24	0	Transform, BoxCollider, RelicPickup
 Assets/Prefabs/Administracao/Balcao_de_Recepcao_Aurora.prefab	Balcao_de_Recepcao_Aurora	22	0	Transform, BoxCollider
 Assets/Prefabs/Saguao/Banco_Aurora.prefab	Banco_Aurora	7	0	Transform, BoxCollider
@@ -90,16 +92,21 @@ Assets/Prefabs/Jogador.prefab	Jogador	69	0	Transform, CharacterController, Playe
 Assets/Prefabs/Corredor/Caixa_de_Chaves.prefab	Caixa_de_Chaves	28	0	Transform
 Assets/Prefabs/Atmosfera/Atmosfera - Bilheteria.prefab	Atmosfera - Bilheteria	9	0	Transform, EraAtmosphere
 Assets/Prefabs/Corredor/Conjunto_de_Eletrodutos.prefab	Conjunto_de_Eletrodutos	22	0	Transform
+Assets/Prefabs/Acabamento/Luminária de bancada.prefab	Luminária de bancada	15	0	Transform
 Assets/Prefabs/Atmosfera/Atmosfera - Arquivo Fechado.prefab	Atmosfera - Arquivo Fechado	9	0	Transform, EraAtmosphere
+Assets/Prefabs/Acabamento/Carretel com três raios.prefab	Carretel com três raios	14	0	Transform
 Assets/Prefabs/Segredos/Cenas/Segredos - Manutenção.prefab	Segredos - Manutenção	19	0	Transform, StoryProps
 Assets/Prefabs/Manutencao/Painel_de_Ferramentas.prefab	Painel_de_Ferramentas	31	0	Transform
 Assets/Prefabs/Espectadora Marta.prefab	Espectadora Marta	37	0	Transform, NpcRoutine
 Assets/Prefabs/UltimaSessao/Poltrona_da_Sala_Principal.prefab	Poltrona_da_Sala_Principal	18	0	Transform, BoxCollider
+Assets/Prefabs/Acabamento/Base de fichário.prefab	Base de fichário	19	0	Transform
 Assets/Prefabs/Atmosfera/Poeira do Presente.prefab	Poeira do Presente	1	0	Transform, ParticleSystem, ParticleSystemRenderer
 Assets/Prefabs/Interacoes/Cenas/Interações - A Última Sessão.prefab	Interações - A Última Sessão	10	0	Transform, StoryProps
+Assets/Prefabs/Acabamento/Caixilho de consulta.prefab	Caixilho de consulta	13	0	Transform
 Assets/Prefabs/Interface/Painel de conversa e exame.prefab	Painel de conversa e exame	11	0	RectTransform, Canvas, CanvasScaler, GraphicRaycaster, OptionalPanel
 Assets/Prefabs/Menu de pausa.prefab	Menu de pausa	66	0	RectTransform, PauseMenu, AudioVolumeSettings
 Assets/Prefabs/Configuracoes.prefab	Configuracoes	47	0	RectTransform, DisplaySettingsMenu, CanvasRenderer, Image
+Assets/Prefabs/Acabamento/Caixa de transporte.prefab	Caixa de transporte	37	0	Transform
 Assets/Prefabs/UltimaSessao/Balizador_do_Auditorio.prefab	Balizador_do_Auditorio	9	0	Transform
 Assets/Prefabs/Narrativa/Vestigios/Vestígios - Saguão.prefab	Vestígios - Saguão	11	0	Transform, StoryProps
 Assets/Prefabs/Projetor de fotogramas.prefab	Projetor de fotogramas	19	0	Transform, Animator, AudioSource, AnimationSound
@@ -113,6 +120,7 @@ Assets/Prefabs/Manutencao/Carretel_de_Cabo.prefab	Carretel_de_Cabo	28	0	Transfor
 Assets/Prefabs/Interacoes/Cenas/Interações - Cabine.prefab	Interações - Cabine	72	0	Transform, StoryProps
 Assets/Prefabs/Atmosfera/Fumaça em suspensão.prefab	Fumaça em suspensão	1	0	Transform, ParticleSystem, ParticleSystemRenderer
 Assets/Prefabs/Bomboniere/Pipoqueira.prefab	Pipoqueira	18	0	Transform, BoxCollider, Animator, ConcessionEquipment, AudioSource, AnimationSound
+Assets/Prefabs/Acabamento/Projetor temporal 16 mm.prefab	Projetor temporal 16 mm	43	0	Transform
 Assets/Prefabs/Fragmento de filme.prefab	Fragmento de filme	4	0	Transform, BoxCollider, Rigidbody, FilmFragment
 Assets/Prefabs/Saguao/Banner_Vertical.prefab	Banner_Vertical	8	0	Transform
 Assets/Prefabs/Manutencao/Caixa_de_Inspecao.prefab	Caixa_de_Inspecao	15	0	Transform
@@ -134,7 +142,7 @@ Assets/Prefabs/Interacoes/Elenco/Davi.prefab	Davi	61	0	Transform, NpcRoutine
 Assets/Prefabs/Saguao/Moldura_Iluminada.prefab	Moldura_Iluminada	9	0	Transform
 Assets/Prefabs/Sala2/Projetor_de_Fotogramas_Sala2.prefab	Projetor_de_Fotogramas_Sala2	42	0	Transform, BoxCollider, Animator
 Assets/Prefabs/InventarioHUD.prefab	InventarioHUD	12	0	RectTransform, Canvas, CanvasScaler, InventoryHud
-Assets/Prefabs/Interacoes/Cenas/Interações - Manutenção.prefab	Interações - Manutenção	74	0	Transform, StoryProps
+Assets/Prefabs/Interacoes/Cenas/Interações - Manutenção.prefab	Interações - Manutenção	89	0	Transform, StoryProps
 Assets/Prefabs/Segredos/Reliquias/Lata.prefab	Lata	9	0	Transform, BoxCollider, SecretPickup
 Assets/Prefabs/Aviso de conquista.prefab	Aviso de conquista	5	0	RectTransform, CanvasRenderer, Image, CanvasGroup, Animator, AudioSource, AchievementToast
 Assets/Prefabs/Interacoes/Cenas/Interações - Bilheteria.prefab	Interações - Bilheteria	77	0	Transform, StoryProps
@@ -143,6 +151,7 @@ Assets/Prefabs/KitCinema/Rebobinadeira Aurora.prefab	Rebobinadeira Aurora	7	0	Tr
 Assets/Prefabs/Volume de atmosfera.prefab	Volume de atmosfera	1	0	Transform, Volume
 Assets/Prefabs/Segredos/Cenas/Segredos - Sala 2.prefab	Segredos - Sala 2	18	0	Transform, StoryProps
 Assets/Prefabs/Narrativa/Vestigios/Vestígios - Depósito.prefab	Vestígios - Depósito	11	0	Transform, StoryProps
+Assets/Prefabs/Acabamento/Calha de cabos.prefab	Calha de cabos	16	0	Transform
 Assets/Prefabs/Administracao/Pupitre_de_Consultas.prefab	Pupitre_de_Consultas	9	0	Transform, BoxCollider
 Assets/Prefabs/Bomboniere/Caixa.prefab	Caixa	25	0	Transform, BoxCollider, Animator, ConcessionEquipment, AudioSource, AnimationSound
 Assets/Prefabs/Bomboniere/Vitrine.prefab	Vitrine	30	0	Transform, BoxCollider, Animator, ConcessionEquipment, AudioSource, AnimationSound

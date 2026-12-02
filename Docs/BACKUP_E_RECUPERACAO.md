@@ -1,5 +1,7 @@
 # Backup e recuperação
 
+Antes da revisão artística v1.146, a cópia `../Backups/TheLastSection-Restore-v1.145-Pre-Revisao-Artistica` preservou o commit `eb76f29`. A conferência abrangeu 9.053 hashes SHA-256 e a integridade do Git.
+
 | Item | Registro |
 |---|---|
 | Cópia independente | `I:\1 - Projetos Pessoais\Jogos\ProvaGabriel-V2\TheLastSection-Backup-v1.80` |

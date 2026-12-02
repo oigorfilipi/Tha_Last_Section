@@ -2,7 +2,7 @@
 
 Atualizado em **02/12/2026**. Projeto: `I:/1 - Projetos Pessoais/Jogos/ProvaGabriel-V2/My project`.
 
-A revisão local **v1.145** fixa os NPCs nas suas estações, corrige os encaixes de móveis e cartazes e esconde a pasta da Bilheteria até o fim da abertura. [Validação do cenário](VALIDACAO_CENARIO_V1_145.md)
+A revisão local **v1.146** corrige a exposição da relíquia da Manutenção e os encaixes no Corredor. O acabamento usa nove modelos Blender e sete fotogramas. Os clipes de Lia controlam o peso do contato com os objetos. [Revisão artística e validação](VALIDACAO_ARTE_V1_146.md)
 
 ## Ponto exato de retomada
 

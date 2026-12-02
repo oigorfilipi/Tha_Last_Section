@@ -14,6 +14,7 @@ namespace TheLastSection
         private InputAction interact;
         private PlayerRaycast playerRaycast;
         private LiaGestures gestures;
+        private RaycastHit contact;
 
         public string Prompt { get; private set; }
 
@@ -33,6 +34,7 @@ namespace TheLastSection
             var view = viewCamera.transform;
             var ray = new Ray(view.position, view.forward);
             var hitSolid = playerRaycast.TryHit(ray, interactionDistance, out var hit);
+            contact = hit;
             var target = hitSolid ? hit.collider.GetComponentInParent<CinemaInteractable>() : null;
             var reach = hitSolid ? hit.distance : interactionDistance;
             target = GetExtraTarget(ray, reach) ?? target ?? GetOptionalTarget(ray, reach);
@@ -46,8 +48,11 @@ namespace TheLastSection
 
         private void Use(CinemaInteractable target)
         {
+            var hit = contact;
+            contact = default;
+            var touchesTarget = hit.collider != null && hit.collider.GetComponentInParent<CinemaInteractable>() == target;
             if (target.InteractWithGesture() is LiaGesture gesture)
-                gestures?.Play(gesture);
+                gestures?.Play(gesture, touchesTarget ? hit : default);
         }
 
         private CinemaInteractable GetOptionalTarget(Ray ray, float maxDistance)

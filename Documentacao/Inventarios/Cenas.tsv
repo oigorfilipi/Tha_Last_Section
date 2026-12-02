@@ -1,16 +1,16 @@
 ﻿Cena	Build	Objetos	Raízes	Componentes ausentes	Colisores 3D	Rigidbody	Canvas	Lights	Animators	Instâncias de prefab
-Assets/Scenes/Campanha/Manutenção.unity	True	752	5	0	59	0	21	21	8	65
-Assets/Scenes/Campanha/Sala 2.unity	True	1200	5	0	59	0	22	24	7	103
-Assets/Scenes/Campanha/Depósito.unity	True	1192	5	0	70	2	25	24	8	82
-Assets/Scenes/Campanha/A Última Sessão.unity	True	1505	5	0	87	0	26	27	8	168
-Assets/Scenes/Campanha/Corredor de Serviço.unity	True	740	5	0	102	0	13	17	8	47
-Assets/Scenes/Campanha/Bilheteria.unity	True	859	5	0	69	0	17	18	9	66
-Assets/Scenes/Campanha/Arquivo Fechado.unity	True	1427	5	0	72	0	30	21	7	86
-Assets/Scenes/Campanha/Administração.unity	True	1314	5	0	76	0	21	20	7	69
+Assets/Scenes/Campanha/Manutenção.unity	True	838	5	0	59	0	21	21	8	69
+Assets/Scenes/Campanha/Sala 2.unity	True	1284	5	0	59	0	22	24	7	107
+Assets/Scenes/Campanha/Depósito.unity	True	1337	5	0	70	2	25	24	8	87
+Assets/Scenes/Campanha/A Última Sessão.unity	True	1594	5	0	87	0	26	27	8	173
+Assets/Scenes/Campanha/Corredor de Serviço.unity	True	855	5	0	102	0	13	17	8	53
+Assets/Scenes/Campanha/Bilheteria.unity	True	949	5	0	69	0	17	18	9	70
+Assets/Scenes/Campanha/Arquivo Fechado.unity	True	1552	5	0	72	0	30	21	7	95
+Assets/Scenes/Campanha/Administração.unity	True	1398	5	0	76	0	21	20	7	73
 Assets/Scenes/Prototipos/Cabine ampliada/Estudo da Cabine.unity	False	311	5	0	70	1	0	6	1	28
 Assets/Scenes/Menu Principal.unity	True	164	2	0	0	0	1	0	0	1
 Assets/Scenes/Prototipos/Cena de exemplo URP.unity	False	3	3	0	0	0	0	1	0	0
 Assets/Scenes/Prototipos/Comparação da Cabine/Comparação da Cabine.unity	False	88	2	0	0	0	0	6	0	0
-Assets/Scenes/Campanha/Saguão.unity	True	1078	5	0	75	0	20	25	10	105
+Assets/Scenes/Campanha/Saguão.unity	True	1194	5	0	75	0	20	25	10	111
 Assets/Scenes/Prototipos/Kit do Cine Aurora.unity	False	28	9	0	6	0	0	1	0	4
-Assets/Scenes/Campanha/Cabine.unity	True	705	5	0	109	5	13	17	13	63
+Assets/Scenes/Campanha/Cabine.unity	True	852	5	0	109	5	13	17	13	70

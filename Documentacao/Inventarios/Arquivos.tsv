@@ -195,13 +195,13 @@ Assets/Animations/Lia/Corpo_Repouso.anim	.anim	98391
 Assets/Animations/Lia/Corpo_Repouso.anim.meta	.meta	185	4a0e5aac53461634894478945cf28156
 Assets/Animations/Lia/Corpo_Salto.anim	.anim	147631	
 Assets/Animations/Lia/Corpo_Salto.anim.meta	.meta	185	0ab1425117c70b941af53a1189899c46
-Assets/Animations/Lia/Gestos/Corpo_Alcancar.anim	.anim	12892	
+Assets/Animations/Lia/Gestos/Corpo_Alcancar.anim	.anim	57740	
 Assets/Animations/Lia/Gestos/Corpo_Alcancar.anim.meta	.meta	185	d8c665877b95ee349bf69c1367aa0fdb
-Assets/Animations/Lia/Gestos/Corpo_Coletar.anim	.anim	12862	
+Assets/Animations/Lia/Gestos/Corpo_Coletar.anim	.anim	57685	
 Assets/Animations/Lia/Gestos/Corpo_Coletar.anim.meta	.meta	185	c750568adbfff2947b970c3baa0a3037
 Assets/Animations/Lia/Gestos/Corpo_Empurrar.anim	.anim	15775	
 Assets/Animations/Lia/Gestos/Corpo_Empurrar.anim.meta	.meta	185	3ee9cac443cf2e84bbc592f678ed8310
-Assets/Animations/Lia/Gestos/Corpo_Pressionar.anim	.anim	11347	
+Assets/Animations/Lia/Gestos/Corpo_Pressionar.anim	.anim	50960	
 Assets/Animations/Lia/Gestos/Corpo_Pressionar.anim.meta	.meta	185	71503d98876cfbc4eb565c772b41bdc0
 Assets/Animations/Lia/Gestos/Maos_Alcancar.anim	.anim	8223	
 Assets/Animations/Lia/Gestos/Maos_Alcancar.anim.meta	.meta	185	d46d2c93520e30f42811200b37fb099b
@@ -292,6 +292,25 @@ Assets/Animations/Timelines.meta	.meta	169	80133077f4b9c954bb101f903c7ad85b
 Assets/Animations/TransicaoEpoca.controller	.controller	2679	
 Assets/Animations/TransicaoEpoca.controller.meta	.meta	185	e54db3ce01d81a8494c363ddc091c14b
 Assets/Animations.meta	.meta	169	b350c22499a3113a8fe64b5ab1d2d693
+Assets/Art/Acabamento/Base de fichário.fbx	.fbx	76732	
+Assets/Art/Acabamento/Base de fichário.fbx.meta	.meta	3063	e801cbf3550a69e498c73cf33e0487e6
+Assets/Art/Acabamento/Caixa de transporte.fbx	.fbx	130364	
+Assets/Art/Acabamento/Caixa de transporte.fbx.meta	.meta	3063	492d312847cd6724f829b9fcb6b3f89e
+Assets/Art/Acabamento/Caixilho de consulta.fbx	.fbx	52908	
+Assets/Art/Acabamento/Caixilho de consulta.fbx.meta	.meta	3063	4a51318060f36af46b1afa4e99788b9a
+Assets/Art/Acabamento/Calha de cabos.fbx	.fbx	62620	
+Assets/Art/Acabamento/Calha de cabos.fbx.meta	.meta	3063	3dc23f7f47707b446b17245eb7228cfc
+Assets/Art/Acabamento/Carretel com três raios.fbx	.fbx	53132	
+Assets/Art/Acabamento/Carretel com três raios.fbx.meta	.meta	3063	17a63f87ffd23c7409c833f3b1f87e52
+Assets/Art/Acabamento/Estojo de rolo de 35 mm.fbx	.fbx	45356	
+Assets/Art/Acabamento/Estojo de rolo de 35 mm.fbx.meta	.meta	3063	08d378f8b1af42d45a8e79ddb55f1657
+Assets/Art/Acabamento/Luminária de bancada.fbx	.fbx	61436	
+Assets/Art/Acabamento/Luminária de bancada.fbx.meta	.meta	3063	208978110fc80974f93ef0589597029f
+Assets/Art/Acabamento/Poltrona de espera do Aurora.fbx	.fbx	62492	
+Assets/Art/Acabamento/Poltrona de espera do Aurora.fbx.meta	.meta	3063	7e2eb4161d8369d49aed69ad9a37b778
+Assets/Art/Acabamento/Projetor temporal 16 mm.fbx	.fbx	147964	
+Assets/Art/Acabamento/Projetor temporal 16 mm.fbx.meta	.meta	3063	e3fea569ba0816b4ea6ff26bd9b1357b
+Assets/Art/Acabamento.meta	.meta	172	5fea6df47abfb1c4d96fd1723f94bcc4
 Assets/Art/Administracao/Balcao_de_Recepcao_Aurora.fbx	.fbx	140684	
 Assets/Art/Administracao/Balcao_de_Recepcao_Aurora.fbx.meta	.meta	3055	74a6072fe1328e74e980acb15406324f
 Assets/Art/Administracao/Estante_de_Dossies.fbx	.fbx	560812	
@@ -984,6 +1003,37 @@ Assets/Logos/Ícone com fundo.png.meta	.meta	3071	08e0565b055be164eaa15612ebb518
 Assets/Logos/Ícone do aplicativo.png	.png	870777	
 Assets/Logos/Ícone do aplicativo.png.meta	.meta	3071	e383fef7374595748847c82f206dda9b
 Assets/Logos.meta	.meta	172	d69d6af795e8f9748bf2d127ebdbde93
+Assets/Materials/Acabamento/Azul petróleo.mat	.mat	932	
+Assets/Materials/Acabamento/Azul petróleo.mat.meta	.meta	188	4f92ce4b43335d344a1d7ea268ebb59d
+Assets/Materials/Acabamento/Aço da agulha.mat	.mat	931	
+Assets/Materials/Acabamento/Aço da agulha.mat.meta	.meta	188	ecf8d4f527ee4a34491e5d41000dcff6
+Assets/Materials/Acabamento/Aço pintado.mat	.mat	928	
+Assets/Materials/Acabamento/Aço pintado.mat.meta	.meta	188	baf175be1eee382489c452dac8c02aaa
+Assets/Materials/Acabamento/Borracha.mat	.mat	924	
+Assets/Materials/Acabamento/Borracha.mat.meta	.meta	188	429885ed5c6dcaf4dbcd8d0b2711f0f5
+Assets/Materials/Acabamento/Bronze de oficina.mat	.mat	929	
+Assets/Materials/Acabamento/Bronze de oficina.mat.meta	.meta	188	3b76073517fca304b930a27d75b65926
+Assets/Materials/Acabamento/Carvalho de transporte.mat	.mat	935	
+Assets/Materials/Acabamento/Carvalho de transporte.mat.meta	.meta	188	d116a896245e42b40a866d6c64446ae9
+Assets/Materials/Acabamento/Carvalho escuro.mat	.mat	931	
+Assets/Materials/Acabamento/Carvalho escuro.mat.meta	.meta	188	919ae2a2187e97c4280d5671faa0ce29
+Assets/Materials/Acabamento/Estojo de oficina.mat	.mat	930	
+Assets/Materials/Acabamento/Estojo de oficina.mat.meta	.meta	188	841a0827f483e554689dc63ddc1287b3
+Assets/Materials/Acabamento/Ferro grafite.mat	.mat	928	
+Assets/Materials/Acabamento/Ferro grafite.mat.meta	.meta	188	9337bbb408339084b84c3fd98ef04b52
+Assets/Materials/Acabamento/Forro de feltro.mat	.mat	929	
+Assets/Materials/Acabamento/Forro de feltro.mat.meta	.meta	188	0d32262b6052d4747978b04aa7b85392
+Assets/Materials/Acabamento/Latão de ferragens.mat	.mat	938	
+Assets/Materials/Acabamento/Latão de ferragens.mat.meta	.meta	188	3ef31b6753ec25d43a0db1b28c6064dd
+Assets/Materials/Acabamento/Marfim de oficina.mat	.mat	931	
+Assets/Materials/Acabamento/Marfim de oficina.mat.meta	.meta	188	47a3caaf12cf95a4aa7647c6d3141671
+Assets/Materials/Acabamento/Travessa de carga azul.mat	.mat	935	
+Assets/Materials/Acabamento/Travessa de carga azul.mat.meta	.meta	188	cf4db18ea9af9c94b855b8febf381b33
+Assets/Materials/Acabamento/Travessa de carga âmbar.mat	.mat	942	
+Assets/Materials/Acabamento/Travessa de carga âmbar.mat.meta	.meta	188	e7d1627910190804b9d70bf189f0a7f0
+Assets/Materials/Acabamento/Vidro óptico.mat	.mat	930	
+Assets/Materials/Acabamento/Vidro óptico.mat.meta	.meta	188	039474b84a8622d4aa78b7ddaa653a9f
+Assets/Materials/Acabamento.meta	.meta	172	1dac7559f7e042f4fbbc3ebdd8de76a5
 Assets/Materials/Administracao/Verde de arquivo.mat	.mat	930	
 Assets/Materials/Administracao/Verde de arquivo.mat.meta	.meta	185	0d69253fc337e1148aa14065cf523556
 Assets/Materials/Administracao.meta	.meta	169	2a63bcc3eaf4d304da2f608db76360bc
@@ -1187,6 +1237,25 @@ Assets/Materials/Verde.mat.meta	.meta	185	75c09a3e78231f7a65eaee9ec21f0488
 Assets/Materials/Vinho.mat	.mat	3922	
 Assets/Materials/Vinho.mat.meta	.meta	185	94357c8118bdb9de2b89a94cf358bc91
 Assets/Materials.meta	.meta	169	f47e0a97bd92693c6e133462b2496b6c
+Assets/Prefabs/Acabamento/Base de fichário.prefab	.prefab	6882	
+Assets/Prefabs/Acabamento/Base de fichário.prefab.meta	.meta	154	c9bb02944dcda8a45ad8abe6c08485ac
+Assets/Prefabs/Acabamento/Caixa de transporte.prefab	.prefab	11295	
+Assets/Prefabs/Acabamento/Caixa de transporte.prefab.meta	.meta	154	aa222702a76723845a3afb263be887a7
+Assets/Prefabs/Acabamento/Caixilho de consulta.prefab	.prefab	5401	
+Assets/Prefabs/Acabamento/Caixilho de consulta.prefab.meta	.meta	154	4aecd7d564885404d8dc5e8023045cba
+Assets/Prefabs/Acabamento/Calha de cabos.prefab	.prefab	6138	
+Assets/Prefabs/Acabamento/Calha de cabos.prefab.meta	.meta	154	ce4dd9b031f8c7d4fa5e323172cfa429
+Assets/Prefabs/Acabamento/Carretel com três raios.prefab	.prefab	5653	
+Assets/Prefabs/Acabamento/Carretel com três raios.prefab.meta	.meta	154	69b4056bc9659b942bb88cf5a6428aaf
+Assets/Prefabs/Acabamento/Estojo de rolo de 35 mm.prefab	.prefab	4426	
+Assets/Prefabs/Acabamento/Estojo de rolo de 35 mm.prefab.meta	.meta	154	34c2d1d73635bb34ba6c2e0b96197c10
+Assets/Prefabs/Acabamento/Luminária de bancada.prefab	.prefab	5902	
+Assets/Prefabs/Acabamento/Luminária de bancada.prefab.meta	.meta	154	6930467558a579149af442d5d3ad2a8e
+Assets/Prefabs/Acabamento/Poltrona de espera do Aurora.prefab	.prefab	6150	
+Assets/Prefabs/Acabamento/Poltrona de espera do Aurora.prefab.meta	.meta	154	75276f4862e8ad144803ce463e2cf0b2
+Assets/Prefabs/Acabamento/Projetor temporal 16 mm.prefab	.prefab	12763	
+Assets/Prefabs/Acabamento/Projetor temporal 16 mm.prefab.meta	.meta	154	eb18f6168e9a7c942874d8aadae02e03
+Assets/Prefabs/Acabamento.meta	.meta	172	75da24eba8657cc449a389032981065e
 Assets/Prefabs/Administracao/Balcao_de_Recepcao_Aurora.prefab	.prefab	9103	
 Assets/Prefabs/Administracao/Balcao_de_Recepcao_Aurora.prefab.meta	.meta	151	b6291c7add04f4745969e8af3e17ad6d
 Assets/Prefabs/Administracao/Estante_de_Dossies.prefab	.prefab	27184	
@@ -1360,7 +1429,7 @@ Assets/Prefabs/Interacoes/Mecanismos/Armário de triagem.prefab	.prefab	34801
 Assets/Prefabs/Interacoes/Mecanismos/Armário de triagem.prefab.meta	.meta	151	3417eb551ee78f9459f065b29d2f8afb
 Assets/Prefabs/Interacoes/Mecanismos/Gaveta de apoio.prefab	.prefab	40675	
 Assets/Prefabs/Interacoes/Mecanismos/Gaveta de apoio.prefab.meta	.meta	151	fcf5b2c4ac98cd041a126cb9790584d3
-Assets/Prefabs/Interacoes/Mecanismos/Luminária de inspeção.prefab	.prefab	26055	
+Assets/Prefabs/Interacoes/Mecanismos/Luminária de inspeção.prefab	.prefab	28780	
 Assets/Prefabs/Interacoes/Mecanismos/Luminária de inspeção.prefab.meta	.meta	151	96924a276efc4ce40b1f2521e55fb1ef
 Assets/Prefabs/Interacoes/Mecanismos.meta	.meta	172	b901cc055a9126e47ae27aa1f4116995
 Assets/Prefabs/Interacoes.meta	.meta	169	a3bad0fb754365a4db4315621cf2417a
@@ -1369,7 +1438,7 @@ Assets/Prefabs/Interface/Painel de conversa e exame.prefab.meta	.meta	151	8aa861
 Assets/Prefabs/Interface.meta	.meta	172	688887a704f0f3f419d2363e1a67939d
 Assets/Prefabs/InventarioHUD.prefab	.prefab	36310	
 Assets/Prefabs/InventarioHUD.prefab.meta	.meta	151	3e60dbe8a4a84b4a8353bfa0184f047f
-Assets/Prefabs/Jogador.prefab	.prefab	41223	
+Assets/Prefabs/Jogador.prefab	.prefab	43443	
 Assets/Prefabs/Jogador.prefab.meta	.meta	151	097f298777fc67d1d9d6c473cb3fc81c
 Assets/Prefabs/KitCinema/Moldura Aurora.prefab	.prefab	6245	
 Assets/Prefabs/KitCinema/Moldura Aurora.prefab.meta	.meta	151	c7efb0f7fa41423bb70e042705e18669
@@ -1440,7 +1509,7 @@ Assets/Prefabs/Programa de sessão.prefab	.prefab	13738
 Assets/Prefabs/Programa de sessão.prefab.meta	.meta	151	7750f300f361782ab7c285ecd100438b
 Assets/Prefabs/Projetor de fotogramas.prefab	.prefab	36485	
 Assets/Prefabs/Projetor de fotogramas.prefab.meta	.meta	151	daff86b4d96bffbcab724dacb8763cbe
-Assets/Prefabs/Projetor.prefab	.prefab	40565	
+Assets/Prefabs/Projetor.prefab	.prefab	63335	
 Assets/Prefabs/Projetor.prefab.meta	.meta	151	4254d736e83414de4c20ca04593b02ef
 Assets/Prefabs/Próxima fase.prefab	.prefab	7287	
 Assets/Prefabs/Próxima fase.prefab.meta	.meta	151	d1be14fa46784f069d2fd38e454d6b57
@@ -1484,7 +1553,7 @@ Assets/Prefabs/Segredos/Cenas/Segredos - Cabine.prefab	.prefab	18710
 Assets/Prefabs/Segredos/Cenas/Segredos - Cabine.prefab.meta	.meta	151	b307859c243b1bc47bafeffcda508305
 Assets/Prefabs/Segredos/Cenas/Segredos - Depósito.prefab	.prefab	98031	
 Assets/Prefabs/Segredos/Cenas/Segredos - Depósito.prefab.meta	.meta	151	bd486c9d148283944aad15b367a3f716
-Assets/Prefabs/Segredos/Cenas/Segredos - Manutenção.prefab	.prefab	27719	
+Assets/Prefabs/Segredos/Cenas/Segredos - Manutenção.prefab	.prefab	29647	
 Assets/Prefabs/Segredos/Cenas/Segredos - Manutenção.prefab.meta	.meta	151	69ed4915fba77f8429a015a29909749c
 Assets/Prefabs/Segredos/Cenas/Segredos - Saguão.prefab	.prefab	18697	
 Assets/Prefabs/Segredos/Cenas/Segredos - Saguão.prefab.meta	.meta	151	e3945351b7986634a8e5aa8a7ee3e350
@@ -1535,25 +1604,25 @@ Assets/Resources/Conquistas.asset.meta	.meta	186	43a5e9967618f9a44bfa507201c7d22
 Assets/Resources/TMP Settings.asset	.asset	1589	
 Assets/Resources/TMP Settings.asset.meta	.meta	186	5756dddf08ac5c744a63411e3a37d5c4
 Assets/Resources.meta	.meta	169	c0f37dc015105ff4bb72c0a092b60197
-Assets/Scenes/Campanha/A Última Sessão.unity	.unity	736699	
+Assets/Scenes/Campanha/A Última Sessão.unity	.unity	743185	
 Assets/Scenes/Campanha/A Última Sessão.unity.meta	.meta	152	a387828ad5a0970d74cb3a502d3e66fd
-Assets/Scenes/Campanha/Administração.unity	.unity	648371	
+Assets/Scenes/Campanha/Administração.unity	.unity	651613	
 Assets/Scenes/Campanha/Administração.unity.meta	.meta	152	08f19e66191bbbbfd32e2f8eeb9d60dd
-Assets/Scenes/Campanha/Arquivo Fechado.unity	.unity	598612	
+Assets/Scenes/Campanha/Arquivo Fechado.unity	.unity	621106	
 Assets/Scenes/Campanha/Arquivo Fechado.unity.meta	.meta	152	874bec875542b1371cff69c281ada1ba
-Assets/Scenes/Campanha/Bilheteria.unity	.unity	480028	
+Assets/Scenes/Campanha/Bilheteria.unity	.unity	483068	
 Assets/Scenes/Campanha/Bilheteria.unity.meta	.meta	152	4680904f9805d13a92aa9dbf16db81e6
-Assets/Scenes/Campanha/Cabine.unity	.unity	697905	
+Assets/Scenes/Campanha/Cabine.unity	.unity	710499	
 Assets/Scenes/Campanha/Cabine.unity.meta	.meta	152	ed9b7f5260db358d8c182a1f65707de6
-Assets/Scenes/Campanha/Corredor de Serviço.unity	.unity	784278	
+Assets/Scenes/Campanha/Corredor de Serviço.unity	.unity	786126	
 Assets/Scenes/Campanha/Corredor de Serviço.unity.meta	.meta	152	d4c4a327736295792da8401ed66bf6bf
-Assets/Scenes/Campanha/Depósito.unity	.unity	638545	
+Assets/Scenes/Campanha/Depósito.unity	.unity	648533	
 Assets/Scenes/Campanha/Depósito.unity.meta	.meta	152	530f7e9186a64bc25b8fe0d27f09fb41
-Assets/Scenes/Campanha/Manutenção.unity	.unity	572886	
+Assets/Scenes/Campanha/Manutenção.unity	.unity	576375	
 Assets/Scenes/Campanha/Manutenção.unity.meta	.meta	152	60d56d560d09b59b67c73eaaa6b229c9
-Assets/Scenes/Campanha/Saguão.unity	.unity	733859	
+Assets/Scenes/Campanha/Saguão.unity	.unity	744794	
 Assets/Scenes/Campanha/Saguão.unity.meta	.meta	152	7b6a854f1ec65840173d40bebc30574e
-Assets/Scenes/Campanha/Sala 2.unity	.unity	621518	
+Assets/Scenes/Campanha/Sala 2.unity	.unity	626928	
 Assets/Scenes/Campanha/Sala 2.unity.meta	.meta	152	0193fbd096814c32ec43e081341bdb9e
 Assets/Scenes/Campanha.meta	.meta	169	a83d38b0795c28c801430db0998da6d4
 Assets/Scenes/Menu Principal.unity	.unity	423248	
@@ -1776,15 +1845,17 @@ Assets/Scripts/Player/InventoryControls.cs	.cs	1927
 Assets/Scripts/Player/InventoryControls.cs.meta	.meta	240	df1da66a62f8409899305ce57e1da099
 Assets/Scripts/Player/InventoryItem.cs	.cs	371	
 Assets/Scripts/Player/InventoryItem.cs.meta	.meta	240	f0c6e6cfbf9d4a159ebdd022afdf9f80
+Assets/Scripts/Player/LiaContactPose.cs	.cs	6764	
+Assets/Scripts/Player/LiaContactPose.cs.meta	.meta	59	3ee1ea46cd5cabd4e8e5ee9ec0991897
 Assets/Scripts/Player/LiaFlashlightGrip.cs	.cs	3140	
 Assets/Scripts/Player/LiaFlashlightGrip.cs.meta	.meta	59	69319c9a3c3f09f49b55af281c69616b
-Assets/Scripts/Player/LiaGestures.cs	.cs	3097	
+Assets/Scripts/Player/LiaGestures.cs	.cs	3167	
 Assets/Scripts/Player/LiaGestures.cs.meta	.meta	60	4a15b49c5c404f84996f96e7666aedfe
 Assets/Scripts/Player/LiaLocomotion.cs	.cs	1519	
 Assets/Scripts/Player/LiaLocomotion.cs.meta	.meta	60	5d47c0345985454daff72fd448c409fc
 Assets/Scripts/Player/PlayerFlashlight.cs	.cs	2220	
 Assets/Scripts/Player/PlayerFlashlight.cs.meta	.meta	240	a7d626de0a9da4ac750b3fc4701db32c
-Assets/Scripts/Player/PlayerInteraction.cs	.cs	3486	
+Assets/Scripts/Player/PlayerInteraction.cs	.cs	3765	
 Assets/Scripts/Player/PlayerInteraction.cs.meta	.meta	240	e58430e71f905f3943207f83e4715042
 Assets/Scripts/Player/PlayerInventory.cs	.cs	3690	
 Assets/Scripts/Player/PlayerInventory.cs.meta	.meta	240	965d0b4b581a469a9c0177f1109253c8
@@ -1792,7 +1863,7 @@ Assets/Scripts/Player/PlayerMovementAudio.cs	.cs	4471
 Assets/Scripts/Player/PlayerMovementAudio.cs.meta	.meta	240	269f38f63ce74e35add1e11b6a1af014
 Assets/Scripts/Player/PlayerRaycast.cs	.cs	1748	
 Assets/Scripts/Player/PlayerRaycast.cs.meta	.meta	60	a43add8e62c57f94fb5e5ae1ae0bc8b3
-Assets/Scripts/Player/PushRigidbody.cs	.cs	1515	
+Assets/Scripts/Player/PushRigidbody.cs	.cs	2412	
 Assets/Scripts/Player/PushRigidbody.cs.meta	.meta	240	0749b6eb02c445b67cd2eb97cb4038c0
 Assets/Scripts/Player.meta	.meta	169	67d531609d0a56057cfeabc9cdefb751
 Assets/Scripts/Progressao/AchievementCatalog.cs	.cs	2885	
@@ -1914,7 +1985,7 @@ Assets/Settings/DefaultVolumeProfile.asset	.asset	18779
 Assets/Settings/DefaultVolumeProfile.asset.meta	.meta	189	ab09877e2e707104187f6f83e2f62510
 Assets/Settings/Mobile_Renderer.asset	.asset	2499	
 Assets/Settings/Mobile_Renderer.asset.meta	.meta	189	65bc7dbf4170f435aa868c779acfb082
-Assets/Settings/Mobile_RPAsset.asset	.asset	4876	
+Assets/Settings/Mobile_RPAsset.asset	.asset	4875	
 Assets/Settings/Mobile_RPAsset.asset.meta	.meta	189	5e6cbd92db86f4b18aec3ed561671858
 Assets/Settings/PC_Renderer.asset	.asset	3186	
 Assets/Settings/PC_Renderer.asset.meta	.meta	189	f288ae1f4751b564a96ac7587541f7a2
@@ -1934,20 +2005,20 @@ Assets/Shaders/CinemaToon.shader.meta	.meta	201	74eaf236f1724d2b88ed371d8c526cde
 Assets/Shaders/CinemaToonForward.hlsl	.hlsl	3321	
 Assets/Shaders/CinemaToonForward.hlsl.meta	.meta	158	41e8c678d1164f30bd7a1b86cd019f3f
 Assets/Shaders.meta	.meta	169	169e6056b87d477ebd8f6aa88e9fefc8
-Assets/Textures/Sala2/FotogramaCorredor.png	.png	246653	
+Assets/Textures/Sala2/FotogramaCorredor.png	.png	302382	
 Assets/Textures/Sala2/FotogramaCorredor.png.meta	.meta	3150	cfeb1cba3b45918d666b75f30669863a
-Assets/Textures/Sala2/FotogramaDesfocado.png	.png	84758	
+Assets/Textures/Sala2/FotogramaDesfocado.png	.png	267819	
 Assets/Textures/Sala2/FotogramaDesfocado.png.meta	.meta	3150	616e6202857069877ba55f77351ade7d
-Assets/Textures/Sala2/FotogramaEntrega.png	.png	255467	
+Assets/Textures/Sala2/FotogramaEntrega.png	.png	343864	
 Assets/Textures/Sala2/FotogramaEntrega.png.meta	.meta	3150	a32297d62b0f55d11e698f15646850af
 Assets/Textures/Sala2.meta	.meta	169	f4db8bf559d170596ef09aa2ddee7290
-Assets/Textures/UltimaSessao/Helena.png	.png	208905	
+Assets/Textures/UltimaSessao/Helena.png	.png	322831	
 Assets/Textures/UltimaSessao/Helena.png.meta	.meta	3150	5859b6ab657c22cf239ce806817c199d
-Assets/Textures/UltimaSessao/Ines.png	.png	206896	
+Assets/Textures/UltimaSessao/Ines.png	.png	323480	
 Assets/Textures/UltimaSessao/Ines.png.meta	.meta	3150	9ab72b076460662ee371d88ca6a964a8
-Assets/Textures/UltimaSessao/Marta.png	.png	209092	
+Assets/Textures/UltimaSessao/Marta.png	.png	322452	
 Assets/Textures/UltimaSessao/Marta.png.meta	.meta	3150	662c9b5a3a04a77b40667fcf833db176
-Assets/Textures/UltimaSessao/Orlando.png	.png	207881	
+Assets/Textures/UltimaSessao/Orlando.png	.png	333228	
 Assets/Textures/UltimaSessao/Orlando.png.meta	.meta	3150	bbf6021e4a9f238e25baf72d16e9810d
 Assets/Textures/UltimaSessao.meta	.meta	169	038749d8f65b37831985c48248e75cc9
 Assets/Textures.meta	.meta	169	abf35efbb631b8f12f7a7e8fad5d6233
@@ -1967,6 +2038,10 @@ Assets/TutorialInfo/StyleSheets/ReadmeEditorLight.uss	.uss	34
 Assets/TutorialInfo/StyleSheets/ReadmeEditorLight.uss.meta	.meta	305	69e7ab73923f93149821ac3a88b84856
 Assets/TutorialInfo/StyleSheets.meta	.meta	193	5a9bcd70e6a4b4b05badaa72e827d8e0
 Assets/TutorialInfo.meta	.meta	172	ba062aa6c92b140379dbc06b43dd3b9b
+Arte/Acabamento/Filme restaurado do Cine Aurora.blend	.blend	916664	
+Arte/Acabamento/modelar_cine_aurora.py	.py	12826	
+Arte/Acabamento/montar_projecoes.py	.py	13202	
+Arte/Acabamento/Oficina do Cine Aurora.blend	.blend	186282	
 Arte/Administracao/Administracao_Aurora.blend	.blend	175436	
 Arte/Arquivo/Arquivo_Fechado_Aurora.blend	.blend	208420	
 Arte/Audio/gerar-ambiencias.cjs	.cjs	4881	

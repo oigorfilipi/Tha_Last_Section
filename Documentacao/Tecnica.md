@@ -2,7 +2,7 @@
 
 **Documento técnico e caderno de apresentação**
 Projeto de Jogos Digitais II · UNITRI · Entrega V2
-Versão do projeto v1.145 · 02/12/2026
+Versão do projeto v1.146 · 02/12/2026
 Equipe InFyx
 
 ## Como estudar o projeto
@@ -190,6 +190,22 @@ Para medir a geometria, ligue Gizmos e use o centro de A1 em X −2,74 e Z −1,
 5. Ao reproduzir uma derrota e um reinício, observe relógio, fragmentos, posição e memória depois de recarregar. Ao reproduzir Novo Jogo, confirme o escopo da campanha e observe Conquistas e Coleção em um perfil de ensaio.
 
 ## Produção de recursos
+
+### Acabamento editável e arquivos originais
+
+Abra `Arte/Acabamento/Oficina do Cine Aurora.blend` para editar as nove coleções de modelos. O exportador usa tamanho real, origem de montagem e materiais por peça. Na Unity, as malhas ficam em `Assets/Art/Acabamento`. `Assets/Prefabs/Acabamento` reúne as montagens e referencia `Assets/Materials/Acabamento`. Para revisar encaixes, compare a nova malha com o colisor e seu pivô. Nas caixas do Depósito, o Rigidbody e o encaixe originais ficam na raiz e o modelo acompanha a carga.
+
+No projetor temporal, os carretéis ficam nos pivôs animados. A carcaça e a objetiva formam a parte estática. A luminária conserva o interruptor compartilhado, com luz e vidro emissivo junto ao refletor. No Corredor, use a hierarquia de `Corredor principal` para verificar suportes, faixa de travessia e recuo da luminária.
+
+### Contato das mãos de Lia
+
+`PlayerInteraction.cs` transmite a face atingida pelo raio da câmera ao gesto aprovado. `LiaGestures.cs` inicia o estado de alcance, pressão ou coleta na camada **Gestos** de `Lia_Corpo.controller`. Os clipes `Corpo_Alcancar.anim`, `Corpo_Pressionar.anim` e `Corpo_Coletar.anim` têm seis chaves na propriedade **Contact Weight**. Elas determinam quando a mão se aproxima da superfície e quando volta à postura do clipe.
+
+`LiaContactPose.cs` fica no Animator do prefab `Jogador`. Calcula cotovelos e pulsos a partir do comprimento dos ossos e da face atingida, com limites de alcance e rotação. Ao empurrar, `PushRigidbody` fornece o contato da cápsula com o corpo móvel. A pose acompanha a superfície e inclina o torso. A lanterna ocupa a mão direita e deixa a esquerda livre. Para estudar no Inspector, compare a postura base na janela **Animation** com a pose aplicada em Play Mode.
+
+### Fontes das projeções
+
+`Arte/Acabamento/Filme restaurado do Cine Aurora.blend` reúne as sete cenas de renderização. Os scripts `montar_projecoes.py` e `modelar_cine_aurora.py` geram as fontes com os adereços e o elenco locais. Os sete PNGs ficam em `Assets/Textures/Sala2` e `Assets/Textures/UltimaSessao`. Os vínculos estão nos casos de Sala 2 e A Última Sessão. O caderno do Saguão usa o fotograma correto da Sala 2. [Registro de validação](../Docs/VALIDACAO_ARTE_V1_146.md)
 
 ### Arte e animação
 
@@ -416,6 +432,7 @@ As cópias anteriores ficam na pasta **Backups** ao lado de `My project`. O arqu
 | [Scripts/Player/InventoryItem.cs](../Assets/Scripts/Player/InventoryItem.cs) | Componente auxiliar de Player. Confira os vínculos de Inspector ou as chamadas abaixo. | Campos e ciclo de vida do componente |
 | [Scripts/Player/LiaFlashlightGrip.cs](../Assets/Scripts/Player/LiaFlashlightGrip.cs) | Ajusta os ossos do braço direito para a lanterna e limita a origem do feixe junto à parede. | LateUpdate / TurnBone |
 | [Scripts/Player/LiaGestures.cs](../Assets/Scripts/Player/LiaGestures.cs) | Liga alcance, pressão e coleta à camada de gestos de Lia. | Play / CollectItem / Cancel |
+| [Scripts/Player/LiaContactPose.cs](../Assets/Scripts/Player/LiaContactPose.cs) | Resolve cotovelos, pulsos e contato da pose de empurrão. | BeginContact / LateUpdate / Solve |
 | [Scripts/Player/LiaLocomotion.cs](../Assets/Scripts/Player/LiaLocomotion.cs) | Atualiza os parâmetros do Animator pelo movimento real da cápsula. | Update / FaceForward |
 | [Scripts/Player/PlayerFlashlight.cs](../Assets/Scripts/Player/PlayerFlashlight.cs) | Equipa a ferramenta, controla a luz e testa alcance, cone e oclusão. | TryCollect / ApplyEquipped / Toggle / Illuminates |
 | [Scripts/Player/PlayerInteraction.cs](../Assets/Scripts/Player/PlayerInteraction.cs) | Componente auxiliar de Player. Confira os vínculos de Inspector ou as chamadas abaixo. | Use / GetOptionalTarget / GetExtraTarget |
@@ -679,5 +696,8 @@ O histórico lista os commits de implementação até a entrada da base v1.142. 
 | 02/12/2026 | [a2c3e6a](https://github.com/oigorfilipi/Tha_Last_Section/commit/a2c3e6a) | [Correção] Encerrar ações opcionais ao sair da fase - v1.141.1 |
 | 02/12/2026 | [7ed3afe](https://github.com/oigorfilipi/Tha_Last_Section/commit/7ed3afe) | [Entrega] Registrar a configuração jogável local da V2 - v1.142 |
 | 02/12/2026 | [fd667ba](https://github.com/oigorfilipi/Tha_Last_Section/commit/fd667ba) | [Entrega] Reorganização dos Assets, marca, README e documentação da v1.143 |
+| 02/12/2026 | b2695e5 | v1.144. Corpo e empunhadura de Lia, labirinto do Corredor e revisão do playtest. |
+| 02/12/2026 | eb76f29 | v1.145. NPCs em posição fixa, montagem do cenário e registro da gaveta oculto até a abertura. |
+| 02/12/2026 | v1.146 | Modelos Blender do Cine Aurora, correções da Manutenção e do Corredor, contato das mãos e fotogramas restaurados. |
 
 [Tags anotadas](https://github.com/oigorfilipi/Tha_Last_Section/tags)

@@ -4,7 +4,7 @@
 
 **Game Design Document**
 Projeto de Jogos Digitais II · UNITRI · Entrega V2
-Versão do projeto v1.145 · 02/12/2026
+Versão do projeto v1.146 · 02/12/2026
 Equipe InFyx
 
 ## Conceito e público
@@ -231,6 +231,18 @@ O feixe revela a tinta no cone e dentro do alcance quando a parede não corta su
 - Na Administração e no final, peça que a pessoa relate o que contradiz o acidente e para que serve cada rolo. A tela de vitória comprova a solução, e a explicação da pessoa verifica se as provas foram compreendidas.
 
 ## Arte, áudio e interface
+
+### Acabamento do Cine Aurora
+
+A bomboniere estabelece a linguagem dos objetos do cinema. A silhueta vem primeiro e os detalhes indicam como cada peça funciona. O projetor tem carcaça, objetiva e carretéis, a luminária tem haste articulada e refletor, e as caixas de transporte têm cantoneiras e fechos. Na Cabine e na Bilheteria, o mobiliário organiza o trabalho da equipe. No Arquivo, as latas estampadas têm ficha e presilhas, enquanto as poltronas do Saguão delimitam a espera ao lado da bomboniere.
+
+No Corredor, as tubulações acompanham a arquitetura e a sinalização de piso indica a entrada de serviço. O percurso escuro continua exigindo exploração e leitura de três marcas com a lanterna. Na Manutenção, a agulha de alinhamento fica na superfície da bancada iluminada, perto do abajur. A posição associa a relíquia ao trabalho de inspeção.
+
+### O filme dentro do jogo
+
+Na Sala 2, a projeção permite distinguir três resultados. O corredor vazio pertence a outro trecho. A entrega desfocada aponta para a lente errada. A lente de 50 mm e o fotograma 17 revelam Helena entregando a lata a Inês às 22h17. Marta, de casaco claro, observa atrás do visor. Lia consulta esse mesmo fotograma no Saguão para confirmar quem viu a troca.
+
+Na sequência final, Orlando e Marta aparecem no rolo A. Inês e Helena completam o rolo B. São quatro planos de depoimentos com as falas já escritas. Cada plano associa a pessoa ao lugar que ocupa na história do cinema. A ordem mantém a revelação sobre a preservação do filme e encerra a investigação de Lia. Os planos foram encenados com o elenco do jogo e renderizados em preto e branco. [Produção e validação](../Docs/VALIDACAO_ARTE_V1_146.md)
 
 O cenário usa proporções de cinema, baixo número de polígonos, formas legíveis e materiais Toon. Poltronas, pórticos, balcões, estantes e equipamentos ajudam a localizar setores. O Presente usa uma base fria. O Passado usa monocromia e contraste de iluminação. Placas, formas dos botões e etiquetas preservam a leitura entre as épocas.
 
