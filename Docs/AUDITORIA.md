@@ -527,3 +527,5 @@ A v1.76 estendeu o kit e o contraste temporal a A Última Sessão. As dez fases 
 **Iluminação, terror e efeitos v1.138.** As onze cenas da build abriram sem componentes com scripts ausentes. O Windows registrou 40 combinações de fase, preset e época. Os ensaios conferiram os mecanismos, o Corredor, a pausa e a retomada. Duas passagens da campanha chegaram a 10/10 memórias, confirmadas em outro processo. [Registro](VALIDACAO_ATMOSFERA_V1_138.md)
 
 **Narrativa e cutscenes v1.139.** As Timelines da abertura, da transição e da câmera final foram integradas. O Windows conferiu os vinte vestígios, nas dez fases e nos dois presets. A campanha chegou ao epílogo em duas passagens completas. [Validação](VALIDACAO_NARRATIVA_V1_139.md)
+
+**NPCs e interações opcionais v1.140.** Oito personagens com diálogo opcional, sete rotinas com deslocamento e 21 ações testadas nos dois presets. A mira e a liberação do controle passaram nos ensaios de conversa, assento, exame e mecanismos. Marta passou pela conversa da investigação no executável. [Validação](VALIDACAO_NPCS_V1_140.md)

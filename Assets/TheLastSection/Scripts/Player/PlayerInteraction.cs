@@ -10,6 +10,7 @@ namespace TheLastSection
         [SerializeField, Min(0.1f)] private float interactionDistance = 3f;
         [SerializeField] private Collider extraInteractionArea;
 
+        private readonly RaycastHit[] optionalHits = new RaycastHit[8];
         private InputAction interact;
         private PlayerRaycast playerRaycast;
         private LiaGestures gestures;
@@ -33,7 +34,8 @@ namespace TheLastSection
             var ray = new Ray(view.position, view.forward);
             var hitSolid = playerRaycast.TryHit(ray, interactionDistance, out var hit);
             var target = hitSolid ? hit.collider.GetComponentInParent<CinemaInteractable>() : null;
-            target = GetExtraTarget(ray, hitSolid ? hit.distance : interactionDistance) ?? target;
+            var reach = hitSolid ? hit.distance : interactionDistance;
+            target = GetExtraTarget(ray, reach) ?? target ?? GetOptionalTarget(ray, reach);
             if (target == null)
                 return;
 
@@ -46,6 +48,31 @@ namespace TheLastSection
         {
             if (target.InteractWithGesture() is LiaGesture gesture)
                 gestures?.Play(gesture);
+        }
+
+        private CinemaInteractable GetOptionalTarget(Ray ray, float maxDistance)
+        {
+            var hits = optionalHits;
+            var count = Physics.RaycastNonAlloc(ray, hits, maxDistance, Physics.DefaultRaycastLayers, QueryTriggerInteraction.Collide);
+            if (count == hits.Length)
+            {
+                hits = Physics.RaycastAll(ray, maxDistance, Physics.DefaultRaycastLayers, QueryTriggerInteraction.Collide);
+                count = hits.Length;
+            }
+
+            CinemaInteractable nearest = null;
+            for (var index = 0; index < count; index++)
+            {
+                var hit = hits[index];
+                if (hit.distance > maxDistance || !hit.collider.isTrigger ||
+                    !hit.collider.TryGetComponent<OptionalTarget>(out var candidate) ||
+                    candidate.Action == null || !candidate.Action.isActiveAndEnabled)
+                    continue;
+
+                nearest = candidate.Action;
+                maxDistance = hit.distance;
+            }
+            return nearest;
         }
 
         private CinemaInteractable GetExtraTarget(Ray ray, float maxDistance)

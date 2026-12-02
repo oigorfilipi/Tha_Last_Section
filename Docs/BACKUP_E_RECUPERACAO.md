@@ -231,3 +231,8 @@ Em 02/12/2026, `I:\1 - Projetos Pessoais\Jogos\ProvaGabriel-V2\TheLastSection-Re
 ## Cópia anterior à narrativa v1.139
 
 Em 02/12/2026, `I:\1 - Projetos Pessoais\Jogos\ProvaGabriel-V2\TheLastSection-Restore-v1.138-Pre-Narrativa` preservou o commit `88cfe14` (`v1.138`), o histórico e as edições locais. A cópia contém **7.537 arquivos** e **251.541.052 bytes**. Os hashes, a árvore de trabalho e a integridade do Git foram conferidos.
+
+
+## Cópia anterior ao elenco v1.140
+
+Em 02/12/2026, `I:\1 - Projetos Pessoais\Jogos\ProvaGabriel-V2\TheLastSection-Restore-v1.139-Pre-NPCs` preservou o commit `4f34126` (`v1.139`), o histórico e as edições locais. Os **7.669 arquivos** somam **259.223.425 bytes**. A comparação SHA-256, a árvore de trabalho e a integridade do Git foram conferidas.

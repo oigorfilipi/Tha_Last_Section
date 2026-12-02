@@ -27,7 +27,7 @@ namespace TheLastSection
 
         private void Update()
         {
-            if (PauseMenu.BlocksGameplayInput)
+            if (PauseMenu.BlocksOptionalInput)
                 return;
 
             var hasMovement = movement.isActiveAndEnabled;
@@ -45,6 +45,8 @@ namespace TheLastSection
                 body.transform.localRotation = Quaternion.RotateTowards(body.transform.localRotation, facing, 720f * Time.deltaTime);
             }
         }
+
+        internal void FaceForward() => body.transform.localRotation = bodyRestRotation;
 
         private static void Apply(Animator animator, float speed, bool crouched, bool grounded)
         {

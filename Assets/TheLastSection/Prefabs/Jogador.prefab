@@ -20,6 +20,7 @@ GameObject:
   - component: {fileID: 1041}
   - component: {fileID: 4233849264002954731}
   - component: {fileID: 1183568970419420846}
+  - component: {fileID: 4754075038146143521}
   m_Layer: 0
   m_Name: "Jogador"
   m_TagString: Player
@@ -1510,3 +1511,43 @@ MonoBehaviour:
   body: {fileID: 373175141741583986}
   hands: {fileID: 2602807294978513026}
   flashlight: {fileID: 2214}
+--- !u!114 &4754075038146143521
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1001}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f7e3c1cb2375b2142aee0bce7dfc483c, type: 3}
+  m_Name:
+  m_EditorClassIdentifier: Assembly-CSharp::TheLastSection.PlayerOptionalActions
+  panelPrefab: {fileID: 395571643098601659, guid: 8aa861b49f0a7a344997c50d83fe3350, type: 3}
+  viewPivot: {fileID: 1004}
+  body: {fileID: 373175141741583986}
+  seatMotion:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0
+      outWeight: 0
+    - serializedVersion: 3
+      time: 1
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0
+      outWeight: 0
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  motionSeconds: 0.42

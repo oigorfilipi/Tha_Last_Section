@@ -2,6 +2,10 @@
 
 O prefab **Menu de pausa** da v1.136 inclui o cartão de confirmação e os botões editáveis pelo Inspector. [Pausa e validação](../Docs/VALIDACAO_PAUSA_V1_136.md)
 
+## Elenco e interações opcionais v1.140
+
+O componente OptionalTarget acrescenta alvos de gatilho atrás da verificação do cenário e das interações da campanha. PlayerOptionalActions controla conversas, exames e a entrada e saída de assentos no prefab Jogador. Os mecanismos usam Animator e áudio posicional. Cada rotina combina o ponto principal, uma estação opcional, os clipes e o tempo de espera. [Como editar e testar](../Docs/VALIDACAO_NPCS_V1_140.md)
+
 ## Sequências narrativas v1.139
 
 O pacote Timeline 6.6.0 é fixado no manifesto. Os PlayableDirectors de abertura e exibição usam o tempo do jogo e acompanham a pausa. A exibição reaproveita os tempos e as legendas do caso da fase. A transição de capítulo usa tempo real e um prefab com a curva de fade. Os vestígios usam canvases de mundo sem colisores. [Como editar](../Docs/VALIDACAO_NARRATIVA_V1_139.md#edição-no-unity)

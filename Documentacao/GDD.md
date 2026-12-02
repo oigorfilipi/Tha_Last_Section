@@ -32,7 +32,7 @@ Na v1.139, dois cartões e uma tomada da Cabine introduzem a história antes de 
 | Helena | Projecionista do Aurora. Usa o rolo de reserva para manter a sessão e ganhar tempo para salvar o original. |
 | Inês | Funcionária da bilheteria. Transporta o original e deixa um registro que permite seguir a rota de retirada. |
 
-As fontes e os prefabs de Helena e Inês têm os gestos Conferir a lata e Conferir o canhoto. O encaixe como NPC e as interações pertencem à etapa de personagens. [Modelos e clipes](../Docs/FECHAMENTO_V1_137.md#arte-e-componentes-editáveis)
+Helena e Inês conversam opcionalmente com Lia no Passado da Cabine e da Bilheteria. A v1.140 também apresenta Raul na Manutenção, Davi no posto do Corredor, Orlando na Sala 2, Joana e Nora no Saguão e Samuel na Administração. A equipe e o público comentam o cotidiano do Aurora. [Elenco e interações](../Docs/VALIDACAO_NPCS_V1_140.md)
 
 ### História de cada fase
 

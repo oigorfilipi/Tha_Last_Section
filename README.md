@@ -4,6 +4,10 @@ The Last Section é um quebra-cabeça 3D em primeira pessoa. Num cinema abandona
 
 O projeto é desenvolvido para a V2 de Projeto de Jogos Digitais II da UNITRI. O alvo é Windows e a direção visual é low poly.
 
+## NPCs e interações opcionais — v1.140
+
+O Passado tem oito novos personagens conversáveis. Nas dez fases, é possível examinar objetos e documentos, usar mobiliário e acionar mecanismos opcionais. [Elenco, controles e edição](Docs/VALIDACAO_NPCS_V1_140.md)
+
 ## Narrativa e cutscenes — v1.139
 
 Novo Jogo abre com dois cartões e uma tomada da Cabine. Os vestígios das dez fases mudam com a época. Os depoimentos finais têm câmera em movimento e um botão para pular ao epílogo. [Sequências, edição e validação](Docs/VALIDACAO_NARRATIVA_V1_139.md)

@@ -4,6 +4,7 @@ Atualizado em **02/12/2026**. Projeto: `I:/1 - Projetos Pessoais/Jogos/ProvaGabr
 
 ## Ponto exato de retomada
 
+- **NPCs e interações opcionais · v1.140.** Oito personagens conversáveis e 21 ações opcionais nas dez fases. A mira, a retomada de controle e o depoimento de Marta passaram no Windows. [Validação](VALIDACAO_NPCS_V1_140.md)
 - **Narrativa e cutscenes · v1.139.** Três Timelines editáveis e vestígios no Presente e no Passado das dez fases. Abertura e exibição puláveis. Duas passagens completas com 10/10 memórias. [Sequências e validação](VALIDACAO_NARRATIVA_V1_139.md)
 - **Iluminação, terror e efeitos · v1.138.** Dez fases com atmosfera editável, penumbra, relé temporal e luz dos mecanismos. A campanha completou 10/10 memórias nos dois presets. A percepção de tensão com jogadores integra o ensaio presencial. [Validação Windows](VALIDACAO_ATMOSFERA_V1_138.md)
 - **Fechamento técnico · v1.137.** Duas passagens completas, 20 medições Windows e os recursos de arte e áudio das frentes priorizadas. A aceitação presencial fica pendente. [Resultados](FECHAMENTO_V1_137.md)
@@ -484,7 +485,7 @@ Estimativas de escopo restante, a partir dos critérios de cada etapa do [Roadma
 | Modelagem e animações | 0% | Lanterna, fontes do piloto, personagens da equipe e clipes dos mecanismos conferidos. |
 | Lia · Personagem jogável | 0% | Movimento, agachamento, salto e mãos com a lanterna conferidos no Windows. |
 | Iluminação, terror e efeitos | 0% | Implementação e ensaios técnicos concluídos nas dez fases. A percepção de tensão com jogadores integra o polimento presencial. [Resultados](VALIDACAO_ATMOSFERA_V1_138.md) |
-| NPCs e interações opcionais | 90% | Conferir a conversa de Marta no executável e adicionar os outros personagens, diálogos e gestos de mobiliário. |
+| NPCs e interações opcionais | 0% | Oito diálogos, 21 ações opcionais e o depoimento de Marta validados no Windows nos dois presets. [Resultados](VALIDACAO_NPCS_V1_140.md) |
 | Narrativa e cutscenes | 0% | Abertura, passagens, vestígios e conclusão tecnicamente validados. A compreensão do enredo em sessões com jogadores entra no polimento presencial. [Resultados](VALIDACAO_NARRATIVA_V1_139.md) |
 | Segredos, relíquias e conquistas | 43% | Distribuir novas relíquias, expandir as condições de exploração e puzzles e validar o catálogo ampliado. |
 | Interface e apresentação | 0% | Fluxo, foco e apresentação Windows preparados e verificados. O ensaio presencial entra no polimento. |

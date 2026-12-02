@@ -27,7 +27,8 @@ namespace TheLastSection
         private GameObject previousSelection;
 
         public static bool IsPaused { get; private set; }
-        public static bool BlocksGameplayInput => IsPaused || Time.frameCount == resumeFrame;
+        public static bool BlocksGameplayInput => BlocksOptionalInput || PlayerOptionalActions.HoldsInput;
+        internal static bool BlocksOptionalInput => IsPaused || Time.frameCount == resumeFrame;
 
         [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.SubsystemRegistration)]
         private static void ResetState()
