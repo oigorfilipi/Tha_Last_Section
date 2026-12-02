@@ -17549,6 +17549,47 @@ RectTransform:
   m_CorrespondingSourceObject: {fileID: 7784049047905095497, guid: 5e42933cd2878b54583138a1b6184556, type: 3}
   m_PrefabInstance: {fileID: 1453951132}
   m_PrefabAsset: {fileID: 0}
+--- !u!1001 &1382600001
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 5740719679422583592, guid: b126f2cbeef191c4d9c83ae74ccfee71, type: 3}
+      propertyPath: equipmentReady
+      value:
+      objectReference: {fileID: 1337}
+    - target: {fileID: 5740719679422583592, guid: b126f2cbeef191c4d9c83ae74ccfee71, type: 3}
+      propertyPath: pastFill
+      value: 0.63
+      objectReference: {fileID: 0}
+    - target: {fileID: 5740719679422583592, guid: b126f2cbeef191c4d9c83ae74ccfee71, type: 3}
+      propertyPath: backgroundLamps.Array.size
+      value: 4
+      objectReference: {fileID: 0}
+    - target: {fileID: 5740719679422583592, guid: b126f2cbeef191c4d9c83ae74ccfee71, type: 3}
+      propertyPath: backgroundLamps.Array.data[0]
+      value:
+      objectReference: {fileID: 1176}
+    - target: {fileID: 5740719679422583592, guid: b126f2cbeef191c4d9c83ae74ccfee71, type: 3}
+      propertyPath: backgroundLamps.Array.data[1]
+      value:
+      objectReference: {fileID: 1182}
+    - target: {fileID: 5740719679422583592, guid: b126f2cbeef191c4d9c83ae74ccfee71, type: 3}
+      propertyPath: backgroundLamps.Array.data[2]
+      value:
+      objectReference: {fileID: 301507}
+    - target: {fileID: 5740719679422583592, guid: b126f2cbeef191c4d9c83ae74ccfee71, type: 3}
+      propertyPath: backgroundLamps.Array.data[3]
+      value:
+      objectReference: {fileID: 301510}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: b126f2cbeef191c4d9c83ae74ccfee71, type: 3}
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0
@@ -17563,6 +17604,7 @@ SceneRoots:
   - {fileID: 1489}
   - {fileID: 188800002}
   - {fileID: 1921612061}
+  - {fileID: 1382600001}
 --- !u!1 &580882439
 GameObject:
   m_ObjectHideFlags: 0

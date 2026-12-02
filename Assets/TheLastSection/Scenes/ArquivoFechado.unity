@@ -18490,6 +18490,71 @@ RectTransform:
   m_CorrespondingSourceObject: {fileID: 7784049047905095497, guid: 5e42933cd2878b54583138a1b6184556, type: 3}
   m_PrefabInstance: {fileID: 677296876}
   m_PrefabAsset: {fileID: 0}
+--- !u!1001 &1382600001
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 3302329575115243257, guid: 6902972b0cc597046bacc1c7f87d748c, type: 3}
+      propertyPath: equipmentReady
+      value:
+      objectReference: {fileID: 2503}
+    - target: {fileID: 3302329575115243257, guid: 6902972b0cc597046bacc1c7f87d748c, type: 3}
+      propertyPath: pastFill
+      value: 0.46
+      objectReference: {fileID: 0}
+    - target: {fileID: 3302329575115243257, guid: 6902972b0cc597046bacc1c7f87d748c, type: 3}
+      propertyPath: backgroundLamps.Array.size
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: 3302329575115243257, guid: 6902972b0cc597046bacc1c7f87d748c, type: 3}
+      propertyPath: backgroundLamps.Array.data[0]
+      value:
+      objectReference: {fileID: 2297}
+    - target: {fileID: 3302329575115243257, guid: 6902972b0cc597046bacc1c7f87d748c, type: 3}
+      propertyPath: backgroundLamps.Array.data[1]
+      value:
+      objectReference: {fileID: 2300}
+    - target: {fileID: 3302329575115243257, guid: 6902972b0cc597046bacc1c7f87d748c, type: 3}
+      propertyPath: backgroundLamps.Array.data[2]
+      value:
+      objectReference: {fileID: 2306}
+    - target: {fileID: 3302329575115243257, guid: 6902972b0cc597046bacc1c7f87d748c, type: 3}
+      propertyPath: backgroundLamps.Array.data[3]
+      value:
+      objectReference: {fileID: 58112869}
+    - target: {fileID: 3302329575115243257, guid: 6902972b0cc597046bacc1c7f87d748c, type: 3}
+      propertyPath: backgroundLamps.Array.data[4]
+      value:
+      objectReference: {fileID: 268222953}
+    - target: {fileID: 3302329575115243257, guid: 6902972b0cc597046bacc1c7f87d748c, type: 3}
+      propertyPath: backgroundLamps.Array.data[5]
+      value:
+      objectReference: {fileID: 1425176451}
+    - target: {fileID: 3302329575115243257, guid: 6902972b0cc597046bacc1c7f87d748c, type: 3}
+      propertyPath: backgroundLamps.Array.data[6]
+      value:
+      objectReference: {fileID: 1576376776}
+    - target: {fileID: 3302329575115243257, guid: 6902972b0cc597046bacc1c7f87d748c, type: 3}
+      propertyPath: backgroundLamps.Array.data[7]
+      value:
+      objectReference: {fileID: 1785506866}
+    - target: {fileID: 3302329575115243257, guid: 6902972b0cc597046bacc1c7f87d748c, type: 3}
+      propertyPath: backgroundLamps.Array.data[8]
+      value:
+      objectReference: {fileID: 1848250704}
+    - target: {fileID: 3302329575115243257, guid: 6902972b0cc597046bacc1c7f87d748c, type: 3}
+      propertyPath: backgroundLamps.Array.data[9]
+      value:
+      objectReference: {fileID: 1916545380}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 6902972b0cc597046bacc1c7f87d748c, type: 3}
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0
@@ -18504,3 +18569,4 @@ SceneRoots:
   - {fileID: 2294}
   - {fileID: 2519}
   - {fileID: 188800002}
+  - {fileID: 1382600001}

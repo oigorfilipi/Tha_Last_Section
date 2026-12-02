@@ -1,6 +1,7 @@
 # Continuidade do projeto — Passado e Presente / The Last Section
 
 ## Escopo e autorização
+- Em 02/12/2026, a v1.138 concluiu a implementação de iluminação, terror e efeitos nas dez fases. Prefabs de atmosfera em `Assets/TheLastSection/Atmosphere/Cenas` e ajustes locais no Corredor. [Validação e capturas](Docs/VALIDACAO_ATMOSFERA_V1_138.md)
 - Em 02/12/2026, o usuário priorizou a conclusão das frentes com menos de 40% restante e retirou o mapa interligado do plano atual.
 - Em 02/12/2026 a entrega V2 reuniu o estado local de apresentação, corrigiu o GUID da pasta de passos e restaurou nove vínculos de inventário. [Entrega acadêmica V2](Docs/ENTREGA_V2.md)
 - A v1.136 confirma a volta ao menu no prefab compartilhado de pausa. Cancelar devolve o foco e mantém a tentativa. [Confirmação de saída](Docs/VALIDACAO_PAUSA_V1_136.md)

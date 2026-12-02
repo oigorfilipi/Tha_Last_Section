@@ -473,6 +473,8 @@ Lia usa jaqueta terracota com um emblema de latão, calça azul-ardósia e botas
 
 ### Direção implementada
 
+Na v1.138, a luz de percurso indica os pontos de consulta e de trabalho nas dez fases. O Passado mantém o preto e branco, com penumbra no Depósito e na Manutenção. O Corredor de Serviço combina luz de emergência, fumaça e marcas reveladas pela lanterna. O relé do projetor e os próprios equipamentos dão sinais de funcionamento. [Validação e capturas](../Docs/VALIDACAO_ATMOSFERA_V1_138.md)
+
 Na Cabine da v1.65, o Presente usa azuis luminosos com detalhes claros nos controles. O Passado usa tons de cinza, sombras bem definidas e névoa mais próxima. O cartão de entrada do Passado acompanha essa paleta. Os dois períodos usam cel shading com três faixas. A chave e os fragmentos se distinguem pelas formas e pelos tons. Estrela, círculo e lua continuam sendo os símbolos do painel. A prova visual usa o percurso e os acontecimentos já escritos para Lia.
 
 O kit do Cine Aurora estabelece silhuetas facetadas, frisos metálicos e detalhes de latão. O coroamento do pórtico e a moldura de cartaz compartilham formas escalonadas. O estofado e os braços da poltrona definem a silhueta das fileiras. As bobinas abertas identificam a máquina na bancada. Na aplicação aos mapas, a forma e o contraste precisam identificar cada peça também em preto e branco.

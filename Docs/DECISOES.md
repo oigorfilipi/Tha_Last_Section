@@ -129,6 +129,7 @@ Atualizado em 19/11/2026. O usuário autorizou a revisão gráfica 2D e as revis
 | D-123 | 01/12/2026 | Confirmar a saída para o menu antes de abandonar uma tentativa. | Cancelar recebe foco. A pausa conserva o estado até a confirmação e informa que fases concluídas e memórias ficam salvas. [Confirmação de saída](VALIDACAO_PAUSA_V1_136.md) |
 | D-124 | 02/12/2026 | Empacotar o estado local da apresentação com a identidade InFyx e a versão 1.0. | O ZIP e a build partem da cópia verificada. As edições locais pertencem ao autor e ficam na árvore de trabalho. [Entrega V2](ENTREGA_V2.md) |
 | D-125 | 02/12/2026 | Retirar o mapa interligado e priorizar as frentes com menos de 40% restante. | A campanha conserva as cenas e a progressão atuais. |
+| D-126 | 02/12/2026 | Ajustar a penumbra, o relé temporal e os efeitos de equipamento com recursos editáveis. | As dez fases usam prefabs locais. A lanterna conserva a verificação de cone e obstáculo nos dois presets e as partículas acompanham as Configurações. [Validação](VALIDACAO_ATMOSFERA_V1_138.md) |
 
 ## Propostas que ainda precisam de decisão
 

@@ -4,6 +4,7 @@ Atualizado em **02/12/2026**. Projeto: `I:/1 - Projetos Pessoais/Jogos/ProvaGabr
 
 ## Ponto exato de retomada
 
+- **Iluminação, terror e efeitos · v1.138.** Dez fases com atmosfera editável, penumbra, relé temporal e luz dos mecanismos. A campanha completou 10/10 memórias nos dois presets. A percepção de tensão com jogadores integra o ensaio presencial. [Validação Windows](VALIDACAO_ATMOSFERA_V1_138.md)
 - **Fechamento técnico · v1.137.** Duas passagens completas, 20 medições Windows e os recursos de arte e áudio das frentes priorizadas. A aceitação presencial fica pendente. [Resultados](FECHAMENTO_V1_137.md)
 - **Entrega acadêmica V2 · 02/12.** Fonte, arquivos Blender e pacotes de apresentação preparados em Builds/Entrega-V2. O Unity abriu as onze cenas da cópia e conferiu o inventário nas dez fases. [Entrega V2](ENTREGA_V2.md)
 - **Confirmação de saída · v1.136.** Voltar ao menu pela pausa pede confirmação. Enter ativa Cancelar por padrão, e Esc retorna à pausa. [Confirmação de saída](VALIDACAO_PAUSA_V1_136.md)
@@ -481,13 +482,13 @@ Estimativas de escopo restante, a partir dos critérios de cada etapa do [Roadma
 | Puzzles e dicas | 0% | Revisões e validação técnica concluídas. A dificuldade percebida entra no teste manual da campanha. |
 | Modelagem e animações | 0% | Lanterna, fontes do piloto, personagens da equipe e clipes dos mecanismos conferidos. |
 | Lia · Personagem jogável | 0% | Movimento, agachamento, salto e mãos com a lanterna conferidos no Windows. |
-| Iluminação, terror e efeitos | 61% | Estender a luz dinâmica aos equipamentos, revisar as áreas de penumbra e validar a atmosfera com jogadores. |
+| Iluminação, terror e efeitos | 0% | Implementação e ensaios técnicos concluídos nas dez fases. A percepção de tensão com jogadores integra o polimento presencial. [Resultados](VALIDACAO_ATMOSFERA_V1_138.md) |
 | NPCs e interações opcionais | 90% | Conferir a conversa de Marta no executável e adicionar os outros personagens, diálogos e gestos de mobiliário. |
 | Narrativa e cutscenes | 78% | Distribuir a narrativa ambiental e revisar os demais enquadramentos, transições e depoimentos. |
 | Segredos, relíquias e conquistas | 43% | Distribuir novas relíquias, expandir as condições de exploração e puzzles e validar o catálogo ampliado. |
 | Interface e apresentação | 0% | Fluxo, foco e apresentação Windows preparados e verificados. O ensaio presencial entra no polimento. |
 | Áudio e efeitos sonoros | 0% | Trilha, ambiências, passos, mecanismos e saída do mixer verificados. A escuta presencial entra no polimento. |
-| Polimento, otimização e testes | 8% | Jogar com pessoas, conferir dificuldade e repetir a escuta e os controles com o equipamento do local. |
+| Polimento, otimização e testes | 8% | Jogar com pessoas, conferir tensão e dificuldade percebidas e repetir a escuta e os controles com o equipamento do local. |
 
 ## Condições para declarar a revisão jogável validada
 

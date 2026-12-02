@@ -32,7 +32,7 @@ Shader "Hidden/The Last Section/Cabin Monochrome"
                 UNITY_SETUP_STEREO_EYE_INDEX_POST_VERTEX(input);
                 half4 color = SAMPLE_TEXTURE2D_X(_BlitTexture, sampler_LinearClamp, input.texcoord);
                 half luminance = dot(color.rgb, half3(0.2126h, 0.7152h, 0.0722h));
-                half value = max(0.0h, (luminance - 0.18h) * _Contrast + 0.18h);
+                half value = max(luminance * 0.88h, (luminance - 0.18h) * _Contrast + 0.18h);
                 return half4(value, value, value, color.a);
             }
             ENDHLSL

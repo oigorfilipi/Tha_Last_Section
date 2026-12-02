@@ -221,3 +221,8 @@ Em 02/12/2026, `I:\1 - Projetos Pessoais\Jogos\ProvaGabriel-V2\TheLastSection-Re
 ## Cópia anterior ao fechamento das frentes abaixo de 40%
 
 Em 02/12/2026, `I:\1 - Projetos Pessoais\Jogos\ProvaGabriel-V2\TheLastSection-Restore-v1.136.1-Pre-Fechamento` preservou o commit `137d3f6`, o histórico e as edições locais do projeto. A cópia contém **7.065 arquivos** e **240.366.623 bytes**. Os hashes, o estado da árvore e a integridade do Git foram conferidos.
+
+
+## Cópia anterior à iluminação v1.138
+
+Em 02/12/2026, `I:\1 - Projetos Pessoais\Jogos\ProvaGabriel-V2\TheLastSection-Restore-v1.137-Pre-Iluminacao` preservou o commit `49d8980`, o histórico e as edições locais. A cópia contém **7.391 arquivos** e **247.298.995 bytes**. Os hashes, a árvore de trabalho e a integridade do Git foram conferidos.

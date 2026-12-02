@@ -523,3 +523,5 @@ A v1.76 estendeu o kit e o contraste temporal a A Última Sessão. As dez fases 
 **Entrega acadêmica V2 · 02/12.** O GUID de 31 caracteres em "Assets/TheLastSection/Audio/Passos.meta" foi ajustado para 32. A busca pelo GUID anterior encontrou apenas o próprio arquivo. A execução da Cabine detectou referências vazias de inventário nas fases seguintes. Os nove vínculos foram restaurados. [Ensaios e pacotes da V2](ENTREGA_V2.md)
 
 **Fechamento técnico v1.137.** Campanha concluída com 10/10 memórias nos dois presets, 20 cenários medidos no Windows e assets de arte e áudio verificados. O mapa interligado saiu do escopo ativo. [Registro](FECHAMENTO_V1_137.md)
+
+**Iluminação, terror e efeitos v1.138.** As onze cenas da build abriram sem componentes com scripts ausentes. O Windows registrou 40 combinações de fase, preset e época. Os ensaios conferiram os mecanismos, o Corredor, a pausa e a retomada. Duas passagens da campanha chegaram a 10/10 memórias, confirmadas em outro processo. [Registro](VALIDACAO_ATMOSFERA_V1_138.md)

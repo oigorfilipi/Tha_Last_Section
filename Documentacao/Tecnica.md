@@ -2,6 +2,10 @@
 
 O prefab **Menu de pausa** da v1.136 inclui o cartão de confirmação e os botões editáveis pelo Inspector. [Pausa e validação](../Docs/VALIDACAO_PAUSA_V1_136.md)
 
+## Iluminação por fase v1.138
+
+Cada cena jogável instancia um prefab em `Assets/TheLastSection/Atmosphere/Cenas`. O componente `EraAtmosphere` recebe a troca de época do projetor, ativa o conjunto local e ajusta a intensidade das luzes vinculadas. Os clipes do relé e da emergência guardam as curvas de intensidade. Os emissores recebem o limite do preset e seguem a opção de pós-processamento. [Validação e capturas](../Docs/VALIDACAO_ATMOSFERA_V1_138.md)
+
 ## Fechamento técnico v1.137
 
 Os clips da Bomboniere acionam áudio posicional pelo componente AnimationSound. As peças da lanterna usam malhas FBX com os mesmos encaixes de primeira pessoa. O ensaio Windows mede as dez fases nos dois presets. [Resultados](../Docs/FECHAMENTO_V1_137.md)

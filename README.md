@@ -4,6 +4,10 @@ The Last Section é um quebra-cabeça 3D em primeira pessoa. Num cinema abandona
 
 O projeto é desenvolvido para a V2 de Projeto de Jogos Digitais II da UNITRI. O alvo é Windows e a direção visual é low poly.
 
+## Iluminação, terror e efeitos — v1.138
+
+As dez fases têm luz de percurso por época, relé de troca temporal e partículas editáveis. Os equipamentos acendem ao ficar disponíveis ou entrar em movimento. No Corredor de Serviço, a luz de emergência ajuda a ler o caminho e a lanterna revela as marcas da rota. Os pacotes estão em `Builds`. [Validação e capturas](Docs/VALIDACAO_ATMOSFERA_V1_138.md)
+
 ## Fechamento técnico — v1.137
 
 A lanterna ganhou modelo Blender, a Bomboniere ganhou nove sons e Helena e Inês têm prefabs com rig e clipes próprios. Os pacotes Windows e a fonte estão em Builds. [Validação e desempenho](Docs/FECHAMENTO_V1_137.md)
