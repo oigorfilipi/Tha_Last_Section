@@ -2,6 +2,7 @@ using System;
 using UnityEngine;
 using UnityEngine.EventSystems;
 using UnityEngine.InputSystem;
+using UnityEngine.Playables;
 using UnityEngine.UI;
 
 namespace TheLastSection
@@ -13,6 +14,7 @@ namespace TheLastSection
         [SerializeField] private GameObject panel;
         [SerializeField] private GameObject gameplayHud;
         [SerializeField] private Button skipButton;
+        [SerializeField] private PlayableDirector timeline;
 
         private static bool requested;
         private Action onFinished;
@@ -39,6 +41,12 @@ namespace TheLastSection
             gameplayHud.SetActive(false);
             shot.gameObject.SetActive(true);
             panel.SetActive(true);
+            if (timeline != null)
+            {
+                timeline.time = 0;
+                timeline.Play();
+                timeline.Evaluate();
+            }
             Cursor.lockState = CursorLockMode.None;
             Cursor.visible = true;
             EventSystem.current?.SetSelectedGameObject(skipButton.gameObject);
@@ -51,9 +59,13 @@ namespace TheLastSection
                 return;
 
             if (Keyboard.current?.enterKey.wasPressedThisFrame == true ||
-                shot.GetCurrentAnimatorStateInfo(0).normalizedTime >= 1f)
+                HasReachedEnd())
                 Skip();
         }
+
+        private bool HasReachedEnd() => timeline != null
+            ? timeline.time >= timeline.duration - .001d
+            : shot.GetCurrentAnimatorStateInfo(0).normalizedTime >= 1f;
 
         public void Skip()
         {
@@ -78,6 +90,7 @@ namespace TheLastSection
 
         private void Restore()
         {
+            if (timeline != null) timeline.Stop();
             if (shot != null) shot.gameObject.SetActive(false);
             if (panel != null) panel.SetActive(false);
             if (gameplayCamera != null) gameplayCamera.enabled = true;

@@ -2,7 +2,7 @@
 
 ## Identidade
 
-**The Last Section** é um quebra-cabeça de exploração 3D em primeira pessoa para Windows. Destina-se a jogadores que gostam de mistério ambiental e de puzzles resolvidos observando mudanças no espaço. A base atual possui dez fases, ligadas por memórias e desbloqueios; o avanço ocorre pelo menu. O escopo inicial de uma fase curta foi ampliado durante o desenvolvimento.
+**The Last Section** é um quebra-cabeça de exploração 3D em primeira pessoa para Windows. Destina-se a jogadores que gostam de mistério ambiental e de puzzles resolvidos observando mudanças no espaço. A campanha possui dez fases ligadas por memórias e desbloqueios. O jogador pode avançar ao concluir a fase ou retomar pelo menu. O escopo inicial de uma fase curta foi ampliado durante o desenvolvimento.
 
 ## Revisão Passado e Presente — 17/11/2026
 
@@ -21,6 +21,8 @@ Lia volta ao Cine Aurora, fechado desde a última sessão, com o ingresso que a 
 Na última noite do Aurora, a sessão incluía um filme curto com depoimentos de trabalhadores e frequentadores. Uma ordem da administração mandava substituir esse trecho e recolher o original. Helena manteve a sessão rodando com um rolo de reserva enquanto Inês, da bilheteria, retirava o original pela passagem de serviço. As duas deixaram registros separados entre a cabine, a bilheteria e o arquivo. A versão oficial atribuiu a interrupção a uma falha elétrica.
 
 O projetor permite que Lia percorra o cinema como era naquela noite e como está depois do fechamento. No passado, ela vê a programação, os objetos em uso e os vestígios das decisões tomadas. No presente, encontra os caminhos que essas decisões deixaram. Cada fase recupera uma parte do registro até que Lia possa projetar a sessão original e ouvir o que o público deveria ter ouvido.
+
+Na v1.139, dois cartões e uma tomada da Cabine introduzem a história antes de Lia ler o verso do ingresso. Quadros de aviso e registros de trabalho alternam com a época. A projeção final retoma o ingresso depois de reunir as duas partes do filme. [Mapa das revelações e vestígios](../Docs/VALIDACAO_NARRATIVA_V1_139.md)
 
 ### Personagens
 
@@ -114,7 +116,7 @@ O registro de Inês revela a retirada da lata às 22h17. Encontrá-lo registra a
 
 **Bilheteria do Cine Aurora**
 
-> A memória de Helena aponta para um canhoto guardado na bilheteria. Preciso descobrir em qual gaveta Inês arquivou o registro daquela noite.
+> Na cabine, Helena deixou a referência a um canhoto. Se Inês o guardou com os recebimentos daquela noite, o arquivo da bilheteria pode dizer por onde a lata passou.
 
 **Pistas da versão atual.** A v1.103 identifica as gavetas por série. Os trechos abaixo registram o canhoto e o mapa da versão original. [Pistas e dicas da Bilheteria](../Docs/VALIDACAO_8_DICAS_BILHETERIA.md)
 
@@ -288,7 +290,7 @@ Na v1.93, Lia pode cruzar a Bomboniere pelas duas passagens da galeria leste. No
 
 **Saguão · Duas versões**
 
-> No fotograma da Sala 2, uma mulher de casaco claro olha pela janela. Ela pode lembrar o que voltou à tela depois da interrupção. O saguão guarda os registros daquela sessão.
+> No fotograma da Sala 2, uma espectadora de casaco claro olha pela janela da porta. Vou procurar essa testemunha no Saguão e comparar o que ela viu com o registro da sessão.
 
 **Fotograma da Sala 2**
 
@@ -404,9 +406,9 @@ Na v1.101, o vestíbulo separa a chegada da preparação dos rolos. A passadeira
 
 **A Última Sessão · Cine Aurora**
 
-> Os depoimentos do Cine Aurora ficaram divididos em dois rolos. Preciso recuperar o começo e preparar a projeção. Helena deixou uma anotação com a metade guardada no Arquivo Fechado.
+> O Arquivo Fechado guardava a segunda parte dos depoimentos. Falta o começo do filme. Vou buscar o primeiro rolo e levar os dois à mesma tela.
 
-A exibição dura 23 segundos e apresenta quatro fotogramas low poly com legendas. A câmera permanece voltada para a tela durante a sequência. A imagem de Orlando aparece aos poucos enquanto o obturador abre. Os cortes seguintes marcam a passagem de um depoimento para o outro.
+A exibição apresenta 23 segundos de leitura, com quatro fotogramas low poly e legendas. A câmera se move entre as fileiras voltada para a tela. A imagem de Orlando aparece aos poucos enquanto o obturador abre. O jogador pode pular ao epílogo.
 
 **Rolo A · Orlando, operador**
 
@@ -426,7 +428,7 @@ A exibição dura 23 segundos e apresenta quatro fotogramas low poly com legenda
 
 **A Última Sessão · Projeção restaurada**
 
-> O Aurora voltou a ouvir quem trabalhava e frequentava o cinema. Helena e Inês separaram o filme para salvá-lo. Lia reuniu as duas partes e exibiu os depoimentos até o fim.
+> Quando a luz da sala volta, Lia guarda o ingresso de Helena junto ao registro completo. As vozes que Helena e Inês preservaram voltam a fazer parte da história do Aurora.
 
 Ao final da projeção, Lia guarda a memória ilustrada em **Memórias**. O depoimento de Helena revela como a cabine manteve a sessão em andamento enquanto Inês retirava o original. A exibição recomposta encerra a história da campanha. O epílogo oferece retorno ao menu e repetição da fase. O teclado começa com **Encerrar campanha** em foco.
 

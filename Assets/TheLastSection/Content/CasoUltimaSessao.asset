@@ -13,12 +13,12 @@ MonoBehaviour:
   m_Name: CasoUltimaSessao
   m_EditorClassIdentifier:
   openingTitle: "A Última Sessão · Cine Aurora"
-  openingBody: "Os depoimentos do Cine Aurora ficaram divididos em dois rolos. Preciso recuperar o começo e preparar a projeção. Helena deixou uma anotação com a metade guardada no Arquivo Fechado."
+  openingBody: "O Arquivo Fechado guardava a segunda parte dos depoimentos. Falta o começo do filme. Vou buscar o primeiro rolo e levar os dois à mesma tela."
   cueTitle: "Anotação de Helena"
   projectionCue: "«Para o quadro sair inteiro, ajuste a máscara pelo formato anotado na mesa de exibição.» — Helena"
   screeningMask: 3
   endingTitle: "A Última Sessão · Projeção restaurada"
-  endingBody: "O Aurora voltou a ouvir quem trabalhava e frequentava o cinema. Helena e Inês separaram o filme para salvá-lo. Lia reuniu as duas partes e exibiu os depoimentos até o fim."
+  endingBody: "Quando a luz da sala volta, Lia guarda o ingresso de Helena junto ao registro completo. As vozes que Helena e Inês preservaram voltam a fazer parte da história do Aurora."
   archiveCase: {fileID: 11400000, guid: f99241d6532a2ac09d5bc9c29dac908f, type: 2}
   shots:
   - image: {fileID: 2800000, guid: bbf6021e4a9f238e25baf72d16e9810d, type: 3}

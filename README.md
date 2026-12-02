@@ -4,6 +4,10 @@ The Last Section é um quebra-cabeça 3D em primeira pessoa. Num cinema abandona
 
 O projeto é desenvolvido para a V2 de Projeto de Jogos Digitais II da UNITRI. O alvo é Windows e a direção visual é low poly.
 
+## Narrativa e cutscenes — v1.139
+
+Novo Jogo abre com dois cartões e uma tomada da Cabine. Os vestígios das dez fases mudam com a época. Os depoimentos finais têm câmera em movimento e um botão para pular ao epílogo. [Sequências, edição e validação](Docs/VALIDACAO_NARRATIVA_V1_139.md)
+
 ## Iluminação, terror e efeitos — v1.138
 
 As dez fases têm luz de percurso por época, relé de troca temporal e partículas editáveis. Os equipamentos acendem ao ficar disponíveis ou entrar em movimento. No Corredor de Serviço, a luz de emergência ajuda a ler o caminho e a lanterna revela as marcas da rota. Os pacotes estão em `Builds`. [Validação e capturas](Docs/VALIDACAO_ATMOSFERA_V1_138.md)

@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: CasoSaguao
   m_EditorClassIdentifier:
   openingTitle: "Saguão · Duas versões"
-  openingBody: "No fotograma da Sala 2, uma mulher de casaco claro olha pela janela. Ela pode lembrar o que voltou à tela depois da interrupção. O saguão guarda os registros daquela sessão."
+  openingBody: "No fotograma da Sala 2, uma espectadora de casaco claro olha pela janela da porta. Vou procurar essa testemunha no Saguão e comparar o que ela viu com o registro da sessão."
   reportTitle: "Relatório ao público"
   reportBody: "A projeção voltou após uma falha elétrica. O documentário anunciado prosseguiu."
   witnessTitle: "Marta · Espectadora da Sala 2"

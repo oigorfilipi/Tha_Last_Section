@@ -2,6 +2,10 @@
 
 O prefab **Menu de pausa** da v1.136 inclui o cartão de confirmação e os botões editáveis pelo Inspector. [Pausa e validação](../Docs/VALIDACAO_PAUSA_V1_136.md)
 
+## Sequências narrativas v1.139
+
+O pacote Timeline 6.6.0 é fixado no manifesto. Os PlayableDirectors de abertura e exibição usam o tempo do jogo e acompanham a pausa. A exibição reaproveita os tempos e as legendas do caso da fase. A transição de capítulo usa tempo real e um prefab com a curva de fade. Os vestígios usam canvases de mundo sem colisores. [Como editar](../Docs/VALIDACAO_NARRATIVA_V1_139.md#edição-no-unity)
+
 ## Iluminação por fase v1.138
 
 Cada cena jogável instancia um prefab em `Assets/TheLastSection/Atmosphere/Cenas`. O componente `EraAtmosphere` recebe a troca de época do projetor, ativa o conjunto local e ajusta a intensidade das luzes vinculadas. Os clipes do relé e da emergência guardam as curvas de intensidade. Os emissores recebem o limite do preset e seguem a opção de pós-processamento. [Validação e capturas](../Docs/VALIDACAO_ATMOSFERA_V1_138.md)

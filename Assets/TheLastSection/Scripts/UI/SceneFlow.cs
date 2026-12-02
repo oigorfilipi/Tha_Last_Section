@@ -1,6 +1,8 @@
 using System;
+using System.Collections;
 using UnityEngine;
 using UnityEngine.EventSystems;
+using UnityEngine.Playables;
 using UnityEngine.SceneManagement;
 using UnityEngine.UI;
 using TMPro;
@@ -45,6 +47,7 @@ namespace TheLastSection
         [SerializeField] private Button newGameButton;
         [SerializeField] private Button phaseSelectionButton;
         [SerializeField] private Button campaignAdvanceButton;
+        [SerializeField] private PlayableDirector chapterDissolve;
 
         private bool isLoadingScene;
 
@@ -150,7 +153,7 @@ namespace TheLastSection
 
             // The next phase is unlocked only after the campaign is complete through this scene.
             if (currentIndex >= 0 && nextIndex < phases.Length && CampaignProgress.IsPhaseUnlocked(nextIndex))
-                LoadSceneOnce(phases[nextIndex].scene);
+                LoadSceneOnce(phases[nextIndex].scene, dissolve: true);
         }
 
         public void ReplayPhase()
@@ -225,7 +228,7 @@ namespace TheLastSection
                 hint.enabled = !unlocked;
         }
 
-        private bool LoadSceneOnce(string scene, Action beforeLoad = null)
+        private bool LoadSceneOnce(string scene, Action beforeLoad = null, bool dissolve = false)
         {
             if (isLoadingScene)
                 return false;
@@ -238,8 +241,22 @@ namespace TheLastSection
 
             isLoadingScene = true;
             beforeLoad?.Invoke();
-            SceneManager.LoadScene(scene);
+            if (dissolve && chapterDissolve != null)
+                StartCoroutine(DissolveTo(scene));
+            else
+                SceneManager.LoadScene(scene);
             return true;
+        }
+
+        private IEnumerator DissolveTo(string scene)
+        {
+            var transition = Instantiate(chapterDissolve);
+            transition.Play();
+            transition.Evaluate();
+            while (transition.state == PlayState.Playing && transition.time < transition.duration - .001d)
+                yield return null;
+            yield return null;
+            SceneManager.LoadScene(scene);
         }
 
         public void QuitGame()

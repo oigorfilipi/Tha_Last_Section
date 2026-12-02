@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: CasoBilheteria
   m_EditorClassIdentifier:
   openingTitle: "Bilheteria do Cine Aurora"
-  openingBody: "A memória de Helena aponta para um canhoto guardado na bilheteria. Preciso descobrir em qual gaveta Inês arquivou o registro daquela noite."
+  openingBody: "Na cabine, Helena deixou a referência a um canhoto. Se Inês o guardou com os recebimentos daquela noite, o arquivo da bilheteria pode dizer por onde a lata passou."
   ticketTitle: "Canhoto da última sessão"
   ticketBody: "Cine Aurora · Sessão das 22h\nFila B · Assento 04\n\nNo verso, Inês anotou «Procure a série deste assento no mapa do turno.»"
   mapTitle: "Mapa de assentos"
