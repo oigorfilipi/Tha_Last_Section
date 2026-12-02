@@ -1,6 +1,7 @@
 # Continuidade do projeto — Passado e Presente / The Last Section
 
 ## Escopo e autorização
+- Em 02/12/2026, a v1.141 integrou doze descobertas e quatorze conquistas. O catálogo, a migração e a reabertura passaram no perfil isolado Windows. [Coleção e validação](Docs/VALIDACAO_SEGREDOS_V1_141.md)
 - Em 02/12/2026, a v1.140 integrou oito personagens conversáveis do Passado e 21 ações opcionais. A campanha passou em duas rotas e Marta foi conferida no Windows. [Elenco, interações e validação](Docs/VALIDACAO_NPCS_V1_140.md)
 - Em 02/12/2026, a v1.139 concluiu a implementação de narrativa e cutscenes. Abertura e exibição final puláveis, nove passagens e vestígios nas duas épocas. [Sequências e validação](Docs/VALIDACAO_NARRATIVA_V1_139.md)
 - Em 02/12/2026, a v1.138 concluiu a implementação de iluminação, terror e efeitos nas dez fases. Prefabs de atmosfera em `Assets/TheLastSection/Atmosphere/Cenas` e ajustes locais no Corredor. [Validação e capturas](Docs/VALIDACAO_ATMOSFERA_V1_138.md)

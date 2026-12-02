@@ -124,7 +124,10 @@ namespace TheLastSection
             IsReading = false;
             SetPlayerControl(false);
             if (result == RunResult.Won)
+            {
                 PhaseOneProgress.RecordVictory(HasReadIncident);
+                PuzzleAchievementAttempt.Completed();
+            }
 
             Finished?.Invoke(result);
         }

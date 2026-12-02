@@ -21,7 +21,7 @@ A revisão mais recente amplia o plano da v1.80. A sequência abaixo governa as 
 | 10 · Luz e terror | A v1.138 conclui o ajuste de penumbra e os focos de percurso nas dez fases. A lanterna revela as marcas do Corredor, e as luzes dos equipamentos acompanham o estado de uso. [Validação e capturas](VALIDACAO_ATMOSFERA_V1_138.md) |
 | 11 · NPCs e interações | A v1.140 instala oito personagens do Passado em sete fases e 21 ações opcionais na campanha. As conversas, os assentos, as leituras e os mecanismos têm prefabs editáveis. [Elenco e controles](VALIDACAO_NPCS_V1_140.md) |
 | 12 · Narrativa e cutscenes | A v1.139 integra os dois cartões de abertura, as nove passagens, os vestígios das dez fases e os depoimentos finais puláveis. [Sequências e validação](VALIDACAO_NARRATIVA_V1_139.md) |
-| 13 · Segredos e recompensas | A v1.133 integra a ficha de cortesia. A v1.134 adiciona quatro marcos, catálogo paginado, avisos de campanha e migração dos registros. Expandir os segredos e as condições de puzzle. [Conquistas e validação](VALIDACAO_CONQUISTAS_V1_134.md) |
+| 13 · Segredos e recompensas | A v1.141 integra 12 descobertas em oito fases e 14 conquistas. Catálogos editáveis, avisos animados, compatibilidade com a ficha e persistência confirmados. [Validação](VALIDACAO_SEGREDOS_V1_141.md) |
 | 14 · Interface e apresentação | A v1.127 aplica a fonte SDF aos HUDs e cartões da campanha. A v1.128 revisa telas auxiliares e inventário. A v1.129 conclui a confirmação de Novo Jogo e a navegação do menu, com plano pulável da Cabine. A v1.135 verifica a Cabine no executável e prepara o perfil de ensaio. A v1.136 avisa sobre a perda da tentativa ao voltar ao menu pela pausa. [Confirmação de saída](VALIDACAO_PAUSA_V1_136.md) · [Ensaio Windows](VALIDACAO_APRESENTACAO_V1_135.md) · [Campanha](VALIDACAO_CAMPANHA_UI_V1_127.md) · [Telas auxiliares](VALIDACAO_TELAS_V1_128.md) · [Abertura](VALIDACAO_LOTE_V1_129.md) |
 | 15 · Polimento e entrega | A v1.130 conclui o controle de Ambiência e ajusta as transições. A v1.135 mede três cenas em duas resoluções e dois presets e registra o roteiro acadêmico. Conferir a escuta e os controles no equipamento da apresentação, as demais cenas e o carregamento. [Áudio](VALIDACAO_AUDIO_V1_130.md) · [Ensaio Windows](VALIDACAO_APRESENTACAO_V1_135.md) |
 
@@ -275,7 +275,8 @@ Aceitação: fluxo completo Menu → introdução/skip → gameplay → resultad
 
 1. **9A:** a primeira conquista usa um ID estável, ícone e condição definidos em um asset. As conquistas pertencem ao perfil e Novo Jogo reinicia o progresso da campanha.
 2. **9B:** a ficha de cortesia e **Além do balcão** estão integradas no Saguão, com pista no recibo, aviso animado e áudio. [Segredo e validação](VALIDACAO_SEGREDO_V1_133.md)
-3. **9C:** a v1.134 acrescenta primeira memória, cinco memórias, epílogo e acervo completo. Os avisos simultâneos entram em sequência. Expandir as condições de exploração, relíquias e puzzles. [Conquistas e validação](VALIDACAO_CONQUISTAS_V1_134.md)
+3. **9C:** a v1.134 acrescenta primeira memória, cinco memórias, epílogo e acervo completo. Os avisos simultâneos entram em sequência. [Conquistas da campanha](VALIDACAO_CONQUISTAS_V1_134.md)
+4. **9D:** a v1.141 amplia o catálogo para 14 conquistas e reúne 12 descobertas na Coleção. Segredos de época, luz, compartimento e exploração usam o estado observado em jogo. [Coleção e validação](VALIDACAO_SEGREDOS_V1_141.md)
 
 Aceitação: condição observável, IDs únicos, contagem correta, persistência após fechar/reabrir e política de migração documentada. Não criar conquista para evento que o jogo não consegue detectar ou para área ainda inexistente.
 

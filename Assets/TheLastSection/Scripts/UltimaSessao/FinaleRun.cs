@@ -103,6 +103,7 @@ namespace TheLastSection
                 return;
 
             FinaleProgress.RecordDiscovery();
+            PuzzleAchievementAttempt.Completed();
             Show(FinaleView.Ending);
         }
 

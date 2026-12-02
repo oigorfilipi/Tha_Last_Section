@@ -34,6 +34,8 @@ A v1.136 pede confirmação para voltar ao menu pela pausa e explica o que fica 
 
 A v1.135 percorre a Cabine no executável Windows e reúne o roteiro da apresentação, com um perfil isolado para acessar os capítulos finais. [Ensaio Windows](../Docs/VALIDACAO_APRESENTACAO_V1_135.md)
 
+A v1.141 distribui doze descobertas opcionais e amplia o catálogo para quatorze conquistas. As cinco novas relíquias têm fontes Blender. A Coleção é acessível no menu e conserva o progresso do perfil. [Segredos e validação](../Docs/VALIDACAO_SEGREDOS_V1_141.md)
+
 A v1.134 amplia Conquistas com a primeira memória, cinco memórias, o epílogo e o acervo completo. [Conquistas e validação](../Docs/VALIDACAO_CONQUISTAS_V1_134.md)
 
 A v1.133 acrescenta a primeira relíquia, o aviso de conquista e o painel de Conquistas. A pista fica no recibo da Bomboniere. [Segredo e validação](../Docs/VALIDACAO_SEGREDO_V1_133.md)

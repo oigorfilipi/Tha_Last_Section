@@ -7,7 +7,16 @@ namespace TheLastSection
         Discovery,
         Cabin,
         Memories,
-        Finale
+        Finale,
+        Relics,
+        SecretDocuments,
+        FilmReferences,
+        NewCampaign,
+        LitCorridor,
+        HiddenCache,
+        FirstSeat,
+        UnaidedPuzzle,
+        TemporalPuzzle
     }
 
     [CreateAssetMenu(menuName = "The Last Section/Conquista")]
@@ -26,7 +35,8 @@ namespace TheLastSection
         internal Sprite Icon => icon;
         internal bool HiddenUntilUnlocked => hiddenUntilUnlocked;
         internal AchievementRule Rule => rule;
-        internal int Target => rule == AchievementRule.Memories ? Mathf.Max(1, target) : 1;
+        internal int Target => rule is AchievementRule.Memories or AchievementRule.Relics or
+            AchievementRule.SecretDocuments or AchievementRule.FilmReferences ? Mathf.Max(1, target) : 1;
         internal int Progress => string.IsNullOrWhiteSpace(id) ? 0 : Mathf.Clamp(PlayerPrefs.GetInt(SaveKey), 0, Target);
 
         private string SaveKey => "TheLastSection.Achievements." + id;

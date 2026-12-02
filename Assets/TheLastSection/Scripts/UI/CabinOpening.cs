@@ -21,11 +21,16 @@ namespace TheLastSection
         private int startedFrame;
         private int completedFrame = -1;
 
+        internal static bool PresentationActive { get; private set; }
         internal bool IsPlaying => onFinished != null;
         internal bool BlocksReadingInput => IsPlaying || Time.frameCount == completedFrame;
 
         [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.SubsystemRegistration)]
-        private static void ResetRequest() => requested = false;
+        private static void ResetRequest()
+        {
+            requested = false;
+            PresentationActive = false;
+        }
 
         internal static void Request() => requested = true;
 
@@ -36,6 +41,8 @@ namespace TheLastSection
 
             requested = false;
             onFinished = finish;
+            PresentationActive = true;
+            AchievementCatalog.RecordEvent(AchievementRule.NewCampaign);
             startedFrame = Time.frameCount;
             gameplayCamera.enabled = false;
             gameplayHud.SetActive(false);
@@ -90,6 +97,7 @@ namespace TheLastSection
 
         private void Restore()
         {
+            PresentationActive = false;
             if (timeline != null) timeline.Stop();
             if (shot != null) shot.gameObject.SetActive(false);
             if (panel != null) panel.SetActive(false);

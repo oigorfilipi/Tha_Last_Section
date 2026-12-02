@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 818edb2e67a485049a3f71bcf4d3a752, type: 3}
+  m_Name: Ficha
+  m_EditorClassIdentifier: Assembly-CSharp::TheLastSection.SecretDefinition
+  id: aurora.ficha
+  category: 0
+  title: Ficha de cortesia
+  description: "A ficha dava direito a uma cortesia no balc\xE3o do Cine Aurora."
+  icon: {fileID: 21300000, guid: ff7d13afda8176d408eb883963db715e, type: 3}
+  legacyDiscovery: {fileID: 11400000, guid: f88ab130da514124ca6d60f221203873, type: 2}

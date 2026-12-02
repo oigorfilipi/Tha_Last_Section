@@ -69,6 +69,8 @@ namespace TheLastSection
                 return;
 
             CorridorProgress.RecordDiscovery();
+            PuzzleAchievementAttempt.Completed();
+            AchievementCatalog.RecordEvent(AchievementRule.LitCorridor);
             Present(CorridorDocument.Record);
         }
 

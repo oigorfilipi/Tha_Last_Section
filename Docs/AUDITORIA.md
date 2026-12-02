@@ -529,3 +529,5 @@ A v1.76 estendeu o kit e o contraste temporal a A Última Sessão. As dez fases 
 **Narrativa e cutscenes v1.139.** As Timelines da abertura, da transição e da câmera final foram integradas. O Windows conferiu os vinte vestígios, nas dez fases e nos dois presets. A campanha chegou ao epílogo em duas passagens completas. [Validação](VALIDACAO_NARRATIVA_V1_139.md)
 
 **NPCs e interações opcionais v1.140.** Oito personagens com diálogo opcional, sete rotinas com deslocamento e 21 ações testadas nos dois presets. A mira e a liberação do controle passaram nos ensaios de conversa, assento, exame e mecanismos. Marta passou pela conversa da investigação no executável. [Validação](VALIDACAO_NPCS_V1_140.md)
+
+**Segredos, relíquias e conquistas v1.141.** O Windows conferiu a coleção de 12 itens nos dois presets e em outro processo. O Depósito passou pela recusa e pela liberação animada. Na Sala 2, um anteparo interrompeu o feixe e ocultou o anel. As duas rotas da campanha confirmaram 10/10 memórias, os marcos de puzzle e os avisos do epílogo. [Validação](VALIDACAO_SEGREDOS_V1_141.md)

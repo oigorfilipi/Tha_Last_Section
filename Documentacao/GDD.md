@@ -24,6 +24,8 @@ O projetor permite que Lia percorra o cinema como era naquela noite e como está
 
 Na v1.139, dois cartões e uma tomada da Cabine introduzem a história antes de Lia ler o verso do ingresso. Quadros de aviso e registros de trabalho alternam com a época. A projeção final retoma o ingresso depois de reunir as duas partes do filme. [Mapa das revelações e vestígios](../Docs/VALIDACAO_NARRATIVA_V1_139.md)
 
+A coleção opcional mostra a rotina do Aurora antes do fechamento. A ficha, o carimbo e as peças de projeção documentam usos do cinema. A equipe deixou anotações junto aos locais de trabalho. Cartões de filmes fictícios completam a programação. As pistas ambientais levam ao compartimento de remessas e à peça que só aparece sob a lanterna. [Coleção e condições](../Docs/VALIDACAO_SEGREDOS_V1_141.md)
+
 ### Personagens
 
 | Personagem | Papel na história |

@@ -132,6 +132,7 @@ Atualizado em 19/11/2026. O usuário autorizou a revisão gráfica 2D e as revis
 | D-126 | 02/12/2026 | Ajustar a penumbra, o relé temporal e os efeitos de equipamento com recursos editáveis. | As dez fases usam prefabs locais. A lanterna conserva a verificação de cone e obstáculo nos dois presets e as partículas acompanham as Configurações. [Validação](VALIDACAO_ATMOSFERA_V1_138.md) |
 | D-127 | 02/12/2026 | Usar Timeline 6.6.0 para abertura, passagem e enquadramento da exibição. | O filme e os vestígios usam a investigação existente. Assistir ou pular passa pelo mesmo fluxo de progresso. [Sequências](VALIDACAO_NARRATIVA_V1_139.md) |
 | D-128 | 02/12/2026 | Colocar os novos personagens na equipe e no público do Passado. | Conversas e mobiliário usam alvos opcionais. O depoimento de Marta e os documentos obrigatórios permanecem nos componentes de cada puzzle. [Elenco](VALIDACAO_NPCS_V1_140.md) |
+| D-129 | 02/12/2026 | Guardar as descobertas por ID no perfil e aproveitar a ficha de cortesia já registrada. | Novo Jogo reinicia a campanha. Marcos de exploração e de puzzle usam as ações ocorridas na partida. [Coleção](VALIDACAO_SEGREDOS_V1_141.md) |
 
 ## Propostas que ainda precisam de decisão
 

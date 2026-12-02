@@ -2,6 +2,10 @@
 
 O prefab **Menu de pausa** da v1.136 inclui o cartão de confirmação e os botões editáveis pelo Inspector. [Pausa e validação](../Docs/VALIDACAO_PAUSA_V1_136.md)
 
+## Coleção e conquistas v1.141
+
+Os ScriptableObjects SecretArchive e AchievementCatalog enumeram as definições pelo ID. SecretPickup e OptionalReading registram descobertas quando a ação é concluída. PuzzleAchievementAttempt acompanha as dicas e as trocas confirmadas dentro da fase. A lanterna consulta o raio e o primeiro colisor atingido para revelar o anel. O compartimento usa um Animation Event para liberar a placa. [Definições, prefabs e perfis](../Docs/VALIDACAO_SEGREDOS_V1_141.md)
+
 ## Elenco e interações opcionais v1.140
 
 O componente OptionalTarget acrescenta alvos de gatilho atrás da verificação do cenário e das interações da campanha. PlayerOptionalActions controla conversas, exames e a entrada e saída de assentos no prefab Jogador. Os mecanismos usam Animator e áudio posicional. Cada rotina combina o ponto principal, uma estação opcional, os clipes e o tempo de espera. [Como editar e testar](../Docs/VALIDACAO_NPCS_V1_140.md)

@@ -60,6 +60,7 @@ namespace TheLastSection
                 case TicketOfficeDocument.Record when IsDrawerOpen && record.activeInHierarchy:
                     IsComplete = true;
                     TicketOfficeProgress.RecordDiscovery();
+                    PuzzleAchievementAttempt.Completed();
                     break;
                 default:
                     return;

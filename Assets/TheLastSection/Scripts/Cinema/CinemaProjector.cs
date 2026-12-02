@@ -54,6 +54,7 @@ namespace TheLastSection
             blockedUntil = 0f;
             SetEra(next);
             switchSound.Play();
+            PuzzleAchievementAttempt.ChangedEra();
             EraChanged?.Invoke(CurrentEra);
             return true;
         }

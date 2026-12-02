@@ -4,6 +4,7 @@ Atualizado em **02/12/2026**. Projeto: `I:/1 - Projetos Pessoais/Jogos/ProvaGabr
 
 ## Ponto exato de retomada
 
+- **Segredos, relíquias e conquistas · v1.141.** Seis relíquias, três documentos, três referências e 14 conquistas. Os dois presets passaram no Windows. [Coleção e validação](VALIDACAO_SEGREDOS_V1_141.md)
 - **NPCs e interações opcionais · v1.140.** Oito personagens conversáveis e 21 ações opcionais nas dez fases. A mira, a retomada de controle e o depoimento de Marta passaram no Windows. [Validação](VALIDACAO_NPCS_V1_140.md)
 - **Narrativa e cutscenes · v1.139.** Três Timelines editáveis e vestígios no Presente e no Passado das dez fases. Abertura e exibição puláveis. Duas passagens completas com 10/10 memórias. [Sequências e validação](VALIDACAO_NARRATIVA_V1_139.md)
 - **Iluminação, terror e efeitos · v1.138.** Dez fases com atmosfera editável, penumbra, relé temporal e luz dos mecanismos. A campanha completou 10/10 memórias nos dois presets. A percepção de tensão com jogadores integra o ensaio presencial. [Validação Windows](VALIDACAO_ATMOSFERA_V1_138.md)
@@ -487,7 +488,7 @@ Estimativas de escopo restante, a partir dos critérios de cada etapa do [Roadma
 | Iluminação, terror e efeitos | 0% | Implementação e ensaios técnicos concluídos nas dez fases. A percepção de tensão com jogadores integra o polimento presencial. [Resultados](VALIDACAO_ATMOSFERA_V1_138.md) |
 | NPCs e interações opcionais | 0% | Oito diálogos, 21 ações opcionais e o depoimento de Marta validados no Windows nos dois presets. [Resultados](VALIDACAO_NPCS_V1_140.md) |
 | Narrativa e cutscenes | 0% | Abertura, passagens, vestígios e conclusão tecnicamente validados. A compreensão do enredo em sessões com jogadores entra no polimento presencial. [Resultados](VALIDACAO_NARRATIVA_V1_139.md) |
-| Segredos, relíquias e conquistas | 43% | Distribuir novas relíquias, expandir as condições de exploração e puzzles e validar o catálogo ampliado. |
+| Segredos, relíquias e conquistas | 0% | Coleção de 12 itens, 14 conquistas e gravação do perfil verificados. [Resultados](VALIDACAO_SEGREDOS_V1_141.md) |
 | Interface e apresentação | 0% | Fluxo, foco e apresentação Windows preparados e verificados. O ensaio presencial entra no polimento. |
 | Áudio e efeitos sonoros | 0% | Trilha, ambiências, passos, mecanismos e saída do mixer verificados. A escuta presencial entra no polimento. |
 | Polimento, otimização e testes | 8% | Jogar com pessoas, conferir compreensão do enredo, tensão e dificuldade percebidas e repetir a escuta e os controles com o equipamento do local. |

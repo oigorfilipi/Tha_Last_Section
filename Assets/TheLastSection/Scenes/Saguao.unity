@@ -23744,6 +23744,63 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 2258d0d7323b07a4db046fee928911e0, type: 3}
+--- !u!1001 &1697737666
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 7046591249736092187, guid: e3945351b7986634a8e5aa8a7ee3e350, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7046591249736092187, guid: e3945351b7986634a8e5aa8a7ee3e350, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7046591249736092187, guid: e3945351b7986634a8e5aa8a7ee3e350, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7046591249736092187, guid: e3945351b7986634a8e5aa8a7ee3e350, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7046591249736092187, guid: e3945351b7986634a8e5aa8a7ee3e350, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7046591249736092187, guid: e3945351b7986634a8e5aa8a7ee3e350, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7046591249736092187, guid: e3945351b7986634a8e5aa8a7ee3e350, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7046591249736092187, guid: e3945351b7986634a8e5aa8a7ee3e350, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7046591249736092187, guid: e3945351b7986634a8e5aa8a7ee3e350, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7046591249736092187, guid: e3945351b7986634a8e5aa8a7ee3e350, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7173051326148587002, guid: e3945351b7986634a8e5aa8a7ee3e350, type: 3}
+      propertyPath: m_Name
+      value: Segredos - Saguao
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: e3945351b7986634a8e5aa8a7ee3e350, type: 3}
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0
@@ -23761,3 +23818,4 @@ SceneRoots:
   - {fileID: 1382600001}
   - {fileID: 1719519967}
   - {fileID: 893381107}
+  - {fileID: 1697737666}

@@ -48,6 +48,7 @@ namespace TheLastSection
                 if (action == ScreeningAction.Record)
                 {
                     ScreeningProgress.RecordDiscovery();
+                    PuzzleAchievementAttempt.Completed();
                     Show(ScreeningDocument.Record);
                 }
                 return null;

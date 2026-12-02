@@ -77,6 +77,7 @@ namespace TheLastSection
                 case MaintenanceAction.Record when IsRecordAvailable:
                     IsComplete = true;
                     MaintenanceProgress.RecordDiscovery();
+                    PuzzleAchievementAttempt.Completed();
                     Present(MaintenanceDocument.Record);
                     return null;
                 default:

@@ -25,6 +25,7 @@ namespace TheLastSection
                 return null;
 
             notification?.Show(achievement);
+            AchievementCatalog.SyncDiscoveries(discovered: true);
             gameObject.SetActive(false);
             return LiaGesture.Collect;
         }

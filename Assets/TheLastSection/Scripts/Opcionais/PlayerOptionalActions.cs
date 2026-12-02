@@ -85,6 +85,7 @@ namespace TheLastSection
             Cursor.lockState = CursorLockMode.None;
             Cursor.visible = true;
             ShowPage();
+            reading.RecordDiscovery();
         }
 
         internal void Sit(OptionalSeat place)
@@ -232,6 +233,7 @@ namespace TheLastSection
                 mode = Mode.Seated;
                 pitch = yaw = 0f;
                 panel.ShowSeat(true);
+                AchievementCatalog.RecordEvent(AchievementRule.FirstSeat);
             }
         }
 

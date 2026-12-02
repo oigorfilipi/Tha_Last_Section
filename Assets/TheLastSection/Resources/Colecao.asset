@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 91900ea044b9d384687a22e337236550, type: 3}
+  m_Name: Colecao
+  m_EditorClassIdentifier: Assembly-CSharp::TheLastSection.SecretArchive
+  items:
+  - {fileID: 11400000, guid: bd48fba8e2ea23c4e93809e7a51866a8, type: 2}
+  - {fileID: 11400000, guid: 06d502b76b0bc944e97d32670c28d66b, type: 2}
+  - {fileID: 11400000, guid: 48be56be14b29e649b5fe687d52808e9, type: 2}
+  - {fileID: 11400000, guid: e92e564cd725a924eac163e619c3996b, type: 2}
+  - {fileID: 11400000, guid: 1afdbfc4e5a296940879f29d1c14a7a9, type: 2}
+  - {fileID: 11400000, guid: 0b6ee7bf533c32f4cbad0ab63db417c9, type: 2}
+  - {fileID: 11400000, guid: da3ecdf28d4d75a4aa9aa2d297235885, type: 2}
+  - {fileID: 11400000, guid: 00b11f5cff751134db0b9abee7545fef, type: 2}
+  - {fileID: 11400000, guid: 3120f5ddb1584404f879e3818f50e67c, type: 2}
+  - {fileID: 11400000, guid: 9b4dd5add508b6948bed936c8cd44fe0, type: 2}
+  - {fileID: 11400000, guid: 9cf9d697a91dac342bae215a6492a455, type: 2}
+  - {fileID: 11400000, guid: 64cf4a28f0aa9fe4a9a5a913d111f873, type: 2}

@@ -20452,6 +20452,63 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 65cfb0c63eada8742a88ad9a58cc146b, type: 3}
+--- !u!1001 &1586170777
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 2075902832770512775, guid: bd486c9d148283944aad15b367a3f716, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2075902832770512775, guid: bd486c9d148283944aad15b367a3f716, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2075902832770512775, guid: bd486c9d148283944aad15b367a3f716, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2075902832770512775, guid: bd486c9d148283944aad15b367a3f716, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 2075902832770512775, guid: bd486c9d148283944aad15b367a3f716, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2075902832770512775, guid: bd486c9d148283944aad15b367a3f716, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2075902832770512775, guid: bd486c9d148283944aad15b367a3f716, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2075902832770512775, guid: bd486c9d148283944aad15b367a3f716, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2075902832770512775, guid: bd486c9d148283944aad15b367a3f716, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2075902832770512775, guid: bd486c9d148283944aad15b367a3f716, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2885515977417223434, guid: bd486c9d148283944aad15b367a3f716, type: 3}
+      propertyPath: m_Name
+      value: Segredos - Deposito
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: bd486c9d148283944aad15b367a3f716, type: 3}
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0
@@ -20469,3 +20526,4 @@ SceneRoots:
   - {fileID: 1382600001}
   - {fileID: 639420513}
   - {fileID: 1855298522}
+  - {fileID: 1586170777}

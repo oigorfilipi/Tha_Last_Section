@@ -4,6 +4,10 @@ The Last Section é um quebra-cabeça 3D em primeira pessoa. Num cinema abandona
 
 O projeto é desenvolvido para a V2 de Projeto de Jogos Digitais II da UNITRI. O alvo é Windows e a direção visual é low poly.
 
+## Segredos, relíquias e conquistas — v1.141
+
+A Coleção reúne seis relíquias, três documentos e três referências cinematográficas. Abra **Conquistas** no menu principal e use **Tab** para acessar a Coleção. O perfil guarda as descobertas e as 14 conquistas disponíveis. [Roteiro e edição](Docs/VALIDACAO_SEGREDOS_V1_141.md)
+
 ## NPCs e interações opcionais — v1.140
 
 O Passado tem oito novos personagens conversáveis. Nas dez fases, é possível examinar objetos e documentos, usar mobiliário e acionar mecanismos opcionais. [Elenco, controles e edição](Docs/VALIDACAO_NPCS_V1_140.md)

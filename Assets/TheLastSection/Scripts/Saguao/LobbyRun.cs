@@ -84,6 +84,7 @@ namespace TheLastSection
 
             IncorrectChoice = false;
             LobbyProgress.RecordDiscovery();
+            PuzzleAchievementAttempt.Completed();
             Show(LobbyDocument.Record);
         }
 

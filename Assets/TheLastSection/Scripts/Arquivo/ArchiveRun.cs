@@ -56,6 +56,7 @@ namespace TheLastSection
                     return LiaGesture.Press;
                 case ArchiveAction.Record when !InPast && IsOpen:
                     ArchiveProgress.RecordDiscovery();
+                    PuzzleAchievementAttempt.Completed();
                     Show(ArchiveView.Record);
                     break;
             }

@@ -76,6 +76,7 @@ namespace TheLastSection
                     break;
                 case AdministrationAction.Record when !InPast && archiveNote.activeInHierarchy:
                     AdministrationProgress.RecordDiscovery();
+                    PuzzleAchievementAttempt.Completed();
                     Show(AdministrationView.Record);
                     break;
             }

@@ -48,6 +48,7 @@ namespace TheLastSection
                 case DepotAction.Record when IsRouteOpen && projector.CurrentEra == CinemaEra.Present:
                     IsComplete = true;
                     DepotProgress.RecordDiscovery();
+                    PuzzleAchievementAttempt.Completed();
                     Present(DepotDocument.Record);
                     break;
             }

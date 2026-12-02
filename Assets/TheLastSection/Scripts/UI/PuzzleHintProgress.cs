@@ -17,6 +17,7 @@ namespace TheLastSection
         internal void Open(T step)
         {
             Current = step;
+            PuzzleAchievementAttempt.OpenedHint();
             lastRevealFrame = Time.frameCount;
         }
 

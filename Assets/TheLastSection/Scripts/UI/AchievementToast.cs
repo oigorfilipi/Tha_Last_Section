@@ -16,6 +16,7 @@ namespace TheLastSection
 
         private readonly Queue<AchievementDefinition> pending = new();
         private bool playing;
+        private static bool Defer => PauseMenu.BlocksGameplayInput || CabinOpening.PresentationActive;
 
         private void OnEnable() => AchievementCatalog.Unlocked += Show;
 
@@ -28,18 +29,17 @@ namespace TheLastSection
 
         private void Update()
         {
-            if (!playing || PauseMenu.IsPaused || animator.GetCurrentAnimatorStateInfo(0).normalizedTime < 1f)
+            if (PauseMenu.IsPaused || playing && animator.GetCurrentAnimatorStateInfo(0).normalizedTime < 1f)
                 return;
 
-            if (pending.Count > 0)
+            playing = false;
+            if (pending.Count > 0 && !Defer)
                 Play(pending.Dequeue());
-            else
-                playing = false;
         }
 
         internal void Show(AchievementDefinition achievement)
         {
-            if (playing)
+            if (playing || pending.Count > 0 || Defer)
                 pending.Enqueue(achievement);
             else
                 Play(achievement);
