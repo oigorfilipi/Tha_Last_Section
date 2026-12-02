@@ -45,10 +45,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: bd8fc3694fca4c049adcec6eb4a07520, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TheLastSection.NpcRoutine
-  actor: {fileID: 4101712934847589400}
-  stop: {fileID: 0}
-  pace: 0.65
-  waitAtStop: 4.1
+  model: {fileID: 6986908766208844820}
+  modelForward: {x: 0, y: 0, z: 1}
+  turnSpeed: 220
 --- !u!1001 &7457052770505163775
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -79,7 +78,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 93da433f5f16ede46b8633a3cdee02cc, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 0
+      value: -0.008293793
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 93da433f5f16ede46b8633a3cdee02cc, type: 3}
       propertyPath: m_LocalPosition.z
@@ -475,9 +474,6 @@ PrefabInstance:
     m_AddedComponents:
     - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 93da433f5f16ede46b8633a3cdee02cc, type: 3}
       insertIndex: -1
-      addedObject: {fileID: 4101712934847589400}
-    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 93da433f5f16ede46b8633a3cdee02cc, type: 3}
-      insertIndex: -1
       addedObject: {fileID: 3027664655603500132}
     - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 93da433f5f16ede46b8633a3cdee02cc, type: 3}
       insertIndex: -1
@@ -496,28 +492,6 @@ GameObject:
   m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: 93da433f5f16ede46b8633a3cdee02cc, type: 3}
   m_PrefabInstance: {fileID: 7457052770505163775}
   m_PrefabAsset: {fileID: 0}
---- !u!95 &4101712934847589400
-Animator:
-  serializedVersion: 7
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 7763550644971028142}
-  m_Enabled: 1
-  m_Avatar: {fileID: 0}
-  m_Controller: {fileID: 9100000, guid: 0bc35f3084a42d54897710be3c36c045, type: 2}
-  m_CullingMode: 0
-  m_UpdateMode: 0
-  m_ApplyRootMotion: 0
-  m_LinearVelocityBlending: 0
-  m_StabilizeFeet: 0
-  m_AnimatePhysics: 0
-  m_WarningMessage: 
-  m_HasTransformHierarchy: 1
-  m_AllowConstantClipSamplingOptimization: 1
-  m_KeepAnimatorStateOnDisable: 0
-  m_WriteDefaultValuesOnDisable: 0
 --- !u!114 &3027664655603500132
 MonoBehaviour:
   m_ObjectHideFlags: 0

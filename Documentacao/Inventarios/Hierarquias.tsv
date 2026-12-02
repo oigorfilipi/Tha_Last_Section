@@ -671,7 +671,7 @@ Manutenção	Exploração opcional/Interações - Manutenção/Presente/Luminár
 Manutenção	Exploração opcional/Interações - Manutenção/Presente/Luminária de inspeção/Luz de inspeção	True	Untagged	Transform, Light	Assets/Prefabs/Interacoes/Mecanismos/Luminária de inspeção.prefab
 Manutenção	Exploração opcional/Interações - Manutenção/Passado	False	Untagged	Transform	Assets/Prefabs/Interacoes/Cenas/Interações - Manutenção.prefab
 Manutenção	Exploração opcional/Interações - Manutenção/Passado/Raul	True	Untagged	Transform, NpcRoutine	Assets/Prefabs/Interacoes/Elenco/Raul.prefab
-Manutenção	Exploração opcional/Interações - Manutenção/Passado/Raul/Raul	True	Untagged	Transform, Animator, OptionalReading, BoxCollider, OptionalTarget	Assets/Art/Elenco/Raul.fbx
+Manutenção	Exploração opcional/Interações - Manutenção/Passado/Raul/Raul	True	Untagged	Transform, OptionalReading, BoxCollider, OptionalTarget	Assets/Art/Elenco/Raul.fbx
 Manutenção	Exploração opcional/Interações - Manutenção/Passado/Raul/Raul/Raul · Calca e botas	True	Untagged	Transform, SkinnedMeshRenderer	Assets/Art/Elenco/Raul.fbx
 Manutenção	Exploração opcional/Interações - Manutenção/Passado/Raul/Raul/Raul · Jaqueta e gola	True	Untagged	Transform, SkinnedMeshRenderer	Assets/Art/Elenco/Raul.fbx
 Manutenção	Exploração opcional/Interações - Manutenção/Passado/Raul/Raul/Raul · Mangas e maos	True	Untagged	Transform, SkinnedMeshRenderer	Assets/Art/Elenco/Raul.fbx
@@ -731,7 +731,6 @@ Manutenção	Exploração opcional/Interações - Manutenção/Passado/Raul/Raul
 Manutenção	Exploração opcional/Interações - Manutenção/Passado/Raul/Raul/Rig_Raul/Hips/Spine/Chest/RightShoulder/RightUpperArm/RightLowerArm/RightHand/RightThumbProximal	True	Untagged	Transform	Assets/Art/Elenco/Raul.fbx
 Manutenção	Exploração opcional/Interações - Manutenção/Passado/Raul/Raul/Rig_Raul/Hips/Spine/Chest/RightShoulder/RightUpperArm/RightLowerArm/RightHand/RightThumbProximal/RightThumbIntermediate	True	Untagged	Transform	Assets/Art/Elenco/Raul.fbx
 Manutenção	Exploração opcional/Interações - Manutenção/Passado/Raul/Raul/Rig_Raul/Hips/Spine/Chest/RightShoulder/RightUpperArm/RightLowerArm/RightHand/RightThumbProximal/RightThumbIntermediate/RightThumbDistal	True	Untagged	Transform	Assets/Art/Elenco/Raul.fbx
-Manutenção	Exploração opcional/Interações - Manutenção/Passado/Raul/Estação da rotina	True	Untagged	Transform	Assets/Prefabs/Interacoes/Elenco/Raul.prefab
 Manutenção	Exploração opcional/Interações - Manutenção/Assentos das duas épocas	True	Untagged	Transform	Assets/Prefabs/Interacoes/Cenas/Interações - Manutenção.prefab
 Manutenção	Exploração opcional/Segredos - Manutenção	True	Untagged	Transform, StoryProps	Assets/Prefabs/Segredos/Cenas/Segredos - Manutenção.prefab
 Manutenção	Exploração opcional/Segredos - Manutenção/Passado	False	Untagged	Transform	Assets/Prefabs/Segredos/Cenas/Segredos - Manutenção.prefab
@@ -1868,7 +1867,7 @@ Sala 2	Exploração opcional/Interações - Sala 2/Presente/Luzes do Aurora/Arte
 Sala 2	Exploração opcional/Interações - Sala 2/Presente/Luzes do Aurora/Arte impressa/Título	True	Untagged	RectTransform, CanvasRenderer, TextMeshProUGUI	Assets/Prefabs/Interacoes/Cenas/Interações - Sala 2.prefab
 Sala 2	Exploração opcional/Interações - Sala 2/Passado	False	Untagged	Transform	Assets/Prefabs/Interacoes/Cenas/Interações - Sala 2.prefab
 Sala 2	Exploração opcional/Interações - Sala 2/Passado/Orlando	True	Untagged	Transform, NpcRoutine	Assets/Prefabs/Interacoes/Elenco/Orlando.prefab
-Sala 2	Exploração opcional/Interações - Sala 2/Passado/Orlando/Orlando	True	Untagged	Transform, Animator, OptionalReading, BoxCollider, OptionalTarget	Assets/Art/Elenco/Orlando.fbx
+Sala 2	Exploração opcional/Interações - Sala 2/Passado/Orlando/Orlando	True	Untagged	Transform, OptionalReading, BoxCollider, OptionalTarget	Assets/Art/Elenco/Orlando.fbx
 Sala 2	Exploração opcional/Interações - Sala 2/Passado/Orlando/Orlando/Orlando · Calca e botas	True	Untagged	Transform, SkinnedMeshRenderer	Assets/Art/Elenco/Orlando.fbx
 Sala 2	Exploração opcional/Interações - Sala 2/Passado/Orlando/Orlando/Orlando · Jaqueta e gola	True	Untagged	Transform, SkinnedMeshRenderer	Assets/Art/Elenco/Orlando.fbx
 Sala 2	Exploração opcional/Interações - Sala 2/Passado/Orlando/Orlando/Orlando · Mangas e maos	True	Untagged	Transform, SkinnedMeshRenderer	Assets/Art/Elenco/Orlando.fbx
@@ -1929,7 +1928,6 @@ Sala 2	Exploração opcional/Interações - Sala 2/Passado/Orlando/Orlando/Rig_O
 Sala 2	Exploração opcional/Interações - Sala 2/Passado/Orlando/Orlando/Rig_Orlando/Hips/Spine/Chest/RightShoulder/RightUpperArm/RightLowerArm/RightHand/RightThumbProximal	True	Untagged	Transform	Assets/Art/Elenco/Orlando.fbx
 Sala 2	Exploração opcional/Interações - Sala 2/Passado/Orlando/Orlando/Rig_Orlando/Hips/Spine/Chest/RightShoulder/RightUpperArm/RightLowerArm/RightHand/RightThumbProximal/RightThumbIntermediate	True	Untagged	Transform	Assets/Art/Elenco/Orlando.fbx
 Sala 2	Exploração opcional/Interações - Sala 2/Passado/Orlando/Orlando/Rig_Orlando/Hips/Spine/Chest/RightShoulder/RightUpperArm/RightLowerArm/RightHand/RightThumbProximal/RightThumbIntermediate/RightThumbDistal	True	Untagged	Transform	Assets/Art/Elenco/Orlando.fbx
-Sala 2	Exploração opcional/Interações - Sala 2/Passado/Orlando/Estação da rotina	True	Untagged	Transform	Assets/Prefabs/Interacoes/Elenco/Orlando.prefab
 Sala 2	Exploração opcional/Interações - Sala 2/Assentos das duas épocas	True	Untagged	Transform	Assets/Prefabs/Interacoes/Cenas/Interações - Sala 2.prefab
 Sala 2	Exploração opcional/Interações - Sala 2/Assentos das duas épocas/Poltrona A04	True	Untagged	Transform, OptionalSeat, BoxCollider, OptionalTarget	Assets/Prefabs/Interacoes/Cenas/Interações - Sala 2.prefab
 Sala 2	Exploração opcional/Interações - Sala 2/Assentos das duas épocas/Poltrona A04/Encaixe	True	Untagged	Transform	Assets/Prefabs/Interacoes/Cenas/Interações - Sala 2.prefab
@@ -5329,7 +5327,7 @@ Corredor de Serviço	Exploração opcional/Interações - Corredor de Serviço/P
 Corredor de Serviço	Exploração opcional/Interações - Corredor de Serviço/Presente/Aviso da porta lateral/Arte impressa/Título	True	Untagged	RectTransform, CanvasRenderer, TextMeshProUGUI	Assets/Prefabs/Interacoes/Cenas/Interações - Corredor de Serviço.prefab
 Corredor de Serviço	Exploração opcional/Interações - Corredor de Serviço/Passado	False	Untagged	Transform	Assets/Prefabs/Interacoes/Cenas/Interações - Corredor de Serviço.prefab
 Corredor de Serviço	Exploração opcional/Interações - Corredor de Serviço/Passado/Davi	True	Untagged	Transform, NpcRoutine	Assets/Prefabs/Interacoes/Elenco/Davi.prefab
-Corredor de Serviço	Exploração opcional/Interações - Corredor de Serviço/Passado/Davi/Davi	True	Untagged	Transform, Animator, OptionalReading, BoxCollider, OptionalTarget	Assets/Art/Elenco/Davi.fbx
+Corredor de Serviço	Exploração opcional/Interações - Corredor de Serviço/Passado/Davi/Davi	True	Untagged	Transform, OptionalReading, BoxCollider, OptionalTarget	Assets/Art/Elenco/Davi.fbx
 Corredor de Serviço	Exploração opcional/Interações - Corredor de Serviço/Passado/Davi/Davi/Davi · Calca e botas	True	Untagged	Transform, SkinnedMeshRenderer	Assets/Art/Elenco/Davi.fbx
 Corredor de Serviço	Exploração opcional/Interações - Corredor de Serviço/Passado/Davi/Davi/Davi · Jaqueta e gola	True	Untagged	Transform, SkinnedMeshRenderer	Assets/Art/Elenco/Davi.fbx
 Corredor de Serviço	Exploração opcional/Interações - Corredor de Serviço/Passado/Davi/Davi/Davi · Mangas e maos	True	Untagged	Transform, SkinnedMeshRenderer	Assets/Art/Elenco/Davi.fbx
@@ -5389,7 +5387,6 @@ Corredor de Serviço	Exploração opcional/Interações - Corredor de Serviço/P
 Corredor de Serviço	Exploração opcional/Interações - Corredor de Serviço/Passado/Davi/Davi/Rig_Davi/Hips/Spine/Chest/RightShoulder/RightUpperArm/RightLowerArm/RightHand/RightThumbProximal	True	Untagged	Transform	Assets/Art/Elenco/Davi.fbx
 Corredor de Serviço	Exploração opcional/Interações - Corredor de Serviço/Passado/Davi/Davi/Rig_Davi/Hips/Spine/Chest/RightShoulder/RightUpperArm/RightLowerArm/RightHand/RightThumbProximal/RightThumbIntermediate	True	Untagged	Transform	Assets/Art/Elenco/Davi.fbx
 Corredor de Serviço	Exploração opcional/Interações - Corredor de Serviço/Passado/Davi/Davi/Rig_Davi/Hips/Spine/Chest/RightShoulder/RightUpperArm/RightLowerArm/RightHand/RightThumbProximal/RightThumbIntermediate/RightThumbDistal	True	Untagged	Transform	Assets/Art/Elenco/Davi.fbx
-Corredor de Serviço	Exploração opcional/Interações - Corredor de Serviço/Passado/Davi/Estação da rotina	True	Untagged	Transform	Assets/Prefabs/Interacoes/Elenco/Davi.prefab
 Corredor de Serviço	Exploração opcional/Interações - Corredor de Serviço/Assentos das duas épocas	True	Untagged	Transform	Assets/Prefabs/Interacoes/Cenas/Interações - Corredor de Serviço.prefab
 Bilheteria	Cenário e épocas	True	Untagged	Transform	
 Bilheteria	Cenário e épocas/Estrutura da bilheteria	True	Untagged	Transform	
@@ -5470,6 +5467,7 @@ Bilheteria	Cenário e épocas/Estrutura da bilheteria/Guichês e acesso de servi
 Bilheteria	Cenário e épocas/Estrutura da bilheteria/Guichês e acesso de serviço/Guichê 2/Modelo/Vidro de atendimento	True	Untagged	Transform, MeshFilter, MeshRenderer	Assets/Art/Bilheteria/Guiche_Aurora.fbx
 Bilheteria	Cenário e épocas/Estrutura da bilheteria/Guichês e acesso de serviço/Guichê 2/Modelo/Vidro lateral	True	Untagged	Transform, MeshFilter, MeshRenderer	Assets/Art/Bilheteria/Guiche_Aurora.fbx
 Bilheteria	Cenário e épocas/Estrutura da bilheteria/Guichês e acesso de serviço/Guichê 2/Modelo/Vidro lateral.001	True	Untagged	Transform, MeshFilter, MeshRenderer	Assets/Art/Bilheteria/Guiche_Aurora.fbx
+Bilheteria	Cenário e épocas/Estrutura da bilheteria/Guichês e acesso de serviço/Guichê 2/Placa de acrílico do aviso	True	Untagged	Transform, MeshFilter, MeshRenderer	
 Bilheteria	Cenário e épocas/Estrutura da bilheteria/Guichês e acesso de serviço/Placa · GUICHÊ 1	True	Untagged	RectTransform, Canvas, CanvasRenderer, Image	Assets/Prefabs/Placa de orientação.prefab
 Bilheteria	Cenário e épocas/Estrutura da bilheteria/Guichês e acesso de serviço/Placa · GUICHÊ 1/Texto	True	Untagged	RectTransform, CanvasRenderer, Text	Assets/Prefabs/Placa de orientação.prefab
 Bilheteria	Cenário e épocas/Estrutura da bilheteria/Guichês e acesso de serviço/Placa · GUICHÊ 2	True	Untagged	RectTransform, Canvas, CanvasRenderer, Image	Assets/Prefabs/Placa de orientação.prefab
@@ -5822,7 +5820,7 @@ Bilheteria	Cenário e épocas/Versões da bilheteria/Presente/Gaveta central/Fol
 Bilheteria	Cenário e épocas/Versões da bilheteria/Presente/Gaveta central/Folha/Puxador	True	Untagged	Transform, MeshFilter, MeshRenderer	Assets/Prefabs/Gaveta de bilheteria.prefab
 Bilheteria	Cenário e épocas/Versões da bilheteria/Presente/Gaveta central/Folha/Lateral	True	Untagged	Transform, MeshFilter, MeshRenderer, BoxCollider	Assets/Prefabs/Gaveta de bilheteria.prefab
 Bilheteria	Cenário e épocas/Versões da bilheteria/Presente/Gaveta central/Folha/Lateral	True	Untagged	Transform, MeshFilter, MeshRenderer, BoxCollider	Assets/Prefabs/Gaveta de bilheteria.prefab
-Bilheteria	Cenário e épocas/Versões da bilheteria/Presente/Gaveta central/Folha/Pasta do registro	True	Untagged	Transform	
+Bilheteria	Cenário e épocas/Versões da bilheteria/Presente/Gaveta central/Folha/Pasta do registro	False	Untagged	Transform	
 Bilheteria	Cenário e épocas/Versões da bilheteria/Presente/Gaveta central/Folha/Pasta do registro/Registro sobre a gaveta	True	Untagged	Transform, MeshFilter, MeshRenderer	
 Bilheteria	Cenário e épocas/Versões da bilheteria/Presente/Gaveta central/Folha/Pasta do registro/Marca de autenticação	True	Untagged	Transform, MeshFilter, MeshRenderer	
 Bilheteria	Cenário e épocas/Versões da bilheteria/Presente/Gaveta central/Folha/Pasta do registro/Registro de retirada	False	Untagged	Transform, BoxCollider, TicketOfficeEvidence	
@@ -6175,7 +6173,7 @@ Bilheteria	Exploração opcional/Interações - Bilheteria/Presente/Gaveta de ap
 Bilheteria	Exploração opcional/Interações - Bilheteria/Presente/Gaveta de apoio/Bandeja/Puxador	True	Untagged	Transform, MeshFilter, MeshRenderer	Assets/Prefabs/Interacoes/Mecanismos/Gaveta de apoio.prefab
 Bilheteria	Exploração opcional/Interações - Bilheteria/Passado	False	Untagged	Transform	Assets/Prefabs/Interacoes/Cenas/Interações - Bilheteria.prefab
 Bilheteria	Exploração opcional/Interações - Bilheteria/Passado/Ines	True	Untagged	Transform, NpcRoutine	Assets/Prefabs/Interacoes/Elenco/Inês.prefab
-Bilheteria	Exploração opcional/Interações - Bilheteria/Passado/Ines/Ines	True	Untagged	Transform, Animator, OptionalReading, BoxCollider, OptionalTarget	Assets/Art/Personagens/Ines.fbx
+Bilheteria	Exploração opcional/Interações - Bilheteria/Passado/Ines/Ines	True	Untagged	Transform, OptionalReading, BoxCollider, OptionalTarget	Assets/Art/Personagens/Ines.fbx
 Bilheteria	Exploração opcional/Interações - Bilheteria/Passado/Ines/Ines/Inês · Calca e botas	True	Untagged	Transform, SkinnedMeshRenderer	Assets/Art/Personagens/Ines.fbx
 Bilheteria	Exploração opcional/Interações - Bilheteria/Passado/Ines/Ines/Inês · Jaqueta e gola	True	Untagged	Transform, SkinnedMeshRenderer	Assets/Art/Personagens/Ines.fbx
 Bilheteria	Exploração opcional/Interações - Bilheteria/Passado/Ines/Ines/Inês · Mangas e maos	True	Untagged	Transform, SkinnedMeshRenderer	Assets/Art/Personagens/Ines.fbx
@@ -8928,7 +8926,7 @@ Administração	Exploração opcional/Interações - Administração/Presente/Ga
 Administração	Exploração opcional/Interações - Administração/Presente/Gaveta de apoio/Bandeja/Puxador	True	Untagged	Transform, MeshFilter, MeshRenderer	Assets/Prefabs/Interacoes/Mecanismos/Gaveta de apoio.prefab
 Administração	Exploração opcional/Interações - Administração/Passado	False	Untagged	Transform	Assets/Prefabs/Interacoes/Cenas/Interações - Administração.prefab
 Administração	Exploração opcional/Interações - Administração/Passado/Samuel	True	Untagged	Transform, NpcRoutine	Assets/Prefabs/Interacoes/Elenco/Samuel.prefab
-Administração	Exploração opcional/Interações - Administração/Passado/Samuel/Samuel	True	Untagged	Transform, Animator, OptionalReading, BoxCollider, OptionalTarget	Assets/Art/Elenco/Samuel.fbx
+Administração	Exploração opcional/Interações - Administração/Passado/Samuel/Samuel	True	Untagged	Transform, OptionalReading, BoxCollider, OptionalTarget	Assets/Art/Elenco/Samuel.fbx
 Administração	Exploração opcional/Interações - Administração/Passado/Samuel/Samuel/Rig_Samuel	True	Untagged	Transform	Assets/Art/Elenco/Samuel.fbx
 Administração	Exploração opcional/Interações - Administração/Passado/Samuel/Samuel/Rig_Samuel/Hips	True	Untagged	Transform	Assets/Art/Elenco/Samuel.fbx
 Administração	Exploração opcional/Interações - Administração/Passado/Samuel/Samuel/Rig_Samuel/Hips/LeftUpperLeg	True	Untagged	Transform	Assets/Art/Elenco/Samuel.fbx
@@ -8989,7 +8987,6 @@ Administração	Exploração opcional/Interações - Administração/Passado/Sam
 Administração	Exploração opcional/Interações - Administração/Passado/Samuel/Samuel/Samuel · Jaqueta e gola	True	Untagged	Transform, SkinnedMeshRenderer	Assets/Art/Elenco/Samuel.fbx
 Administração	Exploração opcional/Interações - Administração/Passado/Samuel/Samuel/Samuel · Mangas e maos	True	Untagged	Transform, SkinnedMeshRenderer	Assets/Art/Elenco/Samuel.fbx
 Administração	Exploração opcional/Interações - Administração/Passado/Samuel/Samuel/Samuel · Rosto e cabelo	True	Untagged	Transform, SkinnedMeshRenderer	Assets/Art/Elenco/Samuel.fbx
-Administração	Exploração opcional/Interações - Administração/Passado/Samuel/Estação da rotina	True	Untagged	Transform	Assets/Prefabs/Interacoes/Elenco/Samuel.prefab
 Administração	Exploração opcional/Interações - Administração/Assentos das duas épocas	True	Untagged	Transform	Assets/Prefabs/Interacoes/Cenas/Interações - Administração.prefab
 Estudo da Cabine	Arquitetura compartilhada	True	Untagged	Transform	
 Estudo da Cabine	Arquitetura compartilhada/01 · Chegada	True	Untagged	Transform	
@@ -10114,8 +10111,6 @@ Saguão	Cenário e épocas/Versões do saguão/Presente	True	Untagged	Transform
 Saguão	Cenário e épocas/Versões do saguão/Presente/Luz do mural	True	Untagged	Transform, Light, UniversalAdditionalLightData	
 Saguão	Cenário e épocas/Versões do saguão/Presente/Luz da mesa	True	Untagged	Transform, Light, UniversalAdditionalLightData	
 Saguão	Cenário e épocas/Versões do saguão/Presente/Mural do relatório	True	Untagged	Transform, BoxCollider, LobbyStation	
-Saguão	Cenário e épocas/Versões do saguão/Presente/Mural do relatório/Base do mural	True	Untagged	Transform, MeshFilter, MeshRenderer	
-Saguão	Cenário e épocas/Versões do saguão/Presente/Mural do relatório/Pé do mural	True	Untagged	Transform, MeshFilter, MeshRenderer	
 Saguão	Cenário e épocas/Versões do saguão/Presente/Mural do relatório/Painel	True	Untagged	Transform, MeshFilter, MeshRenderer	
 Saguão	Cenário e épocas/Versões do saguão/Presente/Mural do relatório/Relatório exposto	True	Untagged	Transform, MeshFilter, MeshRenderer	
 Saguão	Cenário e épocas/Versões do saguão/Presente/Mural do relatório/Linha do relatório	True	Untagged	Transform, MeshFilter, MeshRenderer	
@@ -10144,7 +10139,7 @@ Saguão	Cenário e épocas/Versões do saguão/Passado	False	Untagged	Transform
 Saguão	Cenário e épocas/Versões do saguão/Passado/Luz da testemunha	True	Untagged	Transform, Light	
 Saguão	Cenário e épocas/Versões do saguão/Passado/Luz dos bancos	True	Untagged	Transform, Light	
 Saguão	Cenário e épocas/Versões do saguão/Passado/Testemunha da Sala 2	True	Untagged	Transform, BoxCollider, LobbyStation	
-Saguão	Cenário e épocas/Versões do saguão/Passado/Testemunha da Sala 2/Espectadora Marta	True	Untagged	Transform, Animator	Assets/Prefabs/Espectadora Marta.prefab
+Saguão	Cenário e épocas/Versões do saguão/Passado/Testemunha da Sala 2/Espectadora Marta	True	Untagged	Transform, NpcRoutine	Assets/Prefabs/Espectadora Marta.prefab
 Saguão	Cenário e épocas/Versões do saguão/Passado/Testemunha da Sala 2/Espectadora Marta/Marta - Modelo	True	Untagged	Transform	Assets/Art/Marta/Marta.fbx
 Saguão	Cenário e épocas/Versões do saguão/Passado/Testemunha da Sala 2/Espectadora Marta/Marta - Modelo/Casaco e cachecol	True	Untagged	Transform, SkinnedMeshRenderer	Assets/Art/Marta/Marta.fbx
 Saguão	Cenário e épocas/Versões do saguão/Passado/Testemunha da Sala 2/Espectadora Marta/Marta - Modelo/Ingresso dobrado	True	Untagged	Transform, SkinnedMeshRenderer	Assets/Art/Marta/Marta.fbx
@@ -10502,7 +10497,7 @@ Saguão	Exploração opcional/Interações - Saguão/Presente/Vozes do Aurora/Ar
 Saguão	Exploração opcional/Interações - Saguão/Presente/Vozes do Aurora/Arte impressa/Título	True	Untagged	RectTransform, CanvasRenderer, TextMeshProUGUI	Assets/Prefabs/Interacoes/Cenas/Interações - Saguão.prefab
 Saguão	Exploração opcional/Interações - Saguão/Passado	False	Untagged	Transform	Assets/Prefabs/Interacoes/Cenas/Interações - Saguão.prefab
 Saguão	Exploração opcional/Interações - Saguão/Passado/Joana	True	Untagged	Transform, NpcRoutine	Assets/Prefabs/Interacoes/Elenco/Joana.prefab
-Saguão	Exploração opcional/Interações - Saguão/Passado/Joana/Joana	True	Untagged	Transform, Animator, OptionalReading, BoxCollider, OptionalTarget	Assets/Art/Elenco/Joana.fbx
+Saguão	Exploração opcional/Interações - Saguão/Passado/Joana/Joana	True	Untagged	Transform, OptionalReading, BoxCollider, OptionalTarget	Assets/Art/Elenco/Joana.fbx
 Saguão	Exploração opcional/Interações - Saguão/Passado/Joana/Joana/Joana · Calca e botas	True	Untagged	Transform, SkinnedMeshRenderer	Assets/Art/Elenco/Joana.fbx
 Saguão	Exploração opcional/Interações - Saguão/Passado/Joana/Joana/Joana · Jaqueta e gola	True	Untagged	Transform, SkinnedMeshRenderer	Assets/Art/Elenco/Joana.fbx
 Saguão	Exploração opcional/Interações - Saguão/Passado/Joana/Joana/Joana · Mangas e maos	True	Untagged	Transform, SkinnedMeshRenderer	Assets/Art/Elenco/Joana.fbx
@@ -10562,9 +10557,8 @@ Saguão	Exploração opcional/Interações - Saguão/Passado/Joana/Joana/Rig_Joa
 Saguão	Exploração opcional/Interações - Saguão/Passado/Joana/Joana/Rig_Joana/Hips/Spine/Chest/RightShoulder/RightUpperArm/RightLowerArm/RightHand/RightThumbProximal	True	Untagged	Transform	Assets/Art/Elenco/Joana.fbx
 Saguão	Exploração opcional/Interações - Saguão/Passado/Joana/Joana/Rig_Joana/Hips/Spine/Chest/RightShoulder/RightUpperArm/RightLowerArm/RightHand/RightThumbProximal/RightThumbIntermediate	True	Untagged	Transform	Assets/Art/Elenco/Joana.fbx
 Saguão	Exploração opcional/Interações - Saguão/Passado/Joana/Joana/Rig_Joana/Hips/Spine/Chest/RightShoulder/RightUpperArm/RightLowerArm/RightHand/RightThumbProximal/RightThumbIntermediate/RightThumbDistal	True	Untagged	Transform	Assets/Art/Elenco/Joana.fbx
-Saguão	Exploração opcional/Interações - Saguão/Passado/Joana/Estação da rotina	True	Untagged	Transform	Assets/Prefabs/Interacoes/Elenco/Joana.prefab
 Saguão	Exploração opcional/Interações - Saguão/Passado/Nora	True	Untagged	Transform, NpcRoutine	Assets/Prefabs/Interacoes/Elenco/Nora.prefab
-Saguão	Exploração opcional/Interações - Saguão/Passado/Nora/Nora	True	Untagged	Transform, Animator, OptionalReading, BoxCollider, OptionalTarget	Assets/Art/Elenco/Nora.fbx
+Saguão	Exploração opcional/Interações - Saguão/Passado/Nora/Nora	True	Untagged	Transform, OptionalReading, BoxCollider, OptionalTarget	Assets/Art/Elenco/Nora.fbx
 Saguão	Exploração opcional/Interações - Saguão/Passado/Nora/Nora/Nora · Calca e botas	True	Untagged	Transform, SkinnedMeshRenderer	Assets/Art/Elenco/Nora.fbx
 Saguão	Exploração opcional/Interações - Saguão/Passado/Nora/Nora/Nora · Jaqueta e gola	True	Untagged	Transform, SkinnedMeshRenderer	Assets/Art/Elenco/Nora.fbx
 Saguão	Exploração opcional/Interações - Saguão/Passado/Nora/Nora/Nora · Mangas e maos	True	Untagged	Transform, SkinnedMeshRenderer	Assets/Art/Elenco/Nora.fbx
@@ -10624,7 +10618,6 @@ Saguão	Exploração opcional/Interações - Saguão/Passado/Nora/Nora/Rig_Nora/
 Saguão	Exploração opcional/Interações - Saguão/Passado/Nora/Nora/Rig_Nora/Hips/Spine/Chest/RightShoulder/RightUpperArm/RightLowerArm/RightHand/RightThumbProximal	True	Untagged	Transform	Assets/Art/Elenco/Nora.fbx
 Saguão	Exploração opcional/Interações - Saguão/Passado/Nora/Nora/Rig_Nora/Hips/Spine/Chest/RightShoulder/RightUpperArm/RightLowerArm/RightHand/RightThumbProximal/RightThumbIntermediate	True	Untagged	Transform	Assets/Art/Elenco/Nora.fbx
 Saguão	Exploração opcional/Interações - Saguão/Passado/Nora/Nora/Rig_Nora/Hips/Spine/Chest/RightShoulder/RightUpperArm/RightLowerArm/RightHand/RightThumbProximal/RightThumbIntermediate/RightThumbDistal	True	Untagged	Transform	Assets/Art/Elenco/Nora.fbx
-Saguão	Exploração opcional/Interações - Saguão/Passado/Nora/Estação da rotina	True	Untagged	Transform	Assets/Prefabs/Interacoes/Elenco/Nora.prefab
 Saguão	Exploração opcional/Interações - Saguão/Assentos das duas épocas	True	Untagged	Transform	Assets/Prefabs/Interacoes/Cenas/Interações - Saguão.prefab
 Saguão	Exploração opcional/Interações - Saguão/Assentos das duas épocas/Banco junto às salas	True	Untagged	Transform, OptionalSeat, BoxCollider, OptionalTarget	Assets/Prefabs/Interacoes/Cenas/Interações - Saguão.prefab
 Saguão	Exploração opcional/Interações - Saguão/Assentos das duas épocas/Banco junto às salas/Encaixe	True	Untagged	Transform	Assets/Prefabs/Interacoes/Cenas/Interações - Saguão.prefab
@@ -10678,11 +10671,17 @@ Cabine	Cenário e épocas/Cenário compartilhado/01 · Chegada/Divisória da che
 Cabine	Cenário e épocas/Cenário compartilhado/01 · Chegada/Divisória da chegada · direita	True	Untagged	Transform, MeshFilter, MeshRenderer, BoxCollider	
 Cabine	Cenário e épocas/Cenário compartilhado/01 · Chegada/Verga do hall · 2,55 m livres	True	Untagged	Transform, MeshFilter, MeshRenderer, BoxCollider	
 Cabine	Cenário e épocas/Cenário compartilhado/01 · Chegada/Passadeira da chegada	True	Untagged	Transform, MeshFilter, MeshRenderer, FootstepSurface	
-Cabine	Cenário e épocas/Cenário compartilhado/01 · Chegada/Balcão de entrada · acolhimento	True	Untagged	Transform, MeshFilter, MeshRenderer, BoxCollider	
 Cabine	Cenário e épocas/Cenário compartilhado/01 · Chegada/Cartaz · Entrada	True	Untagged	Transform	Assets/Prefabs/KitCinema/Moldura Aurora.prefab
 Cabine	Cenário e épocas/Cenário compartilhado/01 · Chegada/Cartaz · Entrada/Moldura e coroamento	True	Untagged	Transform, MeshFilter, MeshRenderer	Assets/Prefabs/KitCinema/Moldura Aurora.prefab
 Cabine	Cenário e épocas/Cenário compartilhado/01 · Chegada/Cartaz · Entrada/Área do cartaz	True	Untagged	Transform, MeshFilter, MeshRenderer	Assets/Prefabs/KitCinema/Moldura Aurora.prefab
 Cabine	Cenário e épocas/Cenário compartilhado/01 · Chegada/Cartaz · Entrada/Placa e grafismo	True	Untagged	Transform, MeshFilter, MeshRenderer	Assets/Prefabs/KitCinema/Moldura Aurora.prefab
+Cabine	Cenário e épocas/Cenário compartilhado/01 · Chegada/Balcão de registros	True	Untagged	Transform	Assets/Prefabs/Balcão de recepção.prefab
+Cabine	Cenário e épocas/Cenário compartilhado/01 · Chegada/Balcão de registros/Corpo do balcão	True	Untagged	Transform, MeshFilter, MeshRenderer, BoxCollider	Assets/Prefabs/Balcão de recepção.prefab
+Cabine	Cenário e épocas/Cenário compartilhado/01 · Chegada/Balcão de registros/Tampo	True	Untagged	Transform, MeshFilter, MeshRenderer, BoxCollider	Assets/Prefabs/Balcão de recepção.prefab
+Cabine	Cenário e épocas/Cenário compartilhado/01 · Chegada/Balcão de registros/Rodapé frontal	True	Untagged	Transform, MeshFilter, MeshRenderer	Assets/Prefabs/Balcão de recepção.prefab
+Cabine	Cenário e épocas/Cenário compartilhado/01 · Chegada/Balcão de registros/Friso do balcão	True	Untagged	Transform, MeshFilter, MeshRenderer	Assets/Prefabs/Balcão de recepção.prefab
+Cabine	Cenário e épocas/Cenário compartilhado/01 · Chegada/Balcão de registros/Painel central	True	Untagged	Transform, MeshFilter, MeshRenderer	Assets/Prefabs/Balcão de recepção.prefab
+Cabine	Cenário e épocas/Cenário compartilhado/01 · Chegada/Balcão de registros/Moldura do painel	True	Untagged	Transform, MeshFilter, MeshRenderer	Assets/Prefabs/Balcão de recepção.prefab
 Cabine	Cenário e épocas/Cenário compartilhado/02 · Sala de projeção	True	Untagged	Transform	
 Cabine	Cenário e épocas/Cenário compartilhado/02 · Sala de projeção/Piso da sala de projeção	True	Untagged	Transform, MeshFilter, MeshRenderer, BoxCollider	
 Cabine	Cenário e épocas/Cenário compartilhado/02 · Sala de projeção/Parede da sala esquerda	True	Untagged	Transform, MeshFilter, MeshRenderer, BoxCollider	
@@ -10893,17 +10892,13 @@ Cabine	Cenário e épocas/Versões do cinema/Presente/Compartimento de Helena/Co
 Cabine	Cenário e épocas/Versões do cinema/Presente/Compartimento de Helena/Conteúdo do compartimento/Fragmento final/Base do suporte	True	Untagged	Transform, MeshFilter, MeshRenderer	Assets/Prefabs/Fragmento de filme.prefab
 Cabine	Cenário e épocas/Versões do cinema/Presente/Compartimento de Helena/Conteúdo do compartimento/Fragmento final/Pedaço de filme	True	Untagged	Transform, MeshFilter, MeshRenderer	Assets/Prefabs/Fragmento de filme.prefab
 Cabine	Cenário e épocas/Versões do cinema/Presente/Compartimento de Helena/Conteúdo do compartimento/Fragmento final/Faixa no filme	True	Untagged	Transform, MeshFilter, MeshRenderer	Assets/Prefabs/Fragmento de filme.prefab
-Cabine	Cenário e épocas/Versões do cinema/Presente/Compartimento de Helena/Rebobinadeira · Registros	True	Untagged	Transform	Assets/Prefabs/KitCinema/Rebobinadeira Aurora.prefab
-Cabine	Cenário e épocas/Versões do cinema/Presente/Compartimento de Helena/Rebobinadeira · Registros/Carcaça e apoios	True	Untagged	Transform, MeshFilter, MeshRenderer	Assets/Prefabs/KitCinema/Rebobinadeira Aurora.prefab
-Cabine	Cenário e épocas/Versões do cinema/Presente/Compartimento de Helena/Rebobinadeira · Registros/Comandos	True	Untagged	Transform, MeshFilter, MeshRenderer	Assets/Prefabs/KitCinema/Rebobinadeira Aurora.prefab
-Cabine	Cenário e épocas/Versões do cinema/Presente/Compartimento de Helena/Rebobinadeira · Registros/Roda esquerda	True	Untagged	Transform, MeshFilter, MeshRenderer	Assets/Prefabs/KitCinema/Rebobinadeira Aurora.prefab
-Cabine	Cenário e épocas/Versões do cinema/Presente/Compartimento de Helena/Rebobinadeira · Registros/Roda direita	True	Untagged	Transform, MeshFilter, MeshRenderer	Assets/Prefabs/KitCinema/Rebobinadeira Aurora.prefab
-Cabine	Cenário e épocas/Versões do cinema/Presente/Compartimento de Helena/Rebobinadeira · Registros/Base da rebobinadeira	True	Untagged	Transform, BoxCollider	Assets/Prefabs/KitCinema/Rebobinadeira Aurora.prefab
-Cabine	Cenário e épocas/Versões do cinema/Presente/Compartimento de Helena/Rebobinadeira · Registros/Corpo da rebobinadeira	True	Untagged	Transform, BoxCollider	Assets/Prefabs/KitCinema/Rebobinadeira Aurora.prefab
 Cabine	Cenário e épocas/Versões do cinema/Presente/Compartimento de Helena/Guia esquerda	True	Untagged	Transform, MeshFilter, MeshRenderer, BoxCollider	
 Cabine	Cenário e épocas/Versões do cinema/Presente/Compartimento de Helena/Guia direita	True	Untagged	Transform, MeshFilter, MeshRenderer, BoxCollider	
 Cabine	Cenário e épocas/Versões do cinema/Presente/Compartimento de Helena/Frente do alojamento	True	Untagged	Transform, MeshFilter, MeshRenderer, BoxCollider	
 Cabine	Cenário e épocas/Versões do cinema/Presente/Compartimento de Helena/Batente superior	True	Untagged	Transform, MeshFilter, MeshRenderer, BoxCollider	
+Cabine	Cenário e épocas/Versões do cinema/Presente/Compartimento de Helena/Lateral superior esquerda	True	Untagged	Transform, MeshFilter, MeshRenderer	
+Cabine	Cenário e épocas/Versões do cinema/Presente/Compartimento de Helena/Lateral superior direita	True	Untagged	Transform, MeshFilter, MeshRenderer	
+Cabine	Cenário e épocas/Versões do cinema/Presente/Compartimento de Helena/Tampo do alojamento	True	Untagged	Transform, MeshFilter, MeshRenderer	
 Cabine	Cenário e épocas/Versões do cinema/Presente/Painel de projeção	True	Untagged	Transform, ProjectionPanel, AudioSource, ProjectionPanelAudio	Assets/Prefabs/Painel de projeção.prefab
 Cabine	Cenário e épocas/Versões do cinema/Presente/Painel de projeção/Console	True	Untagged	Transform, MeshFilter, MeshRenderer	Assets/Prefabs/Painel de projeção.prefab
 Cabine	Cenário e épocas/Versões do cinema/Presente/Painel de projeção/Pedestal	True	Untagged	Transform, MeshFilter, MeshRenderer	Assets/Prefabs/Painel de projeção.prefab
@@ -10927,8 +10922,8 @@ Cabine	Cenário e épocas/Versões do cinema/Presente/Saída do cinema/Porta de 
 Cabine	Cenário e épocas/Versões do cinema/Presente/Saída do cinema/Placa · SAÍDA	True	Untagged	RectTransform, Canvas, CanvasRenderer, Image	Assets/Prefabs/Placa de orientação.prefab
 Cabine	Cenário e épocas/Versões do cinema/Presente/Saída do cinema/Placa · SAÍDA/Texto	True	Untagged	RectTransform, CanvasRenderer, Text	Assets/Prefabs/Placa de orientação.prefab
 Cabine	Cenário e épocas/Versões do cinema/Presente/Ficha de ocorrência	True	Untagged	Transform, BoxCollider, CinemaClue	Assets/Prefabs/Programa de sessão.prefab
-Cabine	Cenário e épocas/Versões do cinema/Presente/Ficha de ocorrência/Base	True	Untagged	Transform, MeshFilter, MeshRenderer	Assets/Prefabs/Programa de sessão.prefab
-Cabine	Cenário e épocas/Versões do cinema/Presente/Ficha de ocorrência/Haste do suporte	True	Untagged	Transform, MeshFilter, MeshRenderer	Assets/Prefabs/Programa de sessão.prefab
+Cabine	Cenário e épocas/Versões do cinema/Presente/Ficha de ocorrência/Base	False	Untagged	Transform, MeshFilter, MeshRenderer	Assets/Prefabs/Programa de sessão.prefab
+Cabine	Cenário e épocas/Versões do cinema/Presente/Ficha de ocorrência/Haste do suporte	False	Untagged	Transform, MeshFilter, MeshRenderer	Assets/Prefabs/Programa de sessão.prefab
 Cabine	Cenário e épocas/Versões do cinema/Presente/Ficha de ocorrência/Moldura	True	Untagged	Transform, MeshFilter, MeshRenderer	Assets/Prefabs/Programa de sessão.prefab
 Cabine	Cenário e épocas/Versões do cinema/Presente/Ficha de ocorrência/Folha de programação	True	Untagged	Transform, MeshFilter, MeshRenderer	Assets/Prefabs/Programa de sessão.prefab
 Cabine	Cenário e épocas/Versões do cinema/Presente/Ficha de ocorrência/Linha impressa	True	Untagged	Transform, MeshFilter, MeshRenderer	Assets/Prefabs/Programa de sessão.prefab
@@ -10962,6 +10957,20 @@ Cabine	Cenário e épocas/Versões do cinema/Presente/Grade do corredor técnico
 Cabine	Cenário e épocas/Versões do cinema/Presente/Grade do corredor técnico/Folha/Travessa	True	Untagged	Transform, MeshFilter, MeshRenderer	
 Cabine	Cenário e épocas/Versões do cinema/Presente/Grade do corredor técnico/Folha/Travessa	True	Untagged	Transform, MeshFilter, MeshRenderer	
 Cabine	Cenário e épocas/Versões do cinema/Presente/Grade do corredor técnico/Folha/Travessa	True	Untagged	Transform, MeshFilter, MeshRenderer	
+Cabine	Cenário e épocas/Versões do cinema/Presente/Bancada da rebobinadeira	True	Untagged	Transform	Assets/Prefabs/Balcão de recepção.prefab
+Cabine	Cenário e épocas/Versões do cinema/Presente/Bancada da rebobinadeira/Corpo do balcão	True	Untagged	Transform, MeshFilter, MeshRenderer, BoxCollider	Assets/Prefabs/Balcão de recepção.prefab
+Cabine	Cenário e épocas/Versões do cinema/Presente/Bancada da rebobinadeira/Tampo	True	Untagged	Transform, MeshFilter, MeshRenderer, BoxCollider	Assets/Prefabs/Balcão de recepção.prefab
+Cabine	Cenário e épocas/Versões do cinema/Presente/Bancada da rebobinadeira/Rodapé frontal	True	Untagged	Transform, MeshFilter, MeshRenderer	Assets/Prefabs/Balcão de recepção.prefab
+Cabine	Cenário e épocas/Versões do cinema/Presente/Bancada da rebobinadeira/Friso do balcão	True	Untagged	Transform, MeshFilter, MeshRenderer	Assets/Prefabs/Balcão de recepção.prefab
+Cabine	Cenário e épocas/Versões do cinema/Presente/Bancada da rebobinadeira/Painel central	True	Untagged	Transform, MeshFilter, MeshRenderer	Assets/Prefabs/Balcão de recepção.prefab
+Cabine	Cenário e épocas/Versões do cinema/Presente/Bancada da rebobinadeira/Moldura do painel	True	Untagged	Transform, MeshFilter, MeshRenderer	Assets/Prefabs/Balcão de recepção.prefab
+Cabine	Cenário e épocas/Versões do cinema/Presente/Rebobinadeira · Registros	True	Untagged	Transform	Assets/Prefabs/KitCinema/Rebobinadeira Aurora.prefab
+Cabine	Cenário e épocas/Versões do cinema/Presente/Rebobinadeira · Registros/Carcaça e apoios	True	Untagged	Transform, MeshFilter, MeshRenderer	Assets/Prefabs/KitCinema/Rebobinadeira Aurora.prefab
+Cabine	Cenário e épocas/Versões do cinema/Presente/Rebobinadeira · Registros/Comandos	True	Untagged	Transform, MeshFilter, MeshRenderer	Assets/Prefabs/KitCinema/Rebobinadeira Aurora.prefab
+Cabine	Cenário e épocas/Versões do cinema/Presente/Rebobinadeira · Registros/Roda esquerda	True	Untagged	Transform, MeshFilter, MeshRenderer	Assets/Prefabs/KitCinema/Rebobinadeira Aurora.prefab
+Cabine	Cenário e épocas/Versões do cinema/Presente/Rebobinadeira · Registros/Roda direita	True	Untagged	Transform, MeshFilter, MeshRenderer	Assets/Prefabs/KitCinema/Rebobinadeira Aurora.prefab
+Cabine	Cenário e épocas/Versões do cinema/Presente/Rebobinadeira · Registros/Base da rebobinadeira	True	Untagged	Transform, BoxCollider	Assets/Prefabs/KitCinema/Rebobinadeira Aurora.prefab
+Cabine	Cenário e épocas/Versões do cinema/Presente/Rebobinadeira · Registros/Corpo da rebobinadeira	True	Untagged	Transform, BoxCollider	Assets/Prefabs/KitCinema/Rebobinadeira Aurora.prefab
 Cabine	Cenário e épocas/Versões do cinema/Passado	False	Untagged	Transform	
 Cabine	Cenário e épocas/Versões do cinema/Passado/Fragmento da cabine	True	Untagged	Transform, BoxCollider, Rigidbody, FilmFragment	Assets/Prefabs/Fragmento de filme.prefab
 Cabine	Cenário e épocas/Versões do cinema/Passado/Fragmento da cabine/Base do suporte	True	Untagged	Transform, MeshFilter, MeshRenderer	Assets/Prefabs/Fragmento de filme.prefab
@@ -11282,7 +11291,7 @@ Cabine	Exploração opcional/Interações - Cabine/Presente/Lata de conferência
 Cabine	Exploração opcional/Interações - Cabine/Presente/Lata de conferência/Etiqueta	True	Untagged	Transform, MeshFilter, MeshRenderer	Assets/Prefabs/Interacoes/Cenas/Interações - Cabine.prefab
 Cabine	Exploração opcional/Interações - Cabine/Passado	False	Untagged	Transform	Assets/Prefabs/Interacoes/Cenas/Interações - Cabine.prefab
 Cabine	Exploração opcional/Interações - Cabine/Passado/Helena	True	Untagged	Transform, NpcRoutine	Assets/Prefabs/Interacoes/Elenco/Helena.prefab
-Cabine	Exploração opcional/Interações - Cabine/Passado/Helena/Helena	True	Untagged	Transform, Animator, OptionalReading, BoxCollider, OptionalTarget	Assets/Art/Personagens/Helena.fbx
+Cabine	Exploração opcional/Interações - Cabine/Passado/Helena/Helena	True	Untagged	Transform, OptionalReading, BoxCollider, OptionalTarget	Assets/Art/Personagens/Helena.fbx
 Cabine	Exploração opcional/Interações - Cabine/Passado/Helena/Helena/Helena · Calca e botas	True	Untagged	Transform, SkinnedMeshRenderer	Assets/Art/Personagens/Helena.fbx
 Cabine	Exploração opcional/Interações - Cabine/Passado/Helena/Helena/Helena · Jaqueta e gola	True	Untagged	Transform, SkinnedMeshRenderer	Assets/Art/Personagens/Helena.fbx
 Cabine	Exploração opcional/Interações - Cabine/Passado/Helena/Helena/Helena · Mangas e maos	True	Untagged	Transform, SkinnedMeshRenderer	Assets/Art/Personagens/Helena.fbx
@@ -11340,7 +11349,6 @@ Cabine	Exploração opcional/Interações - Cabine/Passado/Helena/Helena/Rig_Hel
 Cabine	Exploração opcional/Interações - Cabine/Passado/Helena/Helena/Rig_Helena/Hips/Spine/Chest/RightShoulder/RightUpperArm/RightLowerArm/RightHand/RightThumbProximal	True	Untagged	Transform	Assets/Art/Personagens/Helena.fbx
 Cabine	Exploração opcional/Interações - Cabine/Passado/Helena/Helena/Rig_Helena/Hips/Spine/Chest/RightShoulder/RightUpperArm/RightLowerArm/RightHand/RightThumbProximal/RightThumbIntermediate	True	Untagged	Transform	Assets/Art/Personagens/Helena.fbx
 Cabine	Exploração opcional/Interações - Cabine/Passado/Helena/Helena/Rig_Helena/Hips/Spine/Chest/RightShoulder/RightUpperArm/RightLowerArm/RightHand/RightThumbProximal/RightThumbIntermediate/RightThumbDistal	True	Untagged	Transform	Assets/Art/Personagens/Helena.fbx
-Cabine	Exploração opcional/Interações - Cabine/Passado/Helena/Estação da rotina	True	Untagged	Transform	Assets/Prefabs/Interacoes/Elenco/Helena.prefab
 Cabine	Exploração opcional/Interações - Cabine/Passado/Registro de lentes	True	Untagged	Transform, OptionalReading, BoxCollider, OptionalTarget	Assets/Prefabs/Interacoes/Cenas/Interações - Cabine.prefab
 Cabine	Exploração opcional/Interações - Cabine/Passado/Registro de lentes/Arte impressa	True	Untagged	RectTransform, Canvas	Assets/Prefabs/Interacoes/Cenas/Interações - Cabine.prefab
 Cabine	Exploração opcional/Interações - Cabine/Passado/Registro de lentes/Arte impressa/Moldura	True	Untagged	RectTransform, CanvasRenderer, Image	Assets/Prefabs/Interacoes/Cenas/Interações - Cabine.prefab

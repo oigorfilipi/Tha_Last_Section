@@ -6,6 +6,7 @@
 - A pasta ativa é `My project`. As cópias ficam em `../Backups`, indexadas em `Indice.csv`. Os documentos de apresentação estão em `Documentacao`. [Validação](Docs/VALIDACAO_ORGANIZACAO_V1_143.md)
 
 ## Escopo e autorização
+- Na v1.145, o usuário pediu NPCs parados que só se virem para Lia ao conversar, ajustes de montagem e a ocultação da resposta da Bilheteria. [Registro da revisão](Docs/VALIDACAO_CENARIO_V1_145.md)
 - A revisão v1.144 após o playtest corrige a postura do elenco, coloca o corpo e a empunhadura reais de Lia na primeira pessoa, revê montagens de placas e amplia o Corredor com um labirinto escuro. GDD e guia técnico foram aprofundados. [Testes e continuidade](Docs/VALIDACAO_PLAYTEST_V1_144.md)
 - Em 02/12/2026, a v1.141 integrou doze descobertas e quatorze conquistas. O catálogo, a migração e a reabertura passaram no perfil isolado Windows. [Coleção e validação](Docs/VALIDACAO_SEGREDOS_V1_141.md)
 - Em 02/12/2026, a v1.140 integrou oito personagens conversáveis do Passado e 21 ações opcionais. A campanha passou em duas rotas e Marta foi conferida no Windows. [Elenco, interações e validação](Docs/VALIDACAO_NPCS_V1_140.md)

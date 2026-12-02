@@ -39,6 +39,13 @@ namespace TheLastSection
         public bool IsComplete { get; private set; }
         public TicketOfficeDocument Document { get; private set; }
 
+        private void Awake()
+        {
+            record.SetActive(false);
+            if (recordDisplay != null)
+                recordDisplay.gameObject.SetActive(false);
+        }
+
         private void Start()
         {
             Present(TicketOfficeDocument.Opening);
@@ -115,8 +122,12 @@ namespace TheLastSection
 
         internal void RevealRecord(DrawerPosition drawer)
         {
-            if (IsOpeningDrawer && IsDrawerSelected(drawer))
-                record.SetActive(true);
+            if (!IsOpeningDrawer || !IsDrawerSelected(drawer))
+                return;
+
+            if (recordDisplay != null)
+                recordDisplay.gameObject.SetActive(true);
+            record.SetActive(true);
         }
 
         private void Present(TicketOfficeDocument document)

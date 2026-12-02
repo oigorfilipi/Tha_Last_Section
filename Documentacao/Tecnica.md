@@ -2,7 +2,7 @@
 
 **Documento técnico e caderno de apresentação**
 Projeto de Jogos Digitais II · UNITRI · Entrega V2
-Versão do projeto v1.144 · 02/12/2026
+Versão do projeto v1.145 · 02/12/2026
 Equipe InFyx
 
 ## Como estudar o projeto
@@ -92,7 +92,7 @@ flowchart LR
 
 **Inventário e lanterna.** `PlayerInventory` reserva o primeiro slot à lanterna, valida IDs e guarda os cinco espaços. O estado equipado é temporário por cena. `InventoryControls` recebe 1–5, Q/0 e F. `PlayerFlashlight.Illuminates` verifica estado ligado, alcance, ângulo do feixe e o primeiro colisor atingido. `CorridorMark` e `SecretPickup` usam essa regra. No Corredor, uma marca fora de ordem é recusada. Na Sala 2, a relíquia aparece e responde a E só enquanto iluminada.
 
-**Ações opcionais e coleção.** `NpcRoutine` alterna espera e deslocamento, gira para Lia ao conversar e toca o gesto. `OptionalSeat` tem encaixe, olho e saída. O assento usa curva, Animator e cápsula. `OptionalReading` grava o ID quando o texto aparece. `SecretCache` confere três discos. O evento da tampa libera a placa, e só nesse ponto grava Curioso Demais. `AchievementCatalog` guarda o maior progresso, conta os IDs distintos e grava antes de avisar. A fila do `AchievementToast` evita avisos simultâneos. `PuzzleAchievementAttempt` associa troca e ajuda à cena atual. A ficha histórica aproveita Além do balcão para migrar o registro.
+**Ações opcionais e coleção.** `NpcRoutine` mantém a pose editada do personagem e gira o modelo quando começa a conversa. `OptionalSeat` tem encaixe, olho e saída. O assento usa curva, Animator e cápsula. `OptionalReading` grava o ID quando o texto aparece. `SecretCache` confere três discos. O evento da tampa libera a placa, e só nesse ponto grava Curioso Demais. `AchievementCatalog` guarda o maior progresso, conta os IDs distintos e grava antes de avisar. A fila do `AchievementToast` evita avisos simultâneos. `PuzzleAchievementAttempt` associa troca e ajuda à cena atual. A ficha histórica aproveita Além do balcão para migrar o registro.
 
 **Exibição e luz.** `CabinOpening` usa a Timeline O ingresso de Helena e devolve a câmera ao começo da partida. `SceneFlow` toca o fade entre fases. `FinaleScreening` coordena projetor, clipes, luz e depoimentos. `FinaleHud` controla o cartão de epílogo e o encerramento. Verifique marcações, PlayableDirector, bindings e posição final da câmera no Inspector.
 
@@ -152,11 +152,13 @@ Todos os caminhos da coluna de regras partem de `Assets/Scripts/`. As classes co
 
 **Onde a lanterna fica.** Abra a cadeia `RightUpperArm → RightLowerArm → RightHand → Modelo em mãos`. O último objeto herda o movimento do punho e contém `Lanterna.prefab`. Compare o mesmo prefab na bancada do Passado. `LiaFlashlightGrip` recebe câmera, ombro, antebraço, punho, empunhadura e transform do feixe. Depois de o Animator atualizar a pose, o script calcula a posição do cotovelo mantendo o comprimento dos segmentos. A direção da câmera orienta a lente. Um raycast da câmera à lente evita colocar a origem do feixe do outro lado de uma parede próxima. `PlayerFlashlight` continua decidindo propriedade, slot, liga/desliga e revelação.
 
-**NPCs.** Abra `Assets/Prefabs/Interacoes/Elenco/` e `Assets/Animations/Interacoes/`. O sintoma original ocorria quando `Aguardar` e `Percorrer` usavam rotações absolutas de Lia em ossos com referenciais diferentes. No Raul, os vértices do rosto ficavam de 1,68 a 1,98 m abaixo do chão em repouso. O clipe de diálogo tinha a pose correta. Para recuperar os dois clipes, cada quadro foi convertido para o repouso do osso de destino com `repousoDestino × inversa(repousoOrigem) × rotaçãoAnimada`. Os deslocamentos locais foram compensados pela diferença entre os repousos. A curva do gesto manteve a autoria específica do personagem. `NpcRoutine` guarda a rotação de montagem e continua aplicando essa orientação quando gira para o ponto de parada ou para Lia.
+**NPCs.** Abra `Assets/Prefabs/Interacoes/Elenco/` ou `Assets/Prefabs/Espectadora Marta.prefab`. A pose permanece gravada nos ossos e pode ser inspecionada no prefab. `NpcRoutine` usa `model` como pivô visual, `modelForward` como eixo da face local e `turnSpeed` para girar em direção ao jogador no plano horizontal. A leitura opcional chama `TalkTo` por `PlayerOptionalActions`; o depoimento obrigatório chama a mesma função por `LobbyRun`. Ao terminar o giro, o modelo permanece naquela orientação até a próxima conversa. Os clipes anteriores constam do histórico de produção.
+
+**Gavetas da Bilheteria.** Em `TicketOfficeRun`, `recordDisplay` referencia a pasta que contém a malha do papel e o objeto interativo `record`. Os dois começam inativos. `TicketOfficeDrawer` só pede a revelação quando o Animator da gaveta selecionada alcança o fim do estado `Abrir`. A malha e a leitura então voltam juntas. As etiquetas continuam visíveis para permitir a dedução pelo canhoto e pelo mapa.
 
 | Sintoma | Primeiro controle | Evidência que você pode reproduzir |
 |---|---|---|
-| NPC some antes da conversa | Controlador com estados `Aguardar`, `Percorrer` e `Gesto` | Selecione o esqueleto e veja a posição do rosto enquanto nenhum painel está aberto. Continue durante a caminhada e abra a conversa. |
+| NPC se move fora da conversa | Campos `model`, `modelForward` e `turnSpeed` em `NpcRoutine` | Observe o modelo parado e abra a conversa por outro ângulo. Só a rotação muda. A posição e a pose dos ossos ficam fixas. |
 | Punho parece separado | Hierarchy de `Lia · Corpo` e referências de `LiaFlashlightGrip` | Equipe e guarde a lanterna olhando para o chão. Siga a manga até a mão. Compare com o local da lanterna na bancada. |
 | Luz ultrapassa um canto | Origem do feixe, sombra adicional no perfil URP e collider da divisória | Aproxime a lente do canto. Confirme que a superfície do lado visível recebe luz e que a marca obstruída continua sem cabeçalho de interação. |
 | Cartaz aparece solto ou conflita com outro | Transform, Canvas em World Space, Collider da parede e Overrides da cena | Alterne os conjuntos temporais. Confira sombra ou folga de montagem, área legível e rota de aproximação. Mova a raiz que leva consigo o alvo opcional. |
@@ -396,7 +398,7 @@ As cópias anteriores ficam na pasta **Backups** ao lado de `My project`. O arqu
 
 | Arquivo em Assets | Responsabilidade | Entradas para leitura |
 |---|---|---|
-| [Scripts/Opcionais/NpcRoutine.cs](../Assets/Scripts/Opcionais/NpcRoutine.cs) | Executa espera, caminhada e gesto de conversa. | TalkTo / ContinueRoutine / Face |
+| [Scripts/Opcionais/NpcRoutine.cs](../Assets/Scripts/Opcionais/NpcRoutine.cs) | Gira o modelo na direção de Lia ao aceitar a conversa. | TalkTo / Update |
 | [Scripts/Opcionais/OptionalPanel.cs](../Assets/Scripts/Opcionais/OptionalPanel.cs) | Mostra as páginas de leitura e o painel do assento. | Connect / ShowReading / ShowSeat / SetVisible |
 | [Scripts/Opcionais/OptionalReading.cs](../Assets/Scripts/Opcionais/OptionalReading.cs) | Componente auxiliar de Opcionais. Confira os vínculos de Inspector ou as chamadas abaixo. | PageAt / RecordDiscovery / Interact |
 | [Scripts/Opcionais/OptionalSeat.cs](../Assets/Scripts/Opcionais/OptionalSeat.cs) | Define posição, olhos e saída da atividade sentada. | Interact |

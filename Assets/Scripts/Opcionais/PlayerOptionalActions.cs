@@ -266,8 +266,6 @@ namespace TheLastSection
 
         private void Release()
         {
-            if (reading != null)
-                reading.Speaker?.ContinueRoutine();
             reading = null;
             seat = null;
             mode = Mode.None;

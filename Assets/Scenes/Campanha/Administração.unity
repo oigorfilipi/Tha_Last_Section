@@ -13885,8 +13885,20 @@ PrefabInstance:
       value: "Cartaz \xB7 Administra\xE7\xE3o"
       objectReference: {fileID: 0}
     - target: {fileID: 1001, guid: c7efb0f7fa41423bb70e042705e18669, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 0.88
+      objectReference: {fileID: 0}
+    - target: {fileID: 1001, guid: c7efb0f7fa41423bb70e042705e18669, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 0.88
+      objectReference: {fileID: 0}
+    - target: {fileID: 1001, guid: c7efb0f7fa41423bb70e042705e18669, type: 3}
+      propertyPath: m_LocalScale.z
+      value: 0.28
+      objectReference: {fileID: 0}
+    - target: {fileID: 1001, guid: c7efb0f7fa41423bb70e042705e18669, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 7.85
+      value: 7.853
       objectReference: {fileID: 0}
     - target: {fileID: 1001, guid: c7efb0f7fa41423bb70e042705e18669, type: 3}
       propertyPath: m_LocalPosition.y

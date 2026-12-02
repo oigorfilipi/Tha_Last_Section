@@ -4,7 +4,7 @@
 
 **Game Design Document**
 Projeto de Jogos Digitais II · UNITRI · Entrega V2
-Versão do projeto v1.144 · 02/12/2026
+Versão do projeto v1.145 · 02/12/2026
 Equipe InFyx
 
 ## Conceito e público
@@ -154,7 +154,7 @@ Anos depois, Lia volta com o ingresso de Helena. As duas épocas permitem relaci
 | Joana e Nora | Atendente e espectadora. Situam a Bomboniere e a sala de espera. |
 | Samuel | Assistente na Administração. Comenta os registros e a rotina do setor. |
 
-Helena, Inês, Raul, Davi, Orlando, Joana, Nora e Samuel falam opcionalmente no Passado. O jogador abre o texto ao mirar e pode interromper a leitura para pausar. Marta tem uma conversa ligada ao puzzle da fase. As rotinas usam posições e clipes próprios. Os assentos permitem olhar e levantar com E.
+Helena, Inês, Raul, Davi, Orlando, Joana, Nora e Samuel falam opcionalmente no Passado. Marta integra a investigação principal. Eles ficam parados em suas estações. Ao iniciar a conversa com E, o personagem se vira para Lia no próprio lugar e mantém a posição. O jogador pode pausar durante a leitura. Os assentos permitem olhar e levantar com E.
 
 ### Capítulos, puzzles e revelações
 
@@ -178,7 +178,7 @@ Este capítulo contém soluções. Cada fase recebe uma pergunta da anterior, of
 | Fase e intenção | Ações e observação | Prova e recuperação |
 |---|---|---|
 | **1 · Cabine.** Ensinar a diferença material entre épocas e relacionar investigação a uma ação física. | No Passado, encontre o acesso oeste, a chave e o programa. No Presente, reconheça a placa da sequência, empurre o carrinho para o gatilho e acompanhe a abertura da grade. Os três minutos começam na placa. Os dois fragmentos e a projeção restaurada liberam a saída. | A chave persiste na tentativa. Um carrinho mal posicionado pode voltar pela estação de reposição. A leitura suspende o relógio. O tempo esgotado abre derrota, e a repetição volta à condição inicial. |
-| **2 · Bilheteria.** Percorrer três níveis de classificação de um mesmo documento. | Leia o canhoto no Passado. Fila B, assento 04 identifica a série no mapa do turno. Use a etiqueta da gaveta correspondente no Presente e aguarde o curso. | O registro fixa o recebimento da lata às 22h17. Se a gaveta escolhida estiver errada, verifique o mapa e a etiqueta separadamente. A correspondência entre as duas fontes identifica a gaveta. |
+| **2 · Bilheteria.** Percorrer três níveis de classificação de um mesmo documento. | Leia o canhoto no Passado. Fila B, assento 04 identifica a série no mapa do turno. Use a etiqueta da gaveta correspondente no Presente e aguarde o curso. As três frentes fechadas apresentam as mesmas formas. A pasta aparece após a abertura. | O registro fixa o recebimento da lata às 22h17. Se a gaveta escolhida estiver errada, verifique o mapa e a etiqueta separadamente. A correspondência entre as duas fontes identifica a gaveta. |
 | **3 · Manutenção.** Usar o relógio como filtro de evidências. | Consulte o diagrama no Passado. A linha de 22h17 dá E2 → S3. No quadro do Presente, traduza para Cabine → Corredor e execute o teste. | A alimentação estava estável e o comando da cabine liberou o acesso de serviço. Uma configuração errada pode ser corrigida nos seletores. A leitura fica disponível após a abertura da tampa. |
 | **4 · Depósito.** Ligar identificação de cargas a navegação espacial. | Use o mapa para traduzir símbolos em códigos. Empurre as caixas às respectivas vagas no Passado, observe o retorno dos encaixes e vá ao Presente para cruzar a rota. | A etiqueta de transferência liga a carga à passagem de serviço. A caixa incorreta não satisfaz a placa. Use reposição quando a manobra travar. |
 | **5 · Corredor de Serviço.** Fazer da luz uma ferramenta de orientação e prova. | Pegue a lanterna e consulte a ficha no posto do Passado. No Presente, entre na ala escura e registre Duas faixas, Cruz e V. Retorne à curva iluminando o chão e atravesse a grade. | O registro das 22h19 aponta a Sala 2. Uma marca fora de ordem mantém o progresso anterior. A luz confirmada no rodapé funciona como referência para o retorno. |

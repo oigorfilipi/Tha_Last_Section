@@ -12,24 +12,24 @@ Assets/Prefabs/Sala2/Console_de_Fotogramas.prefab	Console_de_Fotogramas	26	0	Tra
 Assets/Prefabs/UltimaSessao/Moldura_do_Palco.prefab	Moldura_do_Palco	19	0	Transform
 Assets/Prefabs/Porta-rolos de arquivo.prefab	Porta-rolos de arquivo	15	0	Transform, ArchiveSlotDisplay
 Assets/Prefabs/Atmosfera/Atmosfera - Cabine.prefab	Atmosfera - Cabine	9	0	Transform, EraAtmosphere
-Assets/Prefabs/Interacoes/Elenco/Samuel.prefab	Samuel	63	0	Transform, NpcRoutine
+Assets/Prefabs/Interacoes/Elenco/Samuel.prefab	Samuel	62	0	Transform, NpcRoutine
 Assets/Prefabs/Corredor/Luminaria_de_Emergencia.prefab	Luminaria_de_Emergencia	14	0	Transform
 Assets/Prefabs/Corredor/Bancada_do_Vigia.prefab	Bancada_do_Vigia	22	0	Transform, BoxCollider
 Assets/Prefabs/Próxima fase.prefab	Próxima fase	2	0	RectTransform, CanvasRenderer, Image, Button
-Assets/Prefabs/Interacoes/Elenco/Helena.prefab	Helena	60	0	Transform, NpcRoutine
+Assets/Prefabs/Interacoes/Elenco/Helena.prefab	Helena	59	0	Transform, NpcRoutine
 Assets/Prefabs/Atmosfera/Atmosfera - Administração.prefab	Atmosfera - Administração	9	0	Transform, EraAtmosphere
 Assets/Prefabs/Arquivo/Carro_de_Catalogacao.prefab	Carro_de_Catalogacao	30	0	Transform, BoxCollider
-Assets/Prefabs/Interacoes/Cenas/Interações - Saguão.prefab	Interações - Saguão	138	0	Transform, StoryProps
+Assets/Prefabs/Interacoes/Cenas/Interações - Saguão.prefab	Interações - Saguão	136	0	Transform, StoryProps
 Assets/Prefabs/Narrativa/Vestigios/Vestígios - Sala 2.prefab	Vestígios - Sala 2	11	0	Transform, StoryProps
 Assets/Prefabs/Projetor.prefab	Projetor	20	0	Transform, CinemaProjector, EraFog, Animator, ProjectorReelAnimation, EraAmbience
 Assets/Prefabs/Atmosfera/Atmosfera - Saguão.prefab	Atmosfera - Saguão	8	0	Transform, EraAtmosphere
-Assets/Prefabs/Interacoes/Elenco/Nora.prefab	Nora	62	0	Transform, NpcRoutine
+Assets/Prefabs/Interacoes/Elenco/Nora.prefab	Nora	61	0	Transform, NpcRoutine
 Assets/Prefabs/Bilheteria/Estante_de_Canhotos.prefab	Estante_de_Canhotos	59	0	Transform, BoxCollider
-Assets/Prefabs/Interacoes/Elenco/Raul.prefab	Raul	62	0	Transform, NpcRoutine
+Assets/Prefabs/Interacoes/Elenco/Raul.prefab	Raul	61	0	Transform, NpcRoutine
 Assets/Prefabs/Narrativa/Passagem de capítulo.prefab	Passagem de capítulo	2	0	RectTransform, Canvas, PlayableDirector
 Assets/Prefabs/Caixa de arquivo.prefab	Caixa de arquivo	6	0	Transform
 Assets/Prefabs/Deposito/Carro_de_Transporte.prefab	Carro_de_Transporte	22	0	Transform, BoxCollider
-Assets/Prefabs/Interacoes/Cenas/Interações - Corredor de Serviço.prefab	Interações - Corredor de Serviço	72	0	Transform, StoryProps
+Assets/Prefabs/Interacoes/Cenas/Interações - Corredor de Serviço.prefab	Interações - Corredor de Serviço	71	0	Transform, StoryProps
 Assets/Prefabs/Saguao/Lixeira_Aurora.prefab	Lixeira_Aurora	7	0	Transform, BoxCollider
 Assets/Prefabs/Segredos/Cenas/Segredos - Bilheteria.prefab	Segredos - Bilheteria	14	0	Transform, StoryProps
 Assets/Prefabs/Segredos/Cenas/Segredos - Arquivo Fechado.prefab	Segredos - Arquivo Fechado	21	0	Transform, StoryProps
@@ -83,7 +83,7 @@ Assets/Prefabs/Balcão de recepção.prefab	Balcão de recepção	7	0	Transform
 Assets/Prefabs/KitCinema/Moldura Aurora.prefab	Moldura Aurora	4	0	Transform
 Assets/Prefabs/Arquivo/Moldura_da_Estacao.prefab	Moldura_da_Estacao	26	0	Transform
 Assets/Prefabs/Segredos/Reliquias/Placa.prefab	Placa	10	0	Transform, BoxCollider, SecretPickup
-Assets/Prefabs/Interacoes/Elenco/Orlando.prefab	Orlando	63	0	Transform, NpcRoutine
+Assets/Prefabs/Interacoes/Elenco/Orlando.prefab	Orlando	62	0	Transform, NpcRoutine
 Assets/Prefabs/Lanterna.prefab	Lanterna	6	0	Transform
 Assets/Prefabs/Administracao/Estante_de_Dossies.prefab	Estante_de_Dossies	96	0	Transform, BoxCollider
 Assets/Prefabs/Jogador.prefab	Jogador	69	0	Transform, CharacterController, PlayerInput, FirstPersonController, PlayerInteraction, PushRigidbody, AudioSource, PlayerMovementAudio, PlayerInventory, InventoryControls, LiaLocomotion, LiaGestures, PlayerOptionalActions, LiaFlashlightGrip
@@ -93,7 +93,7 @@ Assets/Prefabs/Corredor/Conjunto_de_Eletrodutos.prefab	Conjunto_de_Eletrodutos	2
 Assets/Prefabs/Atmosfera/Atmosfera - Arquivo Fechado.prefab	Atmosfera - Arquivo Fechado	9	0	Transform, EraAtmosphere
 Assets/Prefabs/Segredos/Cenas/Segredos - Manutenção.prefab	Segredos - Manutenção	19	0	Transform, StoryProps
 Assets/Prefabs/Manutencao/Painel_de_Ferramentas.prefab	Painel_de_Ferramentas	31	0	Transform
-Assets/Prefabs/Espectadora Marta.prefab	Espectadora Marta	37	0	Transform, Animator
+Assets/Prefabs/Espectadora Marta.prefab	Espectadora Marta	37	0	Transform, NpcRoutine
 Assets/Prefabs/UltimaSessao/Poltrona_da_Sala_Principal.prefab	Poltrona_da_Sala_Principal	18	0	Transform, BoxCollider
 Assets/Prefabs/Atmosfera/Poeira do Presente.prefab	Poeira do Presente	1	0	Transform, ParticleSystem, ParticleSystemRenderer
 Assets/Prefabs/Interacoes/Cenas/Interações - A Última Sessão.prefab	Interações - A Última Sessão	10	0	Transform, StoryProps
@@ -103,14 +103,14 @@ Assets/Prefabs/Configuracoes.prefab	Configuracoes	47	0	RectTransform, DisplaySet
 Assets/Prefabs/UltimaSessao/Balizador_do_Auditorio.prefab	Balizador_do_Auditorio	9	0	Transform
 Assets/Prefabs/Narrativa/Vestigios/Vestígios - Saguão.prefab	Vestígios - Saguão	11	0	Transform, StoryProps
 Assets/Prefabs/Projetor de fotogramas.prefab	Projetor de fotogramas	19	0	Transform, Animator, AudioSource, AnimationSound
-Assets/Prefabs/Interacoes/Elenco/Joana.prefab	Joana	62	0	Transform, NpcRoutine
+Assets/Prefabs/Interacoes/Elenco/Joana.prefab	Joana	61	0	Transform, NpcRoutine
 Assets/Prefabs/Atmosfera/Atmosfera - A Última Sessão.prefab	Atmosfera - A Última Sessão	8	0	Transform, EraAtmosphere
 Assets/Prefabs/Bomboniere/Balcao.prefab	Balcao	10	0	Transform, BoxCollider
 Assets/Prefabs/Bomboniere/Estoque.prefab	Estoque	26	0	Transform, BoxCollider
 Assets/Prefabs/Saguao/Sofa_Aurora.prefab	Sofa_Aurora	17	0	Transform, BoxCollider
-Assets/Prefabs/Interacoes/Cenas/Interações - Administração.prefab	Interações - Administração	80	0	Transform, StoryProps
+Assets/Prefabs/Interacoes/Cenas/Interações - Administração.prefab	Interações - Administração	79	0	Transform, StoryProps
 Assets/Prefabs/Manutencao/Carretel_de_Cabo.prefab	Carretel_de_Cabo	28	0	Transform, BoxCollider
-Assets/Prefabs/Interacoes/Cenas/Interações - Cabine.prefab	Interações - Cabine	73	0	Transform, StoryProps
+Assets/Prefabs/Interacoes/Cenas/Interações - Cabine.prefab	Interações - Cabine	72	0	Transform, StoryProps
 Assets/Prefabs/Atmosfera/Fumaça em suspensão.prefab	Fumaça em suspensão	1	0	Transform, ParticleSystem, ParticleSystemRenderer
 Assets/Prefabs/Bomboniere/Pipoqueira.prefab	Pipoqueira	18	0	Transform, BoxCollider, Animator, ConcessionEquipment, AudioSource, AnimationSound
 Assets/Prefabs/Fragmento de filme.prefab	Fragmento de filme	4	0	Transform, BoxCollider, Rigidbody, FilmFragment
@@ -130,15 +130,15 @@ Assets/Prefabs/Segredos/Cenas/Segredos - Depósito.prefab	Segredos - Depósito	5
 Assets/Prefabs/Poltrona.prefab	Poltrona	6	0	Transform, BoxCollider
 Assets/Prefabs/Atmosfera/Atmosfera - Manutenção.prefab	Atmosfera - Manutenção	9	0	Transform, EraAtmosphere
 Assets/Prefabs/Arquivo/Estante_de_Matrizes.prefab	Estante_de_Matrizes	75	0	Transform, BoxCollider
-Assets/Prefabs/Interacoes/Elenco/Davi.prefab	Davi	62	0	Transform, NpcRoutine
+Assets/Prefabs/Interacoes/Elenco/Davi.prefab	Davi	61	0	Transform, NpcRoutine
 Assets/Prefabs/Saguao/Moldura_Iluminada.prefab	Moldura_Iluminada	9	0	Transform
 Assets/Prefabs/Sala2/Projetor_de_Fotogramas_Sala2.prefab	Projetor_de_Fotogramas_Sala2	42	0	Transform, BoxCollider, Animator
 Assets/Prefabs/InventarioHUD.prefab	InventarioHUD	12	0	RectTransform, Canvas, CanvasScaler, InventoryHud
-Assets/Prefabs/Interacoes/Cenas/Interações - Manutenção.prefab	Interações - Manutenção	75	0	Transform, StoryProps
+Assets/Prefabs/Interacoes/Cenas/Interações - Manutenção.prefab	Interações - Manutenção	74	0	Transform, StoryProps
 Assets/Prefabs/Segredos/Reliquias/Lata.prefab	Lata	9	0	Transform, BoxCollider, SecretPickup
 Assets/Prefabs/Aviso de conquista.prefab	Aviso de conquista	5	0	RectTransform, CanvasRenderer, Image, CanvasGroup, Animator, AudioSource, AchievementToast
 Assets/Prefabs/Interacoes/Cenas/Interações - Bilheteria.prefab	Interações - Bilheteria	77	0	Transform, StoryProps
-Assets/Prefabs/Interacoes/Cenas/Interações - Sala 2.prefab	Interações - Sala 2	77	0	Transform, StoryProps
+Assets/Prefabs/Interacoes/Cenas/Interações - Sala 2.prefab	Interações - Sala 2	76	0	Transform, StoryProps
 Assets/Prefabs/KitCinema/Rebobinadeira Aurora.prefab	Rebobinadeira Aurora	7	0	Transform
 Assets/Prefabs/Volume de atmosfera.prefab	Volume de atmosfera	1	0	Transform, Volume
 Assets/Prefabs/Segredos/Cenas/Segredos - Sala 2.prefab	Segredos - Sala 2	18	0	Transform, StoryProps

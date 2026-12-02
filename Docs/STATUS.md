@@ -2,7 +2,7 @@
 
 Atualizado em **02/12/2026**. Projeto: `I:/1 - Projetos Pessoais/Jogos/ProvaGabriel-V2/My project`.
 
-A revisão local **v1.144** atualiza a versão da V2 após o playtest. O Corredor de Serviço ganhou uma ala escura e ramificada. Lia aparece na primeira pessoa e oito NPCs tiveram clipes corrigidos. A hierarquia e os guias acompanham a revisão. [Validação do playtest](VALIDACAO_PLAYTEST_V1_144.md)
+A revisão local **v1.145** fixa os NPCs nas suas estações, corrige os encaixes de móveis e cartazes e esconde a pasta da Bilheteria até o fim da abertura. [Validação do cenário](VALIDACAO_CENARIO_V1_145.md)
 
 ## Ponto exato de retomada
 
@@ -487,10 +487,10 @@ Estimativas de escopo restante, a partir dos critérios de cada etapa do [Roadma
 | Puzzles e dicas | 0% | Revisões e validação técnica concluídas. A dificuldade percebida entra no teste manual da campanha. |
 | Modelagem e animações | 0% | Lanterna, fontes do piloto, personagens da equipe e clipes dos mecanismos conferidos. |
 | Lia · Personagem jogável | 0% | Corpo visível ao baixar a câmera. A lanterna e o braço direito seguem o esqueleto da personagem. |
-| Montagem de objetos | 10% | A posição dos 14 elementos corrigidos está registrada. Falta a conferência visual presencial dos demais adereços. |
+| Montagem de objetos | 6% | Os casos das capturas, as dez molduras e os dez equipamentos de bancada foram revisados. Falta uma passagem visual pelos adereços decorativos fora dessa revisão, nas duas épocas. |
 | GDD e documento técnico | 0% | Documentos ampliados com percursos das dez fases, planta da ala de inspeção, referências de C# e exercícios no Inspector. |
 | Iluminação, terror e efeitos | 0% | Implementação e ensaios técnicos concluídos nas dez fases. A percepção de tensão com jogadores integra o polimento presencial. [Resultados](VALIDACAO_ATMOSFERA_V1_138.md) |
-| NPCs e interações opcionais | 0% | Oito diálogos, 21 ações opcionais e o depoimento de Marta validados no Windows nos dois presets. [Resultados](VALIDACAO_NPCS_V1_140.md) |
+| NPCs e interações opcionais | 0% | O elenco e Marta ficam parados. A conversa mantém a leitura e aciona apenas o giro para Lia. [Resultados](VALIDACAO_CENARIO_V1_145.md) |
 | Narrativa e cutscenes | 0% | Abertura, passagens, vestígios e conclusão tecnicamente validados. A compreensão do enredo em sessões com jogadores entra no polimento presencial. [Resultados](VALIDACAO_NARRATIVA_V1_139.md) |
 | Segredos, relíquias e conquistas | 0% | Coleção de 12 itens, 14 conquistas e gravação do perfil verificados. [Resultados](VALIDACAO_SEGREDOS_V1_141.md) |
 | Interface e apresentação | 0% | Fluxo, foco e apresentação Windows preparados e verificados. O ensaio presencial entra no polimento. |

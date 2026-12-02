@@ -1308,7 +1308,7 @@ Assets/Prefabs/Deposito/Quadro_de_Inventario.prefab.meta	.meta	151	acdb5f52b332c
 Assets/Prefabs/Deposito.meta	.meta	169	e500dbadf4e23714bbb0c05fe6a7ae5e
 Assets/Prefabs/Divisor de fila.prefab	.prefab	10736	
 Assets/Prefabs/Divisor de fila.prefab.meta	.meta	151	3108dd9da98047aa900a2c35b6e4b4dc
-Assets/Prefabs/Espectadora Marta.prefab	.prefab	5124	
+Assets/Prefabs/Espectadora Marta.prefab	.prefab	17859	
 Assets/Prefabs/Espectadora Marta.prefab.meta	.meta	151	890e1f0ae3b21bda774ba47802b4db5f
 Assets/Prefabs/Ficha de cortesia.prefab	.prefab	10225	
 Assets/Prefabs/Ficha de cortesia.prefab.meta	.meta	151	b6c02559a2e3a4c47bcb54dd6ef9c8af
@@ -1339,21 +1339,21 @@ Assets/Prefabs/Interacoes/Cenas/Interações - Saguão.prefab.meta	.meta	151	225
 Assets/Prefabs/Interacoes/Cenas/Interações - Sala 2.prefab	.prefab	27817	
 Assets/Prefabs/Interacoes/Cenas/Interações - Sala 2.prefab.meta	.meta	151	8e8662eb25c34ed4e9a4cb79ed93a8bb
 Assets/Prefabs/Interacoes/Cenas.meta	.meta	169	d5b42225068bd7a4ca82a376dade6437
-Assets/Prefabs/Interacoes/Elenco/Davi.prefab	.prefab	27882	
+Assets/Prefabs/Interacoes/Elenco/Davi.prefab	.prefab	26096	
 Assets/Prefabs/Interacoes/Elenco/Davi.prefab.meta	.meta	151	0eaa3fa8d43d3c74198154bc1dcf44aa
-Assets/Prefabs/Interacoes/Elenco/Helena.prefab	.prefab	27332	
+Assets/Prefabs/Interacoes/Elenco/Helena.prefab	.prefab	25552	
 Assets/Prefabs/Interacoes/Elenco/Helena.prefab.meta	.meta	151	e1f4b89bc5cad034dae8648d7fe09e2b
-Assets/Prefabs/Interacoes/Elenco/Inês.prefab	.prefab	26661	
+Assets/Prefabs/Interacoes/Elenco/Inês.prefab	.prefab	25829	
 Assets/Prefabs/Interacoes/Elenco/Inês.prefab.meta	.meta	151	8c9e75259c373474abc095d9f25e8f84
-Assets/Prefabs/Interacoes/Elenco/Joana.prefab	.prefab	27909	
+Assets/Prefabs/Interacoes/Elenco/Joana.prefab	.prefab	26124	
 Assets/Prefabs/Interacoes/Elenco/Joana.prefab.meta	.meta	151	0b8daae1e7d59814a8037ce73173bf8e
-Assets/Prefabs/Interacoes/Elenco/Nora.prefab	.prefab	27883	
+Assets/Prefabs/Interacoes/Elenco/Nora.prefab	.prefab	26096	
 Assets/Prefabs/Interacoes/Elenco/Nora.prefab.meta	.meta	151	52c8ccafddfbca34082397e24ea09db1
-Assets/Prefabs/Interacoes/Elenco/Orlando.prefab	.prefab	28162	
+Assets/Prefabs/Interacoes/Elenco/Orlando.prefab	.prefab	26376	
 Assets/Prefabs/Interacoes/Elenco/Orlando.prefab.meta	.meta	151	68fee8d7e7ec0d0428d8825c0599a13f
-Assets/Prefabs/Interacoes/Elenco/Raul.prefab	.prefab	27925	
+Assets/Prefabs/Interacoes/Elenco/Raul.prefab	.prefab	26139	
 Assets/Prefabs/Interacoes/Elenco/Raul.prefab.meta	.meta	151	72f7ef46812d1aa4588841e031d46ea5
-Assets/Prefabs/Interacoes/Elenco/Samuel.prefab	.prefab	28140	
+Assets/Prefabs/Interacoes/Elenco/Samuel.prefab	.prefab	26354	
 Assets/Prefabs/Interacoes/Elenco/Samuel.prefab.meta	.meta	151	b19969342fa4ae64886b007d4c10d844
 Assets/Prefabs/Interacoes/Elenco.meta	.meta	169	9aabd934f8ae8204481d99f053b30603
 Assets/Prefabs/Interacoes/Mecanismos/Armário de triagem.prefab	.prefab	34801	
@@ -1535,25 +1535,25 @@ Assets/Resources/Conquistas.asset.meta	.meta	186	43a5e9967618f9a44bfa507201c7d22
 Assets/Resources/TMP Settings.asset	.asset	1589	
 Assets/Resources/TMP Settings.asset.meta	.meta	186	5756dddf08ac5c744a63411e3a37d5c4
 Assets/Resources.meta	.meta	169	c0f37dc015105ff4bb72c0a092b60197
-Assets/Scenes/Campanha/A Última Sessão.unity	.unity	736188	
+Assets/Scenes/Campanha/A Última Sessão.unity	.unity	736699	
 Assets/Scenes/Campanha/A Última Sessão.unity.meta	.meta	152	a387828ad5a0970d74cb3a502d3e66fd
-Assets/Scenes/Campanha/Administração.unity	.unity	647872	
+Assets/Scenes/Campanha/Administração.unity	.unity	648371	
 Assets/Scenes/Campanha/Administração.unity.meta	.meta	152	08f19e66191bbbbfd32e2f8eeb9d60dd
-Assets/Scenes/Campanha/Arquivo Fechado.unity	.unity	598113	
+Assets/Scenes/Campanha/Arquivo Fechado.unity	.unity	598612	
 Assets/Scenes/Campanha/Arquivo Fechado.unity.meta	.meta	152	874bec875542b1371cff69c281ada1ba
-Assets/Scenes/Campanha/Bilheteria.unity	.unity	475822	
+Assets/Scenes/Campanha/Bilheteria.unity	.unity	480028	
 Assets/Scenes/Campanha/Bilheteria.unity.meta	.meta	152	4680904f9805d13a92aa9dbf16db81e6
-Assets/Scenes/Campanha/Cabine.unity	.unity	684397	
+Assets/Scenes/Campanha/Cabine.unity	.unity	697905	
 Assets/Scenes/Campanha/Cabine.unity.meta	.meta	152	ed9b7f5260db358d8c182a1f65707de6
-Assets/Scenes/Campanha/Corredor de Serviço.unity	.unity	783780	
+Assets/Scenes/Campanha/Corredor de Serviço.unity	.unity	784278	
 Assets/Scenes/Campanha/Corredor de Serviço.unity.meta	.meta	152	d4c4a327736295792da8401ed66bf6bf
-Assets/Scenes/Campanha/Depósito.unity	.unity	638047	
+Assets/Scenes/Campanha/Depósito.unity	.unity	638545	
 Assets/Scenes/Campanha/Depósito.unity.meta	.meta	152	530f7e9186a64bc25b8fe0d27f09fb41
-Assets/Scenes/Campanha/Manutenção.unity	.unity	572384	
+Assets/Scenes/Campanha/Manutenção.unity	.unity	572886	
 Assets/Scenes/Campanha/Manutenção.unity.meta	.meta	152	60d56d560d09b59b67c73eaaa6b229c9
-Assets/Scenes/Campanha/Saguão.unity	.unity	737722	
+Assets/Scenes/Campanha/Saguão.unity	.unity	733859	
 Assets/Scenes/Campanha/Saguão.unity.meta	.meta	152	7b6a854f1ec65840173d40bebc30574e
-Assets/Scenes/Campanha/Sala 2.unity	.unity	621020	
+Assets/Scenes/Campanha/Sala 2.unity	.unity	621518	
 Assets/Scenes/Campanha/Sala 2.unity.meta	.meta	152	0193fbd096814c32ec43e081341bdb9e
 Assets/Scenes/Campanha.meta	.meta	169	a83d38b0795c28c801430db0998da6d4
 Assets/Scenes/Menu Principal.unity	.unity	423248	
@@ -1658,7 +1658,7 @@ Assets/Scripts/Bilheteria/TicketOfficeEvidence.cs	.cs	502
 Assets/Scripts/Bilheteria/TicketOfficeEvidence.cs.meta	.meta	240	7b9469996152fb7ce3c24376ea044506
 Assets/Scripts/Bilheteria/TicketOfficeProgress.cs	.cs	486	
 Assets/Scripts/Bilheteria/TicketOfficeProgress.cs.meta	.meta	240	d83dd238a83bd6e673744e6260c3388c
-Assets/Scripts/Bilheteria/TicketOfficeRun.cs	.cs	4083	
+Assets/Scripts/Bilheteria/TicketOfficeRun.cs	.cs	4388	
 Assets/Scripts/Bilheteria/TicketOfficeRun.cs.meta	.meta	240	4103d94192f60af37fe2f3f3264d1a52
 Assets/Scripts/Bilheteria.meta	.meta	169	acac30c67284fec6b12ea093a748e996
 Assets/Scripts/Cinema/AnimationSound.cs	.cs	491	
@@ -1753,7 +1753,7 @@ Assets/Scripts/Manutencao/MaintenanceRun.cs.meta	.meta	240	ce0241655dd9b831f2be3
 Assets/Scripts/Manutencao/MaintenanceStation.cs	.cs	564	
 Assets/Scripts/Manutencao/MaintenanceStation.cs.meta	.meta	240	1f7b403e920e6d6a313abe64b1282bb4
 Assets/Scripts/Manutencao.meta	.meta	169	448b0f5a430bfc948b6bc27fa3221971
-Assets/Scripts/Opcionais/NpcRoutine.cs	.cs	3073	
+Assets/Scripts/Opcionais/NpcRoutine.cs	.cs	1299	
 Assets/Scripts/Opcionais/NpcRoutine.cs.meta	.meta	59	bd8fc3694fca4c049adcec6eb4a07520
 Assets/Scripts/Opcionais/OptionalPanel.cs	.cs	2131	
 Assets/Scripts/Opcionais/OptionalPanel.cs.meta	.meta	59	e10446ab0f200cc40991fe86d3766d4e
@@ -1765,7 +1765,7 @@ Assets/Scripts/Opcionais/OptionalSwitch.cs	.cs	1063
 Assets/Scripts/Opcionais/OptionalSwitch.cs.meta	.meta	59	3200f9f4ed633b5438bb50e29c758711
 Assets/Scripts/Opcionais/OptionalTarget.cs	.cs	307	
 Assets/Scripts/Opcionais/OptionalTarget.cs.meta	.meta	59	8c664fc03bf66ae4d991f49d1baa6a1e
-Assets/Scripts/Opcionais/PlayerOptionalActions.cs	.cs	10931	
+Assets/Scripts/Opcionais/PlayerOptionalActions.cs	.cs	10846	
 Assets/Scripts/Opcionais/PlayerOptionalActions.cs.meta	.meta	59	f7e3c1cb2375b2142aee0bce7dfc483c
 Assets/Scripts/Opcionais.meta	.meta	169	ce2c984e708c96e4eb91d0b2078394d5
 Assets/Scripts/Player/FirstPersonController.cs	.cs	8594	
@@ -1820,7 +1820,7 @@ Assets/Scripts/Saguao/LobbyCase.cs	.cs	3199
 Assets/Scripts/Saguao/LobbyCase.cs.meta	.meta	240	1e3e9ba93a02c840c5df44e86e298353
 Assets/Scripts/Saguao/LobbyProgress.cs	.cs	475	
 Assets/Scripts/Saguao/LobbyProgress.cs.meta	.meta	240	9b87324188ae73c58cce63c7f3d72183
-Assets/Scripts/Saguao/LobbyRun.cs	.cs	4265	
+Assets/Scripts/Saguao/LobbyRun.cs	.cs	4081	
 Assets/Scripts/Saguao/LobbyRun.cs.meta	.meta	240	7a8f91cb0232de09f119a3a98feb06c2
 Assets/Scripts/Saguao/LobbyStation.cs	.cs	604	
 Assets/Scripts/Saguao/LobbyStation.cs.meta	.meta	240	aaf50d19cafc691d8f8f9e65f5b28051

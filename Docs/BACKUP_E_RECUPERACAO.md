@@ -250,3 +250,7 @@ A pasta **Backups** passou a reunir as 54 cópias ao lado de **My project**. **B
 ## Cópia anterior às correções v1.144
 
 Em 02/12/2026, `../Backups/TheLastSection-Restore-v1.143-Pre-Playtest` preservou a base publicada `fd667ba`. Foram conferidos os hashes SHA-256 dos 8.907 arquivos copiados e a integridade do histórico Git. A cópia inclui `Assets`, `Arte`, `Docs`, `Documentacao`, `Packages` e `ProjectSettings`.
+
+## Cópia anterior às correções v1.145
+
+`../Backups/TheLastSection-Restore-v1.144-Pre-Cenario` preservou a base `b2695e5` antes da revisão das poses e do cenário. A cópia dos 8.981 arquivos e o histórico Git foram verificados em 02/12/2026.
