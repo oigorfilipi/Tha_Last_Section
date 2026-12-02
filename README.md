@@ -4,6 +4,10 @@ The Last Section é um quebra-cabeça 3D em primeira pessoa. Num cinema abandona
 
 O projeto é desenvolvido para a V2 de Projeto de Jogos Digitais II da UNITRI. O alvo é Windows e a direção visual é low poly.
 
+## Entrega acadêmica V2
+
+Os arquivos de apresentação estão em Builds/Entrega-V2. A entrega usa a identidade InFyx e a versão 1.0 do projeto local. [Pacotes, verificação e abertura](Docs/ENTREGA_V2.md)
+
 ## Confirmação de saída — v1.136
 
 **Voltar ao menu principal** na pausa pede confirmação e explica o que fica salvo. **Cancelar** recebe o foco inicial. A versão Windows e o perfil de ensaio estão em `Builds`. [Controles, áudio e confirmação](Docs/VALIDACAO_PAUSA_V1_136.md)

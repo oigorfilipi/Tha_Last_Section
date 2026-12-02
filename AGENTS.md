@@ -1,6 +1,7 @@
 # Continuidade do projeto — Passado e Presente / The Last Section
 
 ## Escopo e autorização
+- Em 02/12/2026 a entrega V2 reuniu o estado local de apresentação, corrigiu o GUID da pasta de passos e restaurou nove vínculos de inventário. [Entrega acadêmica V2](Docs/ENTREGA_V2.md)
 - A v1.136 confirma a volta ao menu no prefab compartilhado de pausa. Cancelar devolve o foco e mantém a tentativa. [Confirmação de saída](Docs/VALIDACAO_PAUSA_V1_136.md)
 - A v1.135 testa a Cabine no Windows do menu à Bilheteria, incluindo derrota, reposição e perfil reaberto. O roteiro usa a Cabine para uma demonstração completa. [Ensaio Windows](Docs/VALIDACAO_APRESENTACAO_V1_135.md)
 - A v1.134 amplia Conquistas para cinco páginas com progresso e marcos da campanha. O melhor progresso do perfil é restaurado a partir das memórias existentes. [Conquistas e validação](Docs/VALIDACAO_CONQUISTAS_V1_134.md)

@@ -1,9 +1,10 @@
 # Estado para continuidade
 
-Atualizado em **01/12/2026**. Projeto: `I:/1 - Projetos Pessoais/Jogos/ProvaGabriel-V2/My project`.
+Atualizado em **02/12/2026**. Projeto: `I:/1 - Projetos Pessoais/Jogos/ProvaGabriel-V2/My project`.
 
 ## Ponto exato de retomada
 
+- **Entrega acadêmica V2 · 02/12.** Fonte, arquivos Blender e pacotes de apresentação preparados em Builds/Entrega-V2. O Unity abriu as onze cenas da cópia e conferiu o inventário nas dez fases. [Entrega V2](ENTREGA_V2.md)
 - **Confirmação de saída · v1.136.** Voltar ao menu pela pausa pede confirmação. Enter ativa Cancelar por padrão, e Esc retorna à pausa. [Confirmação de saída](VALIDACAO_PAUSA_V1_136.md)
 - **Ensaio Windows · v1.135.** A Cabine passou por derrota, reinício, vitória e avanço à Bilheteria. Outro processo confirmou a retomada pelo menu e a primeira conquista. [Roteiro e desempenho](VALIDACAO_APRESENTACAO_V1_135.md)
 - **Conquistas da campanha · v1.134.** O painel ganhou quatro marcos e preserva os registros dos perfis que já tinham memórias. Cada conquista mostra seu próprio progresso. [Conquistas e validação](VALIDACAO_CONQUISTAS_V1_134.md)
@@ -104,7 +105,7 @@ Atualizado em **01/12/2026**. Projeto: `I:/1 - Projetos Pessoais/Jogos/ProvaGabr
 - **4C · Kit e contraste temporal integrados na Bilheteria em v1.68.** Geometria, circulação e mira passaram na inspeção. A renderização e o percurso em Play Mode seguem pendentes. [Roteiro da Bilheteria](VALIDACAO_4C_BILHETERIA.md)
 - **4C · Kit integrado na Cabine em v1.67.** Doze poltronas, pórtico no Passado, rebobinadeira no Presente e cartaz compartilhado. [Roteiro da Cabine](VALIDACAO_4C_CABINE.md)
 - Na 4A, os 95 scripts e 20 estágios HLSL compilaram. Passaram a inspeção da cena e dos dois renderers, 36 ensaios isolados da Cabine e a regressão da campanha. O [roteiro da prova visual](VALIDACAO_4A_CABINE.md) reúne os testes em jogo, a medição de desempenho e o aceite visual pendentes.
-- Base auditada `098c42d` (`v1.37.1`). Auditoria `0bd7360` (`v1.38`). Versão jogável **1.136.0**. A campanha completa passou em Play Mode na **1.134.0**. O ensaio da Cabine foi executado no Windows na **1.135.0**. O teste com jogador registrado corresponde à **1.76.1**.
+- Base auditada `098c42d` (`v1.37.1`). Auditoria `0bd7360` (`v1.38`). Versão jogável versionada **1.136.0**. O aplicativo local da V2 está em **1.0** sob a identidade **InFyx**. A campanha completa passou em Play Mode na **1.134.0**. O ensaio da Cabine foi executado no Windows na **1.135.0**. O teste com jogador registrado corresponde à **1.76.1**.
 - **Ensaio de Novo Jogo e Continuar.** Os eventos gravados na cena e 19 verificações isoladas confirmaram cancelamento, reinício da campanha e retomada na Bilheteria com uma memória. A execução na Unity segue pendente. [Ensaio curto](VALIDACAO_CAMPANHA_V1_76.md#ensaio-curto-de-novo-jogo-e-continuar)
 - **Áudio e legibilidade da Cabine.** Conferidos os 18 WAV, os vínculos do mixer, 52 medidas de interface e o filtro monocromático nos dois níveis de qualidade. Testes de escuta e renderização pendentes. [Ensaio da Cabine](VALIDACAO_CAMPANHA_V1_76.md#ensaio-de-áudio-e-legibilidade-na-cabine)
 - **Entrega documental v1.77.** Reúne o teste de campanha e o roteiro acadêmico. A versão jogável testada foi a **1.76.1**.
@@ -485,7 +486,7 @@ Estimativas de escopo restante, a partir dos critérios de cada etapa do [Roadma
 | Segredos, relíquias e conquistas | 43% | Distribuir novas relíquias, expandir as condições de exploração e puzzles e validar o catálogo ampliado. |
 | Interface e apresentação | 3% | Ensaiar navegação, contraste e resposta dos controles no equipamento da apresentação. |
 | Áudio e efeitos sonoros | 22% | Ouvir a mixagem e os passos no equipamento da apresentação, revisar o balanço dos mecanismos e conferir as demais fases. |
-| Polimento, otimização e testes | 43% | Ensaiar com periféricos e alto-falantes no local. Testar com jogadores e medir as outras fases, o carregamento e a memória após repetir cenas. |
+| Polimento, otimização e testes | 36% | Ensaiar com periféricos e alto-falantes no local. Testar com jogadores e medir as outras fases, o carregamento e a memória após repetir cenas. |
 | Mapa interconectado | 100% | Etapa futura com autorização específica. |
 
 ## Condições para declarar a revisão jogável validada

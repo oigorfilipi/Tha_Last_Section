@@ -519,3 +519,5 @@ A v1.76 estendeu o kit e o contraste temporal a A Última Sessão. As dez fases 
 **Reestruturação 15 · Ensaio Windows — v1.135.** A Cabine passou por derrota, reinício, vitória, avanço e reabertura do perfil. A matriz de apresentação registra os pontos que ainda exigem teclado, mouse e escuta na sala. [Ensaio Windows](VALIDACAO_APRESENTACAO_V1_135.md)
 
 **Reestruturação 14 e 15 · Pausa e saída — v1.136.** O aviso informa a perda da tentativa quando o jogador volta ao menu. Os testes de entrada e áudio são registrados no executável. [Confirmação de saída](VALIDACAO_PAUSA_V1_136.md)
+
+**Entrega acadêmica V2 · 02/12.** O GUID de 31 caracteres em "Assets/TheLastSection/Audio/Passos.meta" foi ajustado para 32. A busca pelo GUID anterior encontrou apenas o próprio arquivo. A execução da Cabine detectou referências vazias de inventário nas fases seguintes. Os nove vínculos foram restaurados. [Ensaios e pacotes da V2](ENTREGA_V2.md)

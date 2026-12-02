@@ -281,7 +281,7 @@ Aceitação: condição observável, IDs únicos, contagem correta, persistênci
 1. **10A:** campanha completa em save limpo e existente; entradas fora de ordem, pausa, reinício, Novo Jogo, skip e configurações. Registrar regressões com evidência.
 2. **10B:** medir Profiler/Frame Debugger e build no hardware-alvo; otimizar apenas custos encontrados. Comparar memória após repetir cenas e reduzir luzes/passes/GC com preservação da gameplay.
 3. **10C:** conferir vinte itens da rubrica, origem dos recursos e explicações por integrante; atualizar documentos, créditos e instruções.
-4. **10D:** empacotar fonte e build Windows testada quando disponível; registrar limitações e publicar versão/tag/release reais. Não usar a falta de build para inventar reprovação acadêmica: o guia permite apresentação pelo Editor.
+4. **10D:** a entrega de 02/12 reúne fonte, modelos Blender e pacotes Windows locais para a V2. [Registro da entrega](ENTREGA_V2.md) · A publicação remota permanece em aberto. Não usar a falta de build para inventar reprovação acadêmica: o guia permite apresentação pelo Editor.
 
 ## Dependências e decisões ainda abertas
 

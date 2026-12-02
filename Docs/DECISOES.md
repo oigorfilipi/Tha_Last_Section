@@ -127,6 +127,7 @@ Atualizado em 19/11/2026. O usuário autorizou a revisão gráfica 2D e as revis
 | D-121 | 01/12/2026 | Persistir o melhor progresso dos marcos e reconstruí-lo a partir das memórias dos perfis anteriores. | Os IDs do catálogo são editáveis em assets. A reconciliação de dados antigos é silenciosa. As conquistas inéditas ganham aviso em jogo. [Conquistas e validação](VALIDACAO_CONQUISTAS_V1_134.md) |
 | D-122 | 01/12/2026 | Usar a Cabine na demonstração principal e preparar um segundo executável para acessar os capítulos finais. | A apresentação da fase completa usa uma tentativa nova. O perfil de ensaio tem nome próprio e acessos preparados. [Ensaio Windows](VALIDACAO_APRESENTACAO_V1_135.md) |
 | D-123 | 01/12/2026 | Confirmar a saída para o menu antes de abandonar uma tentativa. | Cancelar recebe foco. A pausa conserva o estado até a confirmação e informa que fases concluídas e memórias ficam salvas. [Confirmação de saída](VALIDACAO_PAUSA_V1_136.md) |
+| D-124 | 02/12/2026 | Empacotar o estado local da apresentação com a identidade InFyx e a versão 1.0. | O ZIP e a build partem da cópia verificada. As edições locais pertencem ao autor e ficam na árvore de trabalho. [Entrega V2](ENTREGA_V2.md) |
 
 ## Propostas que ainda precisam de decisão
 
