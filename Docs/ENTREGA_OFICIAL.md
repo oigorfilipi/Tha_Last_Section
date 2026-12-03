@@ -52,6 +52,18 @@ GDD com 17 páginas e manual com 50 páginas, sumários navegáveis e marcadores
 - Local Windows: pasta `The Last Section` ao lado de `My project`. O executável abre com a pasta `The Last Section_Data` e as DLLs ao lado.
 - O PDF de outro projeto foi usado como referência de hierarquia e apresentação. A história, o conteúdo, as tabelas e as imagens do documento entregue são do The Last Section.
 
+## Publicação e limpeza confirmadas
+
+A Release [v1.147](https://github.com/oigorfilipi/Tha_Last_Section/releases/tag/v1.147) recebeu cinco ativos. Os checksums informados pelo GitHub coincidiram com os arquivos locais. Os links públicos testados responderam HTTP 200. O clone da tag trouxe 2.913 arquivos e reproduziu a árvore Git da edição. A tag aponta para `989c68e`. Os commits e as tags v1.144, v1.145 e v1.146 também estão no repositório oficial.
+
+| Item retirado | Motivo verificável | Espaço liberado |
+|---|---|---:|
+| `Backups/TheLastSection-Restore-v1.143-Pre-Playtest` | Cópia limpa da tag v1.143, confirmada no GitHub e coberta pelo histórico atual | 302,8 MB |
+| `Logs/EntregaOficial/Restauracao-GitHub` | Clone temporário criado exclusivamente para provar a recuperação da tag | 329,7 MB |
+| `Logs/EntregaOficial/Unity/Library` | Cache regenerável do Editor isolado de auditoria e compilação | 1477,0 MB |
+
+Foram liberados **2,11 GB** nesses três itens. As pastas medidas em My project somavam 15,04 GB no início do levantamento e 13,77 GB após a limpeza. O valor líquido inclui PDFs, ZIPs e registros produzidos na entrega, e a cópia v1.143 ficava fora de My project. As 56 pastas de backup restantes têm alterações, arquivos locais ou verificação incompleta. Elas ficaram preservadas para conferência individual e o commit de segurança continua recuperável.
+
 ## Evidências pendentes de participação humana
 
 1. Extraia o ZIP inteiro e abra o executável no equipamento da apresentação. Teste Novo Jogo e a Cabine com teclado e mouse. Confirme o volume inicial e altere Música, Ambiência e Efeitos separadamente.

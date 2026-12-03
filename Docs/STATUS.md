@@ -499,6 +499,7 @@ Estimativas de escopo restante, a partir dos critérios de cada etapa do [Roadma
 | Segredos, relíquias e conquistas | 0% | Coleção de 12 itens, 14 conquistas e gravação do perfil verificados. [Resultados](VALIDACAO_SEGREDOS_V1_141.md) |
 | Interface e apresentação | 0% | Fluxo, foco e apresentação Windows preparados e verificados. O ensaio presencial entra no polimento. |
 | Áudio e efeitos sonoros | 0% | Trilha, ambiências, passos, mecanismos e saída do mixer verificados. A escuta presencial entra no polimento. |
+| Limpeza de cópias antigas | 98% das pastas | Uma das 57 cópias foi comprovada redundante e removida. As outras exigem inspeção de alterações ou verificação de recuperação. [Relatório](ENTREGA_OFICIAL.md) |
 | Polimento, otimização e testes | 8% | Jogar com pessoas, conferir compreensão do enredo, tensão e dificuldade percebidas e repetir a escuta e os controles com o equipamento do local. |
 
 ## Condições para declarar a revisão jogável validada
