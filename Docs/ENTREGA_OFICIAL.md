@@ -62,7 +62,15 @@ A Release [v1.147](https://github.com/oigorfilipi/Tha_Last_Section/releases/tag/
 | `Logs/EntregaOficial/Restauracao-GitHub` | Clone temporário criado exclusivamente para provar a recuperação da tag | 329,7 MB |
 | `Logs/EntregaOficial/Unity/Library` | Cache regenerável do Editor isolado de auditoria e compilação | 1477,0 MB |
 
-Foram liberados **2,11 GB** nesses três itens. As pastas medidas em My project somavam 15,04 GB no início do levantamento e 13,77 GB após a limpeza. O valor líquido inclui PDFs, ZIPs e registros produzidos na entrega, e a cópia v1.143 ficava fora de My project. As 56 pastas de backup restantes têm alterações, arquivos locais ou verificação incompleta. Elas ficaram preservadas para conferência individual e o commit de segurança continua recuperável.
+A conferência complementar comparou o nome, o tamanho e o SHA-256 de cada arquivo entre a pasta extraída e seu ZIP. Foram removidas 29 pastas de builds antigas, que somavam 4,04 GB. Os ZIPs correspondentes permitem reproduzir essas pastas.
+
+A verificação complementar confirmou cópias de fonte limpas para as tags v1.144 (307,3 MB), v1.145 (312,0 MB). A remoção ocorreu após confirmar os commits no GitHub e a ausência de alterações e referências locais exclusivas nas cópias.
+
+Foram liberados **6,77 GB** no conjunto das remoções. As pastas medidas em My project somavam 15,04 GB no início e 9,72 GB após a limpeza. Os backups de fonte ficavam fora de My project. O saldo líquido também reflete os novos PDFs, ZIPs e registros adicionados na entrega.
+
+O diretório Backups conserva 54 de 57 cópias com alterações, arquivos locais ou verificação incompleta. O commit de segurança continua recuperável.
+
+[Inventário da limpeza](LIMPEZA_V1_147.tsv) com caminho, motivo, forma de recuperação e tamanho de cada remoção.
 
 ## Evidências pendentes de participação humana
 
