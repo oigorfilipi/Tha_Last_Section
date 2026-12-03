@@ -32,6 +32,14 @@ A build Windows x64 empacotou as 11 cenas com zero erros. O executável carregou
 
 O indexador de busca do Unity Editor registrou uma exceção na cópia de teste. O ensaio terminou com sucesso.
 
+## Conferência do layout atual
+
+Em 03/12/2026, a Unity abriu a cena atual da Administração com 2.130 objetos, sem scripts ou instâncias de prefab desvinculados. Uma cópia anterior da cena tinha o grupo **Interface** inativo. A versão mais recente salva durante a revisão já abre com a interface ativa.
+
+O ensaio em Play Mode percorreu a recepção e as áreas de consulta e arquivo usando o colisor do jogador e a mira de interação do jogo. Foram lidos o controle da rede e o relatório no Presente e a ordem de recolhimento no Passado. O quadro exigiu os três documentos, preservou as fontes após uma ordem errada e recusou as duas conclusões incorretas. O ensaio fechou a introdução com Enter e abriu o diário com J por meio do teclado virtual. As dicas abriram durante a investigação. As vistas da cronologia confirmaram a placa legível e a mira no percurso de chegada. Os renderizadores antigos do quadro já estavam desativados, e o prefab atual fornece a moldura visível.
+
+A gaveta principal percorreu 46 cm. A cópia do protocolo e a faixa de leitura só apareceram no batente. Depois de ir ao Passado e voltar, a gaveta continuou aberta. A leitura gravou a memória e **Próxima fase** abriu **Arquivo Fechado**. A gaveta de apoio abriu e fechou no Presente, e Samuel ficou visível e parado no Passado. Ao conversar, ele virou para Lia sem sair do lugar. Foram inspecionadas capturas das duas épocas.
+
 ## Roteiro manual
 
 1. Abra **Administracao**, feche a introdução e leia as estações do controle da rede e do relatório no Presente. Confira o percurso da entrada pelos dois lados do projetor.

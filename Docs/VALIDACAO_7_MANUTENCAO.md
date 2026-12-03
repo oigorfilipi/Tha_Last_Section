@@ -32,6 +32,20 @@ A pista indica **Cabine → Corredor**. O teste correto energiza o quadro e acio
 
 O indexador de busca do Unity Editor registrou uma exceção na cópia de teste. O ensaio da fase terminou com sucesso.
 
+## Conferência do layout atual
+
+A cena local tinha dois exemplares de Raul no Passado. Uma cópia ficava fora da parede direita. Desativamos essa cópia na instância duplicada e posicionamos o Raul da oficina ao lado da bancada, com espaço livre entre o modelo e o tampo. As duas luminárias continuam acessíveis no Presente. As placas da entrada e do circuito foram ajustadas para leitura a partir do percurso.
+
+O ensaio automatizado em Play Mode usou a cápsula de Lia para percorrer as duas épocas, sem scripts ausentes nas sete estações. No Presente, a **agulha de alinhamento** estava visível no estojo sobre a bancada, junto à luminária, e foi recolhida na Coleção. No Passado, o **Bilhete da oficina** abriu e foi registrado na Coleção, e o Raul da oficina pôde conversar.
+
+O diagrama e o módulo estavam acessíveis no Passado. O quadro no Presente recusou as oito combinações incorretas e liberou o **Registro de continuidade das 22h17** ao fim da abertura. A leitura gravou a memória e **Próxima fase** abriu o **Depósito**. As capturas da câmera de primeira pessoa mostram a posição de Raul e a leitura das duas placas. Este ensaio foi executado no Editor em uma cópia isolada.
+
+### Edição dos colecionáveis
+
+Na cena **Manutenção**, expanda **Exploração opcional → Segredos - Manutenção**. Em **Presente** fica **Apoio · Agulha de alinhamento**, e em **Passado** fica **Bilhete da oficina**. Ambos podem ser selecionados e enquadrados com **F** na Scene View.
+
+O cenário abre na prévia do Presente, e o prefab mantém os dois itens visíveis fora do Play Mode. Ao entrar em jogo, o projetor e **StoryProps** controlam os grupos da época atual. As capturas em Edit Mode mostraram o estojo e o bilhete. O Play Mode confirmou a coleta no Presente, a leitura no Passado e a passagem ao Depósito.
+
 ## Roteiro manual
 
 1. Abra **Manutencao** e feche a introdução. Passe pelos dois lados do projetor e leia a placa sobre o pórtico.

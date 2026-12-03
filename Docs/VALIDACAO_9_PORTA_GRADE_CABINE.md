@@ -1,5 +1,7 @@
 # Cabine · Abertura da porta técnica e da grade
 
+Na revisão local de 02/12/2026, a peça móvel da porta técnica passou a se chamar **Porta**. O clipe de abertura aponta para esse nome e mantém as chaves, os 0,90 s de duração e o evento de áudio. O ensaio na Cabine local recolheu a chave no Passado, abriu a porta no Presente e conferiu o vão de 2,42 m e a passagem da cápsula.
+
 A v1.117 revisa as duas folhas verticais do Presente. A porta destranca com a chave da cabine. A placa registra o carrinho, muda de material, abre a grade e inicia os 180 s no mesmo contato.
 
 | Mecanismo | Chaves a 60 fps | Duração | Evento 3D |

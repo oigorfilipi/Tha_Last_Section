@@ -473,19 +473,21 @@ Estimativas de escopo restante, a partir dos critérios de cada etapa do [Roadma
 | Inventário e ferramentas | 0% | Modelo da lanterna editável, cinco slots e atalhos conferidos em Padrão e Econômica. |
 | Direção artística e piloto | 0% | Blender reaberto nas duas épocas e comparação Unity capturada nos dois presets. |
 | Remodelação e Level Design | 0% | Dez layouts concluídos nas entregas anteriores e progressão confirmada em duas campanhas. |
-| Cabine · puzzles e dicas | 0% | Derrota, reposição, coleta, painel, vitória e avanço conferidos em Play Mode e Windows. |
-| A Última Sessão | 0% | Montagem, exibição, epílogo e retorno ao menu confirmados nas duas campanhas. |
-| Arquivo Fechado | 0% | Etiquetas, tampa, coleta do rolo B e avanço confirmados nas duas campanhas. |
-| Administração | 0% | Cronologia, conclusão, gaveta e avanço confirmados nas duas campanhas. |
-| Saguão | 0% | Fontes, conversa com Marta, comparação e avanço confirmados nas duas campanhas. |
-| Sala 2 | 0% | Console, obturador, fotograma e avanço confirmados nas duas campanhas. |
+| Cabine · puzzles e dicas | 0% | Derrota, reposição, coleta, painel, vitória e avanço conferidos. A animação da porta técnica acompanha a peça renomeada e a passagem foi conferida na Cabine local. |
+| A Última Sessão | 0% | Interface reativada. Montagem, depoimentos, opção de pular, epílogo e Memórias 10/10 conferidos no layout atual. [Conferência de A Última Sessão](VALIDACAO_7_ULTIMA_SESSAO.md#conferência-do-layout-atual) |
+| Arquivo Fechado | 0% | Ficha, leitor, seletores, tampa e segredos conferidos no layout atual. A Última Sessão recebeu o rolo B. [Conferência do Arquivo Fechado](VALIDACAO_7_ARQUIVO.md#conferência-do-layout-atual) |
+| Administração | 0% | As pistas, Samuel, as duas gavetas e a passagem ao Arquivo Fechado passaram no layout atual. [Conferência da Administração](VALIDACAO_7_ADMINISTRACAO.md#conferência-do-layout-atual) |
+| Saguão | 0% | Fontes, conversas, assento, Bomboniere e avanço à Administração validados no layout atual. [Validação do Saguão](VALIDACAO_7_SAGUAO.md#conferência-do-layout-atual) |
+| Sala 2 | 0% | Poltrona A04, anel, ficha, projeção, registro e avanço ao Saguão validados no layout atual. [Validação da Sala 2](VALIDACAO_7_SALA2.md#conferência-do-layout-atual) |
 | Corredor de Serviço | 0% | Geometria da ala de inspeção, sombras nos dois presets, rota física das três marcas e avanço à Sala 2 conferidos. |
-| Depósito | 0% | Circulação da campanha, manobras das caixas e conclusão confirmadas em Play Mode. |
-| Manutenção | 0% | Quadro elétrico, abertura da tampa e registro passaram nas duas campanhas. |
-| Bilheteria | 0% | Pistas, gaveta, conclusão e recuperação após abandono confirmadas. |
+| Depósito | 0% | Mapa e placas usam Vaga 1 e Vaga 2. Caixas, reposição, Coleção e avanço passaram no layout atual. [Conferência do Depósito](VALIDACAO_7_DEPOSITO.md#conferência-do-layout-atual) |
+| Manutenção | 0% | Layout local conferido nas duas épocas. Agulha, bilhete, Raul, quadro e avanço ao Depósito validados. Prévia dos dois colecionáveis restaurada em edição. [Conferência da Manutenção](VALIDACAO_7_MANUTENCAO.md#conferência-do-layout-atual) |
+| Bilheteria | 0% | No layout atual, a mira alcança o canhoto e o carimbo. A C-42 conclui a fase após as duas pistas. [Validação](VALIDACAO_9_GAVETAS_BILHETERIA.md#layout-editado-em-02122026) |
 | Bomboniere | 0% | Rota da cápsula nas duas épocas e nove sons espaciais dos equipamentos verificados no Windows. |
 | Puzzles e dicas | 0% | Revisões e validação técnica concluídas. A dificuldade percebida entra no teste manual da campanha. |
 | Modelagem e animações | 0% | Lanterna, fontes do piloto, personagens da equipe e clipes dos mecanismos conferidos. |
+| Decoração avulsa | 0% | Três vasos, mesa de apoio, moldura de pôster, cinco lâmpadas e cone laranja em Assets/Prefabs/Decoracao. A importação na pasta Posters preserva as proporções das imagens. |
+| Objetos de mesa e mobiliário | 0% | 25 objetos de mesa e 20 móveis com uma variante de acabamento por modelo. Os 90 prefabs em Assets/Prefabs/Decoracao passaram pelas verificações de escala, pivô, materiais e colisores no Editor. |
 | Lia · Personagem jogável | 0% | Corpo visível ao baixar a câmera. A lanterna e o braço direito seguem o esqueleto da personagem. |
 | Montagem de objetos | 6% | Os casos das capturas, as dez molduras e os dez equipamentos de bancada foram revisados. Falta uma passagem visual pelos adereços decorativos fora dessa revisão, nas duas épocas. |
 | GDD e documento técnico | 0% | Documentos ampliados com percursos das dez fases, planta da ala de inspeção, referências de C# e exercícios no Inspector. |

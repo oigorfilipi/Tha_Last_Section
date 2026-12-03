@@ -32,6 +32,12 @@ A build Windows x64 empacotou as 11 cenas com zero erros. O executável carregou
 
 O indexador de busca do Unity Editor registrou uma exceção na cópia de teste. O ensaio terminou com sucesso.
 
+## Conferência do layout atual
+
+No redesenho do auditório, o ponto de levantar da **Poltrona A04** caiu dentro da fileira seguinte. O encaixe foi alinhado à poltrona e a saída agora fica no corredor central. O ensaio confirmou sentar e levantar nas duas épocas.
+
+O percurso em Play Mode conferiu a conversa com Orlando e o anel da objetiva com a lanterna. A ficha de Helena pôde ser lida, os comandos mostraram as respostas de fotograma errado e lente errada, e a projeção correta liberou a placa **REGISTRO**. A mira alcançou o registro à direita da tela e **Próxima fase** carregou o Saguão. As capturas mostraram a imagem projetada e a vista da poltrona. A inspeção do Editor encontrou zero componentes com scripts ausentes.
+
 ## Roteiro manual
 
 1. Abra **Sala2**, feche a introdução e use o projetor temporal. No Passado, leia a ficha à direita e reabra a consulta com **J**.

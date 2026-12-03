@@ -1,0 +1,67 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1001 &8829430200740989646
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 4091363872131315528, guid: f3e9ec74134af5f4aa35abd2c6889fa6, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4091363872131315528, guid: f3e9ec74134af5f4aa35abd2c6889fa6, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4091363872131315528, guid: f3e9ec74134af5f4aa35abd2c6889fa6, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4091363872131315528, guid: f3e9ec74134af5f4aa35abd2c6889fa6, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 4091363872131315528, guid: f3e9ec74134af5f4aa35abd2c6889fa6, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4091363872131315528, guid: f3e9ec74134af5f4aa35abd2c6889fa6, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4091363872131315528, guid: f3e9ec74134af5f4aa35abd2c6889fa6, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4091363872131315528, guid: f3e9ec74134af5f4aa35abd2c6889fa6, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4091363872131315528, guid: f3e9ec74134af5f4aa35abd2c6889fa6, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4091363872131315528, guid: f3e9ec74134af5f4aa35abd2c6889fa6, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4651795409408732381, guid: f3e9ec74134af5f4aa35abd2c6889fa6, type: 3}
+      propertyPath: m_Name
+      value: "Arm\xE1rio baixo - Variante"
+      objectReference: {fileID: 0}
+    - target: {fileID: 8204074841842946034, guid: f3e9ec74134af5f4aa35abd2c6889fa6, type: 3}
+      propertyPath: 'm_Materials.Array.data[1]'
+      value: 
+      objectReference: {fileID: 2100000, guid: d116a896245e42b40a866d6c64446ae9, type: 2}
+    - target: {fileID: 8204074841842946034, guid: f3e9ec74134af5f4aa35abd2c6889fa6, type: 3}
+      propertyPath: 'm_Materials.Array.data[2]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 60c5fba90abac1f47b495d6bcf758128, type: 2}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: f3e9ec74134af5f4aa35abd2c6889fa6, type: 3}

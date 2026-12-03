@@ -19,13 +19,21 @@ A v1.122 revisa a animação e a folga física do compartimento. [Tampa do rolo 
 
 A [fonte Blender](../Arte/Arquivo/Arquivo_Fechado_Aurora.blend) reúne estante de matrizes, estante de cópias, mesa do catálogo, fichário, carro de catalogação e moldura da estação. O Blender 5.2.2 reabriu a fonte e conferiu as UVs das **263 malhas**. Os seis FBX estão em `Assets/TheLastSection/Arte/Arquivo` e os seis prefabs em `Assets/TheLastSection/Prefabs/Arquivo`. [Modelos no Blender](Modelos_Arquivo_Blender.png)
 
-Na Hierarchy, **Estrutura do arquivo** reúne chegada, acervos e galeria. **Versões do arquivo** contém os mecanismos de cada época. A moldura envolve as estações existentes. A tampa sobe **89 cm em 0,60 s**. No quadro **35**, o evento `RevealContents` ativa o rolo B, sua placa e a faixa de coleta. **CasoArquivo** guarda a pista e a solução.
+Na Hierarchy, **Estrutura do arquivo** reúne chegada, acervos e galeria. **Versões do arquivo** contém os mecanismos de cada época. A moldura envolve as estações existentes. A tampa sobe **89 cm** e chega ao batente no quadro **50**. No quadro **53**, o evento `RevealContents` ativa o rolo B, sua placa e a faixa de coleta. **CasoArquivo** guarda a pista e a solução.
 
 ## Circulação e puzzle
 
 - Na Unity 6000.6.6f1, a consulta aos colisores percorreu oito trechos em cada época com amostras de 5 cm. A cápsula alcançou a faixa de coleta depois da abertura.
 - Em Play Mode, a cápsula percorreu o caminho da chegada ao leitor e o teste usou o raycast do jogador para confirmar alcance e obstruções. O leitor exigiu a ficha, recusou a ordem inicial e aceitou **Triângulo → Círculo → Barra**. Selecionar o mesmo porta-rolos cancelou a escolha. A seleção voltou ativa após atravessar as épocas e as duas versões do armário atualizaram seus símbolos.
 - **Enter** fechou a introdução e **J** reabriu a ficha pelo teclado virtual do Unity. **Esc** pausou a abertura. A ordem ficou travada, e a animação retomou após retornar ao Presente. A mira alcançou o rolo com a tampa aberta. **Próxima fase** abriu **A Última Sessão** pelo teclado e a cena recebeu o rolo B. Ao revisitar o Arquivo Fechado, a tampa e a investigação reiniciaram com a memória gravada.
+
+## Conferência do layout atual
+
+Em 03/12/2026, a Unity abriu a cena atual com 1.806 objetos, sem scripts ou instâncias de prefab desvinculados. O ensaio em Play Mode percorreu os acessos aos acervos de matrizes e de cópias com a cápsula do jogador. Foram conferidos a ficha de Helena no Passado, o diário com J, as dicas com H e a sequência 2 → 3 → 1 impressa na placa do leitor no Presente.
+
+O leitor exigiu a ficha e recusou a disposição inicial. Os três seletores atualizaram os símbolos nas duas épocas, e a mesma posição cancelou a seleção. A ordem correta iniciou o curso de 89 cm. Esc congelou o movimento, e a tampa retomou após voltar ao Presente. As capturas compararam o compartimento do mesmo ponto. A tampa e o puxador bloqueavam a linha de mira quando fechados. O rolo apareceu no fim da abertura e pôde ser coletado da mesma posição. **Próxima fase** abriu **A Última Sessão** com o rolo B disponível.
+
+No Presente, o ensaio recolheu a **Lata do prólogo** e abriu a **Folha de conservação**. No Passado, abriu a **Carta ao acervo** e confirmou que o documento entrou na coleção.
 
 ## Renderização
 

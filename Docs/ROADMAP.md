@@ -4,6 +4,22 @@ A revisão v1.146 corrige a relíquia da Manutenção e os encaixes do Corredor 
 
 Consolidado em **17/11/2026** a partir da [auditoria](AUDITORIA.md). A etapa 1 está concluída. O usuário autorizou a tarefa 2A, que iniciou pela validação dos controles e da física. Cada entrega termina com demonstração, registro e autorização do usuário para a seguinte.
 
+A revisão do layout local da Bilheteria restaura a interação com o canhoto e o acesso ao Carimbo de sessão. [Validação](VALIDACAO_9_GAVETAS_BILHETERIA.md#layout-editado-em-02122026)
+
+A conferência do layout local da Manutenção ajusta a posição de Raul e a leitura das placas, com o percurso revalidado até o Depósito. [Conferência da Manutenção](VALIDACAO_7_MANUTENCAO.md#conferência-do-layout-atual)
+
+A Manutenção agora exibe o bilhete e a relíquia na edição da cena, com o comportamento por época validado em Play Mode. [Edição dos colecionáveis](VALIDACAO_7_MANUTENCAO.md#edição-dos-colecionáveis)
+
+O Depósito adota a numeração das vagas do layout local. O mapa, a reposição, os colecionáveis e o acesso ao Corredor de Serviço passaram no ensaio. [Conferência do Depósito](VALIDACAO_7_DEPOSITO.md#conferência-do-layout-atual)
+
+O layout local da Sala 2 e do Saguão passou na projeção, na comparação e na progressão. A revisão ajusta os dois assentos e o acesso ao refrigerador. [Validação da Sala 2](VALIDACAO_7_SALA2.md#conferência-do-layout-atual) · [Validação do Saguão](VALIDACAO_7_SAGUAO.md#conferência-do-layout-atual)
+
+A conferência do layout local da Administração validou o acesso às três fontes, a gaveta de apoio, a conversa com Samuel e a progressão até o Arquivo Fechado. [Conferência da Administração](VALIDACAO_7_ADMINISTRACAO.md#conferência-do-layout-atual)
+
+A conferência do layout local do Arquivo Fechado validou os acervos, as pistas, os dois segredos e o avanço para A Última Sessão com o rolo B. [Conferência do Arquivo Fechado](VALIDACAO_7_ARQUIVO.md#conferência-do-layout-atual)
+
+A revisão local de A Última Sessão reativou a interface e percorreu a montagem, a exibição completa e o encerramento da campanha. O atalho para pular também passou. [Conferência de A Última Sessão](VALIDACAO_7_ULTIMA_SESSAO.md#conferência-do-layout-atual)
+
 ## Reestruturação geral — sequência de entregas
 
 A revisão mais recente amplia o plano da v1.80. A sequência abaixo governa as próximas entregas na branch `feature/reestruturacao-geral`. O plano anterior continua como histórico e detalhamento dos problemas levantados. Use a [auditoria de retomada](AUDITORIA.md#retomada-da-reestruturação) e o [registro de recuperação](BACKUP_E_RECUPERACAO.md).

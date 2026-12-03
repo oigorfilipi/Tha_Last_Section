@@ -26,6 +26,14 @@ O indexador de pesquisa do Editor registrou uma exceção na inicialização. O 
 
 A build Windows x64 empacotou **11 cenas**, com **zero erros** e **128.475.590 bytes**. O executável abriu o menu inicial em Direct3D 11 no perfil isolado.
 
+## Layout editado em 02/12/2026
+
+O colisor da instância **Guichê 1** termina no tampo, a 1,139 m do piso. Assim, a mira alcança o canhoto no Presente. O **Carimbo de sessão** fica no Passado, em uma prateleira na parede esquerda, a 1,05 m da posição anterior ao longo da parede para livrar a mira da carcaça do projetor. O grupo **Segredos - Bilheteria** tem um ponto vazio no Presente e um coletável no Passado.
+
+A **Gaveta de apoio** é uma interação de cenário. A **C-42** pertence ao arquivo da fila B e revela o registro das 22h17 após a leitura do canhoto e do mapa e o fim da abertura.
+
+O ensaio isolado em Play Mode verificou três ângulos do canhoto, a troca de época para ler o mapa, a circulação até a prateleira, a coleta do carimbo na Coleção e a conclusão da fase pela leitura do registro. O ensaio usou o raio da câmera e o método de interação do jogador.
+
 ## Conferência manual
 
 1. Abra **Bilheteria**, leia o canhoto no Presente e o mapa no Passado. Consulte as duas pistas com **J**.

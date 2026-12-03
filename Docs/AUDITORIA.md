@@ -6,6 +6,22 @@ O playtest da v1.145 levou à revisão da montagem de cartazes, móveis e equipa
 
 Inspeção iniciada em **16/11/2026**, consolidada em **17/11/2026**. Base: commit `098c42d`, tag `v1.37.1`. Esta entrega modifica somente documentação. O relatório encerra a inspeção dos arquivos e o planejamento; **não certifica a campanha em execução**. Os testes na Unity permanecem pendentes e estão definidos na seção 9.
 
+Na Bilheteria, o colisor do guichê obstruía a mira no canhoto e o suporte do carimbo ficava atrás da parede. A prateleira foi ajustada para um trecho da parede com acesso livre junto ao projetor. [Validação](VALIDACAO_9_GAVETAS_BILHETERIA.md#layout-editado-em-02122026)
+
+Na Manutenção, a revisão encontrou uma cópia de Raul fora da sala e o NPC original atravessando a bancada. As capturas também mostraram duas placas parcialmente encobertas. O teste revalidou as sete estações e as duas luminárias. [Conferência da Manutenção](VALIDACAO_7_MANUTENCAO.md#conferência-do-layout-atual)
+
+Na Manutenção, a cena estava salva com o cenário do Passado em edição, e a ramificação do bilhete estava desativada no prefab. A revisão do layout conferiu o estojo da agulha e o bilhete fora do Play Mode. [Edição dos colecionáveis](VALIDACAO_7_MANUTENCAO.md#edição-dos-colecionáveis)
+
+No Depósito, os códigos do mapa e das dicas divergiam da numeração das placas. A revisão alinhou as referências e conferiu a leitura dos dois números a partir da área de manobra. [Conferência do Depósito](VALIDACAO_7_DEPOSITO.md#conferência-do-layout-atual)
+
+A revisão da Sala 2 e do Saguão identificou saídas de assento obstruídas após o redesenho e dificuldade de aproximação do refrigerador. Os ajustes passaram na Unity junto dos dois puzzles. [Validação da Sala 2](VALIDACAO_7_SALA2.md#conferência-do-layout-atual) · [Validação do Saguão](VALIDACAO_7_SAGUAO.md#conferência-do-layout-atual)
+
+Na Administração, o grupo Interface estava inativo em uma cópia anterior. O salvamento mais recente abriu a introdução e passou no percurso entre épocas até o Arquivo Fechado. A inspeção encontrou zero scripts e prefabs desvinculados. [Conferência da Administração](VALIDACAO_7_ADMINISTRACAO.md#conferência-do-layout-atual)
+
+No Arquivo Fechado, a linha de mira frontal confirmou o bloqueio físico da tampa fechada e o alcance ao rolo após a abertura. A captura do mesmo ponto verificou a revelação. [Conferência do Arquivo Fechado](VALIDACAO_7_ARQUIVO.md#conferência-do-layout-atual)
+
+Em A Última Sessão, a interface inativa ocultava a introdução e impedia fechar o painel. O ajuste na cena restaurou a entrada da fase. O ensaio verificou a exibição e o retorno ao menu com Memórias 10/10. [Conferência de A Última Sessão](VALIDACAO_7_ULTIMA_SESSAO.md#conferência-do-layout-atual)
+
 ## Retomada da reestruturação
 
 Base conferida em 23/11/2026, commit `92a4367`. O inventário atual inclui 95 scripts, 29 prefabs, 13 Animation Clips e 13 Animator Controllers. São 12 cenas sob `Assets/TheLastSection/Scenes`, sendo 11 no perfil de build e uma cena de inspeção do kit. As evidências da auditoria original e do ensaio da campanha continuam nos registros próprios.

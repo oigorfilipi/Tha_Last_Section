@@ -19,15 +19,15 @@ Material:
   m_CustomRenderQueue: -1
   stringTagMap: {}
   disabledShaderPasses: []
-  m_LockedProperties:
+  m_LockedProperties: 
   m_SavedProperties:
     serializedVersion: 3
     m_TexEnvs: []
     m_Ints: []
     m_Floats:
     - _Ambient: 0.46
-    - _MidThreshold: 0.32
     - _LightThreshold: 0.7
+    - _MidThreshold: 0.32
     m_Colors:
     - _BaseColor: {r: 0.97, g: 0.78, b: 0.42, a: 1}
     - _EmissionColor: {r: 0.055, g: 0.036, b: 0.01, a: 1}

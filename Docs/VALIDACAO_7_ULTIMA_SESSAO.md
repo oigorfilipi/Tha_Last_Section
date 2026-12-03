@@ -28,6 +28,16 @@ Na Hierarchy, **Sala principal do Cine Aurora** agrupa o vestíbulo, as fileiras
 
 O indexador de busca da Unity registrou uma exceção durante a execução isolada. O teste concluiu o fluxo e registrou `SESSAO_PLAY_OK`.
 
+## Conferência do layout atual
+
+Em 03/12/2026, a inspeção abriu o layout local com 1.293 objetos e nenhum script ou prefab desvinculado. O grupo **Interface** estava inativo na cena salva. A introdução bloqueava a movimentação, mas a interface que recebe Enter e fecha o painel estava desativada. A revisão reativou o grupo da cena e conferiu a abertura em Play Mode.
+
+O ensaio percorreu o vestíbulo, o corredor central e o lateral. A anotação de Helena, consultada pelo atalho J, exigiu o registro do rolo B no Arquivo Fechado. A mesa bloqueou os encaixes prematuros, exigiu A antes de B e recusou a máscara incorreta. A coleta do rolo A e o ajuste da máscara foram feitos no Passado. Os dois rolos continuaram montados ao voltar ao Presente.
+
+A exibição acionou o obturador, a câmera e a tela. Conferiu os fotogramas e as legendas de Orlando, Marta, Inês e Helena. Os quatro cantos da tela ficaram no quadro durante a sequência. A amostragem de 1.414 quadros mediu margem mínima de 7,4% em 16:9 e 6,6% em 16:10. Esc pausou a sequência e retomou do mesmo depoimento. O epílogo registrou a conclusão. **Jogar novamente** reiniciou a montagem e preservou a memória. Na segunda passagem, **Pular exibição** levou ao mesmo epílogo. **Encerrar campanha** voltou ao menu com **Campanha concluída** e **Memórias 10/10**.
+
+O **Programa da sala principal** abriu no Presente. **Ensaios do Aurora** abriu no Passado e entrou na coleção.
+
 ## Capturas
 
 O Direct3D 11 registrou o Presente em cor e o Passado monocromático. O contraste aparece em **Padrão** e em **Econômica** com os efeitos opcionais desligados. [Vestíbulo](UltimaSessao_Entrada.png) · [Auditório](UltimaSessao_Auditorio.png) · [Corredor lateral](UltimaSessao_Corredor.png) · [Preparação no Passado](UltimaSessao_Preparacao_Passado.png) · [Mesa de montagem](UltimaSessao_Montagem.png) · [Econômica no Presente](UltimaSessao_Economica_Presente.png) · [Econômica no Passado](UltimaSessao_Economica_Passado.png)

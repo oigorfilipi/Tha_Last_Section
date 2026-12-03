@@ -41,6 +41,12 @@ A fachada fechada ocupa a parede leste. A área proposta atrás dela mede **5,00
 3. A vitrine, a máquina de pipoca, o refrigerador, o dispensador e a caixa serão módulos Blender com pivôs próprios. As primeiras animações previstas são a porta da vitrine, a porta do refrigerador, a alavanca de bebidas e a gaveta da caixa. A duração, os keyframes e as condições de interação serão visíveis em clips e Animator Controllers na Unity.
 4. A proposta é incorporar a Bomboniere ao Saguão como área opcional. No Passado, um recibo junto à caixa pode indicar que as vendas foram retomadas após a troca de filme. No Presente, o cardápio preservado pode contextualizar a sessão. Esse par de objetos oferece contexto para a memória de Marta. A avaliação de uma fase própria só entra em pauta se a exploração se sustentar com objetivo e recompensa distintos.
 
+## Conferência do layout atual
+
+O ponto de levantar do antigo banco junto às salas coincidia com um divisor. A interação de sentar passou para a poltrona existente na área de espera direita. O refrigerador foi afastado da parede e deslocado dentro da mesma área de preparo da Bomboniere para liberar a mira e a aproximação.
+
+Em Play Mode, Lia sentou e levantou da poltrona nas duas épocas. O ensaio conferiu o fotograma vindo da Sala 2, o programa, o relatório, as conversas com Marta, Nora e Joana, o recibo e a ficha de cortesia. Os cinco equipamentos da Bomboniere foram acionados no Passado. A mesa exigiu as três fontes, recusou as duas hipóteses incorretas e a conclusão abriu a Administração. A inspeção do Editor encontrou zero componentes com scripts ausentes.
+
 ## Roteiro de Play Mode
 
 Na Unity 6000.6.6f1, a consulta de colisores em passos de 5 cm passou em oito trechos. As verificações também confirmaram as dimensões da planta, os UVs e os sete materiais de imagem independentes.

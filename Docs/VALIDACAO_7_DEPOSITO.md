@@ -30,6 +30,16 @@ Na Hierarchy de **Deposito**, a arquitetura compartilhada fica sob **Estrutura d
 
 O indexador de busca do Unity Editor registrou uma exceção na cópia de teste. O ensaio terminou com sucesso.
 
+## Conferência do layout atual
+
+As placas da área de manobra dizem **Vaga 1** e **Vaga 2**. O mapa, as dicas relacionadas à escolha e os nomes na Hierarchy acompanham essa numeração. O quadrado corresponde à Vaga 1 e o círculo à Vaga 2. As instruções apontam o mapa à esquerda, depois do projetor, e a Reposição no posto ao lado da área de manobra.
+
+Na Hierarchy, em **Exploração opcional → Segredos - Depósito**, os grupos oferecem acesso ao **Caderno de remessas** e ao **Compartimento de remessas** fora do Play Mode. Em jogo, o caderno é lido no Presente. O compartimento fica no Passado e só libera a **Placa de inventário** após a combinação e a abertura da tampa.
+
+No teste isolado em Play Mode, a cápsula alcançou as pistas, as rodas e as caixas. O compartimento recusou a combinação incorreta e registrou a placa na Coleção após a abertura. O armário de triagem abriu e fechou. A vaga recusou a caixa errada, a Reposição devolveu as duas caixas às posições iniciais e as duas ordens de encaixe funcionaram com a física. A passagem bloqueou com **0/2** e **1/2**, abriu com **2/2**, e a leitura da etiqueta permitiu avançar ao **Corredor de Serviço**. As placas das vagas foram conferidas nas capturas em preto e branco.
+
+Em 03/12/2026, o cofre na parede do fundo passou no ensaio com um perfil isolado. A combinação incorreta manteve a tampa fechada. A combinação correta revelou a placa no Passado. Ir ao Presente e voltar preservou a abertura e permitiu a coleta. Ao recarregar a fase, a placa permaneceu na Coleção e o cofre pôde ser aberto novamente, vazio.
+
 ## Roteiro manual
 
 1. Abra **Deposito**, feche a introdução e confira a triagem, o recebimento e as estantes. No Presente, vá até o pórtico e observe as caixas fechando a passagem.
