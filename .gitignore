@@ -27,3 +27,8 @@ sysinfo.txt
 crashlytics-build.properties
 .DS_Store
 Thumbs.db
+
+# Artefatos de compilação e perfil local
+/[Tt]estResults/
+/[Cc]overageResults/
+/[Ll]ocalBuilds/

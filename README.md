@@ -1,69 +1,61 @@
 <p align="center">
-  <img src="Assets/Logos/Logo%20do%20Jogo.png" alt="Logo do jogo The Last Section" width="220">
+  <img src="Assets/Logos/Logo%20do%20Jogo.png" alt="Logo do The Last Section, de Igor Filipi" width="210">
 </p>
 
 # The Last Section
 
-**The Last Section** é um jogo 3D de exploração e quebra-cabeças em primeira pessoa. Lia volta ao Cine Aurora com um ingresso deixado pela mãe. Um projetor alterna os lugares entre Passado e Presente. Use os caminhos, objetos e documentos de cada época para recuperar as dez memórias e descobrir por que o filme da última sessão foi substituído.
+Lia volta ao Cine Aurora com um ingresso deixado por Helena, sua mãe. Um projetor permite revisitar o Passado e retornar ao Presente. Para descobrir por que o filme da última sessão foi substituído, Lia precisa vasculhar o cinema, cruzar relatos e reunir as duas partes do rolo.
 
-Projeto de **Jogos Digitais II da UNITRI**, desenvolvido pela equipe **InFyx** em Unity.
+**The Last Section** é um jogo 3D de investigação, exploração e quebra-cabeças em primeira pessoa, com terror psicológico. Projeto da equipe **InFyx** para **Jogos Digitais II, UNITRI**.
 
-## Começar uma partida
+[Baixar a edição Windows v1.147](https://github.com/oigorfilipi/Tha_Last_Section/releases/tag/v1.147) · [GDD em PDF](Documentacao/GDD.pdf) · [Documentação Técnica em PDF](Documentacao/Documentacao_Tecnica.pdf)
 
-1. Escolha **Novo Jogo** e confirme. A tomada de entrada leva ao ingresso de Helena.
-2. Explore a Cabine. Mire no projetor e pressione **E** para trocar de época quando houver espaço na outra versão da sala.
-3. Recupere a chave e os fragmentos. Use o carrinho na placa para abrir a grade e iniciar os três minutos da Cabine.
-4. Cruze o programa com os símbolos do painel, restaure a projeção e encontre a saída. A vitória registra a memória e abre a Bilheteria.
-5. Use **Continuar** para retomar o primeiro capítulo pendente. **Memórias** reúne as descobertas da campanha e **Conquistas → Coleção** registra itens opcionais.
+![Auditório do Cine Aurora](Documentacao/Figuras/Entrega/Auditorio.png)
+
+## Jogar
+
+1. Baixe o ZIP para **Windows x64** e extraia todo o conteúdo.
+2. Abra **The Last Section.exe** com sua pasta de dados e as bibliotecas ao lado.
+3. Escolha **Novo Jogo**. Mais tarde, **Continuar** reabre o primeiro capítulo que ainda falta. **Memórias** reúne as descobertas principais e **Conquistas → Coleção** mostra os opcionais.
+
+A edição usa teclado e mouse e interface em português. A máquina precisa de Windows x64, GPU compatível com a renderização do Player e espaço para extrair o ZIP. As opções Padrão e Econômica estão em **Configurações**. A equipe ainda não estabeleceu mínimos de CPU, GPU ou RAM por ensaio comparativo.
 
 ## Controles
 
 | Entrada | Ação |
-| --- | --- |
-| **W, A, S, D** ou setas | Mover |
-| **Mouse** | Olhar e mirar |
-| **Shift esquerdo** | Correr |
-| **Espaço** | Pular |
-| **C** | Agachar |
-| **E** | Interagir, trocar a época, avançar leitura opcional ou levantar |
-| **1 a 5**, **Q/0**, **F** | Equipar, guardar e ligar/desligar a lanterna |
-| **J / H** | Consultar a pista / abrir dicas, quando disponíveis |
-| **Enter / Esc** | Confirmar, passar a leitura ou pausar e voltar |
-| **PgUp / PgDn / Tab** | Navegar nos arquivos e alternar Conquistas/Coleção |
+|---|---|
+| W, A, S, D ou setas; mouse | Mover, olhar e mirar |
+| Shift esquerdo; Espaço; C | Correr, pular e agachar |
+| E | Interagir, conversar ou trocar de época ao mirar no projetor |
+| 1 a 5; Q ou 0; F | Equipar, guardar e ligar ou desligar a lanterna |
+| J e H | Consultar pistas e abrir dicas quando disponíveis |
+| Enter e Esc | Confirmar, fechar uma leitura ou pausar conforme o painel |
+| PgUp, PgDn e Tab | Navegar por Memórias e alternar entre Conquistas e Coleção |
 
-## Sistemas do jogo
+## O Cine Aurora
 
-- **Duas épocas.** Os acessos, documentos e recursos mudam com a sala. O projetor verifica se Lia cabe na época de destino.
-- **Física e puzzles.** Empurre carrinho e caixas, use placas e símbolos, acompanhe a lanterna e combine as fontes da investigação.
-- **Campanha.** Dez capítulos com memórias, retomada pelo menu e epílogo. A Cabine tem vitória, derrota e reinício.
-- **Exploração opcional.** Converse no Passado, examine objetos, use assentos e reúna as seis relíquias, três notas e três referências da Coleção. Há 14 conquistas.
-- **Perfil.** Novo Jogo reinicia campanha e inventário. Coleção, conquistas e preferências permanecem.
+- **Dez capítulos** com duas épocas, portas, carrinho, pistas, caixas, equipamentos de projeção e investigação por documentos.
+- **Doze descobertas opcionais e 14 conquistas**. Conversas, assentos e equipamentos de cenário também podem ser encontrados na exploração.
+- **Arte 3D Low-Poly**, materiais Toon e contraste temporal entre o Presente azulado e o Passado monocromático.
+- **Exibição final** com os quatro depoimentos recuperados durante a campanha.
 
-## Abrir no Unity ou no Windows
+![A câmera da exibição enquadra o depoimento de Helena](Documentacao/Figuras/Entrega/Projecao-Helena.png)
 
-Use **Unity 6000.6.6f1** e abra a pasta que contém `Assets`, `Packages` e `ProjectSettings`. A cena de entrada é `Assets/Scenes/Menu Principal.unity`. Em **Build Profiles**, escolha **Windows x64**. A lista tem o menu e as dez fases.
+## Abrir na Unity
 
-Para a versão empacotada, extraia o ZIP completo e abra **The Last Section.exe**. A pasta de dados e as bibliotecas ficam ao lado do executável. [Releases no GitHub](https://github.com/oigorfilipi/Tha_Last_Section/releases)
+Use **Unity 6000.6.6f1** e adicione ao Unity Hub a pasta que contém `Assets`, `Packages` e `ProjectSettings`. A cena inicial é `Assets/Scenes/Menu Principal.unity`. Em **Build Profiles**, selecione Windows x64. O projeto usa C#, URP, Timeline, Input System, uGUI e TextMeshPro. Os modelos editáveis do Blender ficam em `Arte/`.
 
-## Organização
+- **Game design** — [Markdown](Documentacao/GDD.md) e [PDF](Documentacao/GDD.pdf)
+- **Engenharia e estudo** — [Markdown](Documentacao/Documentacao_Tecnica.md) e [PDF](Documentacao/Documentacao_Tecnica.pdf)
+- **Evidências da entrega** — [Relatório](Docs/ENTREGA_OFICIAL.md), [inventários](Documentacao/Inventarios/) e [histórico de versões](CHANGELOG.md)
 
-| Pasta | Conteúdo |
-| --- | --- |
-| `Assets/Scenes/` | Menu, campanha e protótipos |
-| `Assets/Scripts/` | C# por sistema e capítulo |
-| `Assets/Prefabs/` | Jogador, mecanismos, personagens, atmosfera e interface |
-| `Assets/Art/`, `Assets/Animations/`, `Assets/Audio/` | Modelos, timelines, clipes, trilha e efeitos |
-| `Assets/Content/`, `Assets/Resources/`, `Assets/Settings/` | Definições, catálogos, renderização e Windows |
-| `Assets/Logos/`, `Arte/` | Marca e fontes editáveis. Os modelos e as projeções desta revisão ficam em `Arte/Acabamento/`. |
-| `Documentacao/`, `Docs/` | Design, guia de estudo, inventários, decisões e testes |
+## Equipe e créditos
 
-## Documentação
+| Integrante | Responsabilidade no projeto |
+|---|---|
+| Igor Filipi | Game design, level design, modelagem, animação, logo e áudio |
+| Heloisa | Programação, QA e áudio |
+| Isaac | Programação e QA |
+| Amanda | Produção |
 
-- [GDD completo](Documentacao/GDD.md) · [PDF](Documentacao/GDD%20-%20The%20Last%20Section.pdf)
-- [Documento técnico e roteiro de apresentação](Documentacao/Tecnica.md) · [Word](Documentacao/Documento%20T%C3%A9cnico%20-%20The%20Last%20Section.docx)
-
-Veja as capturas dos ambientes, a origem dos fotogramas e os testes desta revisão. [Revisão artística](Docs/VALIDACAO_ARTE_V1_146.md)
-
-## Autoria
-
-**Igor Filipi**, **Heloisa**, **Isaac** e **Amanda**. A logo é de Igor Filipi. As responsabilidades, origens dos recursos e licenças constam no [GDD](Documentacao/GDD.md#equipe-fontes-e-créditos).
+A equipe utilizou ferramentas de IA na geração de **100% dos conteúdos sonoros** para experimentação acadêmica. A documentação técnica identifica os arquivos e seus gatilhos e assinala os dados de ferramentas, prompts e licenças que não puderam ser recuperados.

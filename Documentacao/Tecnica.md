@@ -1,5 +1,7 @@
 # The Last Section
 
+> Registro anterior. A edição oficial ampliada está em [Documentação Técnica](Documentacao_Tecnica.md) e [PDF](Documentacao_Tecnica.pdf).
+
 **Documento técnico e caderno de apresentação**
 Projeto de Jogos Digitais II · UNITRI · Entrega V2
 Versão do projeto v1.146 · 02/12/2026

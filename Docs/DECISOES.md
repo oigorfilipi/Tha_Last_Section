@@ -145,6 +145,7 @@ Atualizado em 19/11/2026. O usuário autorizou a revisão gráfica 2D e as revis
 | D-135 | 03/12/2026 | Adotar o salvamento mais recente da Administração como referência da revisão. | A cena abriu com a interface ativa e o teste percorreu as duas épocas até o Arquivo Fechado. [Conferência da Administração](VALIDACAO_7_ADMINISTRACAO.md#conferência-do-layout-atual) |
 | D-136 | 03/12/2026 | Manter o compartimento do rolo B no layout atual do Arquivo Fechado. | A tampa bloqueia a mira fechada e libera o acesso após os 89 cm. A coleta leva o rolo à fase final. [Conferência do Arquivo Fechado](VALIDACAO_7_ARQUIVO.md#conferência-do-layout-atual) |
 | D-137 | 03/12/2026 | Reativar o grupo Interface da cena A Última Sessão. | A introdução, os controles da interface e a saída no epílogo voltaram a funcionar no layout atual. [Conferência de A Última Sessão](VALIDACAO_7_ULTIMA_SESSAO.md#conferência-do-layout-atual) |
+| D-138 | 03/12/2026 | Usar v1.147 como edição de entrega e publicar o ZIP Windows na Release. | O histórico segue a série existente. Os Markdown e PDFs ficam no repositório, e a build é um ativo separado. [Entrega oficial](ENTREGA_OFICIAL.md) |
 
 ## Propostas que ainda precisam de decisão
 

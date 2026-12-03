@@ -2,6 +2,8 @@
 
 ## Estrutura atual
 
+- A entrega v1.147 usa os arquivos em Documentacao como referência oficial e conserva os registros históricos. A build Windows fica ao lado de My project. [Relatório](Docs/ENTREGA_OFICIAL.md)
+
 - A v1.143 organiza os recursos diretamente em `Assets` e abre por `Assets/Scenes/Menu Principal.unity`. As cenas jogáveis ficam em `Assets/Scenes/Campanha`. [Mapa dos caminhos anteriores](Documentacao/Inventarios/Migracao.tsv)
 - A pasta ativa é `My project`. As cópias ficam em `../Backups`, indexadas em `Indice.csv`. Os documentos de apresentação estão em `Documentacao`. [Validação](Docs/VALIDACAO_ORGANIZACAO_V1_143.md)
 

@@ -4,8 +4,23 @@
 
 **Game Design Document**
 Projeto de Jogos Digitais II · UNITRI · Entrega V2
-Versão do projeto v1.146 · 02/12/2026
+Versão do projeto v1.147 · 03/12/2026
 Equipe InFyx
+
+## Identidade da edição oficial
+
+| Campo | Definição |
+|---|---|
+| Título | The Last Section |
+| Equipe | InFyx |
+| Disciplina | Jogos Digitais II, UNITRI |
+| Edição | Entrega Windows x64, v1.147 |
+| Engine | Unity 6000.6.6f1, Universal Render Pipeline 17.6.0 e C# |
+| Gênero | Exploração em primeira pessoa, investigação e quebra-cabeças de terror psicológico |
+| Idioma e entrada | Português brasileiro, teclado e mouse |
+| Estrutura | Dez capítulos lineares em cenas próprias, introdução e encerramento puláveis |
+| Jogador pretendido | Pessoas que gostam de leitura ambiental, dedução, suspense e desafios físicos leves |
+| Duração | Depende de exploração, leitura, uso de dicas e repetição. O limite medido da Cabine é de 180 segundos após a placa. |
 
 ## Conceito e público
 
@@ -270,7 +285,7 @@ O painel mostra ícone, descrição, estado e progresso. A descoberta persiste u
 4. No Inspector, mostre o Rigidbody e os Collider da placa e do carrinho, instâncias da poltrona, clipes, HUD e código. Para cada elemento, indique a entrada, a condição e o efeito.
 5. A apresentação presencial consta no guia em **03/12/2026**. O projeto-fonte e o GDD devem estar à mão. A build é opcional para a avaliação. Os testes em execução apoiam a demonstração. A escuta, os controles e a clareza para pessoas presentes dependem do equipamento e da sessão.
 
-O [Documento técnico](Tecnica.md) mapeia código, evidências da rubrica e perguntas de estudo. A nota é atribuída na conferência pela disciplina.
+O [Documento técnico](Documentacao_Tecnica.md) mapeia código, evidências da rubrica e perguntas de estudo. A nota é atribuída na conferência pela disciplina.
 
 ## Equipe, fontes e créditos
 
@@ -284,7 +299,7 @@ O [Documento técnico](Tecnica.md) mapeia código, evidências da rubrica e perg
 | Recurso | Origem e localização |
 |---|---|
 | Cine Aurora, personagens, modelos e identidade | Produção do projeto. Fontes editáveis em `Arte/`. Logo em `Assets/Logos/`. |
-| Trilha, efeitos, passos e ambiências | Síntese e edição para o projeto. Clipes em `Assets/Audio/` e fontes e geradores nas pastas documentadas em `Arte/` e `Docs/`. |
+| Trilha, efeitos, passos e ambiências | Geração por ferramentas de IA como experimentação acadêmica, com síntese e tratamento no projeto. Clipes em `Assets/Audio/` e fontes e geradores nas pastas documentadas em `Arte/` e `Docs/`. |
 | Fonte Liberation Sans | Projeto Liberation Fonts, SIL Open Font License 1.1. Arquivos e licença em `Assets/Fonts/`. |
 | Unity, C#, URP, Input System, uGUI, TextMeshPro e Timeline | Pacotes distribuídos com a configuração Unity. Consulte `Packages/manifest.json`, `Packages/packages-lock.json` e os avisos de cada pacote. |
 | Referência de partida | Guia de Desenvolvimento da V2 e exemplo Plataforma3D da disciplina. A mecânica das duas épocas, a investigação, a cadeia carrinho–placa–grade e o cinema foram desenvolvidos para este jogo. |
@@ -343,3 +358,38 @@ Na Administração, leia a ordem assinada no Passado e compare o controle e o re
 Consulte a ficha de Helena e a ordem espacial das posições no leitor. Use a relação entre símbolos para decidir o que inserir em cada posição. A combinação correta leva à tampa do Rolo B. Espere a revelação ficar acessível e colete o rolo antes de avançar. A carta e a lata do prólogo formam uma descoberta independente.
 
 Na Última Sessão, confronte a indicação de formato da mesa do Presente com a máscara do seletor no Passado. Faça a montagem das duas partes de acordo com o material recuperado. A exibição apresenta quatro depoimentos. Pause ou pule conforme a indicação. A conclusão abre o epílogo, registra a última memória e permite encerrar a campanha. [Arquivo Fechado](../Docs/VALIDACAO_8_DICAS_ARQUIVO.md) · [A Última Sessão](../Docs/VALIDACAO_8_DICAS_ULTIMA_SESSAO.md)
+
+## Experiência, ritmo e escopo
+
+O jogo alterna três ritmos. O primeiro é a investigação livre do espaço, em que Lia localiza superfícies legíveis, saídas, testemunhas e mecanismos. O segundo é a dedução, em que um código, uma peça ou um depoimento precisa ser comparado com outra fonte. O terceiro é a execução de uma ação concreta: deslocar, selecionar, alinhar, registrar ou sair. O relógio aparece como pressão local na Cabine. A escuridão e as voltas de reconhecimento tomam esse lugar no Corredor. A Última Sessão desacelera para devolver à plateia o resultado da investigação.
+
+| Decisão de design | Efeito perceptível | Como avaliar |
+|---|---|---|
+| Cada época tem uma parte da solução | O mesmo espaço é reconhecível depois da mudança, e a volta tem uma finalidade. | O jogador deve poder explicar por que retornou à outra época e identificar a pista ou o caminho que procurava. |
+| Cenário e pista compartilham linguagem | Números, formas, faixas e materiais reaparecem nas estações correspondentes. | Ler o posicionamento sem depender apenas de brilho ou cor. |
+| Erro oferece retorno | Recusa do leitor, resposta incorreta, porta travada e troca negada dão motivos que indicam outra ação. | Exibir o erro, corrigir a condição e resolver na mesma tentativa onde a regra prevê recuperação. |
+| Recompensa narrativa à medida da ação | A conclusão grava uma memória que costura o capítulo seguinte. O acervo aceita descobertas pequenas ao longo do caminho. | Chegar ao epílogo, abrir a décima memória e reconhecer o elo entre fatos sem ajuda externa. |
+
+A edição inclui campanha linear, personagens, as duas épocas, coleção, conquistas, final e decoração editável. O mapa interligado foi excluído do escopo atual. A discussão sobre capítulos adicionais, novos tipos de puzzle ou mudança do salvamento pertence a uma produção posterior. O projeto mantém navegação por fases, sem exigir um mundo contínuo entre elas.
+
+### Referências de linguagem
+
+O trabalho parte do guia acadêmico e do exercício Plataforma3D como referência técnica. Para a proposta visual, o próprio Cine Aurora organiza as referências: hall, bilheteria, cabine, bomboniere, arquivo e auditório usam a arquitetura de um cinema de bairro. O relato projetado usa a linguagem de depoimento de acervo, com título por personagem, cartões em preto e branco e objetos ligados a cada função. No suspense, a ameaça é a lacuna entre o que se vê e o que se consegue provar. A documentação visual da produção registra composição, contraste e escala no [registro de arte](../Docs/VALIDACAO_ARTE_V1_146.md). O PDF de Onion serviu como referência de estrutura editorial, incluindo ficha, fluxograma, sistemas, tabelas e exemplos visuais.
+
+## Direção sonora e transparência
+
+**100% dos conteúdos sonoros do The Last Section foram gerados utilizando ferramentas de inteligência artificial.** A equipe declarou essa opção para experimentar, testar e avaliar o uso das ferramentas na produção sonora de jogos digitais em contexto acadêmico. O projeto conserva scripts de síntese e tratamento para grupos de ambiências e passos. A documentação recuperada não identifica com segurança o nome das ferramentas de geração, os modelos, prompts e condições de uso de cada arquivo. Essa lacuna está registrada no manual técnico e no inventário de áudio.
+
+A proposta sonora combina a trilha **Sala Vazia** com ambiências distintas nas duas épocas. O som do mecanismo vem do projetor enquanto as ambiências se cruzam. A troca gradual evita um corte brusco no fundo sonoro e o efeito mecânico deixa a ação perceptível. Em exploração, passos diferentes dependem da superfície, enquanto portas, gavetas, botões e placas marcam ações que alteram o estado. No Corredor, o contraste entre fundo, deslocamento e acionamentos dá tensão à busca das marcas. Na exibição final, os depoimentos publicados aparecem como fotogramas e texto, com acompanhamento e efeitos da projeção.
+
+A vantagem buscada foi ter material suficiente para experimentar variação, espacialização e iteração. A seleção e o tratamento precisam manter coerência de ganho, ritmo e textura. As medições de arquivo e a presença das referências no projeto permitem verificar duração e roteamento. A avaliação de emendas, volume percebido, qualidade e conforto depende da escuta em jogo.
+
+## Galeria de produção
+
+![Auditório da fase final, com fileiras e circulação lateral](Figuras/Entrega/Auditorio.png)
+
+![Projeção do depoimento de Helena em A Última Sessão](Figuras/Entrega/Projecao-Helena.png)
+
+![Modelos autorais da Bomboniere, organizados para exportação](../Docs/Modelos_Bomboniere_Blender.png)
+
+O [manual técnico](Documentacao_Tecnica.md) relaciona as escolhas de design aos componentes da Unity. O [inventário de áudio](Inventarios/Audio.tsv), o [catálogo de modelos](Inventarios/Modelos.tsv) e os [clipes editáveis](Inventarios/Clipes.tsv) registram os caminhos exatos. Os detalhes de posicionamento e resultados de testes ficam no [relatório da entrega](../Docs/ENTREGA_OFICIAL.md).

@@ -1,0 +1,1171 @@
+﻿Caminho	Bytes	Uso direto	Fases (fecho reverso)
+Assets/Animations/AberturaCabine.controller	1969	1	Cabine
+Assets/Animations/AbrirArquivo.anim	7131	1	Arquivo Fechado
+Assets/Animations/AbrirCompartimento.anim	7155	1	Cabine
+Assets/Animations/AbrirGaveta.anim	5154	3	Administração | Bilheteria
+Assets/Animations/AbrirGavetaAdministracao.anim	6472	1	Administração
+Assets/Animations/AbrirGavetaBilheteria.anim	6461	1	Bilheteria
+Assets/Animations/AbrirGrade.anim	5386	2	Cabine | Corredor de Serviço
+Assets/Animations/AbrirGradeCabine.anim	6423	1	Cabine
+Assets/Animations/AbrirObturador.anim	6995	2	A Última Sessão | Depósito | Sala 2
+Assets/Animations/AbrirPainelManutencao.anim	7163	1	Manutenção
+Assets/Animations/AbrirPortaTecnica.anim	6441	1	Cabine
+Assets/Animations/Arquivo.controller	2672	1	Arquivo Fechado
+Assets/Animations/Atmosfera/Emergência da curva do corredor.anim	4742	1	Corredor de Serviço
+Assets/Animations/Atmosfera/Emergência do corredor.controller	2100	1	Corredor de Serviço
+Assets/Animations/Atmosfera/Luz de emergência.controller	2098	3	Arquivo Fechado | Depósito | Manutenção
+Assets/Animations/Atmosfera/Queda de tensão de emergência.anim	4731	1	Arquivo Fechado | Depósito | Manutenção
+Assets/Animations/Atmosfera/Relé acende e estabiliza.anim	3574	1	A Última Sessão | Administração | Arquivo Fechado | Bilheteria | Cabine | Corredor de Serviço | Depósito | Manutenção | Saguão | Sala 2
+Assets/Animations/Atmosfera/Relé das épocas.controller	4207	10	A Última Sessão | Administração | Arquivo Fechado | Bilheteria | Cabine | Corredor de Serviço | Depósito | Manutenção | Saguão | Sala 2
+Assets/Animations/Atmosfera/Relé em repouso.anim	2778	1	A Última Sessão | Administração | Arquivo Fechado | Bilheteria | Cabine | Corredor de Serviço | Depósito | Manutenção | Saguão | Sala 2
+Assets/Animations/Bomboniere/Caixa.controller	3569	1	Saguão
+Assets/Animations/Bomboniere/Caixa_Abrir.anim	4966	1	Saguão
+Assets/Animations/Bomboniere/Caixa_Fechar.anim	4973	1	Saguão
+Assets/Animations/Bomboniere/Dispensador.controller	2790	1	Saguão
+Assets/Animations/Bomboniere/Dispensador_Acionar.anim	8236	1	Saguão
+Assets/Animations/Bomboniere/Pipoqueira.controller	3577	1	Saguão
+Assets/Animations/Bomboniere/Pipoqueira_Abrir.anim	6897	1	Saguão
+Assets/Animations/Bomboniere/Pipoqueira_Fechar.anim	6898	1	Saguão
+Assets/Animations/Bomboniere/Refrigerador.controller	3572	1	Saguão
+Assets/Animations/Bomboniere/Refrigerador_Abrir.anim	5792	1	Saguão
+Assets/Animations/Bomboniere/Refrigerador_Fechar.anim	5803	1	Saguão
+Assets/Animations/Bomboniere/Vitrine.controller	3569	1	Saguão
+Assets/Animations/Bomboniere/Vitrine_Abrir.anim	4950	1	Saguão
+Assets/Animations/Bomboniere/Vitrine_Fechar.anim	4957	1	Saguão
+Assets/Animations/Compartimento.controller	2678	1	Cabine
+Assets/Animations/ConquistaDescoberta.anim	5801	1	A Última Sessão | Administração | Arquivo Fechado | Bilheteria | Cabine | Corredor de Serviço | Depósito | Manutenção | Saguão | Sala 2
+Assets/Animations/ConquistaDescoberta.controller	2059	2	A Última Sessão | Administração | Arquivo Fechado | Bilheteria | Cabine | Corredor de Serviço | Depósito | Manutenção | Saguão | Sala 2
+Assets/Animations/Corredor/Luz de emergência.controller	2073	1	Corredor de Serviço
+Assets/Animations/Corredor/OscilarLuzEmergencia.anim	2938	1	Corredor de Serviço
+Assets/Animations/EntradaCineAurora.anim	4029	1	Cabine
+Assets/Animations/ExibirEpoca.anim	7123	2	A Última Sessão | Administração | Arquivo Fechado | Bilheteria | Cabine | Corredor de Serviço | Depósito | Manutenção | Saguão | Sala 2
+Assets/Animations/GavetaBilheteria.controller	2681	2	Administração | Bilheteria
+Assets/Animations/GavetaDaAdministracao.overrideController	517	1	Administração
+Assets/Animations/GavetasDaBilheteria.overrideController	515	1	Bilheteria
+Assets/Animations/GestoMarta.anim	1656402	1	—
+Assets/Animations/GirarRolosProjetor.anim	13944	1	A Última Sessão | Administração | Arquivo Fechado | Bilheteria | Cabine | Corredor de Serviço | Depósito | Manutenção | Saguão | Sala 2
+Assets/Animations/Grade.controller	2670	2	Cabine | Corredor de Serviço
+Assets/Animations/GradeCabine.overrideController	507	1	Cabine
+Assets/Animations/Interacoes/Armário de triagem · Abrir.anim	2538	1	Depósito
+Assets/Animations/Interacoes/Armário de triagem · Fechar.anim	2541	1	Depósito
+Assets/Animations/Interacoes/Armário de triagem.controller	3588	1	Depósito
+Assets/Animations/Interacoes/Davi - Corpo_Caminhada.anim	546282	1	—
+Assets/Animations/Interacoes/Davi - Corpo_Repouso.anim	428469	1	—
+Assets/Animations/Interacoes/Davi - gesto.anim	240410	1	—
+Assets/Animations/Interacoes/Davi.controller	6433	0	—
+Assets/Animations/Interacoes/Gaveta de apoio · Abrir.anim	2465	1	Administração | Bilheteria
+Assets/Animations/Interacoes/Gaveta de apoio · Fechar.anim	2466	1	Administração | Bilheteria
+Assets/Animations/Interacoes/Gaveta de apoio.controller	3579	1	Administração | Bilheteria
+Assets/Animations/Interacoes/Helena - Corpo_Caminhada.anim	546528	1	—
+Assets/Animations/Interacoes/Helena - Corpo_Repouso.anim	428715	1	—
+Assets/Animations/Interacoes/Helena - gesto.anim	240890	1	—
+Assets/Animations/Interacoes/Helena.controller	6433	0	—
+Assets/Animations/Interacoes/Ines - Corpo_Caminhada.anim	546900	1	—
+Assets/Animations/Interacoes/Ines - Corpo_Repouso.anim	429087	1	—
+Assets/Animations/Interacoes/Ines - gesto.anim	246730	1	—
+Assets/Animations/Interacoes/Ines.controller	6429	0	—
+Assets/Animations/Interacoes/Interruptor aceso.anim	2298	1	Manutenção
+Assets/Animations/Interacoes/Interruptor apagado.anim	2298	1	Manutenção
+Assets/Animations/Interacoes/Joana - Corpo_Caminhada.anim	546407	1	—
+Assets/Animations/Interacoes/Joana - Corpo_Repouso.anim	428594	1	—
+Assets/Animations/Interacoes/Joana - gesto.anim	238367	1	—
+Assets/Animations/Interacoes/Joana.controller	6424	0	—
+Assets/Animations/Interacoes/Lia sentada.anim	9543	1	A Última Sessão | Administração | Arquivo Fechado | Bilheteria | Cabine | Corredor de Serviço | Depósito | Manutenção | Saguão | Sala 2
+Assets/Animations/Interacoes/Luminária de inspeção.controller	4294	1	Manutenção
+Assets/Animations/Interacoes/Nora - Corpo_Caminhada.anim	546280	1	—
+Assets/Animations/Interacoes/Nora - Corpo_Repouso.anim	428467	1	—
+Assets/Animations/Interacoes/Nora - gesto.anim	238578	1	—
+Assets/Animations/Interacoes/Nora.controller	6425	0	—
+Assets/Animations/Interacoes/Orlando - Corpo_Caminhada.anim	546658	1	—
+Assets/Animations/Interacoes/Orlando - Corpo_Repouso.anim	428845	1	—
+Assets/Animations/Interacoes/Orlando - gesto.anim	251793	1	—
+Assets/Animations/Interacoes/Orlando.controller	6443	0	—
+Assets/Animations/Interacoes/Raul - Corpo_Caminhada.anim	546281	1	—
+Assets/Animations/Interacoes/Raul - Corpo_Repouso.anim	428468	1	—
+Assets/Animations/Interacoes/Raul - gesto.anim	247511	1	—
+Assets/Animations/Interacoes/Raul.controller	6432	0	—
+Assets/Animations/Interacoes/Samuel - Corpo_Caminhada.anim	546532	1	—
+Assets/Animations/Interacoes/Samuel - Corpo_Repouso.anim	428719	1	—
+Assets/Animations/Interacoes/Samuel - gesto.anim	268607	1	—
+Assets/Animations/Interacoes/Samuel.controller	6421	0	—
+Assets/Animations/Lia/Corpo_Agachada.anim	92524	1	A Última Sessão | Administração | Arquivo Fechado | Bilheteria | Cabine | Corredor de Serviço | Depósito | Manutenção | Saguão | Sala 2
+Assets/Animations/Lia/Corpo_Aterrissagem.anim	92479	1	A Última Sessão | Administração | Arquivo Fechado | Bilheteria | Cabine | Corredor de Serviço | Depósito | Manutenção | Saguão | Sala 2
+Assets/Animations/Lia/Corpo_Caminhada.anim	123675	1	A Última Sessão | Administração | Arquivo Fechado | Bilheteria | Cabine | Corredor de Serviço | Depósito | Manutenção | Saguão | Sala 2
+Assets/Animations/Lia/Corpo_Corrida.anim	131307	1	A Última Sessão | Administração | Arquivo Fechado | Bilheteria | Cabine | Corredor de Serviço | Depósito | Manutenção | Saguão | Sala 2
+Assets/Animations/Lia/Corpo_PassosAgachados.anim	171130	1	A Última Sessão | Administração | Arquivo Fechado | Bilheteria | Cabine | Corredor de Serviço | Depósito | Manutenção | Saguão | Sala 2
+Assets/Animations/Lia/Corpo_Repouso.anim	98391	1	A Última Sessão | Administração | Arquivo Fechado | Bilheteria | Cabine | Corredor de Serviço | Depósito | Manutenção | Saguão | Sala 2
+Assets/Animations/Lia/Corpo_Salto.anim	147631	1	A Última Sessão | Administração | Arquivo Fechado | Bilheteria | Cabine | Corredor de Serviço | Depósito | Manutenção | Saguão | Sala 2
+Assets/Animations/Lia/Gestos/Corpo_Alcancar.anim	57740	1	A Última Sessão | Administração | Arquivo Fechado | Bilheteria | Cabine | Corredor de Serviço | Depósito | Manutenção | Saguão | Sala 2
+Assets/Animations/Lia/Gestos/Corpo_Coletar.anim	57685	1	A Última Sessão | Administração | Arquivo Fechado | Bilheteria | Cabine | Corredor de Serviço | Depósito | Manutenção | Saguão | Sala 2
+Assets/Animations/Lia/Gestos/Corpo_Empurrar.anim	15775	1	A Última Sessão | Administração | Arquivo Fechado | Bilheteria | Cabine | Corredor de Serviço | Depósito | Manutenção | Saguão | Sala 2
+Assets/Animations/Lia/Gestos/Corpo_Pressionar.anim	50960	1	A Última Sessão | Administração | Arquivo Fechado | Bilheteria | Cabine | Corredor de Serviço | Depósito | Manutenção | Saguão | Sala 2
+Assets/Animations/Lia/Gestos/Maos_Alcancar.anim	8223	1	—
+Assets/Animations/Lia/Gestos/Maos_Coletar.anim	8100	1	—
+Assets/Animations/Lia/Gestos/Maos_Empurrar.anim	11791	1	—
+Assets/Animations/Lia/Gestos/Maos_Lanterna_Equipar.anim	8265	1	—
+Assets/Animations/Lia/Gestos/Maos_Lanterna_Guardar.anim	8133	1	—
+Assets/Animations/Lia/Gestos/Maos_Lanterna_Interruptor.anim	7377	1	—
+Assets/Animations/Lia/Gestos/Maos_Pressionar.anim	7230	1	—
+Assets/Animations/Lia/Lia_Corpo.controller	23170	1	A Última Sessão | Administração | Arquivo Fechado | Bilheteria | Cabine | Corredor de Serviço | Depósito | Manutenção | Saguão | Sala 2
+Assets/Animations/Lia/Lia_Maos.controller	26711	0	—
+Assets/Animations/Lia/Maos_Agachada.anim	31568	1	—
+Assets/Animations/Lia/Maos_Aterrissagem.anim	32215	1	—
+Assets/Animations/Lia/Maos_Caminhada.anim	42641	1	—
+Assets/Animations/Lia/Maos_Corrida.anim	45022	1	—
+Assets/Animations/Lia/Maos_PassosAgachados.anim	58821	1	—
+Assets/Animations/Lia/Maos_Repouso.anim	37108	1	—
+Assets/Animations/Lia/Maos_Salto.anim	50595	1	—
+Assets/Animations/Marta.controller	4204	0	—
+Assets/Animations/Marta_Aguardar.anim	2396305	1	—
+Assets/Animations/Obturador.controller	2674	2	A Última Sessão | Depósito | Sala 2
+Assets/Animations/PainelManutencao.controller	2681	1	Manutenção
+Assets/Animations/Personagens/Helena.anim	240882	1	—
+Assets/Animations/Personagens/Helena.controller	4151	1	—
+Assets/Animations/Personagens/Ines.anim	246722	1	—
+Assets/Animations/Personagens/Ines.controller	4157	1	—
+Assets/Animations/PlanoEntradaCabine.anim	8019	2	Cabine
+Assets/Animations/PlanoEntradaCabine.controller	2073	1	Cabine
+Assets/Animations/PortaTecnica.controller	2677	1	Cabine
+Assets/Animations/ProjecaoFinal.controller	2681	1	A Última Sessão
+Assets/Animations/ProjecaoSala2.controller	2680	1	Sala 2
+Assets/Animations/RevelarFotogramaSala2.anim	4527	1	Sala 2
+Assets/Animations/RevelarProjecaoFinal.anim	4350	1	A Última Sessão
+Assets/Animations/RolosProjetor.controller	4028	1	A Última Sessão | Administração | Arquivo Fechado | Bilheteria | Cabine | Corredor de Serviço | Depósito | Manutenção | Saguão | Sala 2
+Assets/Animations/Sala2/ProjetarFotogramaSala2.anim	27724	1	Sala 2
+Assets/Animations/Sala2/Projetor Sala 2.overrideController	511	1	Sala 2
+Assets/Animations/Segredos/Compartimento - Abrir.anim	2547	1	Depósito
+Assets/Animations/Segredos/Compartimento.controller	2787	1	Depósito
+Assets/Animations/Timelines/Câmera dos depoimentos.anim	3589	1	A Última Sessão
+Assets/Animations/Timelines/O ingresso de Helena.playable	18772	1	Cabine
+Assets/Animations/Timelines/Os depoimentos do Aurora.playable	4272	1	A Última Sessão
+Assets/Animations/Timelines/Passagem de capítulo.playable	4015	1	Administração | Arquivo Fechado | Bilheteria | Cabine | Corredor de Serviço | Depósito | Manutenção | Saguão | Sala 2
+Assets/Animations/TransicaoEpoca.controller	2679	1	A Última Sessão | Administração | Arquivo Fechado | Bilheteria | Cabine | Corredor de Serviço | Depósito | Manutenção | Saguão | Sala 2
+Assets/Art/Acabamento/Base de fichário.fbx	76732	1	Bilheteria | Cabine
+Assets/Art/Acabamento/Caixa de transporte.fbx	130364	1	Depósito
+Assets/Art/Acabamento/Caixilho de consulta.fbx	52908	1	Administração | Saguão | Sala 2
+Assets/Art/Acabamento/Calha de cabos.fbx	62620	1	—
+Assets/Art/Acabamento/Carretel com três raios.fbx	53132	1	A Última Sessão | Administração | Arquivo Fechado | Bilheteria | Cabine | Corredor de Serviço | Depósito | Manutenção | Saguão | Sala 2
+Assets/Art/Acabamento/Estojo de rolo de 35 mm.fbx	45356	1	A Última Sessão | Arquivo Fechado
+Assets/Art/Acabamento/Luminária de bancada.fbx	61436	1	Manutenção
+Assets/Art/Acabamento/Poltrona de espera do Aurora.fbx	62492	1	—
+Assets/Art/Acabamento/Projetor temporal 16 mm.fbx	147964	1	A Última Sessão | Administração | Arquivo Fechado | Bilheteria | Cabine | Corredor de Serviço | Depósito | Manutenção | Saguão | Sala 2
+Assets/Art/Administracao/Balcao_de_Recepcao_Aurora.fbx	140684	1	Administração
+Assets/Art/Administracao/Estante_de_Dossies.fbx	560812	1	Administração
+Assets/Art/Administracao/Gabinete_de_Protocolos.fbx	114972	1	Administração | Cabine
+Assets/Art/Administracao/Mesa_da_Administracao.fbx	165052	1	Administração
+Assets/Art/Administracao/Painel_de_Cronologia.fbx	125020	1	Administração
+Assets/Art/Administracao/Pupitre_de_Consultas.fbx	58300	1	—
+Assets/Art/Arquivo/Carro_de_Catalogacao.fbx	194300	1	Arquivo Fechado | Manutenção
+Assets/Art/Arquivo/Estante_de_Copias.fbx	387052	1	Arquivo Fechado
+Assets/Art/Arquivo/Estante_de_Matrizes.fbx	510508	1	Arquivo Fechado
+Assets/Art/Arquivo/Fichario_do_Arquivo.fbx	308620	1	Arquivo Fechado
+Assets/Art/Arquivo/Mesa_do_Catalogo.fbx	156476	1	Arquivo Fechado
+Assets/Art/Arquivo/Moldura_da_Estacao.fbx	153628	1	Arquivo Fechado
+Assets/Art/Bilheteria/Divisor_Aurora.fbx	84172	1	Bilheteria | Depósito | Saguão
+Assets/Art/Bilheteria/Estante_de_Canhotos.fbx	347116	1	Bilheteria
+Assets/Art/Bilheteria/Guiche_Aurora.fbx	156332	1	Bilheteria
+Assets/Art/Bilheteria/Persiana_Aurora.fbx	100172	1	Bilheteria
+Assets/Art/Bilheteria/Quadro_de_Sessoes.fbx	63084	1	Bilheteria
+Assets/Art/Bomboniere/Armario.fbx	57180	1	Saguão
+Assets/Art/Bomboniere/Balcao.fbx	61804	1	Saguão
+Assets/Art/Bomboniere/Caixa.fbx	143308	1	Saguão
+Assets/Art/Bomboniere/Dispensador.fbx	133068	1	Saguão
+Assets/Art/Bomboniere/Embalagens.fbx	77612	1	Saguão
+Assets/Art/Bomboniere/Estoque.fbx	156092	1	Saguão
+Assets/Art/Bomboniere/Pipoqueira.fbx	319676	1	Saguão
+Assets/Art/Bomboniere/Refrigerador.fbx	270348	1	Saguão
+Assets/Art/Bomboniere/Vidro da Bomboniere.mat	4019	3	Bilheteria | Saguão
+Assets/Art/Bomboniere/Vitrine.fbx	176124	1	Saguão
+Assets/Art/CabinePiloto/Arandela.obj	2745	0	—
+Assets/Art/CabinePiloto/Arquitetura.obj	39589	0	—
+Assets/Art/CabinePiloto/CabinePiloto.mtl	903	0	—
+Assets/Art/CabinePiloto/Composicao.json	4241	0	—
+Assets/Art/CabinePiloto/Poltrona.obj	7711	0	—
+Assets/Art/CabinePiloto/Projetor.obj	19995	0	—
+Assets/Art/CabinePiloto/Proscenio.obj	8695	0	—
+Assets/Art/Colecao/Agulha.fbx	67756	1	Manutenção
+Assets/Art/Colecao/Agulha.png	35519	1	Manutenção
+Assets/Art/Colecao/Anel.fbx	94284	1	Sala 2
+Assets/Art/Colecao/Anel.png	36864	1	Sala 2
+Assets/Art/Colecao/Carimbo.fbx	72812	1	Bilheteria
+Assets/Art/Colecao/Carimbo.png	36567	1	Bilheteria
+Assets/Art/Colecao/Cinefilo.png	5723	1	—
+Assets/Art/Colecao/Curioso.png	5936	1	—
+Assets/Art/Colecao/DocArquivo.png	6390	2	Arquivo Fechado
+Assets/Art/Colecao/DocDeposito.png	5975	2	Depósito
+Assets/Art/Colecao/DocOficina.png	5829	2	Manutenção
+Assets/Art/Colecao/Intervalo.png	5751	1	—
+Assets/Art/Colecao/Investigador.png	6385	1	—
+Assets/Art/Colecao/Lata.fbx	81612	1	Arquivo Fechado
+Assets/Art/Colecao/Lata.png	47284	1	Arquivo Fechado
+Assets/Art/Colecao/Luz.png	5488	1	—
+Assets/Art/Colecao/Mente.png	6474	1	—
+Assets/Art/Colecao/Placa.fbx	85084	1	Depósito
+Assets/Art/Colecao/Placa.png	33394	1	Depósito
+Assets/Art/Colecao/RefCabine.png	6109	2	Cabine
+Assets/Art/Colecao/RefFinal.png	6246	2	A Última Sessão
+Assets/Art/Colecao/RefSaguao.png	5559	2	Saguão
+Assets/Art/Colecao/Relicario.png	6358	1	—
+Assets/Art/Colecao/Sessao.png	5636	1	—
+Assets/Art/Colecao/Tempos.png	7906	1	—
+Assets/Art/Conquistas/AcervoCompleto.png	5713	1	—
+Assets/Art/Conquistas/PelosBastidores.png	5438	1	—
+Assets/Art/Conquistas/PrimeiraMemoria.png	5624	1	—
+Assets/Art/Conquistas/UltimaSecao.png	5916	1	—
+Assets/Art/Corredor/Armario_de_Servico.fbx	127468	1	Corredor de Serviço
+Assets/Art/Corredor/Bancada_do_Vigia.fbx	140028	1	Corredor de Serviço
+Assets/Art/Corredor/Caixa_de_Chaves.fbx	183116	2	Corredor de Serviço
+Assets/Art/Corredor/Conjunto_de_Eletrodutos.fbx	160284	1	—
+Assets/Art/Corredor/Luminaria_de_Emergencia.fbx	88668	1	Corredor de Serviço
+Assets/Art/Decoracao/Cone laranja.fbx	28908	1	Bilheteria | Depósito | Manutenção
+Assets/Art/Decoracao/Lâmpadas/Lâmpada bolinha.fbx	42876	2	Cabine
+Assets/Art/Decoracao/Lâmpadas/Lâmpada pera.fbx	43324	1	—
+Assets/Art/Decoracao/Lâmpadas/Lâmpada spot refletora.fbx	63180	1	—
+Assets/Art/Decoracao/Lâmpadas/Lâmpada tubular comprida.fbx	43948	1	—
+Assets/Art/Decoracao/Lâmpadas/Lâmpada vela.fbx	43116	1	—
+Assets/Art/Decoracao/Mesa de apoio Aurora.fbx	86988	1	Corredor de Serviço | Manutenção
+Assets/Art/Decoracao/Moldura de pôster Aurora.fbx	20172	1	A Última Sessão | Bilheteria | Cabine | Depósito | Saguão | Sala 2
+Assets/Art/Decoracao/Móveis/Aparador expositor.fbx	35356	1	—
+Assets/Art/Decoracao/Móveis/Armário aéreo.fbx	30828	1	—
+Assets/Art/Decoracao/Móveis/Armário baixo.fbx	30380	1	Administração
+Assets/Art/Decoracao/Móveis/Balcão com pia.fbx	52796	1	—
+Assets/Art/Decoracao/Móveis/Banco comprido.fbx	39756	1	—
+Assets/Art/Decoracao/Móveis/Banqueta alta.fbx	33692	1	A Última Sessão | Cabine | Sala 2
+Assets/Art/Decoracao/Móveis/Cadeira de madeira.fbx	35804	1	Cabine
+Assets/Art/Decoracao/Móveis/Cadeira giratória.fbx	37756	1	A Última Sessão | Administração | Depósito | Manutenção | Sala 2
+Assets/Art/Decoracao/Móveis/Carrinho auxiliar.fbx	39004	1	Manutenção
+Assets/Art/Decoracao/Móveis/Escrivaninha.fbx	44652	1	Saguão
+Assets/Art/Decoracao/Móveis/Estante aberta.fbx	34444	1	—
+Assets/Art/Decoracao/Móveis/Fichário vertical.fbx	48396	1	Administração
+Assets/Art/Decoracao/Móveis/Fogão.fbx	71180	1	—
+Assets/Art/Decoracao/Móveis/Geladeira.fbx	47884	1	—
+Assets/Art/Decoracao/Móveis/Guarda-volumes.fbx	41228	1	—
+Assets/Art/Decoracao/Móveis/Mesa de centro.fbx	35404	1	A Última Sessão | Saguão
+Assets/Art/Decoracao/Móveis/Mesa redonda.fbx	26828	1	Cabine
+Assets/Art/Decoracao/Móveis/Poltrona baixa.fbx	34828	1	Saguão
+Assets/Art/Decoracao/Móveis/Rack de equipamentos.fbx	82652	1	Manutenção
+Assets/Art/Decoracao/Móveis/Sofá de dois lugares.fbx	39052	1	Saguão | Sala 2
+Assets/Art/Decoracao/Objetos de mesa/Bandeja porta-objetos.fbx	28012	1	Arquivo Fechado | Manutenção
+Assets/Art/Decoracao/Objetos de mesa/Bloco de notas.fbx	30124	1	Arquivo Fechado | Cabine | Corredor de Serviço
+Assets/Art/Decoracao/Objetos de mesa/Caderno espiral.fbx	37420	1	Administração | Cabine | Saguão
+Assets/Art/Decoracao/Objetos de mesa/Caixa de som grande.fbx	45628	1	Manutenção
+Assets/Art/Decoracao/Objetos de mesa/Caixa de som média.fbx	38044	1	Cabine | Manutenção
+Assets/Art/Decoracao/Objetos de mesa/Caixa de som pequena.fbx	32556	1	—
+Assets/Art/Decoracao/Objetos de mesa/Caneca.fbx	24172	1	—
+Assets/Art/Decoracao/Objetos de mesa/Computador CRT.fbx	54716	1	Administração | Cabine | Corredor de Serviço | Manutenção | Saguão
+Assets/Art/Decoracao/Objetos de mesa/Controle de videogame.fbx	33964	1	—
+Assets/Art/Decoracao/Objetos de mesa/Controle remoto.fbx	41852	1	—
+Assets/Art/Decoracao/Objetos de mesa/Copo facetado.fbx	19212	1	Depósito
+Assets/Art/Decoracao/Objetos de mesa/Folhas avulsas.fbx	23548	1	Manutenção
+Assets/Art/Decoracao/Objetos de mesa/Fone de ouvido.fbx	47180	1	Sala 2
+Assets/Art/Decoracao/Objetos de mesa/Garrafa térmica.fbx	28572	1	Sala 2
+Assets/Art/Decoracao/Objetos de mesa/Grampeador.fbx	26204	1	Arquivo Fechado
+Assets/Art/Decoracao/Objetos de mesa/Lápis.fbx	21996	1	Administração | Corredor de Serviço | Manutenção
+Assets/Art/Decoracao/Objetos de mesa/Microfone de mesa.fbx	29500	1	—
+Assets/Art/Decoracao/Objetos de mesa/Microfone de mão.fbx	27276	1	Manutenção
+Assets/Art/Decoracao/Objetos de mesa/Mouse.fbx	27404	1	Administração | Corredor de Serviço | Saguão
+Assets/Art/Decoracao/Objetos de mesa/Porta-lápis.fbx	42044	1	Administração | Arquivo Fechado | Corredor de Serviço | Saguão
+Assets/Art/Decoracao/Objetos de mesa/Relógio de mesa.fbx	30076	1	Corredor de Serviço | Sala 2
+Assets/Art/Decoracao/Objetos de mesa/Rádio de mesa.fbx	38364	1	—
+Assets/Art/Decoracao/Objetos de mesa/Teclado.fbx	71004	1	Administração | Corredor de Serviço | Manutenção | Saguão
+Assets/Art/Decoracao/Objetos de mesa/Telefone de mesa.fbx	49580	1	Manutenção
+Assets/Art/Decoracao/Objetos de mesa/Tesoura.fbx	30908	1	Administração | Arquivo Fechado
+Assets/Art/Decoracao/Vaso de espada-de-são-jorge.fbx	41388	1	Administração | Cabine | Corredor de Serviço | Saguão | Sala 2
+Assets/Art/Decoracao/Vaso de jiboia.fbx	58844	1	Bilheteria | Cabine | Sala 2
+Assets/Art/Decoracao/Vaso de suculenta.fbx	42604	1	Administração | Cabine | Saguão
+Assets/Art/Deposito/Carro_de_Transporte.fbx	159356	1	Depósito
+Assets/Art/Deposito/Estante_de_Peliculas.fbx	467036	1	Depósito
+Assets/Art/Deposito/Estrado_com_Caixas.fbx	185004	1	Depósito
+Assets/Art/Deposito/Mesa_de_Triagem.fbx	130764	1	Depósito
+Assets/Art/Deposito/Quadro_de_Inventario.fbx	128412	1	Administração | Depósito
+Assets/Art/Elenco/Davi.fbx	826668	1	Corredor de Serviço
+Assets/Art/Elenco/Joana.fbx	825148	1	Saguão
+Assets/Art/Elenco/Nora.fbx	825100	1	Saguão
+Assets/Art/Elenco/Orlando.fbx	840924	1	Sala 2
+Assets/Art/Elenco/Raul.fbx	823980	1	Manutenção
+Assets/Art/Elenco/Samuel.fbx	834588	1	Administração
+Assets/Art/Lanterna/Lanterna.fbx	42076	1	A Última Sessão | Administração | Arquivo Fechado | Bilheteria | Cabine | Corredor de Serviço | Depósito | Manutenção | Saguão | Sala 2
+Assets/Art/Lia/Lia_Corpo.fbx	748748	1	A Última Sessão | Administração | Arquivo Fechado | Bilheteria | Cabine | Corredor de Serviço | Depósito | Manutenção | Saguão | Sala 2
+Assets/Art/Lia/Lia_Empunhadura.fbx	70252	0	—
+Assets/Art/Lia/Lia_Mao_Direita.fbx	71708	0	—
+Assets/Art/Lia/Lia_Mao_Esquerda.fbx	71660	0	—
+Assets/Art/Lia/Paleta/Lia_Cabelo.mat	939	0	—
+Assets/Art/Lia/Paleta/Lia_Cabelo_Luz.mat	936	0	—
+Assets/Art/Lia/Paleta/Lia_Cabelo_Sombra.mat	945	0	—
+Assets/Art/Lia/Paleta/Lia_Calca.mat	937	0	—
+Assets/Art/Lia/Paleta/Lia_Calca_Luz.mat	939	0	—
+Assets/Art/Lia/Paleta/Lia_Carvao.mat	939	0	—
+Assets/Art/Lia/Paleta/Lia_Costura.mat	940	0	—
+Assets/Art/Lia/Paleta/Lia_Couro.mat	937	0	—
+Assets/Art/Lia/Paleta/Lia_Forro.mat	936	0	—
+Assets/Art/Lia/Paleta/Lia_Iris.mat	936	0	—
+Assets/Art/Lia/Paleta/Lia_Jaqueta.mat	940	0	—
+Assets/Art/Lia/Paleta/Lia_Jaqueta_Sombra.mat	946	0	—
+Assets/Art/Lia/Paleta/Lia_Labios.mat	937	0	—
+Assets/Art/Lia/Paleta/Lia_Latao.mat	936	0	—
+Assets/Art/Lia/Paleta/Lia_Malha.mat	936	0	—
+Assets/Art/Lia/Paleta/Lia_Olho.mat	934	0	—
+Assets/Art/Lia/Paleta/Lia_Pele.mat	935	0	—
+Assets/Art/Lia/Paleta/Lia_Pele_Sombra.mat	941	0	—
+Assets/Art/Lia/Paleta/Lia_Sola.mat	936	0	—
+Assets/Art/Manutencao/Armario_de_Pecas.fbx	126668	1	Manutenção
+Assets/Art/Manutencao/Bancada_de_Oficina.fbx	141244	1	Manutenção
+Assets/Art/Manutencao/Caixa_de_Inspecao.fbx	108156	1	Manutenção
+Assets/Art/Manutencao/Carretel_de_Cabo.fbx	204140	1	Manutenção
+Assets/Art/Manutencao/Painel_de_Ferramentas.fbx	204988	1	Manutenção
+Assets/Art/Marta/Marta.fbx	492908	1	Saguão
+Assets/Art/Marta/Paleta/Marta_Botao.mat	937	0	—
+Assets/Art/Marta/Paleta/Marta_Cabelo.mat	938	0	—
+Assets/Art/Marta/Paleta/Marta_Cabelo_Luz.mat	942	0	—
+Assets/Art/Marta/Paleta/Marta_Cabelo_Sombra.mat	948	0	—
+Assets/Art/Marta/Paleta/Marta_Cachecol.mat	943	0	—
+Assets/Art/Marta/Paleta/Marta_Carvao.mat	941	0	—
+Assets/Art/Marta/Paleta/Marta_Casaco.mat	935	0	—
+Assets/Art/Marta/Paleta/Marta_Casaco_Sombra.mat	945	0	—
+Assets/Art/Marta/Paleta/Marta_Impressao.mat	944	0	—
+Assets/Art/Marta/Paleta/Marta_Ingresso.mat	940	0	—
+Assets/Art/Marta/Paleta/Marta_Iris.mat	939	0	—
+Assets/Art/Marta/Paleta/Marta_Labios.mat	941	0	—
+Assets/Art/Marta/Paleta/Marta_Lapela.mat	938	0	—
+Assets/Art/Marta/Paleta/Marta_Latao.mat	937	0	—
+Assets/Art/Marta/Paleta/Marta_Meia.mat	933	0	—
+Assets/Art/Marta/Paleta/Marta_Olho.mat	936	0	—
+Assets/Art/Marta/Paleta/Marta_Papel_Dobra.mat	943	0	—
+Assets/Art/Marta/Paleta/Marta_Pele.mat	939	0	—
+Assets/Art/Marta/Paleta/Marta_Pele_Sombra.mat	943	0	—
+Assets/Art/Marta/Paleta/Marta_Saia.mat	933	0	—
+Assets/Art/Marta/Paleta/Marta_Saia_Dobra.mat	942	0	—
+Assets/Art/Marta/Paleta/Marta_Sapato.mat	938	0	—
+Assets/Art/Marta/Paleta/Marta_Trama.mat	940	0	—
+Assets/Art/Personagens/Helena.fbx	798908	2	Cabine
+Assets/Art/Personagens/Ines.fbx	812508	2	Bilheteria
+Assets/Art/Personagens/Materiais/Helena/Helena_Cabelo.mat	941	1	—
+Assets/Art/Personagens/Materiais/Helena/Helena_Cabelo_Luz.mat	945	1	—
+Assets/Art/Personagens/Materiais/Helena/Helena_Cabelo_Sombra.mat	950	1	—
+Assets/Art/Personagens/Materiais/Helena/Helena_Calca.mat	940	1	—
+Assets/Art/Personagens/Materiais/Helena/Helena_Calca_Luz.mat	944	1	—
+Assets/Art/Personagens/Materiais/Helena/Helena_Carvao.mat	945	1	—
+Assets/Art/Personagens/Materiais/Helena/Helena_Costura.mat	936	1	—
+Assets/Art/Personagens/Materiais/Helena/Helena_Couro.mat	941	1	—
+Assets/Art/Personagens/Materiais/Helena/Helena_Forro.mat	938	1	—
+Assets/Art/Personagens/Materiais/Helena/Helena_Iris.mat	941	1	—
+Assets/Art/Personagens/Materiais/Helena/Helena_Jaqueta.mat	942	1	—
+Assets/Art/Personagens/Materiais/Helena/Helena_Jaqueta_Sombra.mat	944	1	—
+Assets/Art/Personagens/Materiais/Helena/Helena_Latao.mat	939	1	—
+Assets/Art/Personagens/Materiais/Helena/Helena_Malha.mat	940	1	—
+Assets/Art/Personagens/Materiais/Helena/Helena_Olho.mat	936	1	—
+Assets/Art/Personagens/Materiais/Helena/Helena_Pele.mat	938	1	—
+Assets/Art/Personagens/Materiais/Helena/Helena_Pele_Sombra.mat	945	1	—
+Assets/Art/Personagens/Materiais/Helena/Helena_Sola.mat	942	1	—
+Assets/Art/Personagens/Materiais/Helena/Identificação do Cine Aurora.mat	957	1	—
+Assets/Art/Personagens/Materiais/Ines/Coque da bilheteira.mat	937	1	—
+Assets/Art/Personagens/Materiais/Ines/Identificação do Cine Aurora.mat	957	1	—
+Assets/Art/Personagens/Materiais/Ines/Inês_Cabelo.mat	934	1	—
+Assets/Art/Personagens/Materiais/Ines/Inês_Cabelo_Luz.mat	949	1	—
+Assets/Art/Personagens/Materiais/Ines/Inês_Cabelo_Sombra.mat	942	1	—
+Assets/Art/Personagens/Materiais/Ines/Inês_Calca.mat	943	1	—
+Assets/Art/Personagens/Materiais/Ines/Inês_Calca_Luz.mat	947	1	—
+Assets/Art/Personagens/Materiais/Ines/Inês_Carvao.mat	948	1	—
+Assets/Art/Personagens/Materiais/Ines/Inês_Costura.mat	939	1	—
+Assets/Art/Personagens/Materiais/Ines/Inês_Couro.mat	944	1	—
+Assets/Art/Personagens/Materiais/Ines/Inês_Forro.mat	941	1	—
+Assets/Art/Personagens/Materiais/Ines/Inês_Iris.mat	944	1	—
+Assets/Art/Personagens/Materiais/Ines/Inês_Jaqueta.mat	945	1	—
+Assets/Art/Personagens/Materiais/Ines/Inês_Jaqueta_Sombra.mat	954	1	—
+Assets/Art/Personagens/Materiais/Ines/Inês_Latao.mat	942	1	—
+Assets/Art/Personagens/Materiais/Ines/Inês_Malha.mat	937	1	—
+Assets/Art/Personagens/Materiais/Ines/Inês_Olho.mat	939	1	—
+Assets/Art/Personagens/Materiais/Ines/Inês_Pele.mat	941	1	—
+Assets/Art/Personagens/Materiais/Ines/Inês_Pele_Sombra.mat	948	1	—
+Assets/Art/Personagens/Materiais/Ines/Inês_Sola.mat	945	1	—
+Assets/Art/Saguao/Arandela_Aurora.fbx	45260	1	Saguão
+Assets/Art/Saguao/Banco_Aurora.fbx	37596	1	—
+Assets/Art/Saguao/Banner_Vertical.fbx	42364	1	—
+Assets/Art/Saguao/Display_Promocional.fbx	54300	1	—
+Assets/Art/Saguao/Lixeira_Aurora.fbx	42236	1	—
+Assets/Art/Saguao/Materiais/Arte - Banner leste.mat	1915	0	—
+Assets/Art/Saguao/Materiais/Arte - Banner oeste.mat	1907	0	—
+Assets/Art/Saguao/Materiais/Arte - Base Banner_Vertical.mat	1888	1	—
+Assets/Art/Saguao/Materiais/Arte - Base Display_Promocional.mat	1891	1	—
+Assets/Art/Saguao/Materiais/Arte - Base Moldura_Iluminada.mat	1889	1	—
+Assets/Art/Saguao/Materiais/Arte - Base Totem_Aurora.mat	1883	1	Saguão
+Assets/Art/Saguao/Materiais/Arte - Display.mat	1911	0	—
+Assets/Art/Saguao/Materiais/Arte - Leste.mat	1903	0	—
+Assets/Art/Saguao/Materiais/Arte - Oeste 01.mat	1910	0	—
+Assets/Art/Saguao/Materiais/Arte - Oeste 02.mat	1905	0	—
+Assets/Art/Saguao/Materiais/Arte - Totem.mat	1897	1	Saguão
+Assets/Art/Saguao/Moldura_Iluminada.fbx	44316	1	—
+Assets/Art/Saguao/Relogio_Saguao.fbx	104012	1	Saguão
+Assets/Art/Saguao/Sofa_Aurora.fbx	80476	1	—
+Assets/Art/Saguao/Totem_Aurora.fbx	48796	1	Saguão
+Assets/Art/Sala2/Console_de_Fotogramas.fbx	153100	1	Sala 2
+Assets/Art/Sala2/Mesa_de_Consulta.fbx	130060	1	Sala 2
+Assets/Art/Sala2/Painel_Acustico_Aurora.fbx	130876	1	A Última Sessão | Sala 2
+Assets/Art/Sala2/Poltrona_da_Sala_2.fbx	127596	1	—
+Assets/Art/Sala2/Projetor_de_Fotogramas_Sala2.fbx	212780	1	Sala 2
+Assets/Art/Segredos/Ficha de cortesia.fbx	250204	1	Saguão
+Assets/Art/Segredos/Icone da ficha.png	85413	2	Saguão
+Assets/Art/UltimaSessao/Balizador_do_Auditorio.fbx	56476	1	A Última Sessão
+Assets/Art/UltimaSessao/Bancada_de_Preparacao.fbx	74060	1	A Última Sessão
+Assets/Art/UltimaSessao/Cortina_Lateral_Aurora.fbx	136572	1	A Última Sessão
+Assets/Art/UltimaSessao/Mesa_de_Montagem_Aurora.fbx	115324	1	A Última Sessão
+Assets/Art/UltimaSessao/Moldura_do_Palco.fbx	113068	1	A Última Sessão
+Assets/Art/UltimaSessao/Poltrona_da_Sala_Principal.fbx	108172	1	A Última Sessão
+Assets/Audio/Abertura da grade.wav	62764	3	Arquivo Fechado | Cabine | Corredor de Serviço
+Assets/Audio/Abertura da porta técnica.wav	49324	3	Cabine | Manutenção
+Assets/Audio/Ambiencias/A Última Sessão - Passado.wav	576044	1	A Última Sessão
+Assets/Audio/Ambiencias/A Última Sessão - Presente.wav	576044	1	A Última Sessão
+Assets/Audio/Ambiencias/Administração - Passado.wav	576044	1	Administração
+Assets/Audio/Ambiencias/Administração - Presente.wav	576044	1	Administração
+Assets/Audio/Ambiencias/Arquivo Fechado - Passado.wav	576044	1	Arquivo Fechado
+Assets/Audio/Ambiencias/Arquivo Fechado - Presente.wav	576044	1	Arquivo Fechado
+Assets/Audio/Ambiencias/Bilheteria - Passado.wav	576044	1	Bilheteria
+Assets/Audio/Ambiencias/Bilheteria - Presente.wav	576044	1	Bilheteria
+Assets/Audio/Ambiencias/Corredor de Serviço - Passado.wav	576044	1	Corredor de Serviço
+Assets/Audio/Ambiencias/Corredor de Serviço - Presente.wav	576044	1	Corredor de Serviço
+Assets/Audio/Ambiencias/Depósito - Passado.wav	576044	1	Depósito
+Assets/Audio/Ambiencias/Depósito - Presente.wav	576044	1	Depósito
+Assets/Audio/Ambiencias/Manutenção - Passado.wav	576044	1	Manutenção
+Assets/Audio/Ambiencias/Manutenção - Presente.wav	576044	1	Manutenção
+Assets/Audio/Ambiencias/Saguão - Passado.wav	576044	1	Saguão
+Assets/Audio/Ambiencias/Saguão - Presente.wav	576044	1	Saguão
+Assets/Audio/Ambiencias/Sala 2 - Passado.wav	576044	1	Sala 2
+Assets/Audio/Ambiencias/Sala 2 - Presente.wav	576044	1	Sala 2
+Assets/Audio/Aterrissagem.wav	15788	1	A Última Sessão | Administração | Arquivo Fechado | Bilheteria | Cabine | Corredor de Serviço | Depósito | Manutenção | Saguão | Sala 2
+Assets/Audio/Aurora - Passado.wav	384044	1	A Última Sessão | Administração | Arquivo Fechado | Bilheteria | Cabine | Corredor de Serviço | Depósito | Manutenção | Saguão | Sala 2
+Assets/Audio/Aurora - Presente.wav	384044	1	A Última Sessão | Administração | Arquivo Fechado | Bilheteria | Cabine | Corredor de Serviço | Depósito | Manutenção | Saguão | Sala 2
+Assets/Audio/Bomboniere/Caixa_Abrir.wav	25964	2	Administração | Bilheteria | Saguão
+Assets/Audio/Bomboniere/Caixa_Fechar.wav	25964	2	Administração | Bilheteria | Saguão
+Assets/Audio/Bomboniere/Dispensador_Acionar.wav	34604	2	Manutenção | Saguão
+Assets/Audio/Bomboniere/Pipoqueira_Abrir.wav	31724	1	Saguão
+Assets/Audio/Bomboniere/Pipoqueira_Fechar.wav	31724	1	Saguão
+Assets/Audio/Bomboniere/Refrigerador_Abrir.wav	38924	1	Saguão
+Assets/Audio/Bomboniere/Refrigerador_Fechar.wav	38924	1	Saguão
+Assets/Audio/Bomboniere/Vitrine_Abrir.wav	28844	2	Depósito | Saguão
+Assets/Audio/Bomboniere/Vitrine_Fechar.wav	28844	2	Depósito | Saguão
+Assets/Audio/Cabine - Derrota.wav	50604	1	Cabine
+Assets/Audio/Cabine - Vitoria.wav	63404	1	Cabine
+Assets/Audio/Coleta da chave.wav	15212	1	Cabine
+Assets/Audio/Coleta do fragmento.wav	17580	3	A Última Sessão | Administração | Arquivo Fechado | Bilheteria | Cabine | Corredor de Serviço | Depósito | Manutenção | Saguão | Sala 2
+Assets/Audio/Gaveta da bilheteria.wav	41644	2	Administração | Bilheteria
+Assets/Audio/Impulsao.wav	10156	1	A Última Sessão | Administração | Arquivo Fechado | Bilheteria | Cabine | Corredor de Serviço | Depósito | Manutenção | Saguão | Sala 2
+Assets/Audio/Mixagem.mixer	5051	27	A Última Sessão | Administração | Arquivo Fechado | Bilheteria | Cabine | Corredor de Serviço | Depósito | Manutenção | Saguão | Sala 2
+Assets/Audio/Painel - Acerto.wav	23724	1	Cabine
+Assets/Audio/Painel - Erro.wav	15084	1	Cabine
+Assets/Audio/Passo 01.wav	11308	1	A Última Sessão | Administração | Arquivo Fechado | Bilheteria | Cabine | Corredor de Serviço | Depósito | Manutenção | Saguão | Sala 2
+Assets/Audio/Passo 02.wav	11820	1	A Última Sessão | Administração | Arquivo Fechado | Bilheteria | Cabine | Corredor de Serviço | Depósito | Manutenção | Saguão | Sala 2
+Assets/Audio/Passo 03.wav	10988	1	A Última Sessão | Administração | Arquivo Fechado | Bilheteria | Cabine | Corredor de Serviço | Depósito | Manutenção | Saguão | Sala 2
+Assets/Audio/Passo 04.wav	12268	1	A Última Sessão | Administração | Arquivo Fechado | Bilheteria | Cabine | Corredor de Serviço | Depósito | Manutenção | Saguão | Sala 2
+Assets/Audio/Passos/Madeira - Aterrissagem.wav	17964	1	A Última Sessão | Administração | Arquivo Fechado | Bilheteria | Cabine | Corredor de Serviço | Depósito | Manutenção | Saguão | Sala 2
+Assets/Audio/Passos/Madeira - Passo 01.wav	10732	1	A Última Sessão | Administração | Arquivo Fechado | Bilheteria | Cabine | Corredor de Serviço | Depósito | Manutenção | Saguão | Sala 2
+Assets/Audio/Passos/Madeira - Passo 02.wav	11308	1	A Última Sessão | Administração | Arquivo Fechado | Bilheteria | Cabine | Corredor de Serviço | Depósito | Manutenção | Saguão | Sala 2
+Assets/Audio/Passos/Madeira - Passo 03.wav	11884	1	A Última Sessão | Administração | Arquivo Fechado | Bilheteria | Cabine | Corredor de Serviço | Depósito | Manutenção | Saguão | Sala 2
+Assets/Audio/Passos/Madeira - Passo 04.wav	12460	1	A Última Sessão | Administração | Arquivo Fechado | Bilheteria | Cabine | Corredor de Serviço | Depósito | Manutenção | Saguão | Sala 2
+Assets/Audio/Passos/Metal - Aterrissagem.wav	17964	1	A Última Sessão | Administração | Arquivo Fechado | Bilheteria | Cabine | Corredor de Serviço | Depósito | Manutenção | Saguão | Sala 2
+Assets/Audio/Passos/Metal - Passo 01.wav	10732	1	A Última Sessão | Administração | Arquivo Fechado | Bilheteria | Cabine | Corredor de Serviço | Depósito | Manutenção | Saguão | Sala 2
+Assets/Audio/Passos/Metal - Passo 02.wav	11308	1	A Última Sessão | Administração | Arquivo Fechado | Bilheteria | Cabine | Corredor de Serviço | Depósito | Manutenção | Saguão | Sala 2
+Assets/Audio/Passos/Metal - Passo 03.wav	11884	1	A Última Sessão | Administração | Arquivo Fechado | Bilheteria | Cabine | Corredor de Serviço | Depósito | Manutenção | Saguão | Sala 2
+Assets/Audio/Passos/Metal - Passo 04.wav	12460	1	A Última Sessão | Administração | Arquivo Fechado | Bilheteria | Cabine | Corredor de Serviço | Depósito | Manutenção | Saguão | Sala 2
+Assets/Audio/Passos/Passadeira - Aterrissagem.wav	17964	1	A Última Sessão | Administração | Arquivo Fechado | Bilheteria | Cabine | Corredor de Serviço | Depósito | Manutenção | Saguão | Sala 2
+Assets/Audio/Passos/Passadeira - Passo 01.wav	10732	1	A Última Sessão | Administração | Arquivo Fechado | Bilheteria | Cabine | Corredor de Serviço | Depósito | Manutenção | Saguão | Sala 2
+Assets/Audio/Passos/Passadeira - Passo 02.wav	11308	1	A Última Sessão | Administração | Arquivo Fechado | Bilheteria | Cabine | Corredor de Serviço | Depósito | Manutenção | Saguão | Sala 2
+Assets/Audio/Passos/Passadeira - Passo 03.wav	11884	1	A Última Sessão | Administração | Arquivo Fechado | Bilheteria | Cabine | Corredor de Serviço | Depósito | Manutenção | Saguão | Sala 2
+Assets/Audio/Passos/Passadeira - Passo 04.wav	12460	1	A Última Sessão | Administração | Arquivo Fechado | Bilheteria | Cabine | Corredor de Serviço | Depósito | Manutenção | Saguão | Sala 2
+Assets/Audio/Sala Vazia.wav	529244	10	A Última Sessão | Administração | Arquivo Fechado | Bilheteria | Cabine | Corredor de Serviço | Depósito | Manutenção | Saguão | Sala 2
+Assets/Audio/Troca de Rolo.wav	31796	3	A Última Sessão | Administração | Arquivo Fechado | Bilheteria | Cabine | Corredor de Serviço | Depósito | Manutenção | Saguão | Sala 2
+Assets/Content/AlemDoBalcao.asset	689	3	Saguão
+Assets/Content/Atmosfera/Atmosfera do Passado.asset	2156	10	A Última Sessão | Administração | Arquivo Fechado | Bilheteria | Cabine | Corredor de Serviço | Depósito | Manutenção | Saguão | Sala 2
+Assets/Content/Atmosfera/Atmosfera do Presente.asset	2157	1	A Última Sessão | Administração | Arquivo Fechado | Bilheteria | Cabine | Corredor de Serviço | Depósito | Manutenção | Saguão | Sala 2
+Assets/Content/Caso - A Última Sessão.asset	4415	2	A Última Sessão
+Assets/Content/Caso - Administração.asset	4342	2	Administração
+Assets/Content/Caso - Arquivo Fechado.asset	3265	3	A Última Sessão | Arquivo Fechado
+Assets/Content/Caso - Bilheteria.asset	2847	2	Bilheteria
+Assets/Content/Caso - Corredor de Serviço.asset	2982	2	Corredor de Serviço
+Assets/Content/Caso - Depósito.asset	2961	2	Depósito
+Assets/Content/Caso - Manutenção.asset	3552	2	Manutenção
+Assets/Content/Caso - Saguão.asset	4309	2	Saguão
+Assets/Content/Caso - Sala 2.asset	3405	3	Saguão | Sala 2
+Assets/Content/ConquistaAcervoCompleto.asset	706	1	—
+Assets/Content/ConquistaPelosBastidores.asset	704	1	—
+Assets/Content/ConquistaPrimeiraMemoria.asset	720	1	—
+Assets/Content/ConquistaUltimaSecao.asset	723	1	—
+Assets/Content/KitCinema/Moldura Aurora.asset	179657	1	Cabine | Manutenção
+Assets/Content/KitCinema/Poltrona Aurora.asset	168418	1	Saguão
+Assets/Content/KitCinema/Portico Aurora.asset	186306	1	A Última Sessão | Administração | Depósito | Manutenção | Sala 2
+Assets/Content/KitCinema/Rebobinadeira Aurora.asset	372729	1	Administração | Arquivo Fechado | Cabine | Manutenção
+Assets/Content/LanternaInventario.asset	447	1	A Última Sessão | Administração | Arquivo Fechado | Bilheteria | Cabine | Corredor de Serviço | Depósito | Manutenção | Saguão | Sala 2
+Assets/Content/MemoriaCabine.asset	852	2	Cabine
+Assets/Content/OrientacaoCabine.asset	3937	1	Cabine
+Assets/Content/Segredos/Agulha.asset	701	2	Manutenção
+Assets/Content/Segredos/Anel.asset	685	2	Sala 2
+Assets/Content/Segredos/Carimbo.asset	709	2	Bilheteria
+Assets/Content/Segredos/Conquista Cinefilo.asset	721	1	—
+Assets/Content/Segredos/Conquista Curioso.asset	712	1	—
+Assets/Content/Segredos/Conquista Intervalo.asset	703	1	—
+Assets/Content/Segredos/Conquista Investigador.asset	705	1	—
+Assets/Content/Segredos/Conquista Luz.asset	725	1	—
+Assets/Content/Segredos/Conquista Mente.asset	706	1	—
+Assets/Content/Segredos/Conquista Relicario.asset	698	1	—
+Assets/Content/Segredos/Conquista Sessao.asset	704	1	—
+Assets/Content/Segredos/Conquista Tempos.asset	723	1	—
+Assets/Content/Segredos/DocArquivo.asset	710	2	Arquivo Fechado
+Assets/Content/Segredos/DocDeposito.asset	727	2	Depósito
+Assets/Content/Segredos/DocOficina.asset	705	2	Manutenção
+Assets/Content/Segredos/Ficha.asset	747	1	—
+Assets/Content/Segredos/Lata.asset	710	2	Arquivo Fechado
+Assets/Content/Segredos/Placa.asset	707	2	Depósito
+Assets/Content/Segredos/RefCabine.asset	729	2	Cabine
+Assets/Content/Segredos/RefFinal.asset	711	2	A Última Sessão
+Assets/Content/Segredos/RefSaguao.asset	702	2	Saguão
+Assets/Editor/BlenderProofValidator.cs	4887	0	—
+Assets/Editor/CabineCirculationCheck.cs	11497	0	—
+Assets/Editor/CabinePilotoRenderTest.cs	4677	0	—
+Assets/Editor/ImportarImagensDePoster.cs	666	0	—
+Assets/Editor/MontarCabinePiloto.cs	3936	0	—
+Assets/Fonts/Contorno do comando.mat	1889	10	A Última Sessão | Administração | Arquivo Fechado | Bilheteria | Cabine | Corredor de Serviço | Depósito | Manutenção | Saguão | Sala 2
+Assets/Fonts/LiberationSans - OFL.txt	4469	0	—
+Assets/Fonts/LiberationSans SDF.asset	2205347	43	A Última Sessão | Administração | Arquivo Fechado | Bilheteria | Cabine | Corredor de Serviço | Depósito | Manutenção | Saguão | Sala 2
+Assets/Fonts/LiberationSans.ttf	350200	1	A Última Sessão | Administração | Arquivo Fechado | Bilheteria | Cabine | Corredor de Serviço | Depósito | Manutenção | Saguão | Sala 2
+Assets/Fonts/Shaders/LICENSE-Unity-UI.md	431	0	—
+Assets/Fonts/Shaders/TMP_SDF-Mobile.shader	8037	2	A Última Sessão | Administração | Arquivo Fechado | Bilheteria | Cabine | Corredor de Serviço | Depósito | Manutenção | Saguão | Sala 2
+Assets/Fonts/Shaders/TMPro_Properties.cginc	2707	0	—
+Assets/InputSystem_Actions.inputactions	47443	1	A Última Sessão | Administração | Arquivo Fechado | Bilheteria | Cabine | Corredor de Serviço | Depósito | Manutenção | Saguão | Sala 2
+Assets/Logos/Logo do Jogo.png	870777	1	—
+Assets/Logos/Ícone com fundo.png	1205912	0	—
+Assets/Logos/Ícone do aplicativo.png	870777	0	—
+Assets/Materials/Acabamento/Azul petróleo.mat	932	45	A Última Sessão | Administração | Arquivo Fechado | Bilheteria | Cabine | Corredor de Serviço | Depósito | Manutenção | Saguão | Sala 2
+Assets/Materials/Acabamento/Aço da agulha.mat	931	1	Manutenção
+Assets/Materials/Acabamento/Aço pintado.mat	928	45	A Última Sessão | Administração | Arquivo Fechado | Bilheteria | Cabine | Corredor de Serviço | Depósito | Manutenção | Saguão | Sala 2
+Assets/Materials/Acabamento/Borracha.mat	924	27	A Última Sessão | Administração | Arquivo Fechado | Bilheteria | Cabine | Corredor de Serviço | Depósito | Manutenção | Saguão | Sala 2
+Assets/Materials/Acabamento/Bronze de oficina.mat	929	1	Manutenção
+Assets/Materials/Acabamento/Carvalho de transporte.mat	935	22	Administração | Bilheteria | Cabine | Corredor de Serviço | Depósito | Manutenção | Saguão | Sala 2
+Assets/Materials/Acabamento/Carvalho escuro.mat	931	25	A Última Sessão | Administração | Arquivo Fechado | Bilheteria | Cabine | Corredor de Serviço | Depósito | Manutenção | Saguão | Sala 2
+Assets/Materials/Acabamento/Estojo de oficina.mat	930	1	Manutenção
+Assets/Materials/Acabamento/Ferro grafite.mat	928	44	A Última Sessão | Administração | Arquivo Fechado | Bilheteria | Cabine | Corredor de Serviço | Depósito | Manutenção | Saguão | Sala 2
+Assets/Materials/Acabamento/Forro de feltro.mat	929	1	Manutenção
+Assets/Materials/Acabamento/Latão de ferragens.mat	938	31	A Última Sessão | Administração | Arquivo Fechado | Bilheteria | Cabine | Corredor de Serviço | Depósito | Manutenção | Saguão | Sala 2
+Assets/Materials/Acabamento/Marfim de oficina.mat	931	24	A Última Sessão | Administração | Arquivo Fechado | Bilheteria | Cabine | Corredor de Serviço | Depósito | Manutenção | Saguão | Sala 2
+Assets/Materials/Acabamento/Travessa de carga azul.mat	935	1	Depósito
+Assets/Materials/Acabamento/Travessa de carga âmbar.mat	942	1	Depósito
+Assets/Materials/Acabamento/Vidro óptico.mat	930	3	A Última Sessão | Administração | Arquivo Fechado | Bilheteria | Cabine | Corredor de Serviço | Depósito | Manutenção | Saguão | Sala 2
+Assets/Materials/Administracao/Verde de arquivo.mat	930	14	A Última Sessão | Administração | Arquivo Fechado | Cabine | Manutenção
+Assets/Materials/Atmosfera/Partículas do Cine Aurora.mat	793	3	A Última Sessão | Administração | Arquivo Fechado | Bilheteria | Cabine | Corredor de Serviço | Depósito | Manutenção | Saguão | Sala 2
+Assets/Materials/Bloqueio.mat	3924	0	—
+Assets/Materials/Cabine/Cabine - Preto e branco.mat	785	2	—
+Assets/Materials/Cabine/Toon - Acustico 1.mat	947	1	Cabine
+Assets/Materials/Cabine/Toon - Bloqueio.mat	925	0	—
+Assets/Materials/Cabine/Toon - Carvao.mat	923	74	A Última Sessão | Administração | Arquivo Fechado | Bilheteria | Cabine | Corredor de Serviço | Depósito | Manutenção | Saguão | Sala 2
+Assets/Materials/Cabine/Toon - Ciano.mat	953	27	A Última Sessão | Administração | Arquivo Fechado | Bilheteria | Cabine | Corredor de Serviço | Depósito | Manutenção | Saguão | Sala 2
+Assets/Materials/Cabine/Toon - Concreto.mat	926	12	A Última Sessão | Administração | Arquivo Fechado | Bilheteria | Cabine | Corredor de Serviço | Depósito | Manutenção | Saguão | Sala 2
+Assets/Materials/Cabine/Toon - Filme.mat	950	1	Cabine
+Assets/Materials/Cabine/Toon - Madeira.mat	925	50	A Última Sessão | Administração | Arquivo Fechado | Bilheteria | Cabine | Corredor de Serviço | Depósito | Manutenção | Saguão | Sala 2
+Assets/Materials/Cabine/Toon - Metal.mat	923	61	A Última Sessão | Administração | Arquivo Fechado | Bilheteria | Cabine | Corredor de Serviço | Depósito | Manutenção | Saguão | Sala 2
+Assets/Materials/Cabine/Toon - Ouro.mat	934	75	A Última Sessão | Administração | Arquivo Fechado | Bilheteria | Cabine | Corredor de Serviço | Depósito | Manutenção | Saguão | Sala 2
+Assets/Materials/Cabine/Toon - Tela Fria.mat	927	11	A Última Sessão | Administração | Arquivo Fechado | Cabine | Corredor de Serviço | Depósito | Manutenção | Saguão | Sala 2
+Assets/Materials/Cabine/Toon - Tela Quente.mat	940	45	A Última Sessão | Administração | Arquivo Fechado | Bilheteria | Cabine | Corredor de Serviço | Depósito | Manutenção | Saguão | Sala 2
+Assets/Materials/Cabine/Toon - Verde.mat	935	7	A Última Sessão | Arquivo Fechado | Cabine | Corredor de Serviço | Depósito | Manutenção | Sala 2
+Assets/Materials/Cabine/Toon - Vinho.mat	923	37	A Última Sessão | Administração | Arquivo Fechado | Bilheteria | Cabine | Corredor de Serviço | Depósito | Manutenção | Saguão | Sala 2
+Assets/Materials/Carvao.mat	3923	12	A Última Sessão | Administração | Arquivo Fechado | Bilheteria | Cabine | Corredor de Serviço | Depósito | Manutenção | Saguão | Sala 2
+Assets/Materials/Casaco claro.mat	3910	0	—
+Assets/Materials/Ciano.mat	3910	3	Arquivo Fechado | Cabine | Manutenção
+Assets/Materials/Concreto.mat	3925	0	—
+Assets/Materials/Corredor/Difusor de emergência.mat	950	1	Corredor de Serviço
+Assets/Materials/Corredor/Faixa de serviço.mat	946	0	—
+Assets/Materials/Corredor/Parede de inspeção.mat	942	1	Corredor de Serviço
+Assets/Materials/Corredor/Parede de serviço.mat	947	1	Corredor de Serviço
+Assets/Materials/Corredor/Piso de inspeção.mat	942	1	Corredor de Serviço
+Assets/Materials/Corredor/Piso de serviço.mat	947	1	Corredor de Serviço
+Assets/Materials/Corredor/Rodapé de inspeção.mat	945	1	Corredor de Serviço
+Assets/Materials/Corredor/Teto de inspeção.mat	942	1	Corredor de Serviço
+Assets/Materials/Corredor/Teto de serviço.mat	936	1	Corredor de Serviço
+Assets/Materials/Corredor/Trilho de serviço.mat	936	1	Corredor de Serviço
+Assets/Materials/Decoracao/Amarelo variegado.mat	930	1	Administração | Cabine | Corredor de Serviço | Saguão | Sala 2
+Assets/Materials/Decoracao/Cerâmica terracota.mat	937	1	Administração | Cabine | Saguão
+Assets/Materials/Decoracao/Coleção/Amarelo de papelaria.mat	936	4	Administração | Arquivo Fechado | Corredor de Serviço | Manutenção | Saguão
+Assets/Materials/Decoracao/Coleção/Azul de papelaria.mat	933	4	Administração | Corredor de Serviço | Manutenção | Saguão
+Assets/Materials/Decoracao/Coleção/Aço azulado.mat	932	31	A Última Sessão | Administração | Arquivo Fechado | Cabine | Corredor de Serviço | Manutenção | Saguão | Sala 2
+Assets/Materials/Decoracao/Coleção/Esmalte cinza mineral.mat	937	17	Administração | Manutenção | Saguão | Sala 2
+Assets/Materials/Decoracao/Coleção/Esmalte vinho.mat	928	38	Administração | Arquivo Fechado | Cabine | Corredor de Serviço | Manutenção | Saguão | Sala 2
+Assets/Materials/Decoracao/Coleção/Estofado verde musgo.mat	935	11	A Última Sessão | Administração | Corredor de Serviço | Manutenção | Saguão | Sala 2
+Assets/Materials/Decoracao/Coleção/Estofado vinho.mat	929	11	A Última Sessão | Administração | Arquivo Fechado | Cabine | Corredor de Serviço | Depósito | Manutenção | Saguão | Sala 2
+Assets/Materials/Decoracao/Coleção/Laranja de sinalização.mat	946	5	Manutenção | Saguão
+Assets/Materials/Decoracao/Coleção/Madeira escura encerada.mat	939	6	Arquivo Fechado | Corredor de Serviço | Saguão
+Assets/Materials/Decoracao/Coleção/Madeira média.mat	934	6	Arquivo Fechado | Cabine | Corredor de Serviço | Saguão | Sala 2
+Assets/Materials/Decoracao/Coleção/Papel claro.mat	927	3	Administração | Arquivo Fechado | Cabine | Corredor de Serviço | Manutenção | Saguão
+Assets/Materials/Decoracao/Coleção/Papel cru.mat	924	6	Administração | Arquivo Fechado | Corredor de Serviço | Manutenção | Saguão | Sala 2
+Assets/Materials/Decoracao/Coleção/Papel esverdeado.mat	932	3	Arquivo Fechado | Corredor de Serviço | Manutenção
+Assets/Materials/Decoracao/Coleção/Papel marfim.mat	927	6	Administração | Arquivo Fechado | Cabine | Corredor de Serviço | Manutenção | Saguão | Sala 2
+Assets/Materials/Decoracao/Coleção/Verde de sinalização.mat	944	5	Administração | Cabine | Corredor de Serviço | Manutenção | Saguão
+Assets/Materials/Decoracao/Coleção/Vidro de tela azul.mat	933	4	Manutenção | Saguão
+Assets/Materials/Decoracao/Coleção/Vidro de tela.mat	929	4	Administração | Cabine | Corredor de Serviço | Manutenção | Saguão
+Assets/Materials/Decoracao/Coleção/Vidro âmbar.mat	932	2	—
+Assets/Materials/Decoracao/Laranja do cone.mat	930	1	Bilheteria | Depósito | Manutenção
+Assets/Materials/Decoracao/Lâmpadas/Porcelana de bocal.mat	931	3	Cabine
+Assets/Materials/Decoracao/Lâmpadas/Vidro fosco frio.mat	929	2	—
+Assets/Materials/Decoracao/Lâmpadas/Vidro opalino.mat	926	4	Cabine
+Assets/Materials/Decoracao/Lâmpadas/Vidro âmbar.mat	928	1	—
+Assets/Materials/Decoracao/Papel de pôster Aurora.mat	1053	1	A Última Sessão | Bilheteria | Cabine | Depósito | Saguão | Sala 2
+Assets/Materials/Decoracao/Terra de vaso.mat	929	3	Administração | Bilheteria | Cabine | Corredor de Serviço | Saguão | Sala 2
+Assets/Materials/Decoracao/Verde broto.mat	925	2	Administração | Bilheteria | Cabine | Saguão | Sala 2
+Assets/Materials/Decoracao/Verde folha.mat	924	3	Administração | Bilheteria | Cabine | Corredor de Serviço | Saguão | Sala 2
+Assets/Materials/Decoracao/Verde sombra.mat	928	3	Administração | Bilheteria | Cabine | Corredor de Serviço | Saguão | Sala 2
+Assets/Materials/Interacoes/Cinza 019.mat	938	8	Administração | Bilheteria | Cabine | Corredor de Serviço | Manutenção | Saguão | Sala 2
+Assets/Materials/Interacoes/Cinza 022.mat	938	8	Administração | Bilheteria | Cabine | Corredor de Serviço | Manutenção | Saguão | Sala 2
+Assets/Materials/Interacoes/Cinza 023.mat	938	1	Cabine
+Assets/Materials/Interacoes/Cinza 024.mat	938	1	Bilheteria
+Assets/Materials/Interacoes/Cinza 027.mat	941	1	Corredor de Serviço
+Assets/Materials/Interacoes/Cinza 030.mat	938	6	Administração | Corredor de Serviço | Manutenção | Saguão | Sala 2
+Assets/Materials/Interacoes/Cinza 032.mat	935	4	Administração | Corredor de Serviço | Manutenção | Sala 2
+Assets/Materials/Interacoes/Cinza 033.mat	938	1	Cabine
+Assets/Materials/Interacoes/Cinza 034.mat	938	1	Cabine
+Assets/Materials/Interacoes/Cinza 038.mat	938	1	Sala 2
+Assets/Materials/Interacoes/Cinza 042.mat	938	8	Administração | Bilheteria | Cabine | Corredor de Serviço | Manutenção | Saguão | Sala 2
+Assets/Materials/Interacoes/Cinza 046.mat	938	1	Manutenção
+Assets/Materials/Interacoes/Cinza 047.mat	938	2	Administração | Bilheteria
+Assets/Materials/Interacoes/Cinza 048.mat	935	1	Cabine
+Assets/Materials/Interacoes/Cinza 049.mat	938	1	Corredor de Serviço
+Assets/Materials/Interacoes/Cinza 051.mat	917	1	Bilheteria
+Assets/Materials/Interacoes/Cinza 053.mat	938	6	Administração | Corredor de Serviço | Manutenção | Saguão | Sala 2
+Assets/Materials/Interacoes/Cinza 054.mat	938	1	Saguão
+Assets/Materials/Interacoes/Cinza 057.mat	938	1	Manutenção
+Assets/Materials/Interacoes/Cinza 058.mat	938	6	Administração | Corredor de Serviço | Manutenção | Saguão | Sala 2
+Assets/Materials/Interacoes/Cinza 059.mat	938	1	Saguão
+Assets/Materials/Interacoes/Cinza 060.mat	938	1	Cabine
+Assets/Materials/Interacoes/Cinza 065.mat	938	1	Saguão
+Assets/Materials/Interacoes/Cinza 067.mat	935	1	Corredor de Serviço
+Assets/Materials/Interacoes/Cinza 070.mat	938	1	Sala 2
+Assets/Materials/Interacoes/Cinza 080.mat	935	1	Saguão
+Assets/Materials/Interacoes/Cinza 081.mat	938	8	Administração | Bilheteria | Cabine | Corredor de Serviço | Manutenção | Saguão | Sala 2
+Assets/Materials/Interacoes/Cinza 084.mat	938	1	Manutenção
+Assets/Materials/Interacoes/Cinza 086.mat	935	1	Administração
+Assets/Materials/Interacoes/Cinza 094.mat	938	1	Sala 2
+Assets/Materials/Interacoes/Cinza 099.mat	935	1	Saguão
+Assets/Materials/Interacoes/Cinza 104.mat	938	8	Administração | Bilheteria | Cabine | Corredor de Serviço | Manutenção | Saguão | Sala 2
+Assets/Materials/Interacoes/Cinza 108.mat	938	1	Saguão
+Assets/Materials/Interacoes/Cinza 114.mat	938	3	Bilheteria | Cabine | Manutenção
+Assets/Materials/Interacoes/Cinza 115.mat	935	1	Corredor de Serviço
+Assets/Materials/Interacoes/Cinza 116.mat	938	1	Administração
+Assets/Materials/Interacoes/Cinza 118.mat	935	1	Cabine
+Assets/Materials/Interacoes/Cinza 128.mat	935	1	Bilheteria
+Assets/Materials/Interacoes/Cinza 130.mat	938	4	Corredor de Serviço | Manutenção | Saguão
+Assets/Materials/Interacoes/Cinza 133.mat	938	1	Saguão
+Assets/Materials/Interacoes/Cinza 134.mat	935	8	Administração | Bilheteria | Cabine | Corredor de Serviço | Manutenção | Saguão | Sala 2
+Assets/Materials/Interacoes/Cinza 137.mat	935	1	Administração
+Assets/Materials/Interacoes/Cinza 145.mat	935	1	Saguão
+Assets/Materials/Interacoes/Cinza 146.mat	938	1	Sala 2
+Assets/Materials/Interacoes/Cinza 164.mat	935	1	Saguão
+Assets/Materials/Interacoes/Cinza 179.mat	935	3	Manutenção | Saguão | Sala 2
+Assets/Materials/Interacoes/Cinza 195.mat	935	8	Administração | Bilheteria | Cabine | Corredor de Serviço | Manutenção | Saguão | Sala 2
+Assets/Materials/Interacoes/Cinza 196.mat	938	1	Saguão
+Assets/Materials/Interacoes/Ferro pintado.mat	923	2	Cabine | Manutenção
+Assets/Materials/Interacoes/Folha envernizada.mat	927	2	Administração | Bilheteria | Depósito
+Assets/Materials/Interacoes/Latão escovado.mat	928	3	Administração | Bilheteria | Depósito | Manutenção
+Assets/Materials/Interacoes/Luz da luminária.mat	939	1	Manutenção
+Assets/Materials/Interacoes/Madeira do mobiliário.mat	935	2	Administração | Bilheteria | Depósito
+Assets/Materials/Interacoes/Papel do acervo.mat	925	3	Administração | Bilheteria | Cabine | Depósito
+Assets/Materials/Madeira.mat	3922	9	A Última Sessão | Administração | Arquivo Fechado | Bilheteria | Cabine | Depósito | Saguão | Sala 2
+Assets/Materials/Marcações.mat	953	1	Cabine
+Assets/Materials/Metal.mat	3922	14	A Última Sessão | Administração | Arquivo Fechado | Bilheteria | Cabine | Corredor de Serviço | Depósito | Manutenção | Saguão | Sala 2
+Assets/Materials/Ouro.mat	3909	12	A Última Sessão | Administração | Arquivo Fechado | Bilheteria | Cabine | Corredor de Serviço | Depósito | Manutenção | Saguão | Sala 2
+Assets/Materials/Pele quente.mat	3921	0	—
+Assets/Materials/Rolagem do carrinho.physicMaterial	337	1	Cabine
+Assets/Materials/Segredos/Esmalte.mat	918	3	Arquivo Fechado | Depósito | Manutenção
+Assets/Materials/Segredos/Etiqueta.mat	919	2	Arquivo Fechado | Depósito
+Assets/Materials/Segredos/Ferro.mat	916	5	Arquivo Fechado | Bilheteria | Depósito | Manutenção | Sala 2
+Assets/Materials/Segredos/Latão.mat	921	5	Bilheteria | Depósito | Manutenção | Sala 2
+Assets/Materials/Segredos/Madeira.mat	917	6	Arquivo Fechado | Bilheteria | Depósito | Manutenção | Sala 2
+Assets/Materials/Segredos/Níquel.mat	921	4	Arquivo Fechado | Depósito | Manutenção | Sala 2
+Assets/Materials/Tapete - Veludo 1.mat	939	6	A Última Sessão | Administração | Arquivo Fechado | Cabine | Saguão | Sala 2
+Assets/Materials/Tapete - Veludo.mat	936	2	Cabine | Sala 2
+Assets/Materials/Tela Fria.mat	3926	1	A Última Sessão | Depósito
+Assets/Materials/Tela Quente.mat	3909	5	A Última Sessão | Administração | Arquivo Fechado | Bilheteria | Cabine | Corredor de Serviço | Depósito | Manutenção | Saguão | Sala 2
+Assets/Materials/Verde.mat	3916	1	Arquivo Fechado
+Assets/Materials/Vinho.mat	3922	2	A Última Sessão | Cabine | Saguão | Sala 2
+Assets/Prefabs/Acabamento/Base de fichário.prefab	6882	2	Bilheteria | Cabine
+Assets/Prefabs/Acabamento/Caixa de transporte.prefab	11295	1	Depósito
+Assets/Prefabs/Acabamento/Caixilho de consulta.prefab	5401	3	Administração | Saguão | Sala 2
+Assets/Prefabs/Acabamento/Calha de cabos.prefab	6138	0	—
+Assets/Prefabs/Acabamento/Carretel com três raios.prefab	5653	1	A Última Sessão | Administração | Arquivo Fechado | Bilheteria | Cabine | Corredor de Serviço | Depósito | Manutenção | Saguão | Sala 2
+Assets/Prefabs/Acabamento/Estojo de rolo de 35 mm.prefab	4426	2	A Última Sessão | Arquivo Fechado
+Assets/Prefabs/Acabamento/Luminária de bancada.prefab	5902	1	Manutenção
+Assets/Prefabs/Acabamento/Poltrona de espera do Aurora.prefab	6150	0	—
+Assets/Prefabs/Acabamento/Projetor temporal 16 mm.prefab	12763	1	A Última Sessão | Administração | Arquivo Fechado | Bilheteria | Cabine | Corredor de Serviço | Depósito | Manutenção | Saguão | Sala 2
+Assets/Prefabs/Administracao/Balcao_de_Recepcao_Aurora.prefab	9103	1	Administração
+Assets/Prefabs/Administracao/Estante_de_Dossies.prefab	27184	1	Administração
+Assets/Prefabs/Administracao/Gabinete_de_Protocolos.prefab	7782	2	Administração | Cabine
+Assets/Prefabs/Administracao/Mesa_da_Administracao.prefab	10321	1	Administração
+Assets/Prefabs/Administracao/Painel_de_Cronologia.prefab	8264	1	Administração
+Assets/Prefabs/Administracao/Pupitre_de_Consultas.prefab	5926	0	—
+Assets/Prefabs/Arquivo/Carro_de_Catalogacao.prefab	11054	2	Arquivo Fechado | Manutenção
+Assets/Prefabs/Arquivo/Estante_de_Copias.prefab	19853	1	Arquivo Fechado
+Assets/Prefabs/Arquivo/Estante_de_Matrizes.prefab	22055	1	Arquivo Fechado
+Assets/Prefabs/Arquivo/Fichario_do_Arquivo.prefab	16436	1	Arquivo Fechado
+Assets/Prefabs/Arquivo/Mesa_do_Catalogo.prefab	10074	1	Arquivo Fechado
+Assets/Prefabs/Arquivo/Moldura_da_Estacao.prefab	9494	1	Arquivo Fechado
+Assets/Prefabs/Atmosfera/Atmosfera - A Última Sessão.prefab	17387	1	A Última Sessão
+Assets/Prefabs/Atmosfera/Atmosfera - Administração.prefab	19826	1	Administração
+Assets/Prefabs/Atmosfera/Atmosfera - Arquivo Fechado.prefab	20526	1	Arquivo Fechado
+Assets/Prefabs/Atmosfera/Atmosfera - Bilheteria.prefab	19818	1	Bilheteria
+Assets/Prefabs/Atmosfera/Atmosfera - Cabine.prefab	19820	1	Cabine
+Assets/Prefabs/Atmosfera/Atmosfera - Corredor de Serviço.prefab	20539	1	Corredor de Serviço
+Assets/Prefabs/Atmosfera/Atmosfera - Depósito.prefab	18056	1	Depósito
+Assets/Prefabs/Atmosfera/Atmosfera - Manutenção.prefab	20514	1	Manutenção
+Assets/Prefabs/Atmosfera/Atmosfera - Saguão.prefab	17370	1	Saguão
+Assets/Prefabs/Atmosfera/Atmosfera - Sala 2.prefab	17366	1	Sala 2
+Assets/Prefabs/Atmosfera/Fumaça em suspensão.prefab	54875	7	A Última Sessão | Arquivo Fechado | Cabine | Corredor de Serviço | Depósito | Manutenção | Sala 2
+Assets/Prefabs/Atmosfera/Poeira do Passado.prefab	53961	3	Administração | Bilheteria | Saguão
+Assets/Prefabs/Atmosfera/Poeira do Presente.prefab	53958	10	A Última Sessão | Administração | Arquivo Fechado | Bilheteria | Cabine | Corredor de Serviço | Depósito | Manutenção | Saguão | Sala 2
+Assets/Prefabs/Aviso de conquista.prefab	18694	9	A Última Sessão | Administração | Arquivo Fechado | Bilheteria | Cabine | Corredor de Serviço | Depósito | Manutenção | Sala 2
+Assets/Prefabs/Balcão de recepção.prefab	11900	2	Cabine | Saguão
+Assets/Prefabs/Bilheteria/Divisor_Aurora.prefab	6408	3	Bilheteria | Depósito | Saguão
+Assets/Prefabs/Bilheteria/Estante_de_Canhotos.prefab	18144	1	Bilheteria
+Assets/Prefabs/Bilheteria/Guiche_Aurora.prefab	10067	1	Bilheteria
+Assets/Prefabs/Bilheteria/Persiana_Aurora.prefab	7286	1	Bilheteria
+Assets/Prefabs/Bilheteria/Quadro_de_Sessoes.prefab	5584	1	Bilheteria
+Assets/Prefabs/Bomboniere/Armario.prefab	5908	1	Saguão
+Assets/Prefabs/Bomboniere/Balcao.prefab	6151	1	Saguão
+Assets/Prefabs/Bomboniere/Caixa.prefab	13497	1	Saguão
+Assets/Prefabs/Bomboniere/Dispensador.prefab	15156	1	Saguão
+Assets/Prefabs/Bomboniere/Embalagens.prefab	6062	1	Saguão
+Assets/Prefabs/Bomboniere/Estoque.prefab	10065	1	Saguão
+Assets/Prefabs/Bomboniere/Pipoqueira.prefab	14196	1	Saguão
+Assets/Prefabs/Bomboniere/Refrigerador.prefab	18147	1	Saguão
+Assets/Prefabs/Bomboniere/Vitrine.prefab	14730	1	Saguão
+Assets/Prefabs/Caixa de arquivo.prefab	9183	1	Depósito
+Assets/Prefabs/Carrinho de rolos.prefab	13810	2	Cabine
+Assets/Prefabs/Chave técnica.prefab	16634	1	Cabine
+Assets/Prefabs/Configuracoes.prefab	152028	2	A Última Sessão | Administração | Arquivo Fechado | Bilheteria | Cabine | Corredor de Serviço | Depósito | Manutenção | Saguão | Sala 2
+Assets/Prefabs/Controles.prefab	11514	0	—
+Assets/Prefabs/Corredor/Armario_de_Servico.prefab	8851	1	Corredor de Serviço
+Assets/Prefabs/Corredor/Bancada_do_Vigia.prefab	9098	1	Corredor de Serviço
+Assets/Prefabs/Corredor/Caixa_de_Chaves.prefab	9976	1	Corredor de Serviço
+Assets/Prefabs/Corredor/Conjunto_de_Eletrodutos.prefab	8522	0	—
+Assets/Prefabs/Corredor/Luminaria_de_Emergencia.prefab	6564	1	Corredor de Serviço
+Assets/Prefabs/Decoracao/Cone laranja.prefab	4338	3	Bilheteria | Depósito | Manutenção
+Assets/Prefabs/Decoracao/Lâmpadas/Lâmpada bolinha.prefab	5084	1	Cabine
+Assets/Prefabs/Decoracao/Lâmpadas/Lâmpada pera.prefab	5080	0	—
+Assets/Prefabs/Decoracao/Lâmpadas/Lâmpada spot refletora.prefab	6811	0	—
+Assets/Prefabs/Decoracao/Lâmpadas/Lâmpada tubular comprida.prefab	5827	0	—
+Assets/Prefabs/Decoracao/Lâmpadas/Lâmpada vela.prefab	5080	0	—
+Assets/Prefabs/Decoracao/Mesa de apoio Aurora.prefab	18124	2	Corredor de Serviço | Manutenção
+Assets/Prefabs/Decoracao/Moldura de pôster Aurora.prefab	8251	6	A Última Sessão | Bilheteria | Cabine | Depósito | Saguão | Sala 2
+Assets/Prefabs/Decoracao/Móveis/Aparador expositor - Variante.prefab	3441	0	—
+Assets/Prefabs/Decoracao/Móveis/Aparador expositor.prefab	9309	1	—
+Assets/Prefabs/Decoracao/Móveis/Armário aéreo - Variante.prefab	3443	0	—
+Assets/Prefabs/Decoracao/Móveis/Armário aéreo.prefab	6394	1	—
+Assets/Prefabs/Decoracao/Móveis/Armário baixo - Variante.prefab	2951	1	Administração
+Assets/Prefabs/Decoracao/Móveis/Armário baixo.prefab	6164	1	Administração
+Assets/Prefabs/Decoracao/Móveis/Balcão com pia - Variante.prefab	3197	0	—
+Assets/Prefabs/Decoracao/Móveis/Balcão com pia.prefab	6387	1	—
+Assets/Prefabs/Decoracao/Móveis/Banco comprido - Variante.prefab	2946	0	—
+Assets/Prefabs/Decoracao/Móveis/Banco comprido.prefab	8805	1	—
+Assets/Prefabs/Decoracao/Móveis/Banqueta alta - Variante.prefab	2936	1	A Última Sessão
+Assets/Prefabs/Decoracao/Móveis/Banqueta alta.prefab	8783	3	A Última Sessão | Cabine | Sala 2
+Assets/Prefabs/Decoracao/Móveis/Cadeira de madeira - Variante.prefab	3196	0	—
+Assets/Prefabs/Decoracao/Móveis/Cadeira de madeira.prefab	9762	2	Cabine
+Assets/Prefabs/Decoracao/Móveis/Cadeira giratória - Variante.prefab	2955	2	A Última Sessão | Administração
+Assets/Prefabs/Decoracao/Móveis/Cadeira giratória.prefab	9075	4	A Última Sessão | Administração | Depósito | Manutenção | Sala 2
+Assets/Prefabs/Decoracao/Móveis/Carrinho auxiliar - Variante.prefab	2948	1	Manutenção
+Assets/Prefabs/Decoracao/Móveis/Carrinho auxiliar.prefab	9676	1	Manutenção
+Assets/Prefabs/Decoracao/Móveis/Escrivaninha - Variante.prefab	3180	0	—
+Assets/Prefabs/Decoracao/Móveis/Escrivaninha.prefab	9916	2	Saguão
+Assets/Prefabs/Decoracao/Móveis/Estante aberta - Variante.prefab	3192	0	—
+Assets/Prefabs/Decoracao/Móveis/Estante aberta.prefab	11184	1	—
+Assets/Prefabs/Decoracao/Móveis/Fichário vertical - Variante.prefab	3445	1	Administração
+Assets/Prefabs/Decoracao/Móveis/Fichário vertical.prefab	6413	1	Administração
+Assets/Prefabs/Decoracao/Móveis/Fogão - Variante.prefab	3432	0	—
+Assets/Prefabs/Decoracao/Móveis/Fogão.prefab	6644	1	—
+Assets/Prefabs/Decoracao/Móveis/Geladeira - Variante.prefab	3187	0	—
+Assets/Prefabs/Decoracao/Móveis/Geladeira.prefab	6636	1	—
+Assets/Prefabs/Decoracao/Móveis/Guarda-volumes - Variante.prefab	3437	0	—
+Assets/Prefabs/Decoracao/Móveis/Guarda-volumes.prefab	6627	1	—
+Assets/Prefabs/Decoracao/Móveis/Mesa de centro - Variante.prefab	2937	0	—
+Assets/Prefabs/Decoracao/Móveis/Mesa de centro.prefab	8806	3	A Última Sessão | Saguão
+Assets/Prefabs/Decoracao/Móveis/Mesa redonda - Variante.prefab	2945	0	—
+Assets/Prefabs/Decoracao/Móveis/Mesa redonda.prefab	7283	2	Cabine
+Assets/Prefabs/Decoracao/Móveis/Poltrona baixa - Variante.prefab	3436	1	Saguão
+Assets/Prefabs/Decoracao/Móveis/Poltrona baixa.prefab	11539	1	Saguão
+Assets/Prefabs/Decoracao/Móveis/Rack de equipamentos - Variante.prefab	3933	1	Manutenção
+Assets/Prefabs/Decoracao/Móveis/Rack de equipamentos.prefab	7123	1	Manutenção
+Assets/Prefabs/Decoracao/Móveis/Sofá de dois lugares - Variante.prefab	3448	1	Saguão
+Assets/Prefabs/Decoracao/Móveis/Sofá de dois lugares.prefab	12763	2	Saguão | Sala 2
+Assets/Prefabs/Decoracao/Objetos de mesa/Bandeja porta-objetos - Variante.prefab	3444	1	Manutenção
+Assets/Prefabs/Decoracao/Objetos de mesa/Bandeja porta-objetos.prefab	4616	2	Arquivo Fechado | Manutenção
+Assets/Prefabs/Decoracao/Objetos de mesa/Bloco de notas - Variante.prefab	3682	2	Arquivo Fechado | Corredor de Serviço
+Assets/Prefabs/Decoracao/Objetos de mesa/Bloco de notas.prefab	4855	3	Arquivo Fechado | Cabine | Corredor de Serviço
+Assets/Prefabs/Decoracao/Objetos de mesa/Caderno espiral - Variante.prefab	3193	1	Saguão
+Assets/Prefabs/Decoracao/Objetos de mesa/Caderno espiral.prefab	4610	3	Administração | Cabine | Saguão
+Assets/Prefabs/Decoracao/Objetos de mesa/Caixa de som grande - Variante.prefab	3197	1	Manutenção
+Assets/Prefabs/Decoracao/Objetos de mesa/Caixa de som grande.prefab	6414	2	Manutenção
+Assets/Prefabs/Decoracao/Objetos de mesa/Caixa de som média - Variante.prefab	3191	1	Cabine
+Assets/Prefabs/Decoracao/Objetos de mesa/Caixa de som média.prefab	4861	2	Cabine | Manutenção
+Assets/Prefabs/Decoracao/Objetos de mesa/Caixa de som pequena - Variante.prefab	3197	0	—
+Assets/Prefabs/Decoracao/Objetos de mesa/Caixa de som pequena.prefab	5107	1	—
+Assets/Prefabs/Decoracao/Objetos de mesa/Caneca - Variante.prefab	2937	0	—
+Assets/Prefabs/Decoracao/Objetos de mesa/Caneca.prefab	4109	1	—
+Assets/Prefabs/Decoracao/Objetos de mesa/Computador CRT - Variante.prefab	3682	1	Saguão
+Assets/Prefabs/Decoracao/Objetos de mesa/Computador CRT.prefab	6898	5	Administração | Cabine | Corredor de Serviço | Manutenção | Saguão
+Assets/Prefabs/Decoracao/Objetos de mesa/Controle de videogame - Variante.prefab	3934	0	—
+Assets/Prefabs/Decoracao/Objetos de mesa/Controle de videogame.prefab	5600	1	—
+Assets/Prefabs/Decoracao/Objetos de mesa/Controle remoto - Variante.prefab	3683	0	—
+Assets/Prefabs/Decoracao/Objetos de mesa/Controle remoto.prefab	5348	1	—
+Assets/Prefabs/Decoracao/Objetos de mesa/Copo facetado - Variante.prefab	2944	0	—
+Assets/Prefabs/Decoracao/Objetos de mesa/Copo facetado.prefab	4116	2	Depósito
+Assets/Prefabs/Decoracao/Objetos de mesa/Folhas avulsas - Variante.prefab	3191	1	Manutenção
+Assets/Prefabs/Decoracao/Objetos de mesa/Folhas avulsas.prefab	4361	2	Manutenção
+Assets/Prefabs/Decoracao/Objetos de mesa/Fone de ouvido - Variante.prefab	2947	1	Sala 2
+Assets/Prefabs/Decoracao/Objetos de mesa/Fone de ouvido.prefab	4359	1	Sala 2
+Assets/Prefabs/Decoracao/Objetos de mesa/Garrafa térmica - Variante.prefab	2951	1	Sala 2
+Assets/Prefabs/Decoracao/Objetos de mesa/Garrafa térmica.prefab	6171	1	Sala 2
+Assets/Prefabs/Decoracao/Objetos de mesa/Grampeador - Variante.prefab	2943	1	Arquivo Fechado
+Assets/Prefabs/Decoracao/Objetos de mesa/Grampeador.prefab	4605	2	Arquivo Fechado
+Assets/Prefabs/Decoracao/Objetos de mesa/Lápis - Variante.prefab	3433	2	Administração | Corredor de Serviço
+Assets/Prefabs/Decoracao/Objetos de mesa/Lápis.prefab	4851	4	Administração | Corredor de Serviço | Manutenção
+Assets/Prefabs/Decoracao/Objetos de mesa/Microfone de mesa - Variante.prefab	3195	0	—
+Assets/Prefabs/Decoracao/Objetos de mesa/Microfone de mesa.prefab	4858	1	—
+Assets/Prefabs/Decoracao/Objetos de mesa/Microfone de mão - Variante.prefab	2953	0	—
+Assets/Prefabs/Decoracao/Objetos de mesa/Microfone de mão.prefab	4614	2	Manutenção
+Assets/Prefabs/Decoracao/Objetos de mesa/Mouse - Variante.prefab	2938	1	Saguão
+Assets/Prefabs/Decoracao/Objetos de mesa/Mouse.prefab	4596	3	Administração | Corredor de Serviço | Saguão
+Assets/Prefabs/Decoracao/Objetos de mesa/Porta-lápis - Variante.prefab	3684	2	Administração | Saguão
+Assets/Prefabs/Decoracao/Objetos de mesa/Porta-lápis.prefab	4857	3	Administração | Arquivo Fechado | Corredor de Serviço | Saguão
+Assets/Prefabs/Decoracao/Objetos de mesa/Relógio de mesa - Variante.prefab	3438	1	Sala 2
+Assets/Prefabs/Decoracao/Objetos de mesa/Relógio de mesa.prefab	4859	2	Corredor de Serviço | Sala 2
+Assets/Prefabs/Decoracao/Objetos de mesa/Rádio de mesa - Variante.prefab	3681	0	—
+Assets/Prefabs/Decoracao/Objetos de mesa/Rádio de mesa.prefab	6883	1	—
+Assets/Prefabs/Decoracao/Objetos de mesa/Teclado - Variante.prefab	3430	1	Manutenção
+Assets/Prefabs/Decoracao/Objetos de mesa/Teclado.prefab	4848	4	Administração | Corredor de Serviço | Manutenção | Saguão
+Assets/Prefabs/Decoracao/Objetos de mesa/Telefone de mesa - Variante.prefab	2948	0	—
+Assets/Prefabs/Decoracao/Objetos de mesa/Telefone de mesa.prefab	6153	2	Manutenção
+Assets/Prefabs/Decoracao/Objetos de mesa/Tesoura - Variante.prefab	2940	2	Administração | Arquivo Fechado
+Assets/Prefabs/Decoracao/Objetos de mesa/Tesoura.prefab	4356	1	Administração | Arquivo Fechado
+Assets/Prefabs/Decoracao/Posters/Como se Fosse a Primeira Vez.png	1492800	0	—
+Assets/Prefabs/Decoracao/Posters/Doom 2.png	1000353	1	Saguão
+Assets/Prefabs/Decoracao/Posters/Doom.png	780689	4	A Última Sessão | Cabine | Depósito | Sala 2
+Assets/Prefabs/Decoracao/Posters/Doutor Estranho no Multiverso da Loucura.png	1871523	0	—
+Assets/Prefabs/Decoracao/Posters/Duna 3.png	1049561	4	A Última Sessão | Cabine | Depósito | Sala 2
+Assets/Prefabs/Decoracao/Posters/Gente Grande 2.png	1260266	1	Saguão
+Assets/Prefabs/Decoracao/Posters/Guardiões da Galáxia 1.png	1231313	1	Bilheteria
+Assets/Prefabs/Decoracao/Posters/Guardiões da Galáxia 2.png	1552189	1	Bilheteria
+Assets/Prefabs/Decoracao/Posters/Guardiões da Galáxia 3.png	1285235	3	Bilheteria | Depósito | Sala 2
+Assets/Prefabs/Decoracao/Posters/Homem Aranha Sem Volta pra Casa.png	1658685	1	Saguão
+Assets/Prefabs/Decoracao/Posters/Homem Aranha Um Novo Dia.png	1373451	2	A Última Sessão | Saguão
+Assets/Prefabs/Decoracao/Posters/Jogos Vorazes Amanhecer na Colheita.png	1075195	1	Depósito
+Assets/Prefabs/Decoracao/Posters/Project Hail Mary.png	1054830	2	A Última Sessão | Cabine
+Assets/Prefabs/Decoracao/Vaso de espada-de-são-jorge.prefab	6645	5	Administração | Cabine | Corredor de Serviço | Saguão | Sala 2
+Assets/Prefabs/Decoracao/Vaso de jiboia.prefab	6622	3	Bilheteria | Cabine | Sala 2
+Assets/Prefabs/Decoracao/Vaso de suculenta.prefab	6624	3	Administração | Cabine | Saguão
+Assets/Prefabs/Deposito/Carro_de_Transporte.prefab	9096	1	Depósito
+Assets/Prefabs/Deposito/Estante_de_Peliculas.prefab	21320	1	Depósito
+Assets/Prefabs/Deposito/Estrado_com_Caixas.prefab	11296	1	Depósito
+Assets/Prefabs/Deposito/Mesa_de_Triagem.prefab	8606	1	Depósito
+Assets/Prefabs/Deposito/Quadro_de_Inventario.prefab	8027	2	Administração | Depósito
+Assets/Prefabs/Divisor de fila.prefab	10736	0	—
+Assets/Prefabs/Espectadora Marta.prefab	17859	1	Saguão
+Assets/Prefabs/Ficha de cortesia.prefab	10225	1	Saguão
+Assets/Prefabs/Fragmento de filme.prefab	7521	1	Cabine
+Assets/Prefabs/Gaveta de bilheteria.prefab	15994	1	Bilheteria
+Assets/Prefabs/Gaveta de protocolo.prefab	15482	1	Administração
+Assets/Prefabs/Interacoes/Cenas/Interações - A Última Sessão.prefab	19475	1	A Última Sessão
+Assets/Prefabs/Interacoes/Cenas/Interações - Administração.prefab	9856	1	Administração
+Assets/Prefabs/Interacoes/Cenas/Interações - Arquivo Fechado.prefab	19524	1	Arquivo Fechado
+Assets/Prefabs/Interacoes/Cenas/Interações - Bilheteria.prefab	9668	1	Bilheteria
+Assets/Prefabs/Interacoes/Cenas/Interações - Cabine.prefab	30343	1	Cabine
+Assets/Prefabs/Interacoes/Cenas/Interações - Corredor de Serviço.prefab	22338	1	Corredor de Serviço
+Assets/Prefabs/Interacoes/Cenas/Interações - Depósito.prefab	6965	1	Depósito
+Assets/Prefabs/Interacoes/Cenas/Interações - Manutenção.prefab	9867	1	Manutenção
+Assets/Prefabs/Interacoes/Cenas/Interações - Saguão.prefab	30714	1	Saguão
+Assets/Prefabs/Interacoes/Cenas/Interações - Sala 2.prefab	27817	1	Sala 2
+Assets/Prefabs/Interacoes/Elenco/Davi.prefab	26096	1	Corredor de Serviço
+Assets/Prefabs/Interacoes/Elenco/Helena.prefab	25552	1	Cabine
+Assets/Prefabs/Interacoes/Elenco/Inês.prefab	25829	1	Bilheteria
+Assets/Prefabs/Interacoes/Elenco/Joana.prefab	26124	1	Saguão
+Assets/Prefabs/Interacoes/Elenco/Nora.prefab	26096	1	Saguão
+Assets/Prefabs/Interacoes/Elenco/Orlando.prefab	26376	1	Sala 2
+Assets/Prefabs/Interacoes/Elenco/Raul.prefab	26139	1	Manutenção
+Assets/Prefabs/Interacoes/Elenco/Samuel.prefab	26354	1	Administração
+Assets/Prefabs/Interacoes/Mecanismos/Armário de triagem.prefab	34801	1	Depósito
+Assets/Prefabs/Interacoes/Mecanismos/Gaveta de apoio.prefab	40675	2	Administração | Bilheteria
+Assets/Prefabs/Interacoes/Mecanismos/Luminária de inspeção.prefab	28780	1	Manutenção
+Assets/Prefabs/Interface/Painel de conversa e exame.prefab	38244	1	A Última Sessão | Administração | Arquivo Fechado | Bilheteria | Cabine | Corredor de Serviço | Depósito | Manutenção | Saguão | Sala 2
+Assets/Prefabs/InventarioHUD.prefab	36310	9	A Última Sessão | Administração | Arquivo Fechado | Cabine | Corredor de Serviço | Depósito | Manutenção | Saguão | Sala 2
+Assets/Prefabs/Jogador.prefab	43443	11	A Última Sessão | Administração | Arquivo Fechado | Bilheteria | Cabine | Corredor de Serviço | Depósito | Manutenção | Saguão | Sala 2
+Assets/Prefabs/KitCinema/Moldura Aurora.prefab	6245	3	Cabine | Manutenção
+Assets/Prefabs/KitCinema/Poltrona Aurora.prefab	7392	3	Saguão
+Assets/Prefabs/KitCinema/Portico Aurora.prefab	10280	6	A Última Sessão | Administração | Depósito | Manutenção | Sala 2
+Assets/Prefabs/KitCinema/Rebobinadeira Aurora.prefab	10885	5	Administração | Arquivo Fechado | Cabine | Manutenção
+Assets/Prefabs/Lanterna.prefab	13387	2	A Última Sessão | Administração | Arquivo Fechado | Bilheteria | Cabine | Corredor de Serviço | Depósito | Manutenção | Saguão | Sala 2
+Assets/Prefabs/Manutencao/Armario_de_Pecas.prefab	8850	1	Manutenção
+Assets/Prefabs/Manutencao/Bancada_de_Oficina.prefab	9342	1	Manutenção
+Assets/Prefabs/Manutencao/Caixa_de_Inspecao.prefab	6801	1	Manutenção
+Assets/Prefabs/Manutencao/Carretel_de_Cabo.prefab	10563	1	Manutenção
+Assets/Prefabs/Manutencao/Painel_de_Ferramentas.prefab	10716	1	Manutenção
+Assets/Prefabs/Marcador de carga.prefab	4171	1	Depósito
+Assets/Prefabs/Menu de pausa.prefab	65264	10	A Última Sessão | Administração | Arquivo Fechado | Bilheteria | Cabine | Corredor de Serviço | Depósito | Manutenção | Saguão | Sala 2
+Assets/Prefabs/Módulo de manutenção.prefab	9162	1	Manutenção
+Assets/Prefabs/Narrativa/Passagem de capítulo.prefab	5609	9	Administração | Arquivo Fechado | Bilheteria | Cabine | Corredor de Serviço | Depósito | Manutenção | Saguão | Sala 2
+Assets/Prefabs/Narrativa/Vestigios/Vestígios - A Última Sessão.prefab	30284	1	A Última Sessão
+Assets/Prefabs/Narrativa/Vestigios/Vestígios - Administração.prefab	30284	1	Administração
+Assets/Prefabs/Narrativa/Vestigios/Vestígios - Arquivo Fechado.prefab	30304	1	Arquivo Fechado
+Assets/Prefabs/Narrativa/Vestigios/Vestígios - Bilheteria.prefab	30306	1	Bilheteria
+Assets/Prefabs/Narrativa/Vestigios/Vestígios - Cabine.prefab	30276	1	Cabine
+Assets/Prefabs/Narrativa/Vestigios/Vestígios - Corredor de Serviço.prefab	30266	1	Corredor de Serviço
+Assets/Prefabs/Narrativa/Vestigios/Vestígios - Depósito.prefab	30294	1	Depósito
+Assets/Prefabs/Narrativa/Vestigios/Vestígios - Manutenção.prefab	30299	1	Manutenção
+Assets/Prefabs/Narrativa/Vestigios/Vestígios - Saguão.prefab	30239	1	Saguão
+Assets/Prefabs/Narrativa/Vestigios/Vestígios - Sala 2.prefab	30255	1	Sala 2
+Assets/Prefabs/Painel de projeção.prefab	26256	1	Cabine
+Assets/Prefabs/Personagens/Helena.prefab	38821	0	—
+Assets/Prefabs/Personagens/Ines.prefab	39258	0	—
+Assets/Prefabs/Placa de orientação.prefab	4740	10	A Última Sessão | Administração | Arquivo Fechado | Bilheteria | Cabine | Corredor de Serviço | Depósito | Manutenção | Saguão | Sala 2
+Assets/Prefabs/Poltrona.prefab	9694	3	A Última Sessão | Cabine | Sala 2
+Assets/Prefabs/Porta-rolos de arquivo.prefab	22285	1	Arquivo Fechado
+Assets/Prefabs/Programa de sessão.prefab	13738	1	Cabine
+Assets/Prefabs/Projetor de fotogramas.prefab	36485	2	A Última Sessão | Depósito
+Assets/Prefabs/Projetor.prefab	63335	10	A Última Sessão | Administração | Arquivo Fechado | Bilheteria | Cabine | Corredor de Serviço | Depósito | Manutenção | Saguão | Sala 2
+Assets/Prefabs/Próxima fase.prefab	7287	9	Administração | Arquivo Fechado | Bilheteria | Cabine | Corredor de Serviço | Depósito | Manutenção | Saguão | Sala 2
+Assets/Prefabs/Saguao/Arandela_Aurora.prefab	5331	1	Saguão
+Assets/Prefabs/Saguao/Banco_Aurora.prefab	5427	0	—
+Assets/Prefabs/Saguao/Banner_Vertical.prefab	5282	0	—
+Assets/Prefabs/Saguao/Display_Promocional.prefab	6597	0	—
+Assets/Prefabs/Saguao/Lixeira_Aurora.prefab	5426	0	—
+Assets/Prefabs/Saguao/Moldura_Iluminada.prefab	5527	0	—
+Assets/Prefabs/Saguao/Relogio_Saguao.prefab	8020	1	Saguão
+Assets/Prefabs/Saguao/Sofa_Aurora.prefab	7870	0	—
+Assets/Prefabs/Saguao/Totem_Aurora.prefab	6348	1	Saguão
+Assets/Prefabs/Sala2/Console_de_Fotogramas.prefab	10072	1	Sala 2
+Assets/Prefabs/Sala2/Mesa_de_Consulta.prefab	8848	1	Sala 2
+Assets/Prefabs/Sala2/Painel_Acustico_Aurora.prefab	8523	2	A Última Sessão | Sala 2
+Assets/Prefabs/Sala2/Poltrona_da_Sala_2.prefab	8856	0	—
+Assets/Prefabs/Sala2/Projetor_de_Fotogramas_Sala2.prefab	36400	1	Sala 2
+Assets/Prefabs/Segredos/Cenas/Segredos - A Última Sessão.prefab	18713	1	A Última Sessão
+Assets/Prefabs/Segredos/Cenas/Segredos - Arquivo Fechado.prefab	27701	1	Arquivo Fechado
+Assets/Prefabs/Segredos/Cenas/Segredos - Bilheteria.prefab	12279	1	Bilheteria
+Assets/Prefabs/Segredos/Cenas/Segredos - Cabine.prefab	18710	1	Cabine
+Assets/Prefabs/Segredos/Cenas/Segredos - Depósito.prefab	98031	1	Depósito
+Assets/Prefabs/Segredos/Cenas/Segredos - Manutenção.prefab	29647	1	Manutenção
+Assets/Prefabs/Segredos/Cenas/Segredos - Saguão.prefab	18697	1	Saguão
+Assets/Prefabs/Segredos/Cenas/Segredos - Sala 2.prefab	12269	1	Sala 2
+Assets/Prefabs/Segredos/Reliquias/Agulha.prefab	6255	1	Manutenção
+Assets/Prefabs/Segredos/Reliquias/Anel.prefab	7474	1	Sala 2
+Assets/Prefabs/Segredos/Reliquias/Carimbo.prefab	6499	1	Bilheteria
+Assets/Prefabs/Segredos/Reliquias/Lata.prefab	6756	1	Arquivo Fechado
+Assets/Prefabs/Segredos/Reliquias/Placa.prefab	6991	1	Depósito
+Assets/Prefabs/Transicao de epoca.prefab	18621	10	A Última Sessão | Administração | Arquivo Fechado | Bilheteria | Cabine | Corredor de Serviço | Depósito | Manutenção | Saguão | Sala 2
+Assets/Prefabs/UltimaSessao/Balizador_do_Auditorio.prefab	5344	1	A Última Sessão
+Assets/Prefabs/UltimaSessao/Bancada_de_Preparacao.prefab	6660	1	A Última Sessão
+Assets/Prefabs/UltimaSessao/Cortina_Lateral_Aurora.prefab	9981	1	A Última Sessão
+Assets/Prefabs/UltimaSessao/Mesa_de_Montagem_Aurora.prefab	8369	1	A Última Sessão
+Assets/Prefabs/UltimaSessao/Moldura_do_Palco.prefab	7774	1	A Última Sessão
+Assets/Prefabs/UltimaSessao/Poltrona_da_Sala_Principal.prefab	8130	1	A Última Sessão
+Assets/Prefabs/Volume de atmosfera.prefab	1377	10	A Última Sessão | Administração | Arquivo Fechado | Bilheteria | Cabine | Corredor de Serviço | Depósito | Manutenção | Saguão | Sala 2
+Assets/Prototipos/Verificacoes/BlenderUnity/AlavancaDeProva.fbx	123084	0	—
+Assets/Readme.asset	1450	0	—
+Assets/Resources/Colecao.asset	1314	0	—
+Assets/Resources/Conquistas.asset	1468	1	—
+Assets/Resources/TMP Settings.asset	1589	0	—
+Assets/Scenes/Campanha/A Última Sessão.unity	660479	0	—
+Assets/Scenes/Campanha/Administração.unity	706895	0	—
+Assets/Scenes/Campanha/Arquivo Fechado.unity	649458	0	—
+Assets/Scenes/Campanha/Bilheteria.unity	487097	0	—
+Assets/Scenes/Campanha/Cabine.unity	747975	0	—
+Assets/Scenes/Campanha/Corredor de Serviço.unity	768160	0	—
+Assets/Scenes/Campanha/Depósito.unity	665908	0	—
+Assets/Scenes/Campanha/Manutenção.unity	669490	0	—
+Assets/Scenes/Campanha/Saguão.unity	749680	0	—
+Assets/Scenes/Campanha/Sala 2.unity	597240	0	—
+Assets/Scenes/Menu Principal.unity	423248	0	—
+Assets/Scenes/Prototipos/Cabine ampliada/Estudo da Cabine.unity	272774	0	—
+Assets/Scenes/Prototipos/Cena de exemplo URP.unity	11413	0	—
+Assets/Scenes/Prototipos/Comparação da Cabine/Arandela.asset	16288	1	—
+Assets/Scenes/Prototipos/Comparação da Cabine/Arquitetura.asset	180486	1	—
+Assets/Scenes/Prototipos/Comparação da Cabine/Comparação da Cabine.unity	164988	0	—
+Assets/Scenes/Prototipos/Comparação da Cabine/Forro.asset	8697	1	—
+Assets/Scenes/Prototipos/Comparação da Cabine/Passado_borracha.mat	934	1	—
+Assets/Scenes/Prototipos/Comparação da Cabine/Passado_lente.mat	934	1	—
+Assets/Scenes/Prototipos/Comparação da Cabine/Passado_luz.mat	956	1	—
+Assets/Scenes/Prototipos/Comparação da Cabine/Passado_madeira.mat	936	1	—
+Assets/Scenes/Prototipos/Comparação da Cabine/Passado_madeira_escura.mat	946	1	—
+Assets/Scenes/Prototipos/Comparação da Cabine/Passado_metal.mat	934	1	—
+Assets/Scenes/Prototipos/Comparação da Cabine/Passado_mineral.mat	936	1	—
+Assets/Scenes/Prototipos/Comparação da Cabine/Passado_piso.mat	933	1	—
+Assets/Scenes/Prototipos/Comparação da Cabine/Passado_tecido.mat	935	1	—
+Assets/Scenes/Prototipos/Comparação da Cabine/Passado_tecido_escuro.mat	942	1	—
+Assets/Scenes/Prototipos/Comparação da Cabine/Passado_tela.mat	957	1	—
+Assets/Scenes/Prototipos/Comparação da Cabine/Passado_teto.mat	936	1	—
+Assets/Scenes/Prototipos/Comparação da Cabine/Poltrona.asset	38823	1	—
+Assets/Scenes/Prototipos/Comparação da Cabine/Presente_borracha.mat	928	1	—
+Assets/Scenes/Prototipos/Comparação da Cabine/Presente_lente.mat	925	1	—
+Assets/Scenes/Prototipos/Comparação da Cabine/Presente_luz.mat	934	1	—
+Assets/Scenes/Prototipos/Comparação da Cabine/Presente_madeira.mat	929	1	—
+Assets/Scenes/Prototipos/Comparação da Cabine/Presente_madeira_escura.mat	935	1	—
+Assets/Scenes/Prototipos/Comparação da Cabine/Presente_metal.mat	925	1	—
+Assets/Scenes/Prototipos/Comparação da Cabine/Presente_mineral.mat	928	1	—
+Assets/Scenes/Prototipos/Comparação da Cabine/Presente_piso.mat	925	1	—
+Assets/Scenes/Prototipos/Comparação da Cabine/Presente_tecido.mat	927	1	—
+Assets/Scenes/Prototipos/Comparação da Cabine/Presente_tecido_escuro.mat	934	1	—
+Assets/Scenes/Prototipos/Comparação da Cabine/Presente_tela.mat	940	1	—
+Assets/Scenes/Prototipos/Comparação da Cabine/Presente_teto.mat	925	1	—
+Assets/Scenes/Prototipos/Comparação da Cabine/Projetor.asset	94973	1	—
+Assets/Scenes/Prototipos/Comparação da Cabine/Proscenio.asset	45869	1	—
+Assets/Scenes/Prototipos/Kit do Cine Aurora.unity	19811	0	—
+Assets/Scripts/Administracao/AdministrationCase.cs	3932	1	Administração
+Assets/Scripts/Administracao/AdministrationProgress.cs	491	0	—
+Assets/Scripts/Administracao/AdministrationRun.cs	6012	1	Administração
+Assets/Scripts/Administracao/AdministrationStation.cs	950	1	Administração
+Assets/Scripts/Arquivo/ArchiveCase.cs	3836	1	A Última Sessão | Arquivo Fechado
+Assets/Scripts/Arquivo/ArchiveProgress.cs	478	0	—
+Assets/Scripts/Arquivo/ArchiveRun.cs	4734	1	Arquivo Fechado
+Assets/Scripts/Arquivo/ArchiveSlotDisplay.cs	628	2	Arquivo Fechado
+Assets/Scripts/Arquivo/ArchiveStation.cs	1581	1	Arquivo Fechado
+Assets/Scripts/Bilheteria/TicketOfficeCase.cs	2493	1	Bilheteria
+Assets/Scripts/Bilheteria/TicketOfficeDrawer.cs	1816	1	Bilheteria
+Assets/Scripts/Bilheteria/TicketOfficeEvidence.cs	502	1	Bilheteria
+Assets/Scripts/Bilheteria/TicketOfficeProgress.cs	486	0	—
+Assets/Scripts/Bilheteria/TicketOfficeRun.cs	4388	1	Bilheteria
+Assets/Scripts/Cinema/AnimationSound.cs	491	14	A Última Sessão | Administração | Arquivo Fechado | Bilheteria | Cabine | Corredor de Serviço | Depósito | Manutenção | Saguão
+Assets/Scripts/Cinema/CabinEraCamera.cs	361	10	A Última Sessão | Administração | Arquivo Fechado | Bilheteria | Cabine | Corredor de Serviço | Depósito | Manutenção | Saguão | Sala 2
+Assets/Scripts/Cinema/CabinGuidance.cs	1578	1	Cabine
+Assets/Scripts/Cinema/CabinMonochromeFeature.cs	727	2	—
+Assets/Scripts/Cinema/CabinPickupAudio.cs	1298	1	Cabine
+Assets/Scripts/Cinema/CabinResultAudio.cs	980	1	Cabine
+Assets/Scripts/Cinema/CampaignProgress.cs	2312	0	—
+Assets/Scripts/Cinema/CartPressurePlate.cs	1012	1	Cabine
+Assets/Scripts/Cinema/CartResetStation.cs	2919	1	Cabine
+Assets/Scripts/Cinema/CinemaClue.cs	1006	1	Cabine
+Assets/Scripts/Cinema/CinemaInteractable.cs	340	0	—
+Assets/Scripts/Cinema/CinemaMemory.cs	622	1	Cabine
+Assets/Scripts/Cinema/CinemaProjector.cs	2112	11	A Última Sessão | Administração | Arquivo Fechado | Bilheteria | Cabine | Corredor de Serviço | Depósito | Manutenção | Saguão | Sala 2
+Assets/Scripts/Cinema/CinemaRun.cs	4161	1	Cabine
+Assets/Scripts/Cinema/CompartmentRelease.cs	794	4	Arquivo Fechado | Cabine | Depósito | Manutenção
+Assets/Scripts/Cinema/EraAmbience.cs	2230	1	A Última Sessão | Administração | Arquivo Fechado | Bilheteria | Cabine | Corredor de Serviço | Depósito | Manutenção | Saguão | Sala 2
+Assets/Scripts/Cinema/EraAtmosphere.cs	4355	10	A Última Sessão | Administração | Arquivo Fechado | Bilheteria | Cabine | Corredor de Serviço | Depósito | Manutenção | Saguão | Sala 2
+Assets/Scripts/Cinema/EraCollisionCheck.cs	3275	0	—
+Assets/Scripts/Cinema/EraFog.cs	1789	1	A Última Sessão | Administração | Arquivo Fechado | Bilheteria | Cabine | Corredor de Serviço | Depósito | Manutenção | Saguão | Sala 2
+Assets/Scripts/Cinema/ExitZone.cs	375	1	Cabine
+Assets/Scripts/Cinema/FilmFragment.cs	753	2	Cabine
+Assets/Scripts/Cinema/KeyPickup.cs	498	1	Cabine
+Assets/Scripts/Cinema/MolduraDePoster.cs	2017	1	A Última Sessão | Bilheteria | Cabine | Depósito | Saguão | Sala 2
+Assets/Scripts/Cinema/PhaseOneProgress.cs	856	0	—
+Assets/Scripts/Cinema/ProjectionButton.cs	626	1	Cabine
+Assets/Scripts/Cinema/ProjectionLight.cs	1106	2	A Última Sessão | Sala 2
+Assets/Scripts/Cinema/ProjectionPanel.cs	1818	2	Cabine
+Assets/Scripts/Cinema/ProjectionPanelAudio.cs	1235	1	Cabine
+Assets/Scripts/Cinema/ProjectorReelAnimation.cs	843	1	A Última Sessão | Administração | Arquivo Fechado | Bilheteria | Cabine | Corredor de Serviço | Depósito | Manutenção | Saguão | Sala 2
+Assets/Scripts/Cinema/StoryProps.cs	997	28	A Última Sessão | Administração | Arquivo Fechado | Bilheteria | Cabine | Corredor de Serviço | Depósito | Manutenção | Saguão | Sala 2
+Assets/Scripts/Cinema/TechnicalDoor.cs	951	1	Cabine
+Assets/Scripts/Corredor/CorridorCase.cs	2251	1	Corredor de Serviço
+Assets/Scripts/Corredor/CorridorMark.cs	1570	1	Corredor de Serviço
+Assets/Scripts/Corredor/CorridorProgress.cs	480	0	—
+Assets/Scripts/Corredor/CorridorRun.cs	3904	1	Corredor de Serviço
+Assets/Scripts/Corredor/CorridorStation.cs	1244	1	Corredor de Serviço
+Assets/Scripts/Deposito/DepotCase.cs	2066	1	Depósito
+Assets/Scripts/Deposito/DepotCrateBay.cs	3820	1	Depósito
+Assets/Scripts/Deposito/DepotProgress.cs	477	0	—
+Assets/Scripts/Deposito/DepotRun.cs	3287	1	Depósito
+Assets/Scripts/Deposito/DepotStation.cs	546	1	Depósito
+Assets/Scripts/Manutencao/MaintenanceCase.cs	2540	1	Manutenção
+Assets/Scripts/Manutencao/MaintenanceProgress.cs	485	0	—
+Assets/Scripts/Manutencao/MaintenanceRun.cs	5306	1	Manutenção
+Assets/Scripts/Manutencao/MaintenanceStation.cs	564	1	Manutenção
+Assets/Scripts/Opcionais/NpcRoutine.cs	1299	10	Administração | Bilheteria | Cabine | Corredor de Serviço | Manutenção | Saguão | Sala 2
+Assets/Scripts/Opcionais/OptionalPanel.cs	2131	1	A Última Sessão | Administração | Arquivo Fechado | Bilheteria | Cabine | Corredor de Serviço | Depósito | Manutenção | Saguão | Sala 2
+Assets/Scripts/Opcionais/OptionalReading.cs	800	20	A Última Sessão | Administração | Arquivo Fechado | Bilheteria | Cabine | Corredor de Serviço | Depósito | Manutenção | Saguão | Sala 2
+Assets/Scripts/Opcionais/OptionalSeat.cs	528	2	Saguão | Sala 2
+Assets/Scripts/Opcionais/OptionalSwitch.cs	1063	1	Manutenção
+Assets/Scripts/Opcionais/OptionalTarget.cs	307	23	A Última Sessão | Administração | Arquivo Fechado | Bilheteria | Cabine | Corredor de Serviço | Depósito | Manutenção | Saguão | Sala 2
+Assets/Scripts/Opcionais/PlayerOptionalActions.cs	10846	1	A Última Sessão | Administração | Arquivo Fechado | Bilheteria | Cabine | Corredor de Serviço | Depósito | Manutenção | Saguão | Sala 2
+Assets/Scripts/Player/FirstPersonController.cs	8594	11	A Última Sessão | Administração | Arquivo Fechado | Bilheteria | Cabine | Corredor de Serviço | Depósito | Manutenção | Saguão | Sala 2
+Assets/Scripts/Player/FootstepSurface.cs	1827	7	A Última Sessão | Administração | Arquivo Fechado | Bilheteria | Cabine | Saguão | Sala 2
+Assets/Scripts/Player/InventoryControls.cs	1927	1	A Última Sessão | Administração | Arquivo Fechado | Bilheteria | Cabine | Corredor de Serviço | Depósito | Manutenção | Saguão | Sala 2
+Assets/Scripts/Player/InventoryItem.cs	371	1	A Última Sessão | Administração | Arquivo Fechado | Bilheteria | Cabine | Corredor de Serviço | Depósito | Manutenção | Saguão | Sala 2
+Assets/Scripts/Player/LiaContactPose.cs	6764	4	A Última Sessão | Administração | Arquivo Fechado | Bilheteria | Cabine | Corredor de Serviço | Depósito | Manutenção | Saguão | Sala 2
+Assets/Scripts/Player/LiaFlashlightGrip.cs	3140	1	A Última Sessão | Administração | Arquivo Fechado | Bilheteria | Cabine | Corredor de Serviço | Depósito | Manutenção | Saguão | Sala 2
+Assets/Scripts/Player/LiaGestures.cs	3167	1	A Última Sessão | Administração | Arquivo Fechado | Bilheteria | Cabine | Corredor de Serviço | Depósito | Manutenção | Saguão | Sala 2
+Assets/Scripts/Player/LiaLocomotion.cs	1519	1	A Última Sessão | Administração | Arquivo Fechado | Bilheteria | Cabine | Corredor de Serviço | Depósito | Manutenção | Saguão | Sala 2
+Assets/Scripts/Player/PlayerFlashlight.cs	2220	2	A Última Sessão | Administração | Arquivo Fechado | Bilheteria | Cabine | Corredor de Serviço | Depósito | Manutenção | Saguão | Sala 2
+Assets/Scripts/Player/PlayerInteraction.cs	3765	11	A Última Sessão | Administração | Arquivo Fechado | Bilheteria | Cabine | Corredor de Serviço | Depósito | Manutenção | Saguão | Sala 2
+Assets/Scripts/Player/PlayerInventory.cs	3690	10	A Última Sessão | Administração | Arquivo Fechado | Bilheteria | Cabine | Corredor de Serviço | Depósito | Manutenção | Saguão | Sala 2
+Assets/Scripts/Player/PlayerMovementAudio.cs	4471	1	A Última Sessão | Administração | Arquivo Fechado | Bilheteria | Cabine | Corredor de Serviço | Depósito | Manutenção | Saguão | Sala 2
+Assets/Scripts/Player/PlayerRaycast.cs	1748	0	—
+Assets/Scripts/Player/PushRigidbody.cs	2412	1	A Última Sessão | Administração | Arquivo Fechado | Bilheteria | Cabine | Corredor de Serviço | Depósito | Manutenção | Saguão | Sala 2
+Assets/Scripts/Progressao/AchievementCatalog.cs	2885	1	—
+Assets/Scripts/Progressao/AchievementDefinition.cs	2051	14	Saguão
+Assets/Scripts/Progressao/PuzzleAchievementAttempt.cs	1213	0	—
+Assets/Scripts/Progressao/RelicPickup.cs	976	1	Saguão
+Assets/Scripts/Progressao/SecretArchive.cs	744	1	—
+Assets/Scripts/Progressao/SecretCache.cs	1898	1	Depósito
+Assets/Scripts/Progressao/SecretDefinition.cs	1313	12	A Última Sessão | Arquivo Fechado | Bilheteria | Cabine | Depósito | Manutenção | Saguão | Sala 2
+Assets/Scripts/Progressao/SecretDial.cs	626	1	Depósito
+Assets/Scripts/Progressao/SecretPickup.cs	1478	5	Arquivo Fechado | Bilheteria | Depósito | Manutenção | Sala 2
+Assets/Scripts/Saguao/ConcessionEquipment.cs	1927	7	Administração | Bilheteria | Depósito | Saguão
+Assets/Scripts/Saguao/LobbyCase.cs	3199	1	Saguão
+Assets/Scripts/Saguao/LobbyProgress.cs	475	0	—
+Assets/Scripts/Saguao/LobbyRun.cs	4081	1	Saguão
+Assets/Scripts/Saguao/LobbyStation.cs	604	1	Saguão
+Assets/Scripts/Sala2/ScreeningCase.cs	2830	1	Saguão | Sala 2
+Assets/Scripts/Sala2/ScreeningProgress.cs	478	0	—
+Assets/Scripts/Sala2/ScreeningProjection.cs	2717	1	Sala 2
+Assets/Scripts/Sala2/ScreeningRun.cs	3461	1	Sala 2
+Assets/Scripts/Sala2/ScreeningStation.cs	1106	1	Sala 2
+Assets/Scripts/UI/AchievementsMenu.cs	7956	1	—
+Assets/Scripts/UI/AchievementToast.cs	1805	2	A Última Sessão | Administração | Arquivo Fechado | Bilheteria | Cabine | Corredor de Serviço | Depósito | Manutenção | Saguão | Sala 2
+Assets/Scripts/UI/AdministrationHud.cs	11956	1	Administração
+Assets/Scripts/UI/ArchiveHud.cs	7131	1	Arquivo Fechado
+Assets/Scripts/UI/AudioVolumeSettings.cs	2041	2	A Última Sessão | Administração | Arquivo Fechado | Bilheteria | Cabine | Corredor de Serviço | Depósito | Manutenção | Saguão | Sala 2
+Assets/Scripts/UI/CabinOpening.cs	3473	1	Cabine
+Assets/Scripts/UI/CameraPostProcessingPreference.cs	862	3	A Última Sessão | Administração | Arquivo Fechado | Bilheteria | Cabine | Corredor de Serviço | Depósito | Manutenção | Saguão | Sala 2
+Assets/Scripts/UI/CinemaHud.cs	6230	1	Cabine
+Assets/Scripts/UI/CinemaReadingPanel.cs	4871	1	Cabine
+Assets/Scripts/UI/CorridorHud.cs	6403	1	Corredor de Serviço
+Assets/Scripts/UI/DepotHud.cs	5956	1	Depósito
+Assets/Scripts/UI/DisplaySettings.cs	2591	0	—
+Assets/Scripts/UI/DisplaySettingsMenu.cs	4705	3	A Última Sessão | Administração | Arquivo Fechado | Bilheteria | Cabine | Corredor de Serviço | Depósito | Manutenção | Saguão | Sala 2
+Assets/Scripts/UI/EraTransition.cs	2595	1	A Última Sessão | Administração | Arquivo Fechado | Bilheteria | Cabine | Corredor de Serviço | Depósito | Manutenção | Saguão | Sala 2
+Assets/Scripts/UI/FinaleHud.cs	7244	1	A Última Sessão
+Assets/Scripts/UI/GameGraphicsSettings.cs	1692	0	—
+Assets/Scripts/UI/InventoryHud.cs	1581	1	A Última Sessão | Administração | Arquivo Fechado | Cabine | Corredor de Serviço | Depósito | Manutenção | Saguão | Sala 2
+Assets/Scripts/UI/LobbyHud.cs	9909	1	Saguão
+Assets/Scripts/UI/MainMenuCredits.cs	1435	1	—
+Assets/Scripts/UI/MainMenuPhases.cs	1390	1	—
+Assets/Scripts/UI/MainMenuSettings.cs	1547	1	—
+Assets/Scripts/UI/MaintenanceHud.cs	6735	1	Manutenção
+Assets/Scripts/UI/MemoryArchive.cs	6379	1	—
+Assets/Scripts/UI/NewGameMenu.cs	2157	1	—
+Assets/Scripts/UI/PauseMenu.cs	5917	1	A Última Sessão | Administração | Arquivo Fechado | Bilheteria | Cabine | Corredor de Serviço | Depósito | Manutenção | Saguão | Sala 2
+Assets/Scripts/UI/PuzzleHintProgress.cs	1088	0	—
+Assets/Scripts/UI/SceneFlow.cs	10403	11	A Última Sessão | Administração | Arquivo Fechado | Bilheteria | Cabine | Corredor de Serviço | Depósito | Manutenção | Saguão | Sala 2
+Assets/Scripts/UI/ScreeningHud.cs	6447	1	Sala 2
+Assets/Scripts/UI/TicketOfficeHud.cs	7168	1	Bilheteria
+Assets/Scripts/UltimaSessao/FinaleCase.cs	3715	1	A Última Sessão
+Assets/Scripts/UltimaSessao/FinaleProgress.cs	482	0	—
+Assets/Scripts/UltimaSessao/FinaleRun.cs	4569	1	A Última Sessão
+Assets/Scripts/UltimaSessao/FinaleScreening.cs	4428	1	A Última Sessão
+Assets/Scripts/UltimaSessao/FinaleStation.cs	1326	1	A Última Sessão
+Assets/Settings/Build Profiles/Windows.asset	1789	0	—
+Assets/Settings/DefaultVolumeProfile.asset	18779	1	—
+Assets/Settings/Mobile_Renderer.asset	2499	1	—
+Assets/Settings/Mobile_RPAsset.asset	4875	0	—
+Assets/Settings/PC_Renderer.asset	3186	1	—
+Assets/Settings/PC_RPAsset.asset	4895	0	—
+Assets/Settings/SampleSceneProfile.asset	3703	3	—
+Assets/Settings/UniversalRenderPipelineGlobalSettings.asset	29759	0	—
+Assets/Shaders/CabinMonochrome.shader	1321	1	—
+Assets/Shaders/CinemaAtmosphereParticle.shader	1941	1	A Última Sessão | Administração | Arquivo Fechado | Bilheteria | Cabine | Corredor de Serviço | Depósito | Manutenção | Saguão | Sala 2
+Assets/Shaders/CinemaToon.shader	3134	236	A Última Sessão | Administração | Arquivo Fechado | Bilheteria | Cabine | Corredor de Serviço | Depósito | Manutenção | Saguão | Sala 2
+Assets/Shaders/CinemaToonForward.hlsl	3321	0	—
+Assets/Shaders/PapelDePoster.shader	1996	1	A Última Sessão | Bilheteria | Cabine | Depósito | Saguão | Sala 2
+Assets/Textures/Decoracao/Vozes do Aurora.png	214101	2	A Última Sessão | Bilheteria | Cabine | Depósito | Saguão | Sala 2
+Assets/Textures/Sala2/FotogramaCorredor.png	302382	1	Saguão | Sala 2
+Assets/Textures/Sala2/FotogramaDesfocado.png	267819	1	Saguão | Sala 2
+Assets/Textures/Sala2/FotogramaEntrega.png	343864	1	Saguão | Sala 2
+Assets/Textures/UltimaSessao/Helena.png	322831	1	A Última Sessão
+Assets/Textures/UltimaSessao/Ines.png	323480	1	A Última Sessão
+Assets/Textures/UltimaSessao/Marta.png	322452	1	A Última Sessão
+Assets/Textures/UltimaSessao/Orlando.png	333228	1	A Última Sessão
+Assets/TutorialInfo/Editor/ReadmeEditor.cs	3734	0	—
+Assets/TutorialInfo/Icons/URP.png	24069	1	—
+Assets/TutorialInfo/Readme.cs	404	1	—
+Assets/TutorialInfo/StyleSheets/ReadmeEditor.uss	1082	1	—
+Assets/TutorialInfo/StyleSheets/ReadmeEditorDark.uss	34	1	—
+Assets/TutorialInfo/StyleSheets/ReadmeEditorLight.uss	34	1	—

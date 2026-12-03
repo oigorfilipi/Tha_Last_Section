@@ -1,10 +1,12 @@
 # Estado para continuidade
 
-Atualizado em **02/12/2026**. Projeto: `I:/1 - Projetos Pessoais/Jogos/ProvaGabriel-V2/My project`.
+Atualizado em **03/12/2026**. Projeto: `I:/1 - Projetos Pessoais/Jogos/ProvaGabriel-V2/My project`.
 
 A revisão local **v1.146** corrige a exposição da relíquia da Manutenção e os encaixes no Corredor. O acabamento usa nove modelos Blender e sete fotogramas. Os clipes de Lia controlam o peso do contato com os objetos. [Revisão artística e validação](VALIDACAO_ARTE_V1_146.md)
 
 ## Ponto exato de retomada
+
+- **Entrega oficial v1.147.** Layout autoral, inventários atualizados, GDD e manual em PDF e Markdown. A auditoria abriu 15 cenas e a build Windows x64 iniciou em Direct3D 11. [Relatório](ENTREGA_OFICIAL.md)
 
 - **Segredos, relíquias e conquistas · v1.141.1.** Seis relíquias, três documentos, três referências e 14 conquistas. Os dois presets passaram no Windows. [Coleção e validação](VALIDACAO_SEGREDOS_V1_141.md)
 - **NPCs e interações opcionais · v1.140.** Oito personagens conversáveis e 21 ações opcionais nas dez fases. A mira, a retomada de controle e o depoimento de Marta passaram no Windows. [Validação](VALIDACAO_NPCS_V1_140.md)
@@ -490,7 +492,7 @@ Estimativas de escopo restante, a partir dos critérios de cada etapa do [Roadma
 | Objetos de mesa e mobiliário | 0% | 25 objetos de mesa e 20 móveis com uma variante de acabamento por modelo. Os 90 prefabs em Assets/Prefabs/Decoracao passaram pelas verificações de escala, pivô, materiais e colisores no Editor. |
 | Lia · Personagem jogável | 0% | Corpo visível ao baixar a câmera. A lanterna e o braço direito seguem o esqueleto da personagem. |
 | Montagem de objetos | 6% | Os casos das capturas, as dez molduras e os dez equipamentos de bancada foram revisados. Falta uma passagem visual pelos adereços decorativos fora dessa revisão, nas duas épocas. |
-| GDD e documento técnico | 0% | Documentos ampliados com percursos das dez fases, planta da ala de inspeção, referências de C# e exercícios no Inspector. |
+| GDD e documento técnico | 0% | Dois PDFs e Markdown, inventários de implementação, orientação de estudo e 31 perguntas de apresentação. [Relatório](ENTREGA_OFICIAL.md) |
 | Iluminação, terror e efeitos | 0% | Implementação e ensaios técnicos concluídos nas dez fases. A percepção de tensão com jogadores integra o polimento presencial. [Resultados](VALIDACAO_ATMOSFERA_V1_138.md) |
 | NPCs e interações opcionais | 0% | O elenco e Marta ficam parados. A conversa mantém a leitura e aciona apenas o giro para Lia. [Resultados](VALIDACAO_CENARIO_V1_145.md) |
 | Narrativa e cutscenes | 0% | Abertura, passagens, vestígios e conclusão tecnicamente validados. A compreensão do enredo em sessões com jogadores entra no polimento presencial. [Resultados](VALIDACAO_NARRATIVA_V1_139.md) |

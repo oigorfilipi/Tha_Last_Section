@@ -20,6 +20,8 @@ A conferência do layout local do Arquivo Fechado validou os acervos, as pistas,
 
 A revisão local de A Última Sessão reativou a interface e percorreu a montagem, a exibição completa e o encerramento da campanha. O atalho para pular também passou. [Conferência de A Última Sessão](VALIDACAO_7_ULTIMA_SESSAO.md#conferência-do-layout-atual)
 
+A entrega v1.147 reúne a auditoria da versão atual, os modelos adicionados, a documentação oficial e a distribuição Windows x64. [Relatório](ENTREGA_OFICIAL.md)
+
 ## Reestruturação geral — sequência de entregas
 
 A revisão mais recente amplia o plano da v1.80. A sequência abaixo governa as próximas entregas na branch `feature/reestruturacao-geral`. O plano anterior continua como histórico e detalhamento dos problemas levantados. Use a [auditoria de retomada](AUDITORIA.md#retomada-da-reestruturação) e o [registro de recuperação](BACKUP_E_RECUPERACAO.md).

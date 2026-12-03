@@ -22,6 +22,8 @@ No Arquivo Fechado, a linha de mira frontal confirmou o bloqueio físico da tamp
 
 Em A Última Sessão, a interface inativa ocultava a introdução e impedia fechar o painel. O ajuste na cena restaurou a entrada da fase. O ensaio verificou a exibição e o retorno ao menu com Memórias 10/10. [Conferência de A Última Sessão](VALIDACAO_7_ULTIMA_SESSAO.md#conferência-do-layout-atual)
 
+A auditoria v1.147 abriu as 15 cenas e carregou os 265 prefabs na Unity. Os inventários atuais têm referências serializadas de modelos, clipes, scripts, conquistas, segredos e áudio. O relatório identifica a revisão aplicável a cada verificação. [Entrega oficial](ENTREGA_OFICIAL.md)
+
 ## Retomada da reestruturação
 
 Base conferida em 23/11/2026, commit `92a4367`. O inventário atual inclui 95 scripts, 29 prefabs, 13 Animation Clips e 13 Animator Controllers. São 12 cenas sob `Assets/TheLastSection/Scenes`, sendo 11 no perfil de build e uma cena de inspeção do kit. As evidências da auditoria original e do ensaio da campanha continuam nos registros próprios.
